@@ -1,0 +1,43 @@
+name: triage
+
+# Var olan bir örneklem kuyruğuna kural tabanlı ön karar verir ve build'i tetikler.
+
+on:
+  workflow_dispatch:
+    inputs:
+      queue:
+        description: "Kuyruk dosyası (boşsa en yenisi)"
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ön karar
+        shell: bash
+        run: |
+          f="${{ inputs.queue }}"
+          [[ -z "$f" ]] && f=$(ls -1 verifications/queue/*.jsonl | sort | tail -1)
+          echo "kuyruk: $f"
+          python tools/triage.py "$f" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit ve build
+        shell: bash
+        run: |
+          git config user.name "kktc-lean-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add verifications
+          git diff --cached --quiet && exit 0
+          git commit -qm "Ön karar: otomatik kurallar"
+          git pull --rebase -q origin main && git push -q origin HEAD:main
+          gh workflow run build.yml -f force=true

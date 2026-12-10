@@ -1,8 +1,7 @@
 name: sample
 
-# Doğruluk ölçümü için örneklem kuyruğu üretir ve verifications/queue/ altına
-# commit eder (PRD FR-6). Kararlar verifications/<ajan>-<tarih>.jsonl olarak
-# eklenince build iş akışı kesinlik tablosunu yeniden hesaplar.
+# Doğruluk ölçümü (PRD FR-6): örneklem kuyruğu + kural tabanlı ön karar, commit,
+# ardından build'i tetikler ki kesinlik tablosu güncellensin.
 
 on:
   workflow_dispatch:
@@ -16,21 +15,33 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   sample:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Kuyruk
-        run: python tools/sample.py --per-code "${{ inputs.per_code }}" --seed "${{ inputs.seed }}"
-      - name: Commit
+        id: q
+        run: |
+          python tools/sample.py --per-code "${{ inputs.per_code }}" --seed "${{ inputs.seed }}" | tee /tmp/sample.txt
+          echo "file=$(grep -o 'verifications/queue/[^ ]*' /tmp/sample.txt | tail -1)" >> "$GITHUB_OUTPUT"
+      - name: Ön karar
+        run: python tools/triage.py "${{ steps.q.outputs.file }}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit ve build
         shell: bash
         run: |
           git config user.name "kktc-lean-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add verifications/queue
-          git diff --cached --quiet || { git commit -qm "Örneklem kuyruğu (tohum ${{ inputs.seed }})"; git push -q origin HEAD:main; }
+          git add verifications
+          git diff --cached --quiet && exit 0
+          git commit -qm "Örneklem ve ön karar (tohum ${{ inputs.seed }})"
+          git pull --rebase -q origin main && git push -q origin HEAD:main
+          gh workflow run build.yml -f force=true

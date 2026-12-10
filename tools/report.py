@@ -9,7 +9,7 @@ from pathlib import Path
 
 import extract
 
-VERDICTS = ("gercek_hata", "cikarici_hatasi", "bolme_hatasi", "ocr_hatasi", "belirsiz")
+VERDICTS = ("gercek_hata", "cikarici_hatasi", "bolme_hatasi", "ocr_hatasi", "kulliyat_eksik", "belirsiz")
 
 CODES = {
     "internal_missing": "İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde)",

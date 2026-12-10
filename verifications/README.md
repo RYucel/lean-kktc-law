@@ -3,6 +3,10 @@
 Bir bulgunun metinde gerçek bir hata mı, yoksa çıkarıcı ya da madde bölme
 hatası mı olduğunu ölçmek için (PRD FR-6).
 
+0. **Otomatik ön karar:** `sample` iş akışı kuyruğu üretince `tools/triage.py`
+   her bulguya kural tabanlı bir ön karar verir (`verifications/auto-<tarih>.jsonl`,
+   ajan `otomatik-kurallar`). Karar veremediklerini `belirsiz` bırakır; asıl
+   inceleme bunlarla başlar. Elde var olan bir kuyruk için: Actions › **triage**.
 1. Actions › **sample** › Run workflow: her kategoriden sabit tohumla bir örneklem
    seçer ve `verifications/queue/queue-<tarih>-<tohum>.jsonl` olarak commit eder.
 2. Bir ajan (ya da kişi) kuyruktaki her satırda `source_url`'deki resmî metne
@@ -20,7 +24,8 @@ hatası mı olduğunu ölçmek için (PRD FR-6).
 | `gercek_hata` | Resmî metinde de atıf çözülmüyor / numara gerçekten çakışıyor |
 | `cikarici_hatasi` | Atıf yanlış okunmuş (ör. başka yasaya yapılan atıf iç atıf sanılmış) |
 | `bolme_hatasi` | Hedef madde resmî metinde var, ama madde bölme onu ayırmamış |
-| `ocr_hatasi` | Metin OCR'dan geliyor ve hata okumadan |
+| `ocr_hatasi` | Metin okuma hatası: OCR ya da PDF font kodlaması metni bozmuş, metin boş |
+| `kulliyat_eksik` | Atıf yapılan yasa API kataloğunda yok (yürürlükten kalkmış ya da veri eksik); metin hatası değil |
 | `belirsiz` | Kaynakla karar verilemiyor |
 
 3. Farklı model ailesinden ikinci bir ajan aynı kuyruğu **diğerinin kararlarını
