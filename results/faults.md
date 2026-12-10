@@ -5,7 +5,7 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `b57967ff04ce737e…`, API derlemesi 2026-12-10T04:58:52Z
-- Generator: `312046f965`, 61 shard
+- Generator: `be89cd1e0c`, 61 shard
 - Belge: 4711 (anayasa 4, tuzuk 3543, yasa 1164), madde: 49846, iç atıf: 5463, dış atıf: 410, dayanak atfı: 868
 - Maddelere bölünemeyen belge: 327; atlanan: metin_yok 252, mukerrer_belge 89
 
@@ -17,10 +17,10 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
 | `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 51 | 50 | %0 |
-| `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 236 | 50 | %0–8 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 358 | 50 | %0–74 |
-| `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 15 | 15 | %0–33 |
-| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 92 | 50 | %0–34 |
+| `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 236 | 50 | %2–4 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 358 | 50 | %2–8 |
+| `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 15 | 15 | %0 |
+| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 92 | 50 | %0–2 |
 
 ## En çok bulgu olan belgeler
 
