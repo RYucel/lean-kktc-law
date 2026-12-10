@@ -186,13 +186,13 @@ def d_tuzuk_56_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 14), ("body:3", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 14)] }
+    crossRefs := [("body:2", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 11), ("body:3", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 11)] }
 
 theorem d_tuzuk_56_2015_internal_faults : internalFaults d_tuzuk_56_2015 = [] := by decide
 theorem d_tuzuk_56_2015_external_faults : externalFaults docIndex d_tuzuk_56_2015 = [] := by decide
 theorem d_tuzuk_56_2015_numbering : orderFaults d_tuzuk_56_2015 = [] := by decide
 theorem d_tuzuk_56_2015_repealed_refs : repealedRefs d_tuzuk_56_2015 = [] := by decide
-theorem d_tuzuk_56_2015_cross_faults : crossFaults d_tuzuk_56_2015 = [("body:2", "yasa-39-2007", "body:12"), ("body:3", "yasa-39-2007", "body:12")] := by decide
+theorem d_tuzuk_56_2015_cross_faults : crossFaults d_tuzuk_56_2015 = [] := by decide
 theorem d_tuzuk_56_2015_cross_repealed : crossRepealed d_tuzuk_56_2015 = [] := by decide
 
 /-- Pasaport ve Seyahat Belgesi Harçları (Değişiklik) Tüzüğü -/
@@ -416,7 +416,7 @@ def d_tuzuk_562_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 14)] }
+    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 15)] }
 
 theorem d_tuzuk_562_2022_internal_faults : internalFaults d_tuzuk_562_2022 = [] := by decide
 theorem d_tuzuk_562_2022_external_faults : externalFaults docIndex d_tuzuk_562_2022 = [] := by decide
@@ -805,7 +805,7 @@ def d_tuzuk_570_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 14)] }
+    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 15)] }
 
 theorem d_tuzuk_570_2019_internal_faults : internalFaults d_tuzuk_570_2019 = [] := by decide
 theorem d_tuzuk_570_2019_external_faults : externalFaults docIndex d_tuzuk_570_2019 = [] := by decide
@@ -894,7 +894,7 @@ def d_tuzuk_575_2026 : Instr :=
     internalRefs := [("body:3", "body:8", 7), ("body:6", "body:13", 8), ("body:7", "body:15", 8)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:8", "yasa-15-1962", Sec.s_yasa_15_1962, "body:6", 4), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 42)] }
+    crossRefs := [("body:8", "yasa-15-1962", Sec.s_yasa_15_1962, "body:6", 4), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 43)] }
 
 theorem d_tuzuk_575_2026_internal_faults : internalFaults d_tuzuk_575_2026 = [("body:6", "body:13"), ("body:7", "body:15")] := by decide
 theorem d_tuzuk_575_2026_external_faults : externalFaults docIndex d_tuzuk_575_2026 = [] := by decide

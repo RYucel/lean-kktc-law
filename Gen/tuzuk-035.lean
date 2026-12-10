@@ -158,7 +158,7 @@ theorem d_tuzuk_758_2008_cross_repealed : crossRepealed d_tuzuk_758_2008 = [] :=
 def d_tuzuk_758_2009 : Instr :=
   { id := "tuzuk-758-2009",
     sections := Sec.s_tuzuk_758_2009,
-    internalRefs := [("body:35", "body:36", 33)],
+    internalRefs := [("body:35", "body:36", 34)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-2008", 4766)],
     crossRefs := [] }
@@ -239,13 +239,13 @@ def d_tuzuk_759_2010 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:1", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 14), ("body:1", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 14)] }
+    crossRefs := [("body:1", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 11), ("body:1", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 11)] }
 
 theorem d_tuzuk_759_2010_internal_faults : internalFaults d_tuzuk_759_2010 = [] := by decide
 theorem d_tuzuk_759_2010_external_faults : externalFaults docIndex d_tuzuk_759_2010 = [] := by decide
 theorem d_tuzuk_759_2010_numbering : orderFaults d_tuzuk_759_2010 = [] := by decide
 theorem d_tuzuk_759_2010_repealed_refs : repealedRefs d_tuzuk_759_2010 = [] := by decide
-theorem d_tuzuk_759_2010_cross_faults : crossFaults d_tuzuk_759_2010 = [("body:1", "yasa-39-2007", "body:12"), ("body:1", "yasa-39-2007", "body:12")] := by decide
+theorem d_tuzuk_759_2010_cross_faults : crossFaults d_tuzuk_759_2010 = [] := by decide
 theorem d_tuzuk_759_2010_cross_repealed : crossRepealed d_tuzuk_759_2010 = [] := by decide
 
 /-- Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü -/
@@ -396,7 +396,7 @@ def d_tuzuk_761_2005 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 14)] }
+    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 15)] }
 
 theorem d_tuzuk_761_2005_internal_faults : internalFaults d_tuzuk_761_2005 = [] := by decide
 theorem d_tuzuk_761_2005_external_faults : externalFaults docIndex d_tuzuk_761_2005 = [] := by decide
@@ -1024,7 +1024,7 @@ def d_tuzuk_774_2023 : Instr :=
     internalRefs := [("body:2", "body:8", 5), ("body:5", "body:6", 22), ("body:5", "body:8", 5), ("body:12", "body:9", 6), ("body:15", "body:17", 13), ("body:22", "body:9", 6), ("body:22", "body:9", 6)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-35-2008", 4398)],
-    crossRefs := [("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 23), ("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:6", 5), ("body:9", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 23), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 42)] }
+    crossRefs := [("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 24), ("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:6", 5), ("body:9", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 24), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 43)] }
 
 theorem d_tuzuk_774_2023_internal_faults : internalFaults d_tuzuk_774_2023 = [("body:5", "body:6")] := by decide
 theorem d_tuzuk_774_2023_external_faults : externalFaults docIndex d_tuzuk_774_2023 = [] := by decide
@@ -1174,13 +1174,13 @@ def d_tuzuk_78_2023 : Instr :=
     internalRefs := [("ek", "body:4", 3)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 95)] }
+    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 60)] }
 
 theorem d_tuzuk_78_2023_internal_faults : internalFaults d_tuzuk_78_2023 = [("ek", "body:4")] := by decide
 theorem d_tuzuk_78_2023_external_faults : externalFaults docIndex d_tuzuk_78_2023 = [] := by decide
 theorem d_tuzuk_78_2023_numbering : orderFaults d_tuzuk_78_2023 = [] := by decide
 theorem d_tuzuk_78_2023_repealed_refs : repealedRefs d_tuzuk_78_2023 = [] := by decide
-theorem d_tuzuk_78_2023_cross_faults : crossFaults d_tuzuk_78_2023 = [("ek", "yasa-41-1977", "body:64")] := by decide
+theorem d_tuzuk_78_2023_cross_faults : crossFaults d_tuzuk_78_2023 = [] := by decide
 theorem d_tuzuk_78_2023_cross_repealed : crossRepealed d_tuzuk_78_2023 = [] := by decide
 
 /-- Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü -/

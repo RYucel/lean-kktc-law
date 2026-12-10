@@ -461,13 +461,13 @@ def d_tuzuk_198_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 14), ("body:3", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 14), ("baslangic", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 14)] }
+    crossRefs := [("body:2", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 11), ("body:3", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 11), ("baslangic", "yasa-39-2007", Sec.s_yasa_39_2007, "body:12", 11)] }
 
 theorem d_tuzuk_198_2018_internal_faults : internalFaults d_tuzuk_198_2018 = [] := by decide
 theorem d_tuzuk_198_2018_external_faults : externalFaults docIndex d_tuzuk_198_2018 = [] := by decide
 theorem d_tuzuk_198_2018_numbering : orderFaults d_tuzuk_198_2018 = [] := by decide
 theorem d_tuzuk_198_2018_repealed_refs : repealedRefs d_tuzuk_198_2018 = [] := by decide
-theorem d_tuzuk_198_2018_cross_faults : crossFaults d_tuzuk_198_2018 = [("body:2", "yasa-39-2007", "body:12"), ("body:3", "yasa-39-2007", "body:12"), ("baslangic", "yasa-39-2007", "body:12")] := by decide
+theorem d_tuzuk_198_2018_cross_faults : crossFaults d_tuzuk_198_2018 = [] := by decide
 theorem d_tuzuk_198_2018_cross_repealed : crossRepealed d_tuzuk_198_2018 = [] := by decide
 
 /-- Yabancılar ve Muhaceret Yasası -/

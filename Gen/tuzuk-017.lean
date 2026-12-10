@@ -904,7 +904,7 @@ theorem d_tuzuk_391_2011_cross_repealed : crossRepealed d_tuzuk_391_2011 = [] :=
 def d_tuzuk_391_2012 : Instr :=
   { id := "tuzuk-391-2012",
     sections := Sec.s_tuzuk_391_2012,
-    internalRefs := [("body:16", "body:20", 15)],
+    internalRefs := [("body:16", "body:20", 16)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-25-1985", 4150)],
     crossRefs := [("baslangic", "yasa-25-1985", Sec.s_yasa_25_1985, "body:11", 10)] }
@@ -1095,7 +1095,7 @@ def d_tuzuk_393_2013 : Instr :=
     internalRefs := [("ek", "body:6", 5), ("ek", "body:6", 5), ("ek", "body:6", 5), ("ek", "body:7", 6)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-35-2008", 4398)],
-    crossRefs := [("body:3", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 42), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 42)] }
+    crossRefs := [("body:3", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 43), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 43)] }
 
 theorem d_tuzuk_393_2013_internal_faults : internalFaults d_tuzuk_393_2013 = [] := by decide
 theorem d_tuzuk_393_2013_external_faults : externalFaults docIndex d_tuzuk_393_2013 = [] := by decide

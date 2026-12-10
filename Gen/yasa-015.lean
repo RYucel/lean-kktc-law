@@ -481,7 +481,7 @@ theorem d_yasa_fasil_83_repealed_refs : repealedRefs d_yasa_fasil_83 = [] := by 
 def d_yasa_fasil_85 : Instr :=
   { id := "yasa-fasil-85",
     sections := Sec.s_yasa_fasil_85,
-    internalRefs := [("body:1", "body:3", 1), ("body:3", "body:3", 1), ("body:3", "body:8", 4), ("body:3", "body:4", 15), ("body:3", "body:21", 15), ("body:6", "body:4", 15), ("body:8", "body:6", 2), ("body:20", "body:4", 15)],
+    internalRefs := [("body:1", "body:3", 1), ("body:3", "body:3", 1), ("body:3", "body:8", 4), ("body:3", "body:4", 16), ("body:3", "body:21", 16), ("body:6", "body:4", 16), ("body:8", "body:6", 2), ("body:20", "body:4", 16)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:20", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:2", 1)] }

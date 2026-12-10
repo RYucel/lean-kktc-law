@@ -320,7 +320,7 @@ def d_tuzuk_82_2014 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 14)] }
+    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 15)] }
 
 theorem d_tuzuk_82_2014_internal_faults : internalFaults d_tuzuk_82_2014 = [] := by decide
 theorem d_tuzuk_82_2014_external_faults : externalFaults docIndex d_tuzuk_82_2014 = [] := by decide
@@ -411,7 +411,7 @@ def d_tuzuk_823_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-1-2020", Sec.s_yasa_1_2020, "body:83", 78)] }
+    crossRefs := [("baslangic", "yasa-1-2020", Sec.s_yasa_1_2020, "body:83", 80)] }
 
 theorem d_tuzuk_823_2025_internal_faults : internalFaults d_tuzuk_823_2025 = [] := by decide
 theorem d_tuzuk_823_2025_external_faults : externalFaults docIndex d_tuzuk_823_2025 = [] := by decide
@@ -875,13 +875,13 @@ def d_tuzuk_84_2014 : Instr :=
     internalRefs := [("ek", "body:4", 3)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 95)] }
+    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 60)] }
 
 theorem d_tuzuk_84_2014_internal_faults : internalFaults d_tuzuk_84_2014 = [("ek", "body:4")] := by decide
 theorem d_tuzuk_84_2014_external_faults : externalFaults docIndex d_tuzuk_84_2014 = [] := by decide
 theorem d_tuzuk_84_2014_numbering : orderFaults d_tuzuk_84_2014 = [] := by decide
 theorem d_tuzuk_84_2014_repealed_refs : repealedRefs d_tuzuk_84_2014 = [] := by decide
-theorem d_tuzuk_84_2014_cross_faults : crossFaults d_tuzuk_84_2014 = [("ek", "yasa-41-1977", "body:64")] := by decide
+theorem d_tuzuk_84_2014_cross_faults : crossFaults d_tuzuk_84_2014 = [] := by decide
 theorem d_tuzuk_84_2014_cross_repealed : crossRepealed d_tuzuk_84_2014 = [] := by decide
 
 /-- Götürü Usulde Vergilendirme Esas ve Kıstaslar (Değişiklik) Tüzüğü -/

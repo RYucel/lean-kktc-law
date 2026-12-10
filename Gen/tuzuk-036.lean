@@ -1168,13 +1168,13 @@ def d_tuzuk_806_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:6", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:8", "yasa-1-2020", Sec.s_yasa_1_2020, "body:70", 65), ("body:8", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:10", "yasa-1-2020", Sec.s_yasa_1_2020, "body:7", 93), ("body:10", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:11", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:12", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:42", 39), ("body:14", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:70", 65), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("baslangic", "yasa-1-2020", Sec.s_yasa_1_2020, "body:83", 78)] }
+    crossRefs := [("body:6", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:8", "yasa-1-2020", Sec.s_yasa_1_2020, "body:70", 67), ("body:8", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:10", "yasa-1-2020", Sec.s_yasa_1_2020, "body:7", 6), ("body:10", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:11", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:12", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:42", 40), ("body:14", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:70", 67), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 92), ("baslangic", "yasa-1-2020", Sec.s_yasa_1_2020, "body:83", 80)] }
 
 theorem d_tuzuk_806_2021_internal_faults : internalFaults d_tuzuk_806_2021 = [] := by decide
 theorem d_tuzuk_806_2021_external_faults : externalFaults docIndex d_tuzuk_806_2021 = [] := by decide
 theorem d_tuzuk_806_2021_numbering : orderFaults d_tuzuk_806_2021 = [] := by decide
 theorem d_tuzuk_806_2021_repealed_refs : repealedRefs d_tuzuk_806_2021 = [] := by decide
-theorem d_tuzuk_806_2021_cross_faults : crossFaults d_tuzuk_806_2021 = [("body:10", "yasa-1-2020", "body:7")] := by decide
+theorem d_tuzuk_806_2021_cross_faults : crossFaults d_tuzuk_806_2021 = [] := by decide
 theorem d_tuzuk_806_2021_cross_repealed : crossRepealed d_tuzuk_806_2021 = [] := by decide
 
 /-- İhtiyat Sandığı Kapsamından Çıkarılan Yabancı Uyruklu Çalışanların Ödenme Tüzüğü -/

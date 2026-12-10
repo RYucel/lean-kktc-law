@@ -72,7 +72,7 @@ theorem d_tuzuk_225_2014_repealed_refs : repealedRefs d_tuzuk_225_2014 = [] := b
 def d_tuzuk_225_2022 : Instr :=
   { id := "tuzuk-225-2022",
     sections := Sec.s_tuzuk_225_2022,
-    internalRefs := [("body:21", "body:32", 30), ("body:40", "body:42", 40)],
+    internalRefs := [("body:21", "body:32", 31), ("body:40", "body:42", 41)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-67-1999", 4744)],
     crossRefs := [("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38), ("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38)] }
@@ -511,14 +511,14 @@ def d_tuzuk_231_2013 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-37-1983", 4417)],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 172)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 169)] }
 
 theorem d_tuzuk_231_2013_internal_faults : internalFaults d_tuzuk_231_2013 = [] := by decide
 theorem d_tuzuk_231_2013_external_faults : externalFaults docIndex d_tuzuk_231_2013 = [] := by decide
 theorem d_tuzuk_231_2013_parent_faults : parentFaults docIndex d_tuzuk_231_2013 = [] := by decide
 theorem d_tuzuk_231_2013_numbering : orderFaults d_tuzuk_231_2013 = [] := by decide
 theorem d_tuzuk_231_2013_repealed_refs : repealedRefs d_tuzuk_231_2013 = [] := by decide
-theorem d_tuzuk_231_2013_cross_faults : crossFaults d_tuzuk_231_2013 = [("baslangic", "yasa-37-1983", "body:194")] := by decide
+theorem d_tuzuk_231_2013_cross_faults : crossFaults d_tuzuk_231_2013 = [] := by decide
 theorem d_tuzuk_231_2013_cross_repealed : crossRepealed d_tuzuk_231_2013 = [] := by decide
 
 /-- 2016 Elektrik İnkişaf (Değişiklik) Nizamnamesi -/

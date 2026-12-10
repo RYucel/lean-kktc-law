@@ -30,7 +30,7 @@ def d_yasa_20_2022 : Instr :=
     internalRefs := [("body:2", "body:13", 11), ("body:2", "body:5", 4), ("body:2", "body:9", 31), ("body:2", "body:13", 11), ("body:2", "body:13", 11), ("body:5", "body:6", 5), ("body:6", "body:5", 4), ("body:8", "body:5", 4), ("body:10", "body:20", 31), ("body:10", "body:13", 11), ("body:13", "body:12", 10), ("body:13", "body:17", 15), ("body:14", "body:12", 10), ("body:17", "body:16", 14), ("body:17", "body:16", 14), ("body:18", "body:17", 15), ("body:19", "body:12", 10), ("body:19", "body:15", 13), ("body:29", "body:5", 4), ("body:29", "body:15", 13), ("body:29", "body:22", 19), ("body:29", "body:30", 27), ("ek", "body:15", 13)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:17", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 25), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
+    crossRefs := [("body:17", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 26), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
 
 theorem d_yasa_20_2022_internal_faults : internalFaults d_yasa_20_2022 = [("body:2", "body:9"), ("body:10", "body:20")] := by decide
 theorem d_yasa_20_2022_external_faults : externalFaults docIndex d_yasa_20_2022 = [] := by decide
@@ -1014,7 +1014,7 @@ def d_yasa_23_2011 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-73-1991", Sec.s_yasa_73_1991, "body:51", 49), ("body:3", "yasa-73-1991", Sec.s_yasa_73_1991, "body:51", 49), ("body:3", "yasa-73-1991", Sec.s_yasa_73_1991, "body:51", 49)] }
+    crossRefs := [("body:2", "yasa-73-1991", Sec.s_yasa_73_1991, "body:51", 50), ("body:3", "yasa-73-1991", Sec.s_yasa_73_1991, "body:51", 50), ("body:3", "yasa-73-1991", Sec.s_yasa_73_1991, "body:51", 50)] }
 
 theorem d_yasa_23_2011_internal_faults : internalFaults d_yasa_23_2011 = [] := by decide
 theorem d_yasa_23_2011_external_faults : externalFaults docIndex d_yasa_23_2011 = [] := by decide

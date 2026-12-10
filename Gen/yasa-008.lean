@@ -189,7 +189,7 @@ theorem d_yasa_35_2000_cross_repealed : crossRepealed d_yasa_35_2000 = [] := by 
 def d_yasa_35_2008 : Instr :=
   { id := "yasa-35-2008",
     sections := Sec.s_yasa_35_2008,
-    internalRefs := [("body:2", "body:25", 23), ("body:8", "body:9", 8), ("body:14", "body:11", 10), ("body:14", "body:8", 7), ("body:14", "body:10", 9), ("body:15", "body:7", 6), ("body:15", "body:8", 7), ("body:15", "body:8", 7), ("body:15", "body:16", 14), ("body:22", "body:8", 7), ("body:26", "body:25", 23), ("body:45", "body:34", 32), ("body:45", "body:6", 5), ("body:45", "body:6", 5), ("body:45", "body:7", 6), ("body:45", "body:10", 9), ("body:45", "body:6", 5), ("body:45", "body:6", 5), ("body:45", "body:7", 6), ("body:45", "body:8", 7), ("body:45", "body:44", 42), ("body:46", "body:10", 9), ("body:46", "body:6", 5), ("body:46", "body:6", 5), ("body:46", "body:7", 6), ("body:46", "body:34", 32), ("body:46", "body:37", 35)],
+    internalRefs := [("body:2", "body:25", 24), ("body:8", "body:9", 8), ("body:14", "body:11", 10), ("body:14", "body:8", 7), ("body:14", "body:10", 9), ("body:15", "body:7", 6), ("body:15", "body:8", 7), ("body:15", "body:8", 7), ("body:15", "body:16", 15), ("body:22", "body:8", 7), ("body:26", "body:25", 24), ("body:45", "body:34", 33), ("body:45", "body:6", 5), ("body:45", "body:6", 5), ("body:45", "body:7", 6), ("body:45", "body:10", 9), ("body:45", "body:6", 5), ("body:45", "body:6", 5), ("body:45", "body:7", 6), ("body:45", "body:8", 7), ("body:45", "body:44", 43), ("body:46", "body:10", 9), ("body:46", "body:6", 5), ("body:46", "body:6", 5), ("body:46", "body:7", 6), ("body:46", "body:34", 33), ("body:46", "body:37", 36)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
@@ -466,7 +466,7 @@ def d_yasa_37_1983 : Instr :=
     internalRefs := [("body:167", "body:157", 136)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:169", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:170", 161), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:74", 73)] }
+    crossRefs := [("body:169", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:170", 165), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:74", 73)] }
 
 theorem d_yasa_37_1983_internal_faults : internalFaults d_yasa_37_1983 = [] := by decide
 theorem d_yasa_37_1983_external_faults : externalFaults docIndex d_yasa_37_1983 = [] := by decide
@@ -724,7 +724,7 @@ def d_yasa_38_2023 : Instr :=
     internalRefs := [("body:2", "body:13", 12), ("body:2", "body:9", 8), ("body:6", "body:15", 14), ("body:28", "body:5", 4), ("body:28", "body:6", 5), ("body:28", "body:6", 5), ("body:28", "body:7", 6), ("body:28", "body:8", 7), ("body:28", "body:8", 7), ("body:28", "body:14", 13), ("body:28", "body:21", 20), ("body:28", "body:22", 21), ("body:29", "body:5", 4), ("body:29", "body:28", 27), ("body:29", "body:6", 5), ("body:29", "body:28", 27), ("body:29", "body:6", 5), ("body:29", "body:28", 27), ("body:29", "body:7", 6), ("body:29", "body:28", 27), ("body:29", "body:8", 7), ("body:29", "body:28", 27), ("body:29", "body:8", 7), ("body:29", "body:28", 27), ("body:29", "body:14", 13), ("body:29", "body:28", 27), ("body:29", "body:21", 20), ("body:29", "body:28", 27), ("body:29", "body:22", 21), ("body:29", "body:28", 27)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:6", "yasa-1-2020", Sec.s_yasa_1_2020, "body:13", 11), ("body:14", "yasa-1-2020", Sec.s_yasa_1_2020, "body:14", 93), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
+    crossRefs := [("body:6", "yasa-1-2020", Sec.s_yasa_1_2020, "body:13", 12), ("body:14", "yasa-1-2020", Sec.s_yasa_1_2020, "body:14", 95), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
 
 theorem d_yasa_38_2023_internal_faults : internalFaults d_yasa_38_2023 = [] := by decide
 theorem d_yasa_38_2023_external_faults : externalFaults docIndex d_yasa_38_2023 = [] := by decide

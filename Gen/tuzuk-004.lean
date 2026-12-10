@@ -1196,7 +1196,7 @@ theorem d_tuzuk_138_2016_cross_repealed : crossRepealed d_tuzuk_138_2016 = [] :=
 def d_tuzuk_138_2017 : Instr :=
   { id := "tuzuk-138-2017",
     sections := Sec.s_tuzuk_138_2017,
-    internalRefs := [("body:2", "body:11", 10), ("body:2", "body:24", 22), ("body:2", "body:5", 4), ("body:2", "body:10", 9), ("body:6", "body:5", 4), ("body:6", "body:5", 4), ("body:7", "body:5", 4), ("body:8", "body:6", 5), ("body:10", "body:5", 4), ("body:13", "body:9", 8), ("body:19", "body:10", 9), ("body:29", "body:5", 4), ("body:30", "body:5", 4)],
+    internalRefs := [("body:2", "body:11", 10), ("body:2", "body:24", 23), ("body:2", "body:5", 4), ("body:2", "body:10", 9), ("body:6", "body:5", 4), ("body:6", "body:5", 4), ("body:7", "body:5", 4), ("body:8", "body:6", 5), ("body:10", "body:5", 4), ("body:13", "body:9", 8), ("body:20", "body:10", 9), ("body:29", "body:5", 4), ("body:30", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1990", 3835)],
     crossRefs := [("baslangic", "yasa-12-1990", Sec.s_yasa_12_1990, "body:12", 11)] }

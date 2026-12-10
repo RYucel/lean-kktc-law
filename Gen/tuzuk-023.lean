@@ -736,13 +736,13 @@ def d_tuzuk_51_2015 : Instr :=
     internalRefs := [("ek", "body:4", 3)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 95)] }
+    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 60)] }
 
 theorem d_tuzuk_51_2015_internal_faults : internalFaults d_tuzuk_51_2015 = [("ek", "body:4")] := by decide
 theorem d_tuzuk_51_2015_external_faults : externalFaults docIndex d_tuzuk_51_2015 = [] := by decide
 theorem d_tuzuk_51_2015_numbering : orderFaults d_tuzuk_51_2015 = [] := by decide
 theorem d_tuzuk_51_2015_repealed_refs : repealedRefs d_tuzuk_51_2015 = [] := by decide
-theorem d_tuzuk_51_2015_cross_faults : crossFaults d_tuzuk_51_2015 = [("ek", "yasa-41-1977", "body:64")] := by decide
+theorem d_tuzuk_51_2015_cross_faults : crossFaults d_tuzuk_51_2015 = [] := by decide
 theorem d_tuzuk_51_2015_cross_repealed : crossRepealed d_tuzuk_51_2015 = [] := by decide
 
 /-- Maden ve Taş Ocakları (Değişiklik) Tüzüğü -/

@@ -4206,7 +4206,9 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "kirik",
-     "snippet": "me. Fasil 311 Emeklilik Kanununun 2'inci maddesinin (1)'inci fıkrası ve Anayasanın 188'inci maddesinin 3(b) fıkrası altında Bakanlar"
+     "snippet": "me. Fasil 311 Emeklilik Kanununun 2'inci maddesinin (1)'inci fıkrası ve Anayasanın 188'inci maddesinin 3(b) fıkrası altında Bakanlar",
+     "history_class": "tarihce_yok",
+     "cited_year": 1973
     }
    ]
   }
@@ -4322,7 +4324,7 @@
  "yasa-1-2020": {
   "title": "Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası",
   "type": "yasa",
-  "sections": 93,
+  "sections": 95,
   "articles": {
    "body:7": [
     {
@@ -4330,7 +4332,7 @@
      "title": "Alkolsüz İçecekler Standardı Tüzüğü",
      "type": "tuzuk",
      "site": "body:10",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "elirlenen kriterlere uygun olmaması halinde gıda işletmecisi, Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası’nın 7’nci maddesinde belirtilen tedbirleri alır. ("
     },
     {
@@ -4338,7 +4340,7 @@
      "title": "Alkolsüz İçecekler Standardı Tüzüğü",
      "type": "tuzuk",
      "site": "body:13",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "elirlenen kriterlere uygun olmaması halinde gıda işletmecisi, Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası’nın 7’nci maddesinde belirtilen tedbirleri alır. ("
     },
     {
@@ -4346,7 +4348,7 @@
      "title": "Şeker Standardı",
      "type": "tuzuk",
      "site": "body:10",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "elirlenen kriterlere uygun olmaması halinde gıda işletmecisi, Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası’nın 7’nci maddesinde belirtilen tedbirleri alır. ("
     }
    ],
@@ -4367,7 +4369,9 @@
      "type": "yasa",
      "site": "body:14",
      "status": "kirik",
-     "snippet": "im, işleme, dağıtım), HACCP ilkelerini esas olarak düzenlenen Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasasının 14’üncü maddesinde düzenlenen tehlike analizi ve"
+     "snippet": "im, işleme, dağıtım), HACCP ilkelerini esas olarak düzenlenen Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasasının 14’üncü maddesinde düzenlenen tehlike analizi ve",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2023
     }
    ],
    "body:42": [
@@ -5022,7 +5026,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri Tahtında Yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri Tahtında Yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2020
     },
     {
      "doc": "tuzuk-1095-2018",
@@ -5030,7 +5036,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri Tahtında Yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri Tahtında Yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2018
     },
     {
      "doc": "tuzuk-196-2018",
@@ -5038,7 +5046,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "1974, 37/1976, 8/1986, 32/1991, 32/1995, 9/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri tahtında yapılan Tüzük Kuzey K"
+     "snippet": "1974, 37/1976, 8/1986, 32/1991, 32/1995, 9/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri tahtında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2018
     },
     {
      "doc": "tuzuk-55-2015",
@@ -5046,7 +5056,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "1974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri tahtında yapılan Tüzük Kuzey K"
+     "snippet": "1974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri tahtında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2015
     },
     {
      "doc": "tuzuk-58-2017",
@@ -5054,7 +5066,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2017
     },
     {
      "doc": "tuzuk-65-2016",
@@ -5062,7 +5076,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2016
     },
     {
      "doc": "tuzuk-698-2011",
@@ -5070,7 +5086,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2011
     },
     {
      "doc": "tuzuk-717-2012",
@@ -5078,7 +5096,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2012
     },
     {
      "doc": "tuzuk-732-2006",
@@ -5086,7 +5106,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "mler) Yasası (11/1970, 25/1974, 37/1976, 8/1986 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "mler) Yasası (11/1970, 25/1974, 37/1976, 8/1986 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2006
     },
     {
      "doc": "tuzuk-732-2006",
@@ -5094,7 +5116,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "a yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddelerinin kendisine verdiği yetkiyi k"
+     "snippet": "a yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddelerinin kendisine verdiği yetkiyi k",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2006
     },
     {
      "doc": "tuzuk-758-2010",
@@ -5102,7 +5126,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2010
     },
     {
      "doc": "tuzuk-766-2005",
@@ -5110,7 +5136,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "mler) Yasası (11/1970, 25/1974, 37/1976, 8/1986 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "mler) Yasası (11/1970, 25/1974, 37/1976, 8/1986 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2005
     },
     {
      "doc": "tuzuk-766-2005",
@@ -5118,7 +5146,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "a yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddelerinin kendisine verdiği yetkiyi k"
+     "snippet": "a yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddelerinin kendisine verdiği yetkiyi k",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2005
     },
     {
      "doc": "tuzuk-83-2023",
@@ -5126,7 +5156,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri Tahtında Yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri Tahtında Yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2023
     },
     {
      "doc": "tuzuk-864-2009",
@@ -5134,7 +5166,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2009
     },
     {
      "doc": "tuzuk-88-2014",
@@ -5142,7 +5176,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 09/2002 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2014
     },
     {
      "doc": "tuzuk-928-2008",
@@ -5150,7 +5186,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "1974, 37/1976, 8/1986, 32/1991, 32/1995, 9/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "1974, 37/1976, 8/1986, 32/1991, 32/1995, 9/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2008
     },
     {
      "doc": "tuzuk-928-2008",
@@ -5158,7 +5196,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "da yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler Yasasının 5'inci maddelerinin kendisine verdiği yetkiyi k"
+     "snippet": "da yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler Yasasının 5'inci maddelerinin kendisine verdiği yetkiyi k",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2008
     },
     {
      "doc": "tuzuk-948-2007",
@@ -5166,7 +5206,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "kümler) Yasası (11/1970, 25/1974, 37/1976, 8/1986 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K"
+     "snippet": "kümler) Yasası (11/1970, 25/1974, 37/1976, 8/1986 Sayılı Yasalar Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler Yasasının 5'inci Maddeleri altında yapılan Tüzük Kuzey K",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2007
     },
     {
      "doc": "tuzuk-948-2007",
@@ -5174,7 +5216,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "da yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler Yasasının 5'inci maddelerinin kendisine verdiği yetkiyi k"
+     "snippet": "da yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler Yasasının 5'inci maddelerinin kendisine verdiği yetkiyi k",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2007
     },
     {
      "doc": "tuzuk-993-2019",
@@ -5182,7 +5226,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 9/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri Tahtında Yapılan Tüzük Kuzey"
+     "snippet": "974, 37/1976, 8/1986, 32/1991, 32/1995, 9/2002 Sayılı Yasalar) Telsiz Telgraf Yasasının 6'ncı ve Telsiz Telgraf (Geçici Hükümler) Yasasının 5'inci Maddeleri Tahtında Yapılan Tüzük Kuzey",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2019
     }
    ]
   }
@@ -6009,7 +6055,9 @@
      "type": "tuzuk",
      "site": "body:11",
      "status": "kirik",
-     "snippet": "eya belgeler açıklanamaz veya ifşa edilemez. (5) Bu madde kurallarına aykırı harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e"
+     "snippet": "eya belgeler açıklanamaz veya ifşa edilemez. (5) Bu madde kurallarına aykırı harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2018
     },
     {
      "doc": "tuzuk-343-2018",
@@ -6017,7 +6065,9 @@
      "type": "tuzuk",
      "site": "body:12",
      "status": "kirik",
-     "snippet": "dolaylı herhangi bir menfaat amacıyla dinlenme raporu düzenleyemez. Böyle bir harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e"
+     "snippet": "dolaylı herhangi bir menfaat amacıyla dinlenme raporu düzenleyemez. Böyle bir harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2018
     },
     {
      "doc": "tuzuk-344-2018",
@@ -6025,7 +6075,9 @@
      "type": "tuzuk",
      "site": "body:10",
      "status": "kirik",
-     "snippet": "angi bir duyuru, ilan veya reklam yapamazlar. (6) Bu madde kurallarına aykırı harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e"
+     "snippet": "angi bir duyuru, ilan veya reklam yapamazlar. (6) Bu madde kurallarına aykırı harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2018
     }
    ],
    "body:31": [
@@ -6245,7 +6297,20 @@
      "type": "tuzuk",
      "site": "body:2",
      "status": "kirik",
-     "snippet": "\", Sicil notu ortalaması ile değerlendirme notunun toplamını anlatır. \"Yüksek Değerlendirme Kurulu\", Güvenlik Kamu Görevlileri Yasasının 48A maddesindeki kurulu anlatır. (1213) 121"
+     "snippet": "\", Sicil notu ortalaması ile değerlendirme notunun toplamını anlatır. \"Yüksek Değerlendirme Kurulu\", Güvenlik Kamu Görevlileri Yasasının 48A maddesindeki kurulu anlatır. (1213) 121",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "32/2016",
+      "76/2009",
+      "83/2009",
+      "47/2010",
+      "59/2010",
+      "30/2012"
+     ],
+     "near_acts": [
+      "32/2016"
+     ],
+     "cited_year": 2008
     },
     {
      "doc": "tuzuk-524-2008",
@@ -6253,7 +6318,20 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "kirik",
-     "snippet": "Amaç 3. Bu Tüzüğün amacı, Güvenlik Kamu Görevlileri Yasası'nın 48A maddesi ile teşkili öngörülen Yüksek Değ"
+     "snippet": "Amaç 3. Bu Tüzüğün amacı, Güvenlik Kamu Görevlileri Yasası'nın 48A maddesi ile teşkili öngörülen Yüksek Değ",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "32/2016",
+      "76/2009",
+      "83/2009",
+      "47/2010",
+      "59/2010",
+      "30/2012"
+     ],
+     "near_acts": [
+      "32/2016"
+     ],
+     "cited_year": 2008
     }
    ],
    "body:76": [
@@ -6924,7 +7002,17 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "29/2007",
+      "72/2007",
+      "73/2007",
+      "96/2007",
+      "16/2008",
+      "42/2008"
+     ],
+     "cited_year": 2006
     },
     {
      "doc": "tuzuk-20-2015",
@@ -6932,7 +7020,17 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "2/2016",
+      "29/2017",
+      "30/2017",
+      "48/2017",
+      "3/2019",
+      "11/2019"
+     ],
+     "cited_year": 2015
     },
     {
      "doc": "tuzuk-294-2007",
@@ -6940,7 +7038,17 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "e Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "e Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "16/2008",
+      "42/2008",
+      "47/2008",
+      "51/2009",
+      "79/2009",
+      "80/2009"
+     ],
+     "cited_year": 2007
     },
     {
      "doc": "tuzuk-316-2005",
@@ -6948,7 +7056,17 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "8/2006",
+      "11/2006",
+      "62/2006",
+      "67/2006",
+      "69/2006",
+      "29/2007"
+     ],
+     "cited_year": 2005
     },
     {
      "doc": "tuzuk-480-2015",
@@ -6956,7 +7074,17 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "2/2016",
+      "29/2017",
+      "30/2017",
+      "48/2017",
+      "3/2019",
+      "11/2019"
+     ],
+     "cited_year": 2015
     },
     {
      "doc": "tuzuk-49-2013",
@@ -6964,7 +7092,17 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "39/2014",
+      "36/2015",
+      "37/2015",
+      "2/2016",
+      "29/2017",
+      "30/2017"
+     ],
+     "cited_year": 2013
     }
    ],
    "body:160": [
@@ -7093,7 +7231,9 @@
      "type": "yasa",
      "site": "body:10",
      "status": "kirik",
-     "snippet": "rar veya ziyan nazara alınır; (h) Gayrimenkul mal halinde ve çifte tazminat ödenmesini 22/1981 önlemek maksadıyla, Kira (Denetim) Yasasının 8. maddesi 35/1982 gereğince ödenmesi gerek"
+     "snippet": "rar veya ziyan nazara alınır; (h) Gayrimenkul mal halinde ve çifte tazminat ödenmesini 22/1981 önlemek maksadıyla, Kira (Denetim) Yasasının 8. maddesi 35/1982 gereğince ödenmesi gerek",
+     "history_class": "hedef_atiftan_yeni",
+     "cited_year": 1962
     }
    ]
   }
@@ -8304,7 +8444,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "4 sayılı i Yasalar) ' Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11 'inci maddesinin (1 )'nci fıkrası uyarınca aşa"
+     "snippet": "4 sayılı i Yasalar) ' Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11 'inci maddesinin (1 )'nci fıkrası uyarınca aşa",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2006
     },
     {
      "doc": "tuzuk-590-2006",
@@ -8312,7 +8454,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "lı i Yasalar) ' Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11 'inci maddesinin (1 )'nci fıkrası uyarınca aşa"
+     "snippet": "lı i Yasalar) ' Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11 'inci maddesinin (1 )'nci fıkrası uyarınca aşa",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2006
     },
     {
      "doc": "tuzuk-659-2005",
@@ -8320,7 +8464,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "3/1994 sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11'inci maddesinin 1'inci fıkrası uyarınca aşağı"
+     "snippet": "3/1994 sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11'inci maddesinin 1'inci fıkrası uyarınca aşağı",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2005
     },
     {
      "doc": "tuzuk-659-2005",
@@ -8328,7 +8474,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11'inci maddesinin 1'inci fıkrası uyarınca aşağı"
+     "snippet": "sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11'inci maddesinin 1'inci fıkrası uyarınca aşağı",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2005
     }
    ],
    "body:15": [
@@ -8479,7 +8627,12 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "3 Sayılı Yasaları Madde 27A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin kendisine verdiği yetkiye day"
+     "snippet": "3 Sayılı Yasaları Madde 27A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin kendisine verdiği yetkiye day",
+     "history_class": "ayni_yil",
+     "candidate_acts": [
+      "23/2024"
+     ],
+     "cited_year": 2024
     }
    ]
   }
@@ -9016,7 +9169,9 @@
      "type": "tuzuk",
      "site": "body:5",
      "status": "kirik",
-     "snippet": "genel Üretim Yerinin formatı bu Tüzüğe ekli EK-1 'de belirtilmiştir. Kullanımı İçin (2) Organik Tarım Yasasının 20'nci maddesinin (l)'inci ve (2)'nci Koşullar"
+     "snippet": "genel Üretim Yerinin formatı bu Tüzüğe ekli EK-1 'de belirtilmiştir. Kullanımı İçin (2) Organik Tarım Yasasının 20'nci maddesinin (l)'inci ve (2)'nci Koşullar",
+     "history_class": "tarihce_yok",
+     "cited_year": 2020
     }
    ],
    "body:21": [
@@ -11011,7 +11166,22 @@
      "type": "yasa",
      "site": "body:22",
      "status": "kirik",
-     "snippet": "inti sayılmaz. (B) Bakanlık, gereksinim olması halinde Akademik Kurulun tavsiyesi ve Yönetim Kurulunun talebi üzerine, Öğretmenler Yasasının 10A maddesi kurallarına bakılmaksızın Akadem"
+     "snippet": "inti sayılmaz. (B) Bakanlık, gereksinim olması halinde Akademik Kurulun tavsiyesi ve Yönetim Kurulunun talebi üzerine, Öğretmenler Yasasının 10A maddesi kurallarına bakılmaksızın Akadem",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "32/2001",
+      "35/2004",
+      "31/2023",
+      "11/2001",
+      "24/2001",
+      "29/2001"
+     ],
+     "near_acts": [
+      "31/2023",
+      "32/2001",
+      "35/2004"
+     ],
+     "cited_year": 2000
     }
    ],
    "body:11": [
@@ -11754,7 +11924,20 @@
      "type": "yasa",
      "site": "body:38",
      "status": "kirik",
-     "snippet": "inden hesaplanır. 26/1977 Bölüm311 (4) Emeklilik Yasası ile yürürlükten kaldırılan değiştirilmiş 9/1979 17/1960 şekliyle Emeklilik Yasasının 29’uncu maddesi kuralları, 18/1980 13/1961 gerek"
+     "snippet": "inden hesaplanır. 26/1977 Bölüm311 (4) Emeklilik Yasası ile yürürlükten kaldırılan değiştirilmiş 9/1979 17/1960 şekliyle Emeklilik Yasasının 29’uncu maddesi kuralları, 18/1980 13/1961 gerek",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "23/2002",
+      "4/1990",
+      "50/1990",
+      "35/1997",
+      "12/1998",
+      "23/1998"
+     ],
+     "near_acts": [
+      "23/2002"
+     ],
+     "cited_year": 1987
     }
    ],
    "body:31": [
@@ -11983,7 +12166,9 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "kirik",
-     "snippet": "Amaç ve Kapsam 3. Bu Emirname; Plajların Kullanım ve Denetim Yasası’nın 5’inci maddesinde düzenlenen Plajlarda verilen"
+     "snippet": "Amaç ve Kapsam 3. Bu Emirname; Plajların Kullanım ve Denetim Yasası’nın 5’inci maddesinde düzenlenen Plajlarda verilen",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2020
     },
     {
      "doc": "tuzuk-523-2020",
@@ -11991,7 +12176,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "Sayı : 523 PLAJLARIN KULLANIM VE DENETİMİ YASASI Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Plajların Kullanım ve Denetim Yasası’nın 5 (3) maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "Sayı : 523 PLAJLARIN KULLANIM VE DENETİMİ YASASI Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Plajların Kullanım ve Denetim Yasası’nın 5 (3) maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2020
     }
    ]
   }
@@ -12055,7 +12242,12 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "4/2015 ve 50/2017 Sayılı Yasalar) Madde 51A A ltınd a Yapılan Tüzük Kuzey K ıbrı s Türk Cumhuriyeti Bakanlar Kurulu , Vergi Usul Yasası'nın 51A maddesinin (2) ' nci fıkra s ının kendis"
+     "snippet": "4/2015 ve 50/2017 Sayılı Yasalar) Madde 51A A ltınd a Yapılan Tüzük Kuzey K ıbrı s Türk Cumhuriyeti Bakanlar Kurulu , Vergi Usul Yasası'nın 51A maddesinin (2) ' nci fıkra s ının kendis",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "24/2025"
+     ],
+     "cited_year": 2021
     },
     {
      "doc": "tuzuk-elektronik-teblige-iliskin-kurallar-tuzugu",
@@ -12063,7 +12255,8 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "24/2015 ve 50/2017 sayılı Yasalar) Madde 51 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Vergi Usul Yasası'nın 51A maddesinin (2)’inci fıkrasının kendisine"
+     "snippet": "24/2015 ve 50/2017 sayılı Yasalar) Madde 51 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Vergi Usul Yasası'nın 51A maddesinin (2)’inci fıkrasının kendisine",
+     "history_class": "tarihce_yok"
     }
    ],
    "body:116": [
@@ -12135,7 +12328,12 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "ve 50/2017 sayılı Yasalar ) Madde 172 A (1)(b) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Vergi Usul Yasası’nın 172 A maddesinin (1)’inci fıkrasının (b) bendi"
+     "snippet": "ve 50/2017 sayılı Yasalar ) Madde 172 A (1)(b) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Vergi Usul Yasası’nın 172 A maddesinin (1)’inci fıkrasının (b) bendi",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "24/2025"
+     ],
+     "cited_year": 2024
     }
    ],
    "body:183": [
@@ -12314,7 +12512,9 @@
      "type": "tuzuk",
      "site": "body:5",
      "status": "kirik",
-     "snippet": "endi hak ve menfaatlerine yönelik mesleki bir faaliyette bulunamazlar. 27/2000 (6) Hiç kimse, Su Ürünleri Yasası’nın 25’inci maddesi uyarınca 52/2020 getirilen istis"
+     "snippet": "endi hak ve menfaatlerine yönelik mesleki bir faaliyette bulunamazlar. 27/2000 (6) Hiç kimse, Su Ürünleri Yasası’nın 25’inci maddesi uyarınca 52/2020 getirilen istis",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2023
     }
    ],
    "body:32": [
@@ -12342,7 +12542,9 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "kirik",
-     "snippet": "alar 26. Bu Tüzük kurallarına aykırı hareket edenler bir 27/2000 suç işlemiş olurlar ve mahkumiyetleri halinde Su 52/2020 Ürünleri Yasası'nın 32A maddesinin (6)'ncı fıkrasında öngörülen"
+     "snippet": "alar 26. Bu Tüzük kurallarına aykırı hareket edenler bir 27/2000 suç işlemiş olurlar ve mahkumiyetleri halinde Su 52/2020 Ürünleri Yasası'nın 32A maddesinin (6)'ncı fıkrasında öngörülen",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2021
     }
    ],
    "body:33": [
@@ -12874,7 +13076,7 @@
  "yasa-31-2009": {
   "title": "31/2009 SAYILI ŞANS OYUNLARI YASASI",
   "type": "yasa",
-  "sections": 43,
+  "sections": 44,
   "articles": {
    "body:10": [
     {
@@ -15122,7 +15324,7 @@
  "yasa-35-2008": {
   "title": "35/2008 SAYILI İŞ SAĞLIĞI VE GÜVENLİĞİ YASASI",
   "type": "yasa",
-  "sections": 48,
+  "sections": 49,
   "articles": {
    "body:5": [
     {
@@ -15671,7 +15873,7 @@
  "yasa-37-1983": {
   "title": "Gümrük Ve İstihsal Yasası",
   "type": "yasa",
-  "sections": 172,
+  "sections": 173,
   "articles": {
    "body:4": [
     {
@@ -15776,7 +15978,9 @@
      "type": "yasa",
      "site": "body:16",
      "status": "kirik",
-     "snippet": "A.E. 356 17.7.1991 A.E. 674 27.12.1991 A.E. 193 4.5.1992 A.E. 235 2.6.1992 (İ) Gümrük ve İstihsal Yasası’nın 30’uncu maddesi uyarınca geri gelen malların ith"
+     "snippet": "A.E. 356 17.7.1991 A.E. 674 27.12.1991 A.E. 193 4.5.1992 A.E. 235 2.6.1992 (İ) Gümrük ve İstihsal Yasası’nın 30’uncu maddesi uyarınca geri gelen malların ith",
+     "history_class": "metinde_gomulu",
+     "cited_year": 1992
     },
     {
      "doc": "yasa-47-1992",
@@ -15784,7 +15988,9 @@
      "type": "yasa",
      "site": "body:16",
      "status": "kirik",
-     "snippet": "ların ithali; ( Bu Yasa’nın 12’nci maddesinde düzenlenen ihracat istisnasından yararlanarak ihraç olunan, ancak Gümrük ve İstihsal Yasası’nın 30’uncu maddesinde belirtildiği şekilde geri gel"
+     "snippet": "ların ithali; ( Bu Yasa’nın 12’nci maddesinde düzenlenen ihracat istisnasından yararlanarak ihraç olunan, ancak Gümrük ve İstihsal Yasası’nın 30’uncu maddesinde belirtildiği şekilde geri gel",
+     "history_class": "metinde_gomulu",
+     "cited_year": 1992
     }
    ],
    "body:31": [
@@ -15886,7 +16092,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "2 ve 29/1995 Sayılı Yasalar) Madde 58 (4) Tahtinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası'nın 58 (4) maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "2 ve 29/1995 Sayılı Yasalar) Madde 58 (4) Tahtinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası'nın 58 (4) maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2005
     },
     {
      "doc": "tuzuk-962-2007",
@@ -15894,7 +16102,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "ve 14/2006 Sayılı Yasalar) Madde 58 (4) Tahtinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 58 (4) maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "ve 14/2006 Sayılı Yasalar) Madde 58 (4) Tahtinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 58 (4) maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2007
     },
     {
      "doc": "yasa-47-1992",
@@ -15902,7 +16112,9 @@
      "type": "yasa",
      "site": "body:16",
      "status": "kirik",
-     "snippet": "desi uyarınca yayımlanan Tüzükler kapsamında yapılan geçici ithalât, (D) Gümrük ve İstihsal Yasası’nın 58’inci maddesi uyarınca ya- yımlanan “Gümrük Ve"
+     "snippet": "desi uyarınca yayımlanan Tüzükler kapsamında yapılan geçici ithalât, (D) Gümrük ve İstihsal Yasası’nın 58’inci maddesi uyarınca ya- yımlanan “Gümrük Ve",
+     "history_class": "metinde_gomulu",
+     "cited_year": 1992
     }
    ],
    "body:79": [
@@ -16039,7 +16251,7 @@
      "title": "Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "/2006 ve 35/2011 Sayılı Yasalar) Madde 194 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 194. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -16047,7 +16259,7 @@
      "title": "Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "1995 ve 14/2006 Sayılı Yasalar) Madde 194 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası'nın 194. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -16055,7 +16267,7 @@
      "title": "2017 Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarlar) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "/2006 ve 35/2011 Sayılı Yasalar) Madde 194 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası'nın 194'üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -16063,7 +16275,7 @@
      "title": "Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "/1995 ve 14/2006 Sayılı Yasalar) Madde 194 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 194. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -16071,7 +16283,7 @@
      "title": "Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "/2006 ve 35/2011 Sayılı Yasalar) Madde 194 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 194. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -16079,7 +16291,7 @@
      "title": "Gümrük ve İstihsal (Harçlar ve Ücretler) Oran ve Miktarları) (Değ) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "006 ve 35/2011 Sayılı Yasalar) Madde 194 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 194’üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -16087,7 +16299,7 @@
      "title": "2012 Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "006 ve 35/2011 Sayılı Yasalar) Madde 194 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 194. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -16095,7 +16307,7 @@
      "title": "Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "995 ve 14/2006 Sayılı Yasalar) Madde 194 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası'nın 194. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -16103,7 +16315,7 @@
      "title": "Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "995 ve 14/2006 Sayılı Yasalar) Madde 194 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 194. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -16111,7 +16323,7 @@
      "title": "2007 Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "995 ve 14/2006 Sayılı Yasalar) Madde 194 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası'nın 194. maddesinin kendisine verdiği yetkiyi kul"
     }
    ]
@@ -16558,7 +16770,7 @@
  "yasa-39-2007": {
   "title": "Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Malların Vergilendirilmesi Yasası",
   "type": "yasa",
-  "sections": 14,
+  "sections": 15,
   "articles": {
    "body:12": [
     {
@@ -16566,7 +16778,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile ilgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "Vergisi Ödeme Sertifikası 39/2007 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)'inci fıkrası gereğince ıs"
     },
     {
@@ -16574,7 +16786,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile ilgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "si İçin Ödeme Sertifikası 39/2007 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)'nci fıkrası gereğince ısd"
     },
     {
@@ -16582,7 +16794,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile ilgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "tında Yapılan Tüzük Bakanlar Kurulu, Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (3)’üncü fıkrasının verdiği y"
     },
     {
@@ -16590,7 +16802,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "Vergisi Ödeme Sertifikası 39/2007 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16598,7 +16810,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "si İçin Ödeme Sertifikası 39/2007 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16606,7 +16818,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "tında Yapılan Tüzük Bakanlar Kurulu, Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (3)’üncü fıkrasının verdiği y"
     },
     {
@@ -16614,7 +16826,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "Vergisi Ödeme Sertifikası 39/2007 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)'inci fıkrası gereğince ıs"
     },
     {
@@ -16622,7 +16834,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "si İçin Ödeme Sertifikası 39/2007 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)'nci fıkrası gereğince ısd"
     },
     {
@@ -16630,7 +16842,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ıs Türk Cumhuriyeti Bakanlar Kurulu, Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (3)’üncü fıkrasının verdiği y"
     },
     {
@@ -16638,7 +16850,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "raset Vergisi Ödeme Sertifikası | 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16646,7 +16858,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "erilmesi İçin Ödeme Sertifikası | 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16654,7 +16866,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16662,7 +16874,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16670,7 +16882,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16678,7 +16890,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16686,7 +16898,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ıs Türk Cumhuriyeti Bakanlar Kurulu, Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (3)’üncü fıkrasının kendisine"
     },
     {
@@ -16694,7 +16906,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16702,7 +16914,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16710,7 +16922,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "e konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16718,7 +16930,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "e konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16726,7 +16938,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16734,7 +16946,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16742,7 +16954,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ında Yapılan Tüzük Bakanlar Kurulu, Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası'nın 12'nci maddesinin (3)'üncü fıkrasının verdiği y"
     },
     {
@@ -16750,7 +16962,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "raset Vergisi Ödeme Sertifikası | 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16758,7 +16970,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "erilmesi İçin Ödeme Sertifikası | 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16766,7 +16978,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "raset Vergisi Ödeme Sertifikası | 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16774,7 +16986,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "erilmesi İçin Ödeme Sertifikası | 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16782,7 +16994,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik Tüzüğü)",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "raset Vergisi Ödeme Sertifikası | 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
     {
@@ -16790,7 +17002,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik Tüzüğü)",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "erilmesi İçin Ödeme Sertifikası | 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
     {
@@ -16798,7 +17010,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "raset Vergisi Ödeme Sertifikası | 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası'nın 12'nci maddesinin (1)'inci fıkrası gereğince ıs"
     },
     {
@@ -16806,7 +17018,7 @@
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "erilmesi İçin Ödeme Sertifikası | 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası'nun 12'nci maddesinin (2)'nci fıkrası gereğince ısd"
     }
    ]
@@ -17083,7 +17295,16 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 A maddesinin kendisine verdiği yetkiye day"
+     "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 A maddesinin kendisine verdiği yetkiye day",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "59/2026",
+      "13/2017"
+     ],
+     "near_acts": [
+      "59/2026"
+     ],
+     "cited_year": 2012
     }
    ],
    "body:16B": [
@@ -17093,7 +17314,16 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 B Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 B maddesi’nin kendisine verdiği yetkiye da"
+     "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 B Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 B maddesi’nin kendisine verdiği yetkiye da",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "59/2026",
+      "13/2017"
+     ],
+     "near_acts": [
+      "59/2026"
+     ],
+     "cited_year": 2012
     }
    ],
    "body:19": [
@@ -17193,7 +17423,12 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "03 ve 55/2010 Sayılı Yasalar) Madde 23 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tüketicileri Koruma Yasası 'nın 23A maddesinin (7)'nci fıkrasının kendisine"
+     "snippet": "03 ve 55/2010 Sayılı Yasalar) Madde 23 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tüketicileri Koruma Yasası 'nın 23A maddesinin (7)'nci fıkrasının kendisine",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "59/2026"
+     ],
+     "cited_year": 2024
     }
    ]
   }
@@ -17238,7 +17473,7 @@
  "yasa-41-1977": {
   "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
   "type": "yasa",
-  "sections": 95,
+  "sections": 98,
   "articles": {
    "body:39A": [
     {
@@ -17310,7 +17545,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17318,7 +17553,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17326,7 +17561,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik)Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17334,7 +17569,7 @@
      "title": "Tapu ve Kadastro (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17342,7 +17577,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17350,7 +17585,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17358,7 +17593,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik)Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17366,7 +17601,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17374,7 +17609,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)üncü fıkrası uyarınca bulu"
     },
     {
@@ -17382,7 +17617,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17390,7 +17625,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler)(Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17398,7 +17633,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bu"
     },
     {
@@ -17406,7 +17641,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fikrası uyarınca bul"
     },
     {
@@ -17414,7 +17649,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik Tüzüğü)",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fikrası uyarınca bul"
     },
     {
@@ -17422,7 +17657,7 @@
      "title": "2008 Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     },
     {
@@ -17430,7 +17665,7 @@
      "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "ek",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "a satış bedeli üzerinden, diğer bütün işlemlerde Mal Değer Belgesi ile kayıtlı olan puanların İskan, Topraklandırma ve Eşdeğer Mal Yasasının 64'üncü maddesinin (4)'üncü fıkrası uyarınca bul"
     }
    ]
@@ -17613,7 +17848,9 @@
      "type": "tuzuk",
      "site": "body:72",
      "status": "kirik",
-     "snippet": "Tazminat | 72. Yetkili Makam; Hayvan Sağlığı Yasasının 15’inci maddesi uyarınca, Kuş Gribi ve Newcastle"
+     "snippet": "Tazminat | 72. Yetkili Makam; Hayvan Sağlığı Yasasının 15’inci maddesi uyarınca, Kuş Gribi ve Newcastle",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2018
     },
     {
      "doc": "tuzuk-618-2013",
@@ -17621,7 +17858,9 @@
      "type": "tuzuk",
      "site": "body:22",
      "status": "kirik",
-     "snippet": "Tazminat | 22. (1)(A)Yetkili makam, Hayvan Sağlığı Yasası’nın 15’inci maddesi kuralları uyarınca belirtilen br"
+     "snippet": "Tazminat | 22. (1)(A)Yetkili makam, Hayvan Sağlığı Yasası’nın 15’inci maddesi kuralları uyarınca belirtilen br",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2013
     },
     {
      "doc": "tuzuk-618-2013",
@@ -17629,7 +17868,9 @@
      "type": "tuzuk",
      "site": "body:22",
      "status": "kirik",
-     "snippet": "bilgilendirilir ve yetkili makamın onayı istenir. (4) Bu madde kuralları uyarınca ödenmesi öngörülen tazminatlar, Hayvan Sağlığı Yasası'nın 15'inci maddesinin (2)'nci fıkrası uyarınca son"
+     "snippet": "bilgilendirilir ve yetkili makamın onayı istenir. (4) Bu madde kuralları uyarınca ödenmesi öngörülen tazminatlar, Hayvan Sağlığı Yasası'nın 15'inci maddesinin (2)'nci fıkrası uyarınca son",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2013
     },
     {
      "doc": "tuzuk-619-2013",
@@ -17637,7 +17878,9 @@
      "type": "tuzuk",
      "site": "body:23",
      "status": "kirik",
-     "snippet": "Tazminat 23. (1)(A) Yetkili makam, Hayvan Sağlığı Yasası'nın 15'inci maddesi kuralları uyarınca belirtilen br"
+     "snippet": "Tazminat 23. (1)(A) Yetkili makam, Hayvan Sağlığı Yasası'nın 15'inci maddesi kuralları uyarınca belirtilen br",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2013
     },
     {
      "doc": "tuzuk-619-2013",
@@ -17645,7 +17888,9 @@
      "type": "tuzuk",
      "site": "body:23",
      "status": "kirik",
-     "snippet": "mesine veya kesime gönderilmesine karar verebilir. (4) Bu madde kuralları uyarınca ödenmesi öngörülen tazminatlar, Hayvan Sağlığı Yasası'nın 15'inci maddesinin (2)'nci fikrası uyarınca son"
+     "snippet": "mesine veya kesime gönderilmesine karar verebilir. (4) Bu madde kuralları uyarınca ödenmesi öngörülen tazminatlar, Hayvan Sağlığı Yasası'nın 15'inci maddesinin (2)'nci fikrası uyarınca son",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2013
     },
     {
      "doc": "tuzuk-663-2015",
@@ -17653,7 +17898,9 @@
      "type": "tuzuk",
      "site": "body:22",
      "status": "kirik",
-     "snippet": "ı Yasası uyarınca kulak küpleri ve bir sigır pasaportuyla tanımlanan hayvanlarla ilgili olarak, Bakanlık tarafından Hayvan Sağlığı Yasası’nın 15’inci maddesi uyarınca tazminat ödenebilir ve"
+     "snippet": "ı Yasası uyarınca kulak küpleri ve bir sigır pasaportuyla tanımlanan hayvanlarla ilgili olarak, Bakanlık tarafından Hayvan Sağlığı Yasası’nın 15’inci maddesi uyarınca tazminat ödenebilir ve",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2015
     }
    ],
    "body:18": [
@@ -18396,7 +18643,9 @@
      "type": "yasa",
      "site": "body:84",
      "status": "kirik",
-     "snippet": "60 $ “ 4000 ton ve yukarı 240 $ “ Bu cetvel amaçları bakımından \"yolcu gemisi\" sözcükleri 1963 Deniz Ticaret (Kaptan ve Gemiciler) Yasasının 2'nci maddesinin (1)'nci fıkrasında bu sözcükl"
+     "snippet": "60 $ “ 4000 ton ve yukarı 240 $ “ Bu cetvel amaçları bakımından \"yolcu gemisi\" sözcükleri 1963 Deniz Ticaret (Kaptan ve Gemiciler) Yasasının 2'nci maddesinin (1)'nci fıkrasında bu sözcükl",
+     "history_class": "tarihce_yok",
+     "cited_year": 1963
     }
    ],
    "body:109": [
@@ -19174,7 +19423,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "31/2012 sayılı Yasalar) Madde 8 A Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Turizm Endüstrisi Teşvik Yasası'nın 8A maddesinin kendisine verdiği yetkiye day"
+     "snippet": "31/2012 sayılı Yasalar) Madde 8 A Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Turizm Endüstrisi Teşvik Yasası'nın 8A maddesinin kendisine verdiği yetkiye day",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2024
     }
    ],
    "body:13": [
@@ -19234,7 +19485,13 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": ", 9/2008 Sayılı Yasalar) 19(2) Madde tahtında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu,Turizm Endüstrisi Teşvik Yasası'nın 19(2) maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": ", 9/2008 Sayılı Yasalar) 19(2) Madde tahtında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu,Turizm Endüstrisi Teşvik Yasası'nın 19(2) maddesinin kendisine verdiği yetkiyi kul",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "13/2014",
+      "26/2014"
+     ],
+     "cited_year": 2010
     },
     {
      "doc": "tuzuk-3-2020",
@@ -19242,7 +19499,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka"
+     "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2020
     },
     {
      "doc": "tuzuk-475-2014",
@@ -19250,7 +19509,13 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka"
+     "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka",
+     "history_class": "ayni_yil",
+     "candidate_acts": [
+      "13/2014",
+      "26/2014"
+     ],
+     "cited_year": 2014
     },
     {
      "doc": "tuzuk-789-2021",
@@ -19258,7 +19523,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "ve 31/2012 Sayılı Yasalar) Madde 19 Altında Yapılan Tüzük Kuzey Kıbns Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası'nın 19'uncu maddesinin (2)'nci fıkrasının kendisine"
+     "snippet": "ve 31/2012 Sayılı Yasalar) Madde 19 Altında Yapılan Tüzük Kuzey Kıbns Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası'nın 19'uncu maddesinin (2)'nci fıkrasının kendisine",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2021
     }
    ],
    "body:36": [
@@ -19268,7 +19535,9 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "kirik",
-     "snippet": "rine gümrükten muaf olarak ithâl edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek veya tüzel kişi, Turizm Endüstrisi Teşvik Yasası'nın 36. maddesi gereğince bir suç işlemiş sayılı"
+     "snippet": "rine gümrükten muaf olarak ithâl edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek veya tüzel kişi, Turizm Endüstrisi Teşvik Yasası'nın 36. maddesi gereğince bir suç işlemiş sayılı",
+     "history_class": "hedef_atiftan_yeni",
+     "cited_year": 1987
     },
     {
      "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
@@ -19276,7 +19545,8 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "kirik",
-     "snippet": "erine gümrükten muaf olarak ithal edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek ve tüzel kişi, Turizm Endüstrisi Teşvik Yasası’nın 36.maddesi gereğince bir suç işlenmiş sayıl"
+     "snippet": "erine gümrükten muaf olarak ithal edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek ve tüzel kişi, Turizm Endüstrisi Teşvik Yasası’nın 36.maddesi gereğince bir suç işlenmiş sayıl",
+     "history_class": "tarihce_yok"
     }
    ],
    "body:38": [
@@ -19286,7 +19556,9 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "kirik",
-     "snippet": "an araçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası'nın 38. maddesinin (1) fıkrası ile 6/1978 Gümrük"
+     "snippet": "an araçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası'nın 38. maddesinin (1) fıkrası ile 6/1978 Gümrük",
+     "history_class": "hedef_atiftan_yeni",
+     "cited_year": 1987
     },
     {
      "doc": "tuzuk-606-2024",
@@ -19294,7 +19566,9 @@
      "type": "tuzuk",
      "site": "body:9",
      "status": "kirik",
-     "snippet": "Cezalar 1O. Bu Tüzük kurallarına aykırı hareket edenler bir suç işlemiş olurlar ve mahkumiyetleri halinde Turizm Endüstrisi Teşvik Yasası'nın 38'inci maddesinin 2'nci fıkrasında öngöıülen ce"
+     "snippet": "Cezalar 1O. Bu Tüzük kurallarına aykırı hareket edenler bir suç işlemiş olurlar ve mahkumiyetleri halinde Turizm Endüstrisi Teşvik Yasası'nın 38'inci maddesinin 2'nci fıkrasında öngöıülen ce",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2024
     },
     {
      "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
@@ -19302,7 +19576,8 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "kirik",
-     "snippet": "an amaçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası’nın 38. Maddesinin (1) fıkrası ile Gümrük ve İst"
+     "snippet": "an amaçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası’nın 38. Maddesinin (1) fıkrası ile Gümrük ve İst",
+     "history_class": "tarihce_yok"
     }
    ]
   }
@@ -19310,7 +19585,7 @@
  "yasa-47-2010": {
   "title": "47/2010 SAYILI KAMU ÇALIŞANLARININ AYLIK (MAAŞ-ÜCRET) VE DİĞER ÖDENEKLERİNİN DÜZENLENMESİ YASASI",
   "type": "yasa",
-  "sections": 33,
+  "sections": 34,
   "articles": {
    "body:6": [
     {
@@ -20005,7 +20280,17 @@
      "type": "yasa",
      "site": "body:2",
      "status": "kirik",
-     "snippet": "oluşturulan Trafik ve Ulaştırma Hizmetleri Komisyonunu anlatır. “İzin Kurulu”, Motorlu Araçlarla Yolcu ve Eşya Taşınması (Denetim) Yasasının 4’üncü maddesi uyarınca oluşturulan Kurulu anla"
+     "snippet": "oluşturulan Trafik ve Ulaştırma Hizmetleri Komisyonunu anlatır. “İzin Kurulu”, Motorlu Araçlarla Yolcu ve Eşya Taşınması (Denetim) Yasasının 4’üncü maddesi uyarınca oluşturulan Kurulu anla",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "57/2017",
+      "26/2023",
+      "10/2025"
+     ],
+     "near_acts": [
+      "57/2017"
+     ],
+     "cited_year": 2016
     },
     {
      "doc": "yasa-60-1990",
@@ -20013,7 +20298,9 @@
      "type": "yasa",
      "site": "ek",
      "status": "kirik",
-     "snippet": "8; 12/1989; 44/1990] (4) Kamu Hizmeti Komisyonunun işlem ve kararları (*) (5) Motorlu Araçlarla Yolcu ve Eşya Taşıması (Denetim) Yasasının 4’üncü maddesi uyarınca oluşturulan İzin Kurulu"
+     "snippet": "8; 12/1989; 44/1990] (4) Kamu Hizmeti Komisyonunun işlem ve kararları (*) (5) Motorlu Araçlarla Yolcu ve Eşya Taşıması (Denetim) Yasasının 4’üncü maddesi uyarınca oluşturulan İzin Kurulu",
+     "history_class": "hedef_atiftan_yeni",
+     "cited_year": 1990
     }
    ],
    "body:11": [
@@ -20412,7 +20699,18 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "145 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, değiştirilmiş Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasası'nın 67A Maddesinin (7)'inci fıkrasının (A) bendi"
+     "snippet": "145 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, değiştirilmiş Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasası'nın 67A Maddesinin (7)'inci fıkrasının (A) bendi",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "64/2026",
+      "31/2022",
+      "11/2024",
+      "27/2024"
+     ],
+     "near_acts": [
+      "64/2026"
+     ],
+     "cited_year": 2020
     },
     {
      "doc": "yasa-59-2000",
@@ -20420,7 +20718,23 @@
      "type": "yasa",
      "site": "body:8",
      "status": "kirik",
-     "snippet": "nlar askerlikten muaftırlar. (2) Polis Akademisi mezunu olup, göreve başladıktan sonra Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasasının 67A maddesinin (13)’üncü fıkrasında öngörüle"
+     "snippet": "nlar askerlikten muaftırlar. (2) Polis Akademisi mezunu olup, göreve başladıktan sonra Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasasının 67A maddesinin (13)’üncü fıkrasında öngörüle",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "19/2005",
+      "38/2011",
+      "68/2017",
+      "64/2026",
+      "21/2001",
+      "25/2002"
+     ],
+     "near_acts": [
+      "19/2005",
+      "38/2011",
+      "64/2026",
+      "68/2017"
+     ],
+     "cited_year": 2000
     },
     {
      "doc": "yasa-59-2000",
@@ -20428,7 +20742,23 @@
      "type": "yasa",
      "site": "body:66",
      "status": "kirik",
-     "snippet": "/2005; 50/2005; 46/2006; 55/2008; 70/2009; 87/2009; 36/2011; 38/2011] Ancak, Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasasının 67A maddesinin (13)’üncü fıkrasında öngörüle"
+     "snippet": "/2005; 50/2005; 46/2006; 55/2008; 70/2009; 87/2009; 36/2011; 38/2011] Ancak, Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasasının 67A maddesinin (13)’üncü fıkrasında öngörüle",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "19/2005",
+      "38/2011",
+      "68/2017",
+      "64/2026",
+      "21/2001",
+      "25/2002"
+     ],
+     "near_acts": [
+      "19/2005",
+      "38/2011",
+      "64/2026",
+      "68/2017"
+     ],
+     "cited_year": 2000
     }
    ],
    "body:69": [
@@ -20744,7 +21074,7 @@
  "yasa-54-2025": {
   "title": "54/2025 SAYILI TATİL EVLERİ YASASI",
   "type": "yasa",
-  "sections": 17,
+  "sections": 18,
   "articles": {
    "body:5": [
     {
@@ -21153,7 +21483,15 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yurt Dışında Görev Yapan Personelin Kadroları ve Dış Görev Ödenekleri Yasası’nın 8A maddesinin kendisine verdiği yetkiye day"
+     "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yurt Dışında Görev Yapan Personelin Kadroları ve Dış Görev Ödenekleri Yasası’nın 8A maddesinin kendisine verdiği yetkiye day",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "18/2024"
+     ],
+     "near_acts": [
+      "18/2024"
+     ],
+     "cited_year": 2015
     }
    ],
    "body:14": [
@@ -21825,7 +22163,7 @@
      "doc": "tuzuk-275-2009",
      "title": "Kamu Sağlık Çalışanları Ek Çalışma ve Nöbet Ödeneği Tüzüğü",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:5",
      "status": "ok",
      "snippet": "ğe ekli Cetvel I ve Cetvel II' de yer alan hizmet sınıfları dışında kalan hizmet sınıflarında görev yapan kamu sağlık çalışanları, Yasanın 25'inci maddesinin (6)'ncı fıkrasında öngörüldüğ"
     },
@@ -21841,7 +22179,7 @@
      "doc": "tuzuk-491-2009",
      "title": "Kamu Sağlık Çalışanları Ek Çalışma ve Nöbet Ödeneği Tüzüğü",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:5",
      "status": "ok",
      "snippet": "| | (2) Bu Tüzüğe ekli Cetvel’de yer alan hizmet sınıfları dışında kalan hizmet sınıflarında görev yapan kamu sağlık çalışanları, Yasa’nın 25’inci maddesinin (6)’nci fıkrasında öngörüldüğ"
     },
@@ -22278,7 +22616,9 @@
      "type": "yasa",
      "site": "body:18",
      "status": "kirik",
-     "snippet": "maddesi uyarınca çıkarılan tüzükle düzenlenir. 6/2012 21/2014 39/2016 27/2019 31/2019 (5) Erişim sağlayıcı, Elektronik Haberleşme Yasasının 23’üncü maddesi uyarınca faaliyetlerine son vere"
+     "snippet": "maddesi uyarınca çıkarılan tüzükle düzenlenir. 6/2012 21/2014 39/2016 27/2019 31/2019 (5) Erişim sağlayıcı, Elektronik Haberleşme Yasasının 23’üncü maddesi uyarınca faaliyetlerine son vere",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2020
     }
    ],
    "body:46": [
@@ -22408,7 +22748,9 @@
      "type": "tuzuk",
      "site": "body:4",
      "status": "kirik",
-     "snippet": "a su arklarına ve/veya dere yataklarına cephesi olan arsalarda, 474 (b) Eski Eserler Yasası'nın 8(1) maddesi uyarınca korunma sınırı çizilere"
+     "snippet": "a su arklarına ve/veya dere yataklarına cephesi olan arsalarda, 474 (b) Eski Eserler Yasası'nın 8(1) maddesi uyarınca korunma sınırı çizilere",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2019
     }
    ],
    "body:10": [
@@ -22428,7 +22770,8 @@
      "type": "yasa",
      "site": "body:27",
      "status": "kirik",
-     "snippet": "dava yolu ile tahsil edilebilmesi öngörülebilir. 17- Yasanın 24.maddesi, Bölüm 31 Eski Eserler Yasasının 11.maddesine yollama yapmaktadır. Bölüm 31"
+     "snippet": "dava yolu ile tahsil edilebilmesi öngörülebilir. 17- Yasanın 24.maddesi, Bölüm 31 Eski Eserler Yasasının 11.maddesine yollama yapmaktadır. Bölüm 31",
+     "history_class": "tarihce_yok"
     }
    ]
   }
@@ -23801,7 +24144,20 @@
      "type": "tuzuk",
      "site": "ek",
      "status": "kirik",
-     "snippet": "çocukları dışında hiç kimseye devredemezler ve satışını yapamazlar. (63/2007 Sayılı Konut Edindirme Yasası, 31.madde,1. fıkra) • Arsa parselasyonların"
+     "snippet": "çocukları dışında hiç kimseye devredemezler ve satışını yapamazlar. (63/2007 Sayılı Konut Edindirme Yasası, 31.madde,1. fıkra) • Arsa parselasyonların",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "57/2024",
+      "3/2016",
+      "56/2017",
+      "62/2017",
+      "22/2018",
+      "23/2018"
+     ],
+     "near_acts": [
+      "57/2024"
+     ],
+     "cited_year": 2014
     }
    ],
    "body:34": [
@@ -25394,7 +25750,17 @@
      "type": "tuzuk",
      "site": "body:5",
      "status": "kirik",
-     "snippet": "lara, 100 puanı geçmeyecek şekilde en fazla 5 puan eklenir. 2(3).A.E.301/2026 (ı) Kamu Görevlileri Yasası’nın 58’inci maddesinin (4)’üncü fıkrasının (B) bendi"
+     "snippet": "lara, 100 puanı geçmeyecek şekilde en fazla 5 puan eklenir. 2(3).A.E.301/2026 (ı) Kamu Görevlileri Yasası’nın 58’inci maddesinin (4)’üncü fıkrasının (B) bendi",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "14/2024",
+      "22/2024",
+      "28/2024",
+      "55/2024",
+      "11/2025",
+      "10/2026"
+     ],
+     "cited_year": 2023
     },
     {
      "doc": "tuzuk-826-2023",
@@ -25402,7 +25768,17 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "kirik",
-     "snippet": "ayan adaylara, 100 puanı geçmeyecek şekilde en fazla 5 puan eklenir. (i) Kamu Görevlileri Yasası’nın 58’inci maddesinin (4)’üncü fıkrasının (B) bendi"
+     "snippet": "ayan adaylara, 100 puanı geçmeyecek şekilde en fazla 5 puan eklenir. (i) Kamu Görevlileri Yasası’nın 58’inci maddesinin (4)’üncü fıkrasının (B) bendi",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "14/2024",
+      "22/2024",
+      "28/2024",
+      "55/2024",
+      "11/2025",
+      "10/2026"
+     ],
+     "cited_year": 2023
     },
     {
      "doc": "yasa-53-1977",
@@ -25410,7 +25786,9 @@
      "type": "yasa",
      "site": "body:4",
      "status": "kirik",
-     "snippet": "3/2008; 38/2008; 71/2009; 49/2011; 31/2013; 8/2015; 47/2015; 49/2017] (3) Kadro fazlası olarak atanan kişilere, Kamu Görevlileri Yasasının 58’inci maddesinin (4)’üncü fıkrasının (B) bendi"
+     "snippet": "3/2008; 38/2008; 71/2009; 49/2011; 31/2013; 8/2015; 47/2015; 49/2017] (3) Kadro fazlası olarak atanan kişilere, Kamu Görevlileri Yasasının 58’inci maddesinin (4)’üncü fıkrasının (B) bendi",
+     "history_class": "hedef_atiftan_yeni",
+     "cited_year": 1977
     },
     {
      "doc": "yasa-53-1977",
@@ -25418,7 +25796,9 @@
      "type": "yasa",
      "site": "body:9",
      "status": "kirik",
-     "snippet": "/2015; 47/2015; 49/2017] .... [7/1979] ....6/2009 .... [75/2009] .... (C) Kadro fazlası olarak atanan kişilere, Kamu Görevlileri Yasasının 58’inci maddesinin (4)’üncü fıkrasının (B) bendi"
+     "snippet": "/2015; 47/2015; 49/2017] .... [7/1979] ....6/2009 .... [75/2009] .... (C) Kadro fazlası olarak atanan kişilere, Kamu Görevlileri Yasasının 58’inci maddesinin (4)’üncü fıkrasının (B) bendi",
+     "history_class": "hedef_atiftan_yeni",
+     "cited_year": 1977
     }
    ],
    "body:59": [
@@ -26798,7 +27178,20 @@
      "type": "yasa",
      "site": "body:81",
      "status": "kirik",
-     "snippet": "Sürekli 81. Kamu Görevlileri Yasasının 80. maddesi kuralları çerçevesinde Personele"
+     "snippet": "Sürekli 81. Kamu Görevlileri Yasasının 80. maddesi kuralları çerçevesinde Personele",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "65/2026",
+      "2/1984",
+      "5/1984",
+      "29/1984",
+      "50/1984",
+      "2/1985"
+     ],
+     "near_acts": [
+      "65/2026"
+     ],
+     "cited_year": 1983
     }
    ],
    "body:84": [
@@ -26902,7 +27295,17 @@
      "type": "tuzuk",
      "site": "body:20",
      "status": "kirik",
-     "snippet": "Hizmeti Komisyonu tarafından bir Misyona görevlendirilen Daire personeli görev yerine gitmediği takdirde hakkında Kamu Görevlileri Yasası'nın 100. Maddesi kuralları uygulanır. SEKİZİNCİ K"
+     "snippet": "Hizmeti Komisyonu tarafından bir Misyona görevlendirilen Daire personeli görev yerine gitmediği takdirde hakkında Kamu Görevlileri Yasası'nın 100. Maddesi kuralları uygulanır. SEKİZİNCİ K",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "4/2015",
+      "36/2015",
+      "46/2015",
+      "48/2015",
+      "13/2017",
+      "17/2017"
+     ],
+     "cited_year": 2014
     },
     {
      "doc": "tuzuk-365-2016",
@@ -26910,7 +27313,17 @@
      "type": "tuzuk",
      "site": "body:20",
      "status": "kirik",
-     "snippet": "Hizmeti Komisyonu tarafından bir Misyona görevlendirilen Daire personeli görev yerine gitmediği takdirde hakkında Kamu Görevlileri Yasası’nın 100’üncü madde kuralları uygulanır. SEKİZİNCİ KI"
+     "snippet": "Hizmeti Komisyonu tarafından bir Misyona görevlendirilen Daire personeli görev yerine gitmediği takdirde hakkında Kamu Görevlileri Yasası’nın 100’üncü madde kuralları uygulanır. SEKİZİNCİ KI",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "13/2017",
+      "17/2017",
+      "25/2017",
+      "28/2017",
+      "31/2017",
+      "45/2017"
+     ],
+     "cited_year": 2016
     },
     {
      "doc": "tuzuk-dis-isleri-dairesi-personelinin-misyonlarda-gorevlendirilmel",
@@ -26918,7 +27331,8 @@
      "type": "tuzuk",
      "site": "body:19",
      "status": "kirik",
-     "snippet": "Hizmeti Komisyonu tarafından bir Misyona görevlendirilen Daire personeli görev yerine gitmediği takdirde hakkında Kamu Görevlileri Yasası’nın 100’üncü madde kuralları uygulanır. https://mevz"
+     "snippet": "Hizmeti Komisyonu tarafından bir Misyona görevlendirilen Daire personeli görev yerine gitmediği takdirde hakkında Kamu Görevlileri Yasası’nın 100’üncü madde kuralları uygulanır. https://mevz",
+     "history_class": "tarihce_yok"
     },
     {
      "doc": "yasa-41-2011",
@@ -26926,7 +27340,17 @@
      "type": "yasa",
      "site": "body:36",
      "status": "kirik",
-     "snippet": "(2) Sürekli personele uygulanacak disiplin cezalarının türleri ile ceza uygulanacak eylem ve davranışlar hakkında Kamu Görevlileri Yasasının 100’üncü maddesinde belirtilen kurallar uygulanır"
+     "snippet": "(2) Sürekli personele uygulanacak disiplin cezalarının türleri ile ceza uygulanacak eylem ve davranışlar hakkında Kamu Görevlileri Yasasının 100’üncü maddesinde belirtilen kurallar uygulanır",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "5/2012",
+      "26/2013",
+      "33/2013",
+      "18/2014",
+      "19/2014",
+      "4/2015"
+     ],
+     "cited_year": 2011
     },
     {
      "doc": "yasa-61-2026",
@@ -26934,7 +27358,13 @@
      "type": "yasa",
      "site": "body:26",
      "status": "kirik",
-     "snippet": "Disiplin İşlemlerine İlişkin Kurallar 26. (1) Kamu Görevlileri Yasasının 100’üncü maddesinde durumun niteliğine ve ağırlık"
+     "snippet": "Disiplin İşlemlerine İlişkin Kurallar 26. (1) Kamu Görevlileri Yasasının 100’üncü maddesinde durumun niteliğine ve ağırlık",
+     "history_class": "ayni_yil",
+     "candidate_acts": [
+      "10/2026",
+      "65/2026"
+     ],
+     "cited_year": 2026
     },
     {
      "doc": "yasa-61-2026",
@@ -26942,7 +27372,13 @@
      "type": "yasa",
      "site": "body:26",
      "status": "kirik",
-     "snippet": "gerektiren eylem ve davranışlar Geçici Personele de aynen uygulanır. (2) Kamu Görevlileri Yasasının 100’üncü maddesinde belirtilen “Uyarma Cezası” ve"
+     "snippet": "gerektiren eylem ve davranışlar Geçici Personele de aynen uygulanır. (2) Kamu Görevlileri Yasasının 100’üncü maddesinde belirtilen “Uyarma Cezası” ve",
+     "history_class": "ayni_yil",
+     "candidate_acts": [
+      "10/2026",
+      "65/2026"
+     ],
+     "cited_year": 2026
     },
     {
      "doc": "yasa-61-2026",
@@ -26950,7 +27386,13 @@
      "type": "yasa",
      "site": "body:26",
      "status": "kirik",
-     "snippet": "en disiplin işlemleri aşağıdaki ilkeler çerçevesinde karara bağlanır: (A) Kamu Görevlileri Yasasının 100’üncü maddesinde belirtilen “Uyarma Cezası” il"
+     "snippet": "en disiplin işlemleri aşağıdaki ilkeler çerçevesinde karara bağlanır: (A) Kamu Görevlileri Yasasının 100’üncü maddesinde belirtilen “Uyarma Cezası” il",
+     "history_class": "ayni_yil",
+     "candidate_acts": [
+      "10/2026",
+      "65/2026"
+     ],
+     "cited_year": 2026
     },
     {
      "doc": "yasa-61-2026",
@@ -26958,7 +27400,13 @@
      "type": "yasa",
      "site": "body:26",
      "status": "kirik",
-     "snippet": "unmanın alındığı tarihten başlayarak 5 (beş) iş günü içinde verilir. (3) Kamu Görevlileri Yasasının 100’üncü maddesinde belirtilen “Kademe İlerlemesi"
+     "snippet": "unmanın alındığı tarihten başlayarak 5 (beş) iş günü içinde verilir. (3) Kamu Görevlileri Yasasının 100’üncü maddesinde belirtilen “Kademe İlerlemesi",
+     "history_class": "ayni_yil",
+     "candidate_acts": [
+      "10/2026",
+      "65/2026"
+     ],
+     "cited_year": 2026
     }
    ],
    "body:102": [
@@ -27524,7 +27972,34 @@
      "type": "tuzuk",
      "site": "body:55",
      "status": "kirik",
-     "snippet": "İzin hakkı ve yıllık izinlerin Düzenlenmesi | 55. Kamuda çalışan özürlülerin, yıllık izin hakları Kamu Görevlileri Yasası'nın 106'ncı maddesine göre düzenlenir."
+     "snippet": "İzin hakkı ve yıllık izinlerin Düzenlenmesi | 55. Kamuda çalışan özürlülerin, yıllık izin hakları Kamu Görevlileri Yasası'nın 106'ncı maddesine göre düzenlenir.",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "47/2010",
+      "33/2013",
+      "18/2014",
+      "4/2015",
+      "46/2015",
+      "17/2017"
+     ],
+     "near_acts": [
+      "12/2020",
+      "17/2017",
+      "18/2014",
+      "22/2022",
+      "33/2013",
+      "36/2018",
+      "39/2023",
+      "4/2015",
+      "4/2018",
+      "45/2017",
+      "46/2015",
+      "47/2010",
+      "65/2026",
+      "66/2017",
+      "8/2023"
+     ],
+     "cited_year": 1998
     }
    ],
    "body:107": [
@@ -27898,7 +28373,17 @@
      "type": "tuzuk",
      "site": "body:2",
      "status": "kirik",
-     "snippet": "ı çerçevesinde ek çalışma ödeneği verilir. | (3) | Vardiya veya rota usulü ile çalışan Sivil Hizmet Görevlilerine Kamu Görevlileri Yasası’nın 195’inci maddesi altında yapılan “Vardiya, Rotasy"
+     "snippet": "ı çerçevesinde ek çalışma ödeneği verilir. | (3) | Vardiya veya rota usulü ile çalışan Sivil Hizmet Görevlilerine Kamu Görevlileri Yasası’nın 195’inci maddesi altında yapılan “Vardiya, Rotasy",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "6/2020",
+      "12/2020",
+      "22/2022",
+      "8/2023",
+      "25/2023",
+      "39/2023"
+     ],
+     "cited_year": 2019
     }
    ]
   }
@@ -27976,7 +28461,9 @@
      "type": "tuzuk",
      "site": "body:15",
      "status": "kirik",
-     "snippet": "ketici örgütleri dahil, ilgili tüm tarafların bilgilere erişimini sağlamak adına Hayvanların ve İşletmelerin Tanımlanması ve Kaydı Yasası'nın 6'ncı maddesinin (6)'ncı fıkrasında düzenlenen"
+     "snippet": "ketici örgütleri dahil, ilgili tüm tarafların bilgilere erişimini sağlamak adına Hayvanların ve İşletmelerin Tanımlanması ve Kaydı Yasası'nın 6'ncı maddesinin (6)'ncı fıkrasında düzenlenen",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2015
     }
    ],
    "body:8": [
@@ -28160,7 +28647,7 @@
  "yasa-73-1991": {
   "title": "Vakıflar Örgütü ve Din İşleri Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 149,
+  "sections": 150,
   "articles": {
    "body:5": [
     {
@@ -28746,7 +29233,7 @@
  "yasa-8-2013": {
   "title": "Hayvan Refahı Yasası",
   "type": "yasa",
-  "sections": 27,
+  "sections": 28,
   "articles": {
    "body:10": [
     {
@@ -28877,7 +29364,9 @@
      "type": "yasa",
      "site": "body:16",
      "status": "kirik",
-     "snippet": "2012 (K) Bu Yasanın 37A maddesi uyarınca alınacak idari para cezaları; 31/2012 (L) Gemilerle İlgili Harçlar ve Ücretler Yasasının 29A maddesi 83/2007 uyarınca alınacak harçla"
+     "snippet": "2012 (K) Bu Yasanın 37A maddesi uyarınca alınacak idari para cezaları; 31/2012 (L) Gemilerle İlgili Harçlar ve Ücretler Yasasının 29A maddesi 83/2007 uyarınca alınacak harçla",
+     "history_class": "hedef_atiftan_yeni",
+     "cited_year": 1987
     }
    ],
    "body:32": [
@@ -29755,7 +30244,9 @@
      "type": "tuzuk",
      "site": "body:2",
      "status": "kirik",
-     "snippet": "kullanamazlar. [28/1959; 51/1983; 28/2002; 8/2003; 8/2004; 46/2007] (B) Kooperatif Şirketler Yasası’nın 40A maddesi uyarınca görevleri sona eren kom"
+     "snippet": "kullanamazlar. [28/1959; 51/1983; 28/2002; 8/2003; 8/2004; 46/2007] (B) Kooperatif Şirketler Yasası’nın 40A maddesi uyarınca görevleri sona eren kom",
+     "history_class": "atif_tarihinde_yoktu",
+     "cited_year": 2018
     }
    ],
    "body:51": [
@@ -30214,7 +30705,7 @@
  "yasa-fasil-155": {
   "title": "Ceza Muhakemeleri Usulü Yasası",
   "type": "yasa",
-  "sections": 168,
+  "sections": 172,
   "articles": {
    "body:46": [
     {
@@ -31005,7 +31496,9 @@
      "type": "yasa",
      "site": "body:10",
      "status": "kirik",
-     "snippet": "ira ile meydana gelen ayni hak sona erer. 2.67/1988 (13) Bu Yasa amaçları bakımından, Tüzel kişiler (Taşınmaz Mal Kayıt) Bölüm 218 Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, söz"
+     "snippet": "ira ile meydana gelen ayni hak sona erer. 2.67/1988 (13) Bu Yasa amaçları bakımından, Tüzel kişiler (Taşınmaz Mal Kayıt) Bölüm 218 Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, söz",
+     "history_class": "metinde_gomulu",
+     "cited_year": 1987
     },
     {
      "doc": "yasa-17-1986",
@@ -31013,7 +31506,9 @@
      "type": "yasa",
      "site": "body:62A",
      "status": "kirik",
-     "snippet": "ve bu kullanım ile meydana gelen ayni hak sona erer. Bölüm 218 (7) Bu Yasa amaçları bakımından Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, sözü"
+     "snippet": "ve bu kullanım ile meydana gelen ayni hak sona erer. Bölüm 218 (7) Bu Yasa amaçları bakımından Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, sözü",
+     "history_class": "metinde_gomulu",
+     "cited_year": 1986
     },
     {
      "doc": "yasa-53-1989",
@@ -31021,7 +31516,9 @@
      "type": "yasa",
      "site": "body:11A",
      "status": "kirik",
-     "snippet": "maddesi kuralları uyarınca yapılır. Fasıl 218 (7) Bu madde amaçları bakımından, “Taşınmaz Mal”, Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2’nci maddesinde kendisine verilen anlamı taşı"
+     "snippet": "maddesi kuralları uyarınca yapılır. Fasıl 218 (7) Bu madde amaçları bakımından, “Taşınmaz Mal”, Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2’nci maddesinde kendisine verilen anlamı taşı",
+     "history_class": "metinde_gomulu",
+     "cited_year": 1989
     },
     {
      "doc": "yasa-63-1993",
@@ -31029,7 +31526,9 @@
      "type": "yasa",
      "site": "body:13",
      "status": "kirik",
-     "snippet": "ya yeni kira ile meydana gelen aynî hak sona erer. Fasıl 218 (12) Bu Yasa amaçları bakımından, Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, söz"
+     "snippet": "ya yeni kira ile meydana gelen aynî hak sona erer. Fasıl 218 (12) Bu Yasa amaçları bakımından, Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, söz",
+     "history_class": "metinde_gomulu",
+     "cited_year": 1993
     }
    ]
   }
@@ -31374,7 +31873,7 @@
  "yasa-fasil-224": {
   "title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
   "type": "yasa",
-  "sections": 79,
+  "sections": 80,
   "articles": {
    "body:2": [
     {
@@ -31474,7 +31973,7 @@
      "title": "Maden ve Taş Ocakları (Düzenleme) Yasası",
      "type": "yasa",
      "site": "body:47",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ödenecek imtiyaz ücretinin miktarı ve ödenme yöntemi ve şekli : Ancak, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Bölüm 224 Yasasının 5’inci maddesinin (1)’inci fıkrasının koşul ben"
     }
    ],
@@ -31485,7 +31984,12 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine"
+     "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "29/2020"
+     ],
+     "cited_year": 2019
     },
     {
      "doc": "tuzuk-917-2018",
@@ -31493,7 +31997,12 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine"
+     "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "29/2020"
+     ],
+     "cited_year": 2018
     }
    ],
    "body:27": [
@@ -31655,7 +32164,15 @@
      "type": "yasa",
      "site": "body:10",
      "status": "kirik",
-     "snippet": "görev ifa eden Fasıl 224 bir tasdik memurunun imza ve mührünü veya 3/1960 Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) 7/1978 Yasasının 82. maddesi kuralları uyarınca görev ifa ed"
+     "snippet": "görev ifa eden Fasıl 224 bir tasdik memurunun imza ve mührünü veya 3/1960 Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) 7/1978 Yasasının 82. maddesi kuralları uyarınca görev ifa ed",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "18/2006",
+      "56/2017",
+      "23/2018",
+      "29/2020"
+     ],
+     "cited_year": 1978
     }
    ]
   }
@@ -32465,7 +32982,9 @@
      "type": "yasa",
      "site": "body:2",
      "status": "kirik",
-     "snippet": "sası veya Akıl Hastaları Yasası uyarınca atanan Kayyımı anlatır; \"Kaza\" Taşınmaz Ma1 (Tasarruf, Kayıt ve Kıymet Takdiri) Fasıl 282 Yasasının 39. maddesinde öngörüldüğü biçimde bir taşın"
+     "snippet": "sası veya Akıl Hastaları Yasası uyarınca atanan Kayyımı anlatır; \"Kaza\" Taşınmaz Ma1 (Tasarruf, Kayıt ve Kıymet Takdiri) Fasıl 282 Yasasının 39. maddesinde öngörüldüğü biçimde bir taşın",
+     "history_class": "tarihce_yok",
+     "cited_year": 1978
     }
    ]
   }
@@ -32987,7 +33506,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "lar) (3A Maddesi Tahtında Tüzük) Kuzey Kıbrıs Türk Cumhuriyet Bakanlar Kurulu, Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası’nın 3A maddesinin verdiği yetkiyi kullanarak aş"
+     "snippet": "lar) (3A Maddesi Tahtında Tüzük) Kuzey Kıbrıs Türk Cumhuriyet Bakanlar Kurulu, Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası’nın 3A maddesinin verdiği yetkiyi kullanarak aş",
+     "history_class": "tarihce_yok",
+     "cited_year": 2011
     },
     {
      "doc": "tuzuk-751-2010",
@@ -32995,7 +33516,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "lar) (3A Maddesi Tahtında Tüzük) Kuzey Kıbrıs Türk Cumhuriyet Bakanlar Kurulu, Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası’nın 3A maddesinin verdiği yetkiyi kullanarak aş"
+     "snippet": "lar) (3A Maddesi Tahtında Tüzük) Kuzey Kıbrıs Türk Cumhuriyet Bakanlar Kurulu, Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası’nın 3A maddesinin verdiği yetkiyi kullanarak aş",
+     "history_class": "tarihce_yok",
+     "cited_year": 2010
     },
     {
      "doc": "tuzuk-857-2009",
@@ -33003,7 +33526,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "lar) (3A Maddesi Tahtında Tüzük) Kuzey Kıbrıs Türk Cumhuriyet Bakanlar Kurulu, Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin verdiği yetkiyi kullanarak aş"
+     "snippet": "lar) (3A Maddesi Tahtında Tüzük) Kuzey Kıbrıs Türk Cumhuriyet Bakanlar Kurulu, Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin verdiği yetkiyi kullanarak aş",
+     "history_class": "tarihce_yok",
+     "cited_year": 2009
     },
     {
      "doc": "tuzuk-935-2008",
@@ -33011,7 +33536,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "lar) (3A Maddesi Tahtında Tüzük) Kuzey Kıbrıs Türk Cumhuriyet Bakanlar Kurulu, Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası’nın 3A maddesinin verdiği yetkiyi kullanarak aş"
+     "snippet": "lar) (3A Maddesi Tahtında Tüzük) Kuzey Kıbrıs Türk Cumhuriyet Bakanlar Kurulu, Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası’nın 3A maddesinin verdiği yetkiyi kullanarak aş",
+     "history_class": "tarihce_yok",
+     "cited_year": 2008
     }
    ],
    "body:6": [
@@ -33129,7 +33656,9 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "kirik",
-     "snippet": "Yapılan Tüzük Bakanlar Kurulu, Lefkoşa İlçesi Düzova Köyü Kanlıdere İskaiye Sulama Bölgesi Komisyonu’nun Sulama Bölgeleri (Köyler) Yasası’nın 17’inci maddesinin kendisine verdiği yetkiye day"
+     "snippet": "Yapılan Tüzük Bakanlar Kurulu, Lefkoşa İlçesi Düzova Köyü Kanlıdere İskaiye Sulama Bölgesi Komisyonu’nun Sulama Bölgeleri (Köyler) Yasası’nın 17’inci maddesinin kendisine verdiği yetkiye day",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2015
     }
    ]
   }
@@ -33224,7 +33753,9 @@
      "type": "yasa",
      "site": "body:34",
      "status": "kirik",
-     "snippet": "in alındığı tarihten önce biriken İflas Halinde iştirak primi veya depozit ile ilgili yükümlülüklerden Öncelik doğan borçlar İflas Yasası'nın 38’inci maddesi Fasıl 5 kuralları uyarınca iflas"
+     "snippet": "in alındığı tarihten önce biriken İflas Halinde iştirak primi veya depozit ile ilgili yükümlülüklerden Öncelik doğan borçlar İflas Yasası'nın 38’inci maddesi Fasıl 5 kuralları uyarınca iflas",
+     "history_class": "tarihce_yok",
+     "cited_year": 1993
     }
    ]
   }
@@ -33884,7 +34415,7 @@
  "yasa-fasil-85": {
   "title": "Sakinlerin Kaydı Yasası",
   "type": "yasa",
-  "sections": 15,
+  "sections": 16,
   "articles": {
    "body:3": [
     {
@@ -33927,7 +34458,9 @@
      "type": "tuzuk",
      "site": "body:4",
      "status": "kirik",
-     "snippet": "dı Yasası 'nın 3 'üncü maddesi uyarınca Kayıt Memuru olarak atanırlar. (2) Kayıt Memurları, bu Emirname ile Sakinlerin Kaydı Yasası'nın 4'üncü maddesi çerçevesinde Mekansal Adres Kayı"
+     "snippet": "dı Yasası 'nın 3 'üncü maddesi uyarınca Kayıt Memuru olarak atanırlar. (2) Kayıt Memurları, bu Emirname ile Sakinlerin Kaydı Yasası'nın 4'üncü maddesi çerçevesinde Mekansal Adres Kayı",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2025
     },
     {
      "doc": "tuzuk-544-2025",
@@ -33935,7 +34468,9 @@
      "type": "tuzuk",
      "site": "body:4",
      "status": "kirik",
-     "snippet": "MAKS PROJESİ'nin\" yürütülmesinde ve tespit edilen nüfus bilgilerinin bu projeye kaydedilmesinde görev ifa ederek, Sakinlerin Kaydı Yasası 'nın 4'üncü maddesindeki bilgileri elde ederek sicil"
+     "snippet": "MAKS PROJESİ'nin\" yürütülmesinde ve tespit edilen nüfus bilgilerinin bu projeye kaydedilmesinde görev ifa ederek, Sakinlerin Kaydı Yasası 'nın 4'üncü maddesindeki bilgileri elde ederek sicil",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2025
     },
     {
      "doc": "tuzuk-545-2025",
@@ -33943,7 +34478,9 @@
      "type": "tuzuk",
      "site": "body:4",
      "status": "kirik",
-     "snippet": "dı Yasası 'nın 3 'üncü maddesi uyarınca Kayıt Memuru olarak atanırlar. (2) Kayıt Memurları, bu Emirname ile Sakinlerin Kaydı Yasası'nın 4'üncü maddesi çerçevesinde Mekansal Adres Kayı"
+     "snippet": "dı Yasası 'nın 3 'üncü maddesi uyarınca Kayıt Memuru olarak atanırlar. (2) Kayıt Memurları, bu Emirname ile Sakinlerin Kaydı Yasası'nın 4'üncü maddesi çerçevesinde Mekansal Adres Kayı",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2025
     },
     {
      "doc": "tuzuk-545-2025",
@@ -33951,7 +34488,9 @@
      "type": "tuzuk",
      "site": "body:4",
      "status": "kirik",
-     "snippet": "MAKS PROJESİ'nin\" yürütülmesinde ve tespit edilen nüfus bilgilerinin bu projeye kaydedilmesinde görev ifa ederek, Sakinlerin Kaydı Yasası 'nın 4'üncü maddesindeki bilgileri elde ederek sicil"
+     "snippet": "MAKS PROJESİ'nin\" yürütülmesinde ve tespit edilen nüfus bilgilerinin bu projeye kaydedilmesinde görev ifa ederek, Sakinlerin Kaydı Yasası 'nın 4'üncü maddesindeki bilgileri elde ederek sicil",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2025
     }
    ],
    "body:20": [

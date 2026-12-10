@@ -580,13 +580,13 @@ def d_tuzuk_409_2010 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 172)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 169)] }
 
 theorem d_tuzuk_409_2010_internal_faults : internalFaults d_tuzuk_409_2010 = [] := by decide
 theorem d_tuzuk_409_2010_external_faults : externalFaults docIndex d_tuzuk_409_2010 = [] := by decide
 theorem d_tuzuk_409_2010_numbering : orderFaults d_tuzuk_409_2010 = [] := by decide
 theorem d_tuzuk_409_2010_repealed_refs : repealedRefs d_tuzuk_409_2010 = [] := by decide
-theorem d_tuzuk_409_2010_cross_faults : crossFaults d_tuzuk_409_2010 = [("baslangic", "yasa-37-1983", "body:194")] := by decide
+theorem d_tuzuk_409_2010_cross_faults : crossFaults d_tuzuk_409_2010 = [] := by decide
 theorem d_tuzuk_409_2010_cross_repealed : crossRepealed d_tuzuk_409_2010 = [] := by decide
 
 /-- Devlet İhale (Değişiklik) Tüzüğü -/
@@ -1020,13 +1020,13 @@ def d_tuzuk_417_2013 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 172)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 169)] }
 
 theorem d_tuzuk_417_2013_internal_faults : internalFaults d_tuzuk_417_2013 = [] := by decide
 theorem d_tuzuk_417_2013_external_faults : externalFaults docIndex d_tuzuk_417_2013 = [] := by decide
 theorem d_tuzuk_417_2013_numbering : orderFaults d_tuzuk_417_2013 = [] := by decide
 theorem d_tuzuk_417_2013_repealed_refs : repealedRefs d_tuzuk_417_2013 = [] := by decide
-theorem d_tuzuk_417_2013_cross_faults : crossFaults d_tuzuk_417_2013 = [("baslangic", "yasa-37-1983", "body:194")] := by decide
+theorem d_tuzuk_417_2013_cross_faults : crossFaults d_tuzuk_417_2013 = [] := by decide
 theorem d_tuzuk_417_2013_cross_repealed : crossRepealed d_tuzuk_417_2013 = [] := by decide
 
 /-- Doğu Akdeniz Üniversitesi Akademik Personelin Kadro ve Çalışma (Değişiklik) Tüzüğü -/

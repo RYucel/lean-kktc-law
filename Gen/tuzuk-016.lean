@@ -61,7 +61,7 @@ def d_tuzuk_35_2026 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 14)] }
+    crossRefs := [("baslangic", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:20", 15)] }
 
 theorem d_tuzuk_35_2026_internal_faults : internalFaults d_tuzuk_35_2026 = [] := by decide
 theorem d_tuzuk_35_2026_external_faults : externalFaults docIndex d_tuzuk_35_2026 = [] := by decide
@@ -571,13 +571,13 @@ def d_tuzuk_364_2017 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-37-1983", Sec.s_yasa_37_1983, "body:4", 3), ("body:2", "yasa-37-1983", Sec.s_yasa_37_1983, "body:4", 3), ("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 172)] }
+    crossRefs := [("body:2", "yasa-37-1983", Sec.s_yasa_37_1983, "body:4", 3), ("body:2", "yasa-37-1983", Sec.s_yasa_37_1983, "body:4", 3), ("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 169)] }
 
 theorem d_tuzuk_364_2017_internal_faults : internalFaults d_tuzuk_364_2017 = [] := by decide
 theorem d_tuzuk_364_2017_external_faults : externalFaults docIndex d_tuzuk_364_2017 = [] := by decide
 theorem d_tuzuk_364_2017_numbering : orderFaults d_tuzuk_364_2017 = [] := by decide
 theorem d_tuzuk_364_2017_repealed_refs : repealedRefs d_tuzuk_364_2017 = [] := by decide
-theorem d_tuzuk_364_2017_cross_faults : crossFaults d_tuzuk_364_2017 = [("baslangic", "yasa-37-1983", "body:194")] := by decide
+theorem d_tuzuk_364_2017_cross_faults : crossFaults d_tuzuk_364_2017 = [] := by decide
 theorem d_tuzuk_364_2017_cross_repealed : crossRepealed d_tuzuk_364_2017 = [] := by decide
 
 /-- 2005 Petrol Ürünlerinin Fiyatlandırma Esaslarını Düzenleyen ( Değişiklik ) Tüzüğü -/

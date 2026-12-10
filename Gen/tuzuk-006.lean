@@ -1038,7 +1038,7 @@ theorem d_tuzuk_174_2012_repealed_refs : repealedRefs d_tuzuk_174_2012 = [] := b
 def d_tuzuk_174_2013 : Instr :=
   { id := "tuzuk-174-2013",
     sections := Sec.s_tuzuk_174_2013,
-    internalRefs := [("body:17", "body:9", 8), ("body:26", "body:22", 20), ("body:27", "body:22", 20), ("body:28", "body:7", 6), ("body:29", "body:22", 20), ("body:32", "body:22", 20), ("body:34", "body:22", 20), ("body:36", "body:22", 20), ("body:38", "body:22", 20), ("body:41", "body:7", 6)],
+    internalRefs := [("body:18", "body:9", 8), ("body:26", "body:22", 21), ("body:27", "body:22", 21), ("body:28", "body:7", 6), ("body:29", "body:22", 21), ("body:32", "body:22", 21), ("body:34", "body:22", 21), ("body:36", "body:22", 21), ("body:38", "body:22", 21), ("body:41", "body:7", 6)],
     externalRefs := [("baslangic", "yasa-67-1999", 4744)],
     parentRefs := [("baslik", "yasa-67-1999", 4744)],
     crossRefs := [("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38), ("body:9", "yasa-67-1999", Sec.s_yasa_67_1999, "body:19", 18)] }

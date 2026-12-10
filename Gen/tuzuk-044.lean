@@ -487,7 +487,7 @@ def d_tuzuk_hali_araziler_icarlama_ve_yonetim_usul_ve_esaslari_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [("body:6", "yasa-63-2007", 4727), ("body:10", "yasa-63-2007", 4727)],
     parentRefs := [("baslik", "yasa-53-1989", 4622)],
-    crossRefs := [("body:6", "yasa-63-2007", Sec.s_yasa_63_2007, "body:10", 9), ("body:10", "yasa-63-2007", Sec.s_yasa_63_2007, "body:10", 9), ("body:1", "yasa-53-1989", Sec.s_yasa_53_1989, "body:2", 1), ("body:1", "yasa-53-1989", Sec.s_yasa_53_1989, "body:5", 4), ("body:5", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 25), ("body:13", "yasa-53-1989", Sec.s_yasa_53_1989, "body:12", 11), ("body:17", "yasa-53-1989", Sec.s_yasa_53_1989, "body:10", 8)] }
+    crossRefs := [("body:6", "yasa-63-2007", Sec.s_yasa_63_2007, "body:10", 9), ("body:10", "yasa-63-2007", Sec.s_yasa_63_2007, "body:10", 9), ("body:1", "yasa-53-1989", Sec.s_yasa_53_1989, "body:2", 1), ("body:1", "yasa-53-1989", Sec.s_yasa_53_1989, "body:5", 4), ("body:5", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 26), ("body:13", "yasa-53-1989", Sec.s_yasa_53_1989, "body:12", 11), ("body:17", "yasa-53-1989", Sec.s_yasa_53_1989, "body:10", 8)] }
 
 theorem d_tuzuk_hali_araziler_icarlama_ve_yonetim_usul_ve_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_hali_araziler_icarlama_ve_yonetim_usul_ve_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_hali_araziler_icarlama_ve_yonetim_usul_ve_esaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_hali_araziler_icarlama_ve_yonetim_usul_ve_esaslari_tuzugu = [] := by decide

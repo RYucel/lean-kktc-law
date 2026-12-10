@@ -4,9 +4,9 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `e0ffdb48d7f064ef…`, API derlemesi 2026-12-10T16:41:44Z
-- Generator: `22a1d73b4a`, 61 shard
-- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 51980, iç atıf: 5568, dış atıf: 397, dayanak atfı: 869
+- Girdi: `lean-input.db.gz` sha256 `6ca95d422c18d40f…`, API derlemesi 2026-12-10T17:56:44Z
+- Generator: `e69db3bfaa`, 61 shard
+- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 52049, iç atıf: 5568, dış atıf: 397, dayanak atfı: 869
 - Maddelere bölünemeyen belge: 257; atlanan: metin_yok 236, mukerrer_belge 92
 
 ## Bulgular
@@ -16,28 +16,56 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 182 | 0 | ölçülmedi |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 121 | 0 | ölçülmedi |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 2 | 0 | ölçülmedi |
 | `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 49 | 47 | %0 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 248 | 49 | %2–4 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 229 | 34 | %3–12 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 217 | 32 | %3–12 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 4 | 4 | %0 |
 | `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 106 | 49 | %0–2 |
 
+## Kırık yasalar arası atıfların tarihçesi
+
+Atıf yazıldığında hedef madde var mıydı? Atıf yapan metnin yayım yılı, hedef yasanın değişiklik listesi ve madde
+kenar notlarıyla karşılaştırılır (`tools/tarihce.py`, yıl düzeyinde). `sonradan_degisti`: bağı sonraki bir değişiklik
+koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
+
+| Sınıf | Açıklama | Bulgu |
+|---|---|---:|
+| `atif_tarihinde_yoktu` | Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu | 37 |
+| `ayni_yil` | Değişiklik atıfla aynı yılda; sıra bilinemiyor | 6 |
+| `hedef_atiftan_yeni` | Atıf yapan metin hedef yasadan eski; atıf yerine geçilen eski yasaya yazılmış | 7 |
+| `metinde_gomulu` | Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı | 24 |
+| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 33 |
+| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 14 |
+
+Komşu madde notuna göre en olası bağ koparan değişiklikler:
+
+- 19/2005 (Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası): 2 atıf
+- 32/2016 (Güvenlik Kamu Görevlileri Yasası): 2 atıf
+- 59/2026 (Tüketicileri Koruma Yasası): 2 atıf
+- 57/2017 (Motorlu Araçlarla Yolcu Ve Eşya Taşınması (Denetim) Yasası): 1 atıf
+- 65/2026 (7/1979 SAYILI KAMU GÖREVLİLERİ YASASI): 1 atıf
+- 23/2002 (Emeklilik Yasası): 1 atıf
+- 32/2001 (Öğretmenler Yasası): 1 atıf
+- 18/2024 (Yurt Dışında Görev Yapan Personelin Kadroları Ve Dış Görev Ö): 1 atıf
+- 57/2024 (63/2007 SAYILI KONUT EDİNDİRME YASASI): 1 atıf
+- 64/2026 (Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası): 1 atıf
+
 ## En çok bulgu olan belgeler
 
-- `tuzuk-1024-2018` Kanatlı Kümes Hayvancılığı Sektöründe Önemli Hastalıkların Kontrolü Tüzüğü: 32
+- `tuzuk-1024-2018` Kanatlı Kümes Hayvancılığı Sektöründe Önemli Hastalıkların Kontrolü Tüzüğü: 31
 - `yasa-16-1976` Kıbrıs Türk Sosyal Sigortalar Yasası: 12
-- `yasa-54-2025` 54/2025 SAYILI TATİL EVLERİ YASASI: 12
+- `yasa-54-2025` 54/2025 SAYILI TATİL EVLERİ YASASI: 10
 - `tuzuk-674-2019` Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik) Tüzüğü: 10
-- `yasa-41-1977` İskan, Topraklandırma Ve Eşdeğer Mal Yasası: 9
 - `tuzuk-691-2017` Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik) Tüzüğü: 9
+- `yasa-41-1977` İskan, Topraklandırma Ve Eşdeğer Mal Yasası: 8
 - `yasa-7-1979` 7/1979 SAYILI KAMU GÖREVLİLERİ YASASI: 7
 - `tuzuk-186-2025` Ticaret Markaları (Değişiklik) Tüzüğü: 7
 - `tuzuk-296-2017` Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü: 7
-- `yasa-1-2020` Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası: 6
 - `yasa-57-2014` 57/2014 SAYILI İNSAN HÜCRE, DOKU VE ORGAN NAKLİ İLE İLGİLİ KURALLARI DÜZENLEYEN YASA: 6
 - `yasa-60-1994` Eski Eserler Yasası: 6
+- `yasa-1-2020` Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası: 5
 - `yasa-6-2009` Kamu Sağlık Çalışanları Yasası: 5
 - `yasa-fasil-262` Poliçeler Yasası: 5
 - `tuzuk-1029-2020` Pul Vergileri (Değişiklik) Emirnamesi: 5

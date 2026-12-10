@@ -13,7 +13,7 @@ open KKTCLaw
 def d_yasa_fasil_224 : Instr :=
   { id := "yasa-fasil-224",
     sections := Sec.s_yasa_fasil_224,
-    internalRefs := [("body:10", "body:9", 9), ("body:11", "body:11", 11), ("body:24", "body:26", 79), ("body:25", "body:26", 79), ("body:27", "body:9", 9), ("body:28", "body:27", 25), ("body:28", "body:27", 25), ("body:28", "body:27", 25), ("body:28", "body:29", 27), ("body:28", "body:27", 25), ("body:30", "body:27", 25), ("body:30", "body:29", 27), ("body:31", "body:29", 27), ("body:33", "body:30", 28), ("body:34", "body:27", 25), ("body:35", "body:28", 26), ("body:38", "body:30", 28), ("body:43", "body:45", 43), ("body:44", "body:42", 40), ("body:45", "body:43", 41), ("body:46", "body:45", 43), ("body:48", "body:46", 44), ("body:55", "body:12", 12), ("body:64", "body:63", 60), ("body:67", "body:69", 66), ("body:69", "body:69", 66), ("body:81", "body:80", 74), ("body:81", "body:80", 74), ("body:85", "body:19", 19)],
+    internalRefs := [("body:10", "body:9", 10), ("body:11", "body:11", 12), ("body:24", "body:26", 80), ("body:25", "body:26", 80), ("body:27", "body:9", 10), ("body:28", "body:27", 26), ("body:28", "body:27", 26), ("body:28", "body:27", 26), ("body:28", "body:29", 28), ("body:28", "body:27", 26), ("body:30", "body:27", 26), ("body:30", "body:29", 28), ("body:31", "body:29", 28), ("body:33", "body:30", 29), ("body:34", "body:27", 26), ("body:35", "body:28", 27), ("body:38", "body:30", 29), ("body:43", "body:45", 44), ("body:44", "body:42", 41), ("body:45", "body:43", 42), ("body:46", "body:45", 44), ("body:48", "body:46", 45), ("body:55", "body:12", 13), ("body:64", "body:63", 61), ("body:67", "body:69", 67), ("body:69", "body:69", 67), ("body:81", "body:80", 75), ("body:81", "body:80", 75), ("body:85", "body:19", 20)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:11", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:109", 108)] }
@@ -392,13 +392,13 @@ def d_yasa_fasil_270 : Instr :=
     internalRefs := [("body:39", "body:22", 19)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:47", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:5", 79)] }
+    crossRefs := [("body:47", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:5", 5)] }
 
 theorem d_yasa_fasil_270_internal_faults : internalFaults d_yasa_fasil_270 = [] := by decide
 theorem d_yasa_fasil_270_external_faults : externalFaults docIndex d_yasa_fasil_270 = [] := by decide
 theorem d_yasa_fasil_270_numbering : orderFaults d_yasa_fasil_270 = [] := by decide
 theorem d_yasa_fasil_270_repealed_refs : repealedRefs d_yasa_fasil_270 = [] := by decide
-theorem d_yasa_fasil_270_cross_faults : crossFaults d_yasa_fasil_270 = [("body:47", "yasa-fasil-224", "body:5")] := by decide
+theorem d_yasa_fasil_270_cross_faults : crossFaults d_yasa_fasil_270 = [] := by decide
 theorem d_yasa_fasil_270_cross_repealed : crossRepealed d_yasa_fasil_270 = [] := by decide
 
 /-- Maden Ocakları Düzenleme Yasası -/
@@ -1154,7 +1154,7 @@ def d_yasa_fasil_351 : Instr :=
     internalRefs := [("body:6", "body:15", 13), ("body:6", "body:3", 1), ("body:8", "body:7", 5), ("body:9", "body:8", 6), ("body:11", "body:3", 1), ("body:14", "body:3", 1), ("body:15", "body:3", 1)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:14", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:88", 88)] }
+    crossRefs := [("body:14", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:88", 89)] }
 
 theorem d_yasa_fasil_351_internal_faults : internalFaults d_yasa_fasil_351 = [] := by decide
 theorem d_yasa_fasil_351_external_faults : externalFaults docIndex d_yasa_fasil_351 = [] := by decide

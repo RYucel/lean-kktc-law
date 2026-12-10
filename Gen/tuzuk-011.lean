@@ -374,14 +374,14 @@ def d_tuzuk_250_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-37-1983", 4417)],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 172)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:194", 169)] }
 
 theorem d_tuzuk_250_2006_internal_faults : internalFaults d_tuzuk_250_2006 = [] := by decide
 theorem d_tuzuk_250_2006_external_faults : externalFaults docIndex d_tuzuk_250_2006 = [] := by decide
 theorem d_tuzuk_250_2006_parent_faults : parentFaults docIndex d_tuzuk_250_2006 = [] := by decide
 theorem d_tuzuk_250_2006_numbering : orderFaults d_tuzuk_250_2006 = [] := by decide
 theorem d_tuzuk_250_2006_repealed_refs : repealedRefs d_tuzuk_250_2006 = [] := by decide
-theorem d_tuzuk_250_2006_cross_faults : crossFaults d_tuzuk_250_2006 = [("baslangic", "yasa-37-1983", "body:194")] := by decide
+theorem d_tuzuk_250_2006_cross_faults : crossFaults d_tuzuk_250_2006 = [] := by decide
 theorem d_tuzuk_250_2006_cross_repealed : crossRepealed d_tuzuk_250_2006 = [] := by decide
 
 /-- Hava Kalitesinin Değerlendirilmesi ve Yönetimi Tüzüğü -/

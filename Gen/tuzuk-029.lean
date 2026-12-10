@@ -720,7 +720,7 @@ theorem d_tuzuk_646_2015_cross_repealed : crossRepealed d_tuzuk_646_2015 = [] :=
 def d_tuzuk_646_2019 : Instr :=
   { id := "tuzuk-646-2019",
     sections := Sec.s_tuzuk_646_2019,
-    internalRefs := [("body:19", "body:9", 8), ("body:40", "body:42", 40), ("body:40", "body:42", 40)],
+    internalRefs := [("body:19", "body:9", 8), ("body:40", "body:42", 41), ("body:40", "body:42", 41)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-67-1999", 4744)],
     crossRefs := [("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38)] }

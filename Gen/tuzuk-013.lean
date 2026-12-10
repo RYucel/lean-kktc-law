@@ -163,7 +163,7 @@ theorem d_tuzuk_290_2011_repealed_refs : repealedRefs d_tuzuk_290_2011 = [] := b
 def d_tuzuk_290_2014 : Instr :=
   { id := "tuzuk-290-2014",
     sections := Sec.s_tuzuk_290_2014,
-    internalRefs := [("body:28", "body:119", 62), ("body:33", "body:83", 62)],
+    internalRefs := [("body:28", "body:119", 63), ("body:33", "body:83", 63)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-fasil-286", Sec.s_yasa_fasil_286, "body:4", 3)] }
@@ -179,7 +179,7 @@ theorem d_tuzuk_290_2014_cross_repealed : crossRepealed d_tuzuk_290_2014 = [] :=
 def d_tuzuk_290_2016 : Instr :=
   { id := "tuzuk-290-2016",
     sections := Sec.s_tuzuk_290_2016,
-    internalRefs := [("body:2", "body:22", 20), ("body:2", "body:7", 6), ("body:21", "body:20", 18), ("body:21", "body:20", 18), ("body:21", "body:19", 17), ("body:26", "body:6", 5)],
+    internalRefs := [("body:2", "body:22", 21), ("body:2", "body:7", 6), ("body:21", "body:20", 19), ("body:21", "body:20", 19), ("body:21", "body:19", 18), ("body:26", "body:6", 5)],
     externalRefs := [("body:3", "39/2001", 5052), ("body:26", "yasa-32-2009", 4326), ("body:26", "yasa-41-2001", 4480), ("body:27", "39/2001", 5052), ("baslangic", "39/2001", 5052)],
     parentRefs := [],
     crossRefs := [("body:26", "yasa-32-2009", Sec.s_yasa_32_2009, "body:11", 10), ("body:26", "yasa-41-2001", Sec.s_yasa_41_2001, "body:23", 22), ("ek", "yasa-38-1997", Sec.s_yasa_38_1997, "body:10", 9), ("ek", "yasa-38-1997", Sec.s_yasa_38_1997, "body:10", 9)] }

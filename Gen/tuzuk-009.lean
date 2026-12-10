@@ -834,13 +834,13 @@ def d_tuzuk_217_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 95), ("ek", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:159", 158)] }
+    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 60), ("ek", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:159", 158)] }
 
 theorem d_tuzuk_217_2024_internal_faults : internalFaults d_tuzuk_217_2024 = [] := by decide
 theorem d_tuzuk_217_2024_external_faults : externalFaults docIndex d_tuzuk_217_2024 = [] := by decide
 theorem d_tuzuk_217_2024_numbering : orderFaults d_tuzuk_217_2024 = [] := by decide
 theorem d_tuzuk_217_2024_repealed_refs : repealedRefs d_tuzuk_217_2024 = [] := by decide
-theorem d_tuzuk_217_2024_cross_faults : crossFaults d_tuzuk_217_2024 = [("ek", "yasa-41-1977", "body:64")] := by decide
+theorem d_tuzuk_217_2024_cross_faults : crossFaults d_tuzuk_217_2024 = [] := by decide
 theorem d_tuzuk_217_2024_cross_repealed : crossRepealed d_tuzuk_217_2024 = [] := by decide
 
 /-- Taksimetre Genel ve Teknik Özellikleri (Değişiklik) Tüzüğü -/
