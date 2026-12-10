@@ -1317,7 +1317,7 @@
    "title": "Sigorta Sözleşmeleri Bilgilendirme Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -3043,6 +3043,14 @@
   {
    "id": "tuzuk-244-2009",
    "title": "Kamu Sağlık Çalışanları Teknik Kurulu Çalışma Usul ve Esasları Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-246-2023",
+   "title": "Motorlu Araçlar (Üçüncü Şahıs Sigortası) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -8261,7 +8269,7 @@
    "title": "Tahin Standardı",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -8325,7 +8333,7 @@
    "title": "Ekmek ve Ekmek Çeşitleri Standardı",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -14484,7 +14492,7 @@
    "id": "yasa-1-2020",
    "title": "Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası",
    "type": "yasa",
-   "in": 67,
+   "in": 70,
    "out": 0,
    "broken_in": 1
   },
@@ -14924,7 +14932,7 @@
    "id": "yasa-16-1987",
    "title": "Turizm Endüstri Teşvik Yasası",
    "type": "yasa",
-   "in": 1,
+   "in": 18,
    "out": 5,
    "broken_in": 0
   },
@@ -15628,7 +15636,7 @@
    "id": "yasa-26-1977",
    "title": "Emeklilik Yasası",
    "type": "yasa",
-   "in": 44,
+   "in": 43,
    "out": 2,
    "broken_in": 1
   },
@@ -17089,14 +17097,6 @@
    "broken_in": 0
   },
   {
-   "id": "yasa-47-2000",
-   "title": "Teşvik Yasası",
-   "type": "yasa",
-   "in": 17,
-   "out": 0,
-   "broken_in": 10
-  },
-  {
    "id": "yasa-47-2010",
    "title": "47/2010 SAYILI KAMU ÇALIŞANLARININ AYLIK (MAAŞ-ÜCRET) VE DİĞER ÖDENEKLERİNİN DÜZENLENMESİ YASASI",
    "type": "yasa",
@@ -17460,7 +17460,7 @@
    "id": "yasa-56-1987",
    "title": "Vakıflar Ve Din İşleri Dairesi (Evkaf Ve Müftülük Daireleri) Memurları Emeklilik Yasası",
    "type": "yasa",
-   "in": 1,
+   "in": 2,
    "out": 1,
    "broken_in": 0
   },
@@ -17732,7 +17732,7 @@
    "id": "yasa-60-2010",
    "title": "60/2010 SAYILI SİGORTA HİZMETLERİ (DÜZENLEME VE DENETİM) YASASI",
    "type": "yasa",
-   "in": 25,
+   "in": 27,
    "out": 2,
    "broken_in": 0
   },
@@ -19418,9 +19418,9 @@
   },
   {
    "source": "tuzuk-114-2010",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-114-2019",
@@ -19881,7 +19881,7 @@
   {
    "source": "tuzuk-148-2013",
    "target": "yasa-60-2010",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -21229,6 +21229,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-246-2023",
+   "target": "yasa-60-2010",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-247-2008",
    "target": "yasa-fasil-302",
    "count": 1,
@@ -21914,9 +21920,9 @@
   },
   {
    "source": "tuzuk-3-2020",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-30-2007",
@@ -23306,7 +23312,7 @@
   },
   {
    "source": "tuzuk-432-2011",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 1,
    "broken": 0
   },
@@ -23858,9 +23864,9 @@
   },
   {
    "source": "tuzuk-475-2014",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-475-2019",
@@ -24440,9 +24446,9 @@
   },
   {
    "source": "tuzuk-519-1987",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 4,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-519-2011",
@@ -25460,9 +25466,9 @@
   },
   {
    "source": "tuzuk-606-2024",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 2,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-608-2009",
@@ -25479,7 +25485,7 @@
   {
    "source": "tuzuk-609-2021",
    "target": "yasa-1-2020",
-   "count": 2,
+   "count": 4,
    "broken": 0
   },
   {
@@ -25533,7 +25539,7 @@
   {
    "source": "tuzuk-610-2021",
    "target": "yasa-1-2020",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -27698,9 +27704,9 @@
   },
   {
    "source": "tuzuk-789-2021",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-791-2018",
@@ -30068,9 +30074,9 @@
   },
   {
    "source": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 5,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-ithalatta-kur-uygulanmasi-tuzugu",
@@ -33314,7 +33320,7 @@
   },
   {
    "source": "yasa-55-1989",
-   "target": "yasa-47-2000",
+   "target": "yasa-16-1987",
    "count": 1,
    "broken": 0
   },
@@ -33896,7 +33902,7 @@
   },
   {
    "source": "yasa-73-1991",
-   "target": "yasa-26-1977",
+   "target": "yasa-56-1987",
    "count": 1,
    "broken": 0
   },

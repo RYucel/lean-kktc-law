@@ -4484,6 +4484,14 @@
      "snippet": "Yasa) Madde 83 Altmda Hazırlanan Standaıi Sağlık Bakanlığı, Tüketicilerin Konırnnasma İlişkin Gıdaların Resmi Kontrolü Ve Hijyen Yasası 'nın 83 ' üncü maddesinin kendisine venniş olduğu yetki"
     },
     {
+     "doc": "tuzuk-610-2021",
+     "title": "Ekmek ve Ekmek Çeşitleri Standardı",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "yer alan özelliklere uygun olan suları anlatır. 1/2020 \"Şeker\", Tüketicilerin Konmmasına İlişkin Gıdalarm Resmi Kontrolü ve Hijyen Yasası'nın 83 'üncü maddesinin kendisine verdiği yetkiye day"
+    },
+    {
      "doc": "tuzuk-612-2021",
      "title": "Tahin Helvası Standardı",
      "type": "tuzuk",
@@ -4676,6 +4684,22 @@
      "site": "body:10",
      "status": "ok",
      "snippet": "Standarda ekli EK-IV' de yer alan gıda güvenliği kriterleri, Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü Ve Hijyen Yasası'nın 96 ' ncı maddesinin (l)'inci fıkrasıııııı (A) ben"
+    },
+    {
+     "doc": "tuzuk-609-2021",
+     "title": "Tahin Standardı",
+     "type": "tuzuk",
+     "site": "body:11",
+     "status": "ok",
+     "snippet": "V'de beliı'tilen hijyen gereklilikleri ile ilgili kurallar, Tüketicilerin Konııımasına İlişkin Gıdalarııı Resmi Kontrolü Ve Hijyen Yasası'nın 96 ' ncı maddesinin (l)'inci fıkrasınm (C) bendin"
+    },
+    {
+     "doc": "tuzuk-609-2021",
+     "title": "Tahin Standardı",
+     "type": "tuzuk",
+     "site": "body:15",
+     "status": "ok",
+     "snippet": "larak yapılır . (2) Bu Standaıt kapsammda yer alaıı ürünlerden Tüketicilerin Koıunmasına İlişkin Gıdalaım Resmi Kontrolü Ve Hijyen Yasası ' nın 96 ' ncı maddesinin (2)'nci fıkrasının (O) bendin"
     },
     {
      "doc": "tuzuk-610-2021",
@@ -7147,7 +7171,93 @@
   "type": "yasa",
   "sections": 43,
   "articles": {
+   "body:2": [
+    {
+     "doc": "yasa-55-1989",
+     "title": "İmar Yasası",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "\" kavramına girer. \"Tarımsal\" kavramı da buna: göre tanımlanacaktır. \"Turizm Konaklama Tesisi\", Turizm Endüstrisi Teşvik Yasasının 2 'nci maddesinde belirtilen tanımı anlatır. \""
+    }
+   ],
+   "body:8A": [
+    {
+     "doc": "tuzuk-606-2024",
+     "title": "Girne Antik Limanı Koruma ve Geliştirme Esasları Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "31/2012 sayılı Yasalar) Madde 8 A Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Turizm Endüstrisi Teşvik Yasası'nın 8A maddesinin kendisine verdiği yetkiye day"
+    }
+   ],
+   "body:13": [
+    {
+     "doc": "tuzuk-432-2011",
+     "title": "İthal Gümrük Vergisi Muafiyet (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ı Yasalar) 13 (3) ve 14(1) Maddeleri Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 13’üncü maddesinin (3)’üncü fıkrası ve 14’üncü m"
+    },
+    {
+     "doc": "tuzuk-519-1987",
+     "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "Muafiyet Kapsamı | 4. (1) Turizm Endüstrisi Teşvik Yasasının 13. maddesinin (1) ve (2) fıkraları uyarınca"
+    },
+    {
+     "doc": "tuzuk-519-1987",
+     "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "Muafiyetten yararlanma sorumlulukları. | 5. (1) Turizm Endüstrisi Teşvik Yasası'nın 13. maddesinin (1) ve (2) fıkraları uyarınca"
+    },
+    {
+     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
+     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "4. (1) Turizm Endüstrisi Teşvik Yasasının 13. maddesinin (1) ve (2) fıkraları [16/1987"
+    },
+    {
+     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
+     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "5. (1) Turizm Endüstrisi Teşvik Yasasının 13. maddesinin (1) ve (2) fıkraları uyarınc"
+    },
+    {
+     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
+     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "012 Sayılı Yasalar) Madde 13 ve 14 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 13’üncü maddesinin (3)’üncü ve 14’üncü maddesini"
+    }
+   ],
    "body:19": [
+    {
+     "doc": "tuzuk-114-2010",
+     "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 9/2008 Sayılı Yasalar) 19(2) Madde tahtında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu,Turizm Endüstrisi Teşvik Yasası'nın 19(2) maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-3-2020",
+     "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka"
+    },
     {
      "doc": "tuzuk-332-2008",
      "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri Tüzüğü",
@@ -7155,6 +7265,66 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "67/1988 ve 9/2008 Sayılı Yasalar) Madde 19 (2) Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstri Teşvik Yasası'nın 19'uncu maddesinin (2)'nci fıkrası tahtında Baka"
+    },
+    {
+     "doc": "tuzuk-475-2014",
+     "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka"
+    },
+    {
+     "doc": "tuzuk-789-2021",
+     "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ve 31/2012 Sayılı Yasalar) Madde 19 Altında Yapılan Tüzük Kuzey Kıbns Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası'nın 19'uncu maddesinin (2)'nci fıkrasının kendisine"
+    }
+   ],
+   "body:36": [
+    {
+     "doc": "tuzuk-519-1987",
+     "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "ok",
+     "snippet": "rine gümrükten muaf olarak ithâl edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek veya tüzel kişi, Turizm Endüstrisi Teşvik Yasası'nın 36. maddesi gereğince bir suç işlemiş sayılı"
+    },
+    {
+     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
+     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "ok",
+     "snippet": "erine gümrükten muaf olarak ithal edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek ve tüzel kişi, Turizm Endüstrisi Teşvik Yasası’nın 36.maddesi gereğince bir suç işlenmiş sayıl"
+    }
+   ],
+   "body:38": [
+    {
+     "doc": "tuzuk-519-1987",
+     "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "ok",
+     "snippet": "an araçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası'nın 38. maddesinin (1) fıkrası ile 6/1978 Gümrük"
+    },
+    {
+     "doc": "tuzuk-606-2024",
+     "title": "Girne Antik Limanı Koruma ve Geliştirme Esasları Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:9",
+     "status": "ok",
+     "snippet": "Cezalar 1O. Bu Tüzük kurallarına aykırı hareket edenler bir suç işlemiş olurlar ve mahkumiyetleri halinde Turizm Endüstrisi Teşvik Yasası'nın 38'inci maddesinin 2'nci fıkrasında öngöıülen ce"
+    },
+    {
+     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
+     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "ok",
+     "snippet": "an amaçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası’nın 38. Maddesinin (1) fıkrası ile Gümrük ve İst"
     }
    ]
   }
@@ -7232,7 +7402,10 @@
      "site": "body:10",
      "status": "kirik",
      "snippet": "rar veya ziyan nazara alınır; (h) Gayrimenkul mal halinde ve çifte tazminat ödenmesini 22/1981 önlemek maksadıyla, Kira (Denetim) Yasasının 8. maddesi 35/1982 gereğince ödenmesi gerek",
-     "history_class": "hedef_atiftan_yeni",
+     "history_class": "degisiklikle_kaldirildi",
+     "candidate_acts": [
+      "27/2011"
+     ],
      "cited_year": 1962
     }
    ]
@@ -11805,14 +11978,6 @@
      "site": "body:34",
      "status": "ok",
      "snippet": "beş) hizmet yıllını doldurarak emeklilik hakkı kazanan polis mensuplarının emeklilik hakkı kazandıran hizmet sürelerine, Emeklilik Yasasının 16’ncı madde kuralları çerçevesinde 60 (altmış)"
-    },
-    {
-     "doc": "yasa-73-1991",
-     "title": "Vakıflar Örgütü ve Din İşleri Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası",
-     "type": "yasa",
-     "site": "body:138",
-     "status": "ok",
-     "snippet": "yükselen memurlara, emekliye ayrılmalarıhalinde Vakıflar ve Din İşleri Dairesi (Evkaf ve Müfütülük Daireleri) Memurları Emeklilik Yasasının 16’ncı maddesi altındaki menfaatler verilmez ve"
     }
    ],
    "body:17": [
@@ -19401,187 +19566,6 @@
    ]
   }
  },
- "yasa-47-2000": {
-  "title": "Teşvik Yasası",
-  "type": "yasa",
-  "sections": 14,
-  "articles": {
-   "body:2": [
-    {
-     "doc": "yasa-55-1989",
-     "title": "İmar Yasası",
-     "type": "yasa",
-     "site": "body:2",
-     "status": "ok",
-     "snippet": "\" kavramına girer. \"Tarımsal\" kavramı da buna: göre tanımlanacaktır. \"Turizm Konaklama Tesisi\", Turizm Endüstrisi Teşvik Yasasının 2 'nci maddesinde belirtilen tanımı anlatır. \""
-    }
-   ],
-   "body:8A": [
-    {
-     "doc": "tuzuk-606-2024",
-     "title": "Girne Antik Limanı Koruma ve Geliştirme Esasları Tüzüğü",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "kirik",
-     "snippet": "31/2012 sayılı Yasalar) Madde 8 A Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Turizm Endüstrisi Teşvik Yasası'nın 8A maddesinin kendisine verdiği yetkiye day",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2024
-    }
-   ],
-   "body:13": [
-    {
-     "doc": "tuzuk-432-2011",
-     "title": "İthal Gümrük Vergisi Muafiyet (Değişiklik) Tüzüğü",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "ok",
-     "snippet": "ı Yasalar) 13 (3) ve 14(1) Maddeleri Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 13’üncü maddesinin (3)’üncü fıkrası ve 14’üncü m"
-    },
-    {
-     "doc": "tuzuk-519-1987",
-     "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:4",
-     "status": "ok",
-     "snippet": "Muafiyet Kapsamı | 4. (1) Turizm Endüstrisi Teşvik Yasasının 13. maddesinin (1) ve (2) fıkraları uyarınca"
-    },
-    {
-     "doc": "tuzuk-519-1987",
-     "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:5",
-     "status": "ok",
-     "snippet": "Muafiyetten yararlanma sorumlulukları. | 5. (1) Turizm Endüstrisi Teşvik Yasası'nın 13. maddesinin (1) ve (2) fıkraları uyarınca"
-    },
-    {
-     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
-     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
-     "type": "tuzuk",
-     "site": "body:4",
-     "status": "ok",
-     "snippet": "4. (1) Turizm Endüstrisi Teşvik Yasasının 13. maddesinin (1) ve (2) fıkraları [16/1987"
-    },
-    {
-     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
-     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
-     "type": "tuzuk",
-     "site": "body:5",
-     "status": "ok",
-     "snippet": "5. (1) Turizm Endüstrisi Teşvik Yasasının 13. maddesinin (1) ve (2) fıkraları uyarınc"
-    },
-    {
-     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
-     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "ok",
-     "snippet": "012 Sayılı Yasalar) Madde 13 ve 14 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 13’üncü maddesinin (3)’üncü ve 14’üncü maddesini"
-    }
-   ],
-   "body:19": [
-    {
-     "doc": "tuzuk-114-2010",
-     "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "kirik",
-     "snippet": ", 9/2008 Sayılı Yasalar) 19(2) Madde tahtında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu,Turizm Endüstrisi Teşvik Yasası'nın 19(2) maddesinin kendisine verdiği yetkiyi kul",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "13/2014",
-      "26/2014"
-     ],
-     "cited_year": 2010
-    },
-    {
-     "doc": "tuzuk-3-2020",
-     "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "kirik",
-     "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2020
-    },
-    {
-     "doc": "tuzuk-475-2014",
-     "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "kirik",
-     "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka",
-     "history_class": "ayni_yil",
-     "candidate_acts": [
-      "13/2014",
-      "26/2014"
-     ],
-     "cited_year": 2014
-    },
-    {
-     "doc": "tuzuk-789-2021",
-     "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "kirik",
-     "snippet": "ve 31/2012 Sayılı Yasalar) Madde 19 Altında Yapılan Tüzük Kuzey Kıbns Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası'nın 19'uncu maddesinin (2)'nci fıkrasının kendisine",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2021
-    }
-   ],
-   "body:36": [
-    {
-     "doc": "tuzuk-519-1987",
-     "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:6",
-     "status": "kirik",
-     "snippet": "rine gümrükten muaf olarak ithâl edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek veya tüzel kişi, Turizm Endüstrisi Teşvik Yasası'nın 36. maddesi gereğince bir suç işlemiş sayılı",
-     "history_class": "hedef_atiftan_yeni",
-     "cited_year": 1987
-    },
-    {
-     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
-     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
-     "type": "tuzuk",
-     "site": "body:6",
-     "status": "kirik",
-     "snippet": "erine gümrükten muaf olarak ithal edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek ve tüzel kişi, Turizm Endüstrisi Teşvik Yasası’nın 36.maddesi gereğince bir suç işlenmiş sayıl",
-     "history_class": "tarihce_yok"
-    }
-   ],
-   "body:38": [
-    {
-     "doc": "tuzuk-519-1987",
-     "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:6",
-     "status": "kirik",
-     "snippet": "an araçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası'nın 38. maddesinin (1) fıkrası ile 6/1978 Gümrük",
-     "history_class": "hedef_atiftan_yeni",
-     "cited_year": 1987
-    },
-    {
-     "doc": "tuzuk-606-2024",
-     "title": "Girne Antik Limanı Koruma ve Geliştirme Esasları Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:9",
-     "status": "kirik",
-     "snippet": "Cezalar 1O. Bu Tüzük kurallarına aykırı hareket edenler bir suç işlemiş olurlar ve mahkumiyetleri halinde Turizm Endüstrisi Teşvik Yasası'nın 38'inci maddesinin 2'nci fıkrasında öngöıülen ce",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2024
-    },
-    {
-     "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
-     "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
-     "type": "tuzuk",
-     "site": "body:6",
-     "status": "kirik",
-     "snippet": "an amaçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası’nın 38. Maddesinin (1) fıkrası ile Gümrük ve İst",
-     "history_class": "tarihce_yok"
-    }
-   ]
-  }
- },
  "yasa-47-2010": {
   "title": "47/2010 SAYILI KAMU ÇALIŞANLARININ AYLIK (MAAŞ-ÜCRET) VE DİĞER ÖDENEKLERİNİN DÜZENLENMESİ YASASI",
   "type": "yasa",
@@ -21552,6 +21536,14 @@
      "site": "body:122",
      "status": "ok",
      "snippet": "yükselen memurlara, emekliye ayrılmaları halinde, Vakıflar ve Din İşleri Dairesi (Evkaf ve Müftülük Daireleri) Memurları Emeklilik Yasasının 16'ncı maddesi altındaki menfaatlar verilmez ve"
+    },
+    {
+     "doc": "yasa-73-1991",
+     "title": "Vakıflar Örgütü ve Din İşleri Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası",
+     "type": "yasa",
+     "site": "body:138",
+     "status": "ok",
+     "snippet": "yükselen memurlara, emekliye ayrılmalarıhalinde Vakıflar ve Din İşleri Dairesi (Evkaf ve Müfütülük Daireleri) Memurları Emeklilik Yasasının 16’ncı maddesi altındaki menfaatler verilmez ve"
     }
    ]
   }
@@ -23108,6 +23100,14 @@
    ],
    "body:30": [
     {
+     "doc": "tuzuk-246-2023",
+     "title": "Motorlu Araçlar (Üçüncü Şahıs Sigortası) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "şirketinin teknik personelleıi tarafından düzenlenmiş sigorta belgesi olması şartı ile, Sigorta Hizmetleıi (Düzenleme ve Denetim) Yasası'nın 30'uncu maddesi 'nin (2)'inci fıkrası 'nın Sigoı"
+    },
+    {
      "doc": "tuzuk-sigorta-hizmetleri-kapali-tahsilat-tuzugu",
      "title": "SİGORTA HİZMETLERİ KAPALI TAHSİLAT TÜZÜĞÜ",
      "type": "tuzuk",
@@ -23151,6 +23151,14 @@
     }
    ],
    "body:32": [
+    {
+     "doc": "tuzuk-148-2013",
+     "title": "Sigorta Sözleşmeleri Bilgilendirme Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "lerinizde (peşin veya taksitle) ödeme belgesi almayı unutmayınız. 3. 60/2010 sayılı sigorta Hizmetleri Düzenlemem ve Denetim Yasası'nın 32'inci maddesi gereği, zorunlu sigorta primleri"
+    },
     {
      "doc": "tuzuk-148-2013",
      "title": "Sigorta Sözleşmeleri Bilgilendirme Tüzüğü",
@@ -24145,16 +24153,8 @@
      "site": "ek",
      "status": "kirik",
      "snippet": "çocukları dışında hiç kimseye devredemezler ve satışını yapamazlar. (63/2007 Sayılı Konut Edindirme Yasası, 31.madde,1. fıkra) • Arsa parselasyonların",
-     "history_class": "sonradan_degisti",
+     "history_class": "degisiklikle_kaldirildi",
      "candidate_acts": [
-      "57/2024",
-      "3/2016",
-      "56/2017",
-      "62/2017",
-      "22/2018",
-      "23/2018"
-     ],
-     "near_acts": [
       "57/2024"
      ],
      "cited_year": 2014

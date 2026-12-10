@@ -1,10 +1,14 @@
 {
  "cross_missing": {
-  "faults": 121,
-  "judged": 0,
-  "verdicts": {},
-  "precision_low": null,
-  "precision_high": null,
+  "faults": 111,
+  "judged": 31,
+  "verdicts": {
+   "belirsiz": 11,
+   "bolme_hatasi": 18,
+   "gercek_hata": 2
+  },
+  "precision_low": 0.065,
+  "precision_high": 0.419,
   "precision": null
  },
  "cross_repealed": {

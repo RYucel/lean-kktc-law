@@ -5,7 +5,7 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `6ca95d422c18d40f…`, API derlemesi 2026-12-10T17:56:44Z
-- Generator: `e69db3bfaa`, 61 shard
+- Generator: `bc16f82ae2`, 61 shard
 - Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 52049, iç atıf: 5568, dış atıf: 397, dayanak atfı: 869
 - Maddelere bölünemeyen belge: 257; atlanan: metin_yok 236, mukerrer_belge 92
 
@@ -16,7 +16,7 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 121 | 0 | ölçülmedi |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 111 | 31 | %6–42 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 2 | 0 | ölçülmedi |
 | `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 49 | 47 | %0 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 248 | 49 | %2–4 |
@@ -32,12 +32,13 @@ koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
 
 | Sınıf | Açıklama | Bulgu |
 |---|---|---:|
-| `atif_tarihinde_yoktu` | Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu | 37 |
-| `ayni_yil` | Değişiklik atıfla aynı yılda; sıra bilinemiyor | 6 |
-| `hedef_atiftan_yeni` | Atıf yapan metin hedef yasadan eski; atıf yerine geçilen eski yasaya yazılmış | 7 |
+| `atif_tarihinde_yoktu` | Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu | 33 |
+| `ayni_yil` | Değişiklik atıfla aynı yılda; sıra bilinemiyor | 5 |
+| `degisiklikle_kaldirildi` | Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı | 2 |
+| `hedef_atiftan_yeni` | Atıf yapan metin hedef yasadan eski; atıf yerine geçilen eski yasaya yazılmış | 4 |
 | `metinde_gomulu` | Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı | 24 |
-| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 33 |
-| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 14 |
+| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 31 |
+| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 12 |
 
 Komşu madde notuna göre en olası bağ koparan değişiklikler:
 
@@ -49,8 +50,8 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 - 23/2002 (Emeklilik Yasası): 1 atıf
 - 32/2001 (Öğretmenler Yasası): 1 atıf
 - 18/2024 (Yurt Dışında Görev Yapan Personelin Kadroları Ve Dış Görev Ö): 1 atıf
-- 57/2024 (63/2007 SAYILI KONUT EDİNDİRME YASASI): 1 atıf
 - 64/2026 (Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası): 1 atıf
+- 47/2010 (7/1979 SAYILI KAMU GÖREVLİLERİ YASASI): 1 atıf
 
 ## En çok bulgu olan belgeler
 

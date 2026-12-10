@@ -1153,14 +1153,14 @@ def d_tuzuk_519_1987 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-16-1987", 3925)],
-    crossRefs := [("body:4", "yasa-47-2000", Sec.s_yasa_47_2000, "body:13", 10), ("body:5", "yasa-47-2000", Sec.s_yasa_47_2000, "body:13", 10), ("body:6", "yasa-47-2000", Sec.s_yasa_47_2000, "body:36", 14), ("body:6", "yasa-47-2000", Sec.s_yasa_47_2000, "body:38", 14)] }
+    crossRefs := [("body:4", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13), ("body:5", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13), ("body:6", "yasa-16-1987", Sec.s_yasa_16_1987, "body:36", 34), ("body:6", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 36)] }
 
 theorem d_tuzuk_519_1987_internal_faults : internalFaults d_tuzuk_519_1987 = [] := by decide
 theorem d_tuzuk_519_1987_external_faults : externalFaults docIndex d_tuzuk_519_1987 = [] := by decide
 theorem d_tuzuk_519_1987_parent_faults : parentFaults docIndex d_tuzuk_519_1987 = [] := by decide
 theorem d_tuzuk_519_1987_numbering : orderFaults d_tuzuk_519_1987 = [] := by decide
 theorem d_tuzuk_519_1987_repealed_refs : repealedRefs d_tuzuk_519_1987 = [] := by decide
-theorem d_tuzuk_519_1987_cross_faults : crossFaults d_tuzuk_519_1987 = [("body:6", "yasa-47-2000", "body:36"), ("body:6", "yasa-47-2000", "body:38")] := by decide
+theorem d_tuzuk_519_1987_cross_faults : crossFaults d_tuzuk_519_1987 = [] := by decide
 theorem d_tuzuk_519_1987_cross_repealed : crossRepealed d_tuzuk_519_1987 = [] := by decide
 
 /-- Hayvanların ve İşletmelerin Tanımlanması ve Kaydına İlişkin Fiyat Tüzüğü -/

@@ -1224,14 +1224,14 @@ def d_tuzuk_606_2024 : Instr :=
     internalRefs := [("body:9", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-16-1987", 3925)],
-    crossRefs := [("body:9", "yasa-47-2000", Sec.s_yasa_47_2000, "body:38", 14), ("baslangic", "yasa-47-2000", Sec.s_yasa_47_2000, "body:8A", 14)] }
+    crossRefs := [("body:9", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 36), ("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:8A", 8)] }
 
 theorem d_tuzuk_606_2024_internal_faults : internalFaults d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_external_faults : externalFaults docIndex d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_parent_faults : parentFaults docIndex d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_numbering : orderFaults d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_repealed_refs : repealedRefs d_tuzuk_606_2024 = [] := by decide
-theorem d_tuzuk_606_2024_cross_faults : crossFaults d_tuzuk_606_2024 = [("body:9", "yasa-47-2000", "body:38"), ("baslangic", "yasa-47-2000", "body:8A")] := by decide
+theorem d_tuzuk_606_2024_cross_faults : crossFaults d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_cross_repealed : crossRepealed d_tuzuk_606_2024 = [] := by decide
 
 end KKTCLaw.Gen

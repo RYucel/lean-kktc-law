@@ -232,8 +232,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC içindekiler: \"Madde 82 Köy İhtiyar Heyetleri ve Belgeleri\"; madde var, bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "2d9dcad54ce9",
@@ -440,8 +448,11 @@
   "cited_as": "kira denetim",
   "target_position": "numara_boslugunda",
   "cited_year": 1962,
-  "history_class": "hedef_atiftan_yeni",
-  "candidate_acts": [],
+  "history_class": "degisiklikle_kaldirildi",
+  "candidate_acts": [
+   "27/2011"
+  ],
+  "removed_year": 2011,
   "verdicts": [],
   "verdict": null
  },
@@ -888,8 +899,16 @@
    "57/2017"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî metin: \"İzin Kurulunun 4. (1) Bakanlar Kurulu, …\" madde metinde var; bölme kaçırmış. Tarihçe sınıfı (sonradan_degisti) yanlış alarm."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "eeee6120f963",
@@ -1701,8 +1720,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF: \"Disiplin … 100. Kamu görevlilerine verilecek disiplin cezaları\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "94c015f34509",
@@ -2148,8 +2175,16 @@
    "65/2026"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF: \"Vekalet 80. Bu Yasaya bağlı kurumlarda …\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "b11da00068fe",
@@ -2597,8 +2632,16 @@
    "23/2002"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "gercek_hata",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî metin (mahkemeler.net DOC): içindekilerde \"Madde 29. Hizmetin birleştirilmesi. (23/2002 ile yürürlükten kaldırıldı)\". Atıf 1987 tarihli; madde o gün vardı, 23/2002 kaldırdı. Bağı değişiklik kırdı; tarihçe adayı 23/2002 (komşu madde notu) doğru."
+   }
+  ],
+  "verdict": "gercek_hata"
  },
  {
   "id": "9a3bf05bbf9d",
@@ -2771,8 +2814,16 @@
    "68/2017"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC'ta \"67A\" bulunamadı; 19/2005 adayı (RG arşivi 2006 öncesini listelemiyor) okunamadı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "865c79ed8d4b",
@@ -2812,8 +2863,16 @@
    "68/2017"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC'ta \"67A\" bulunamadı; 19/2005 adayı (RG arşivi 2006 öncesini listelemiyor) okunamadı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "2dd09fe3c303",
@@ -3122,8 +3181,16 @@
    "35/2004"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC içindekiler: \"Madde 10A. Bakanlıkça Geçici Görevlendirme Yapılması\"; madde var, bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "f6a9f36b0595",
@@ -5374,38 +5441,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "71706dc2cb79",
-  "code": "cross_missing",
-  "doc": "tuzuk-114-2010",
-  "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-47-2000#body:19",
-  "article": "Teşvik Yasası, Madde 19",
-  "snippet": ", 9/2008 Sayılı Yasalar) 19(2) Madde tahtında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu,Turizm Endüstrisi Teşvik Yasası'nın 19(2) maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_114_2010_cross_faults",
-  "shard": "tuzuk-003",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4006",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 2010,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "13/2014",
-   "26/2014"
-  ],
-  "near_acts": [],
-  "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
- },
- {
   "id": "8df9d3c495bc",
   "code": "cross_missing",
   "doc": "tuzuk-114-2019",
@@ -5995,8 +6030,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC: \"Doğmuş 154. 149. maddenin (4). (5). … fıkralarında belirtilen kişilerden\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "16ccd43cdb33",
@@ -6481,8 +6524,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC: \"Doğmuş 154. 149. maddenin (4). (5). … fıkralarında belirtilen kişilerden\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "2685becfcfc9",
@@ -6639,8 +6690,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF: \"Kadroların 58. Kadrolar, atanma ve yükselme amaçları için …\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "eea5563ba53b",
@@ -7031,8 +7090,16 @@
    "18/2024"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC'ta \"8A\" bulunamadı; 18/2024 adayı RG arşivinden okunmalı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "0c66f7c13f09",
@@ -7303,8 +7370,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF: \"Disiplin … 100. Kamu görevlilerine verilecek disiplin cezaları\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "8480b983d47c",
@@ -7856,8 +7931,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC: \"Doğmuş 154. 149. maddenin (4). (5). … fıkralarında belirtilen kişilerden\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "f878e77a681d",
@@ -8058,33 +8141,6 @@
   "verdict": null
  },
  {
-  "id": "fc3e28eb7cbd",
-  "code": "cross_missing",
-  "doc": "tuzuk-3-2020",
-  "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-47-2000#body:19",
-  "article": "Teşvik Yasası, Madde 19",
-  "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka",
-  "theorem": "d_tuzuk_3_2020_cross_faults",
-  "shard": "tuzuk-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6308",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 2020,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
- },
- {
   "id": "bc9532d50fdf",
   "code": "internal_beyond",
   "doc": "tuzuk-301",
@@ -8231,8 +8287,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC: \"Doğmuş 154. 149. maddenin (4). (5). … fıkralarında belirtilen kişilerden\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "17a806b0ee3b",
@@ -8695,8 +8759,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF: \"Disiplin … 100. Kamu görevlilerine verilecek disiplin cezaları\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "80d973d37093",
@@ -9324,21 +9396,21 @@
   "cited_as": "63/2007 sayılı",
   "target_position": "numara_boslugunda",
   "cited_year": 2014,
-  "history_class": "sonradan_degisti",
+  "history_class": "degisiklikle_kaldirildi",
   "candidate_acts": [
-   "57/2024",
-   "3/2016",
-   "56/2017",
-   "62/2017",
-   "22/2018",
-   "23/2018"
-  ],
-  "near_acts": [
    "57/2024"
   ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "removed_year": 2024,
+  "verdicts": [
+   {
+    "verdict": "gercek_hata",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî metin (mevzuat.gov.ct.tr PDF): \"31. … 57/2024 sayılı Yasa ile yürürlükten kaldırıldı.\" Atıf 2014 tarihli; madde o gün vardı, 57/2024 kaldırdı. Bağı değişiklik kırdı; tarihçe adayı 57/2024 doğru. Bizim bölme kaldırılmış madde kalıntısını bölüm saymadığı için mülga değil eksik görünüyor."
+   }
+  ],
+  "verdict": "gercek_hata"
  },
  {
   "id": "63140419cd76",
@@ -9881,8 +9953,16 @@
    "64/2026"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC'ta \"67A\" bulunamadı; 19/2005 adayı (RG arşivi 2006 öncesini listelemiyor) okunamadı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "1c46d677367c",
@@ -10206,37 +10286,6 @@
   "verdict": null
  },
  {
-  "id": "d3db0bd75830",
-  "code": "cross_missing",
-  "doc": "tuzuk-475-2014",
-  "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-47-2000#body:19",
-  "article": "Teşvik Yasası, Madde 19",
-  "snippet": "31/2012 sayılı Yasalar) Madde 19 (2) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası’nın 19’uncu maddesinin (2)’nci fıkrası tahtında Baka",
-  "theorem": "d_tuzuk_475_2014_cross_faults",
-  "shard": "tuzuk-021",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5296",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 2014,
-  "history_class": "ayni_yil",
-  "candidate_acts": [
-   "13/2014",
-   "26/2014"
-  ],
-  "near_acts": [],
-  "verdicts": [],
-  "verdict": null
- },
- {
   "id": "e73873f009e9",
   "code": "parent_missing",
   "doc": "tuzuk-477-2010",
@@ -10296,8 +10345,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC: \"Doğmuş 154. 149. maddenin (4). (5). … fıkralarında belirtilen kişilerden\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "c64bb6464182",
@@ -10576,8 +10633,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC: \"Doğmuş 154. 149. maddenin (4). (5). … fıkralarında belirtilen kişilerden\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "3c38e26b0970",
@@ -10832,60 +10897,6 @@
   "verdict": null
  },
  {
-  "id": "f3c06976e828",
-  "code": "cross_missing",
-  "doc": "tuzuk-519-1987",
-  "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:6",
-  "target": "yasa-47-2000#body:36",
-  "article": "Teşvik Yasası, Madde 36",
-  "snippet": "rine gümrükten muaf olarak ithâl edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek veya tüzel kişi, Turizm Endüstrisi Teşvik Yasası'nın 36. maddesi gereğince bir suç işlemiş sayılı",
-  "theorem": "d_tuzuk_519_1987_cross_faults",
-  "shard": "tuzuk-023",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6430",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 1987,
-  "history_class": "hedef_atiftan_yeni",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
- },
- {
-  "id": "122185d9beb0",
-  "code": "cross_missing",
-  "doc": "tuzuk-519-1987",
-  "title": "İthal Gümrük Vergisi Muafiyet Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:6",
-  "target": "yasa-47-2000#body:38",
-  "article": "Teşvik Yasası, Madde 38",
-  "snippet": "an araçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası'nın 38. maddesinin (1) fıkrası ile 6/1978 Gümrük",
-  "theorem": "d_tuzuk_519_1987_cross_faults",
-  "shard": "tuzuk-023",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6430",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 1987,
-  "history_class": "hedef_atiftan_yeni",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
- },
- {
   "id": "9e350a2788bf",
   "code": "parent_missing",
   "doc": "tuzuk-519-2026",
@@ -11001,8 +11012,16 @@
    "32/2016"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC'ta \"48A\" bulunamadı; kaldırılmış ya da hiç olmamış olabilir. Değişiklik yasaları (32/2016 aday) RG arşivinden okunmalı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "650712c401b8",
@@ -11039,8 +11058,16 @@
    "32/2016"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC'ta \"48A\" bulunamadı; kaldırılmış ya da hiç olmamış olabilir. Değişiklik yasaları (32/2016 aday) RG arşivinden okunmalı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "65fb47371810",
@@ -11744,8 +11771,16 @@
    "8/2023"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF: \"İzin hakkı ve … 106. (1) İzin, her kamu görevlisinin hakkıdır\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "f8860033506f",
@@ -11968,8 +12003,16 @@
    "59/2026"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC: başlık olarak bulunamadı ama ceza cetvelinde \"16B Maddesi\" geçiyor; madde var olabilir. Elle bakılmalı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "6169620b4164",
@@ -12021,8 +12064,16 @@
    "59/2026"
   ],
   "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC: başlık olarak bulunamadı ama ceza cetvelinde \"16A Maddesi\" geçiyor; madde var olabilir, metin biçimi farklı. Elle bakılmalı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "a0204787a033",
@@ -12167,60 +12218,6 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=3756",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
- },
- {
-  "id": "0bb1004c9d75",
-  "code": "cross_missing",
-  "doc": "tuzuk-606-2024",
-  "title": "Girne Antik Limanı Koruma ve Geliştirme Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:9",
-  "target": "yasa-47-2000#body:38",
-  "article": "Teşvik Yasası, Madde 38",
-  "snippet": "Cezalar 1O. Bu Tüzük kurallarına aykırı hareket edenler bir suç işlemiş olurlar ve mahkumiyetleri halinde Turizm Endüstrisi Teşvik Yasası'nın 38'inci maddesinin 2'nci fıkrasında öngöıülen ce",
-  "theorem": "d_tuzuk_606_2024_cross_faults",
-  "shard": "tuzuk-027",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7064",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 2024,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
- },
- {
-  "id": "216df42826e8",
-  "code": "cross_missing",
-  "doc": "tuzuk-606-2024",
-  "title": "Girne Antik Limanı Koruma ve Geliştirme Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-47-2000#body:8A",
-  "article": "Teşvik Yasası, Madde 8A",
-  "snippet": "31/2012 sayılı Yasalar) Madde 8 A Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Turizm Endüstrisi Teşvik Yasası'nın 8A maddesinin kendisine verdiği yetkiye day",
-  "theorem": "d_tuzuk_606_2024_cross_faults",
-  "shard": "tuzuk-027",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7064",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2024,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
   "verdicts": [],
   "verdict": null
  },
@@ -13018,8 +13015,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC içindekiler: \"Madde 11A Geçit Verme Zorunluluğu\"; metinde \"bu Yasanın 11A.\" atfı da var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "beba4cf3151d",
@@ -13840,8 +13845,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF'te 51A bulunamadı; 24/2025 adayı okunmalı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "bf2ffc01ef2f",
@@ -14800,33 +14813,6 @@
   "verdict": null
  },
  {
-  "id": "719fd5bd0322",
-  "code": "cross_missing",
-  "doc": "tuzuk-789-2021",
-  "title": "Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-47-2000#body:19",
-  "article": "Teşvik Yasası, Madde 19",
-  "snippet": "ve 31/2012 Sayılı Yasalar) Madde 19 Altında Yapılan Tüzük Kuzey Kıbns Türk Cumhuriyeti Bakanlar Kurulu, Turizm Endüstrisi Teşvik Yasası'nın 19'uncu maddesinin (2)'nci fıkrasının kendisine",
-  "theorem": "d_tuzuk_789_2021_cross_faults",
-  "shard": "tuzuk-036",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6625",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 2021,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
- },
- {
   "id": "b6707392015d",
   "code": "internal_beyond",
   "doc": "tuzuk-793-2009",
@@ -15000,8 +14986,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF: \"Kadroların 58. Kadrolar, atanma ve yükselme amaçları için …\" madde var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "cdb411cca31a",
@@ -15331,8 +15325,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF'te 195. madde bulunamadı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "a9cbfb97765e",
@@ -15484,8 +15486,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî DOC içindekiler: \"Madde 11A Geçit Verme Zorunluluğu\"; metinde \"bu Yasanın 11A.\" atfı da var; bölme kaçırmış."
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "8dbcc47be1fb",
@@ -15985,8 +15995,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-10",
+    "note": "Resmî PDF'te 172A bulunamadı; 24/2025 adayı okunmalı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "cfe1188638f9",
@@ -17050,60 +17068,6 @@
    }
   ],
   "verdict": "belirsiz"
- },
- {
-  "id": "fcafcf3608ad",
-  "code": "cross_missing",
-  "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
-  "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
-  "type": "tuzuk",
-  "site": "body:6",
-  "target": "yasa-47-2000#body:36",
-  "article": "Teşvik Yasası, Madde 36",
-  "snippet": "erine gümrükten muaf olarak ithal edilen eşyayı ve/veya kayıtlarını ibraz edemeyen gerçek ve tüzel kişi, Turizm Endüstrisi Teşvik Yasası’nın 36.maddesi gereğince bir suç işlenmiş sayıl",
-  "theorem": "d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_cross_faults",
-  "shard": "tuzuk-044",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Ithal%20Gumruk%20Vergisi%20Muafiyet%20Tuzugu.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "2026-02-25",
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": null,
-  "history_class": "tarihce_yok",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
- },
- {
-  "id": "cd967f8879b1",
-  "code": "cross_missing",
-  "doc": "tuzuk-ithal-gumruk-vergisi-muafiyet-tuzugu",
-  "title": "İTHAL GÜMRÜK VERGİSİ MUAFİYET TÜZÜĞÜ",
-  "type": "tuzuk",
-  "site": "body:6",
-  "target": "yasa-47-2000#body:38",
-  "article": "Teşvik Yasası, Madde 38",
-  "snippet": "an amaçlar dışında kullanıldığının ve/veya onaylanan amaç için kullanılmadığının tesbit edilmesi halinde, Turizm Endüstrisi Teşvik Yasası’nın 38. Maddesinin (1) fıkrası ile Gümrük ve İst",
-  "theorem": "d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_cross_faults",
-  "shard": "tuzuk-044",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Ithal%20Gumruk%20Vergisi%20Muafiyet%20Tuzugu.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "2026-02-25",
-  "target_doc": "yasa-47-2000",
-  "target_title": "Teşvik Yasası",
-  "target_sections": 14,
-  "cited_as": "teşvik",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": null,
-  "history_class": "tarihce_yok",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
  },
  {
   "id": "28ea70f8e4c1",

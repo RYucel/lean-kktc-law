@@ -892,13 +892,13 @@ def d_tuzuk_3_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-47-2000", Sec.s_yasa_47_2000, "body:19", 14)] }
+    crossRefs := [("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:19", 19)] }
 
 theorem d_tuzuk_3_2020_internal_faults : internalFaults d_tuzuk_3_2020 = [] := by decide
 theorem d_tuzuk_3_2020_external_faults : externalFaults docIndex d_tuzuk_3_2020 = [] := by decide
 theorem d_tuzuk_3_2020_numbering : orderFaults d_tuzuk_3_2020 = [] := by decide
 theorem d_tuzuk_3_2020_repealed_refs : repealedRefs d_tuzuk_3_2020 = [] := by decide
-theorem d_tuzuk_3_2020_cross_faults : crossFaults d_tuzuk_3_2020 = [("baslangic", "yasa-47-2000", "body:19")] := by decide
+theorem d_tuzuk_3_2020_cross_faults : crossFaults d_tuzuk_3_2020 = [] := by decide
 theorem d_tuzuk_3_2020_cross_repealed : crossRepealed d_tuzuk_3_2020 = [] := by decide
 
 /-- Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü -/

@@ -119,12 +119,14 @@ def d_tuzuk_246_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-60-2010", Sec.s_yasa_60_2010, "body:30", 29)] }
 
 theorem d_tuzuk_246_2023_internal_faults : internalFaults d_tuzuk_246_2023 = [] := by decide
 theorem d_tuzuk_246_2023_external_faults : externalFaults docIndex d_tuzuk_246_2023 = [] := by decide
 theorem d_tuzuk_246_2023_numbering : orderFaults d_tuzuk_246_2023 = [] := by decide
 theorem d_tuzuk_246_2023_repealed_refs : repealedRefs d_tuzuk_246_2023 = [] := by decide
+theorem d_tuzuk_246_2023_cross_faults : crossFaults d_tuzuk_246_2023 = [] := by decide
+theorem d_tuzuk_246_2023_cross_repealed : crossRepealed d_tuzuk_246_2023 = [] := by decide
 
 /-- Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü -/
 def d_tuzuk_247_2008 : Instr :=

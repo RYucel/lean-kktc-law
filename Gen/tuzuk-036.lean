@@ -364,13 +364,13 @@ def d_tuzuk_789_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-47-2000", Sec.s_yasa_47_2000, "body:19", 14)] }
+    crossRefs := [("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:19", 19)] }
 
 theorem d_tuzuk_789_2021_internal_faults : internalFaults d_tuzuk_789_2021 = [] := by decide
 theorem d_tuzuk_789_2021_external_faults : externalFaults docIndex d_tuzuk_789_2021 = [] := by decide
 theorem d_tuzuk_789_2021_numbering : orderFaults d_tuzuk_789_2021 = [] := by decide
 theorem d_tuzuk_789_2021_repealed_refs : repealedRefs d_tuzuk_789_2021 = [] := by decide
-theorem d_tuzuk_789_2021_cross_faults : crossFaults d_tuzuk_789_2021 = [("baslangic", "yasa-47-2000", "body:19")] := by decide
+theorem d_tuzuk_789_2021_cross_faults : crossFaults d_tuzuk_789_2021 = [] := by decide
 theorem d_tuzuk_789_2021_cross_repealed : crossRepealed d_tuzuk_789_2021 = [] := by decide
 
 /-- Oteller (Değişiklik) Tüzüğü -/

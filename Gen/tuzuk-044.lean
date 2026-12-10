@@ -602,14 +602,14 @@ def d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-16-1987", 3925)],
-    crossRefs := [("body:4", "yasa-47-2000", Sec.s_yasa_47_2000, "body:13", 10), ("body:5", "yasa-47-2000", Sec.s_yasa_47_2000, "body:13", 10), ("body:6", "yasa-47-2000", Sec.s_yasa_47_2000, "body:36", 14), ("body:6", "yasa-47-2000", Sec.s_yasa_47_2000, "body:38", 14), ("baslangic", "yasa-47-2000", Sec.s_yasa_47_2000, "body:13", 10)] }
+    crossRefs := [("body:4", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13), ("body:5", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13), ("body:6", "yasa-16-1987", Sec.s_yasa_16_1987, "body:36", 34), ("body:6", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 36), ("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13)] }
 
 theorem d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_internal_faults : internalFaults d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu = [] := by decide
 theorem d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_external_faults : externalFaults docIndex d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu = [] := by decide
 theorem d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu = [] := by decide
 theorem d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_numbering : orderFaults d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu = [] := by decide
 theorem d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_repealed_refs : repealedRefs d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu = [] := by decide
-theorem d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_cross_faults : crossFaults d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu = [("body:6", "yasa-47-2000", "body:36"), ("body:6", "yasa-47-2000", "body:38")] := by decide
+theorem d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_cross_faults : crossFaults d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu = [] := by decide
 theorem d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu_cross_repealed : crossRepealed d_tuzuk_ithal_gumruk_vergisi_muafiyet_tuzugu = [] := by decide
 
 /-- İTHALATÇI VE İHRACATÇI BELGELERİ HARÇLAR TÜZÜĞÜ -/

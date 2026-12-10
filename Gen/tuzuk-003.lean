@@ -897,13 +897,13 @@ def d_tuzuk_114_2010 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-47-2000", Sec.s_yasa_47_2000, "body:19", 14)] }
+    crossRefs := [("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:19", 19)] }
 
 theorem d_tuzuk_114_2010_internal_faults : internalFaults d_tuzuk_114_2010 = [] := by decide
 theorem d_tuzuk_114_2010_external_faults : externalFaults docIndex d_tuzuk_114_2010 = [] := by decide
 theorem d_tuzuk_114_2010_numbering : orderFaults d_tuzuk_114_2010 = [] := by decide
 theorem d_tuzuk_114_2010_repealed_refs : repealedRefs d_tuzuk_114_2010 = [] := by decide
-theorem d_tuzuk_114_2010_cross_faults : crossFaults d_tuzuk_114_2010 = [("baslangic", "yasa-47-2000", "body:19")] := by decide
+theorem d_tuzuk_114_2010_cross_faults : crossFaults d_tuzuk_114_2010 = [] := by decide
 theorem d_tuzuk_114_2010_cross_repealed : crossRepealed d_tuzuk_114_2010 = [] := by decide
 
 /-- Başkent Lefkoşa İmar Planı, Girne-Çatalköy İmar Planı, Girne Birinci, İkinci Bölge Kapsamlı Emirnamesi ...Özel İmar Emri -/

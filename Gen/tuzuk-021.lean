@@ -1074,13 +1074,13 @@ def d_tuzuk_475_2014 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-47-2000", Sec.s_yasa_47_2000, "body:19", 14)] }
+    crossRefs := [("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:19", 19)] }
 
 theorem d_tuzuk_475_2014_internal_faults : internalFaults d_tuzuk_475_2014 = [] := by decide
 theorem d_tuzuk_475_2014_external_faults : externalFaults docIndex d_tuzuk_475_2014 = [] := by decide
 theorem d_tuzuk_475_2014_numbering : orderFaults d_tuzuk_475_2014 = [] := by decide
 theorem d_tuzuk_475_2014_repealed_refs : repealedRefs d_tuzuk_475_2014 = [] := by decide
-theorem d_tuzuk_475_2014_cross_faults : crossFaults d_tuzuk_475_2014 = [("baslangic", "yasa-47-2000", "body:19")] := by decide
+theorem d_tuzuk_475_2014_cross_faults : crossFaults d_tuzuk_475_2014 = [] := by decide
 theorem d_tuzuk_475_2014_cross_repealed : crossRepealed d_tuzuk_475_2014 = [] := by decide
 
 /-- Elektronik Haberleşme Sektöründe Kişisel Verilerin İşlenmesi ve Gizliliğinin Korunması Hakkında Tüzük -/
