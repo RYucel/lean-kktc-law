@@ -266,7 +266,7 @@ def run(args: argparse.Namespace) -> dict:
             return
         t = by_id.get(target)
         if t is None or not t.parsed.sections:
-            unchecked.append({"doc": d.id, "site": site, "target": target, "article": key,
+            unchecked.append({"doc": d.id, "title": d.title, "type": d.type, "site": site, "target": target, "article": key,
                               "reason": "hedef kapsam dışı" if t is None else "hedef maddelere bölünmemiş", **{k: meta[k] for k in ("name", "snippet")}})
             return
         d.cross.append((site, target, key, first_pos[target].get(key, len(t.parsed.sections))))

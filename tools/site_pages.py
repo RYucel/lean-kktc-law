@@ -71,10 +71,15 @@ ETKI = r"""<!DOCTYPE html>
   <select id="art"><option value="">Tüm maddeler</option></select>
 </div>
 <div id="out2"></div>
-<p class="mut">Kaynak: <a href="results/citations.json">citations.json</a>. Durum: <span class="st-ok">sağlam</span>, <span class="st-kirik">kırık</span> (hedef maddede yok), <span class="st-mulga">mülga</span> (hedef madde kaldırılmış).</p>
+<p class="mut">Kaynak: <a href="results/citations.json">citations.json</a>. Durum: <span class="st-ok">sağlam</span>, <span class="st-kirik">kırık</span> (hedef maddede yok), <span class="st-mulga">mülga</span> (hedef madde kaldırılmış), <span class="mut">kontrol edilemedi</span> (hedef yasa maddelere bölünemiyor; atıf var ama maddenin varlığı doğrulanamadı).</p>
 </main>
 <script>__COMMON__
-Promise.all(["citations", "law_keys"].map(n => fetch(`results/${n}.json`).then(r => r.json()))).then(([cites, lk]) => {
+Promise.all(["citations", "law_keys", "cross_unchecked"].map(n => fetch(`results/${n}.json`).then(r => r.json()))).then(([cites, lk, unchecked]) => {
+  // hedef yasa maddelere bölünemediği için Lean'de kontrol edilemeyen atıflar da gösterilir
+  for (const u of unchecked) {
+    const e = cites[u.target] = cites[u.target] || { title: lk.titles[u.target] || u.target, articles: {} };
+    (e.articles[u.article] = e.articles[u.article] || []).push({ doc: u.doc, title: u.title || u.doc, site: u.site, status: "kontrol", snippet: u.snippet });
+  }
   const resolve = makeResolver(lk);
   const title = id => (cites[id] && cites[id].title) || lk.titles[id] || id;
   // seçim listesi: en çok atıf alan önce
@@ -90,7 +95,7 @@ Promise.all(["citations", "law_keys"].map(n => fetch(`results/${n}.json`).then(r
     return `<table><thead><tr><th>Madde</th><th>Atıf yapan</th><th>Yer</th><th>Durum</th></tr></thead><tbody>` + rows.map(r => `<tr>
       <td>${esc(artNum(r.key))}</td><td>${esc(r.title)}<br><code class="mut">${esc(r.doc)}</code></td>
       <td><code>${esc(r.site)}</code><div class="snip">${esc(r.snippet)}</div></td>
-      <td class="st-${r.status}">${({ok:"sağlam",kirik:"kırık",mulga:"mülga"})[r.status] || r.status}</td></tr>`).join("") + `</tbody></table>`;
+      <td class="st-${r.status}">${({ok:"sağlam",kirik:"kırık",mulga:"mülga",kontrol:"kontrol edilemedi"})[r.status] || r.status}</td></tr>`).join("") + `</tbody></table>`;
   }
   // 2) seçim
   const lawIn = document.getElementById("law"), artSel = document.getElementById("art");
