@@ -86,6 +86,7 @@ class TestExtract(unittest.TestCase):
         self.assertEqual(extract.classify_status("Madde 5. (Mülga)"), "mulga")
         self.assertEqual(extract.classify_status("12. 5/2010 sayılı Yasa ile kaldırılmıştır."), "mulga")
         self.assertEqual(extract.classify_status("Madde 9. Anayasa Mahkemesinin 3/2001 sayılı kararıyla iptal edilmiştir."), "iptal")
+        self.assertEqual(extract.classify_status("Yürürlükten Kaldırma\n29. Bu Yasanın yürürlüğe girdiği tarihten başlayarak, X Yasası yürürlükten kaldırılır."), "yururlukte")
         long = "Madde 4. " + "Bu maddenin (2)'nci fıkrası kaldırılmıştır ve yerine yeni hüküm konmuştur. " * 5
         self.assertEqual(extract.classify_status(long), "yururlukte")
 

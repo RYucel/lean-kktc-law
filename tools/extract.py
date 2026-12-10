@@ -90,7 +90,9 @@ def article_key(ref: str) -> tuple[str, int, int, int] | None:
     return f"body:{num}{suf}", num, part, parts
 
 
-_REPEAL = re.compile(r"\(\s*mülga\s*\)|\bmülga\b|kaldırılmıştır|yürürlükten\s+kaldırıl")
+# Geçmiş zaman: madde kendisi kaldırılmış. "… yürürlükten kaldırılır" (geniş zaman)
+# başka bir mevzuatı kaldıran bir maddedir, mülga değildir.
+_REPEAL = re.compile(r"\(\s*mülga\s*\)|\bmülga\b|kaldırılmıştır|kaldırıldı\b|yürürlükten\s+kalkmıştır")
 _ANNUL = re.compile(r"anayasa\s+mahkemesi")
 
 
