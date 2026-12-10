@@ -814,7 +814,7 @@ def d_yasa_45_1989 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 71), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 71)] }
+    crossRefs := [("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 71), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 71)] }
 
 theorem d_yasa_45_1989_internal_faults : internalFaults d_yasa_45_1989 = [] := by decide
 theorem d_yasa_45_1989_external_faults : externalFaults docIndex d_yasa_45_1989 = [] := by decide

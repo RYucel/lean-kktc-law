@@ -9,7 +9,7 @@
      "doc": "yasa-15-1962",
      "title": "Zorla Mal İktisabı Yasası",
      "type": "yasa",
-     "site": "ek",
+     "site": "body:24",
      "status": "ok",
      "snippet": "/81 sayılı yasa konmuştur. 3 Yasanın 16. maddesinin ( c ) bendi 1960 Cumhuriyet Anayasasının 23. maddesinden bahsetmektedir. Bu maddenin"
     }
@@ -366,7 +366,7 @@
      "doc": "yasa-15-1962",
      "title": "Zorla Mal İktisabı Yasası",
      "type": "yasa",
-     "site": "ek",
+     "site": "body:24",
      "status": "ok",
      "snippet": "maddesinden bahsetmektedir. Bu maddenin yerini 1985 Kuzey Kıbrıs Türk Cumhuriyeti Anayasasının 42. maddesi almıştır. Bu nedenle, Bölüm 1, Y"
     }
@@ -6131,7 +6131,7 @@
  "yasa-15-1962": {
   "title": "Zorla Mal İktisabı Yasası",
   "type": "yasa",
-  "sections": 21,
+  "sections": 22,
   "articles": {
    "body:4": [
     {
@@ -8006,7 +8006,7 @@
  "yasa-19-1963": {
   "title": "Pul Yasası",
   "type": "yasa",
-  "sections": 56,
+  "sections": 57,
   "articles": {
    "body:3": [
     {
@@ -26410,7 +26410,7 @@
      "doc": "yasa-45-1989",
      "title": "Karayolları Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "ek",
+     "site": "body:13",
      "status": "ok",
      "snippet": "tified veya Chartered Accountant ünvannı taşımak; veya (B) Lise veya dengi bir ortaöğretim kurumunu bitirmiş olup Kamu Görevlileri Yasasının 75'nci maddesinin (2)'inci fıkrası uyarınca bu"
     },
@@ -26418,7 +26418,7 @@
      "doc": "yasa-45-1989",
      "title": "Karayolları Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "ek",
+     "site": "body:13",
      "status": "ok",
      "snippet": "ccountant unvanını taşımak; veya (B) Lise veya dengi bir ortaöğretim .kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75'inci maddesinin (2)'inci fıkrası uyarınca bu"
     },
@@ -30548,7 +30548,7 @@
  "yasa-fasil-171": {
   "title": "Elektrik İnkişaf Yasası",
   "type": "yasa",
-  "sections": 42,
+  "sections": 43,
   "articles": {
    "body:23": [
     {
@@ -30566,7 +30566,7 @@
      "title": "2015 Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "I (Fasıl 171,16/1960; 19/1960 ve 24/1963 Sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 171 Elektrik İnkışaf Yasası’nın 44’üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -30574,7 +30574,7 @@
      "title": "Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "AF YASASI (Fasıl 171,10/1960 ve 16/1960 Sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 171 Elektrik İnkişaf Yasası'nın 44'üncü maddesinin kendine verdiği yetkiye dayan"
     },
     {
@@ -30582,7 +30582,7 @@
      "title": "Elektrik İnkişaf (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "(Fasıl 171, 10/1960, 16/1960 ve 24/1963 Sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 171 Elektrik İnkişaf Yasası’nın 44’üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -30590,7 +30590,7 @@
      "title": "Elektrik İnkişaf (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "K İNKİŞAF YASASI (Fasıl 171; 10/1960; 16/1960; 24/1963) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 171 Elektrik İnkışaf Yasasının 44'üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -30598,7 +30598,7 @@
      "title": "2008 Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "body:1",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "954 Elektrik İnkışaf Nizamnamesi ile birlikte okunur. Kısa İzim R.G. KKTC Bulanlar Kurulu Fasıl 171 Sayılı Elektrik İnkışaf Yasası'nın 44'üncü Maddesinin kendine verdiği yetkiye dayan"
     },
     {
@@ -30606,7 +30606,7 @@
      "title": "2008 Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "EKTRİK İNKİŞAF YASASI (Fasıl 171, 10/1960 ve 16/1960 Sayılı Yasalar) KKTC Bulanlar Kurulu Fasıl 171 Sayılı Elektrik İnkışaf Yasası'nın 44'üncü Maddesinin kendine verdiği yetkiye dayan"
     },
     {
@@ -30614,7 +30614,7 @@
      "title": "Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ŞAF VASASI (Fasıl 171,10/1960 ve 16/1960 Sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Fasıl 171 Elektrik İnkişaf Yasası'nın 44'üncü maddesinin kendine verdiği yetkiye dayan"
     },
     {
@@ -30622,7 +30622,7 @@
      "title": "2008 Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "YASASI (Fasıl 171,10/1960 ve 16/1960 Sayılı Yasalar) Kısa İsim R.G. KKTC Bakanlar Kurulu Fasıl 171 Sayılı Elektrik İnkışaf Yasası'nın 44'üncü Maddesinin kendine verdiği yetkiye dayan"
     },
     {
@@ -30630,7 +30630,7 @@
      "title": "2015 Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "YASASI (Fasıl 171,10/1960 ve 16/1960 Sayılı Yasalar) Kısa Isım R.G. KKTC Bakanlar Kurulu Fasıl 171 Sayılı Elektrik İnkışaf Yasası'nın 44'üncü Maddesinin kendine verdiği yetkiye dayan"
     },
     {
@@ -30638,7 +30638,7 @@
      "title": "2008 Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "YASASI (Fasıl 171,10/1960 ve 16/1960 Sayılı Yasalar) Kısa İsim R.G. KKTC Bakanlar Kurulu Fasıl 171 Sayılı Elektrik İnkışaf Yasası'nın 44'üncü Maddesinin kendine verdiği yetkiye dayan"
     },
     {
@@ -30646,7 +30646,7 @@
      "title": "2008 Elektrik İnkişaf (Değişiklik) Nizamnamesi",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "YASASI (Fasıl 171,10/1960 ve 16/1960 Sayılı Yasalar) Kısa Isim R.G. KKTC Bakanlar Kurulu Fasıl 171 Sayılı Elektrik İnkışaf Yasası'nın 44'üncü Maddesinin kendine verdiği yetkiye dayan"
     }
    ]
@@ -32691,7 +32691,7 @@
  "yasa-fasil-302": {
   "title": "Telekomünikasyon Servisi Yasası",
   "type": "yasa",
-  "sections": 40,
+  "sections": 43,
   "articles": {
    "body:43": [
     {
@@ -32699,7 +32699,7 @@
      "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "alar) 43. Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu , Fasıl 302 sayılı Telekomünikasyon Hizmetleri Yasası’nın 43. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -32707,7 +32707,7 @@
      "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "alar) 43’üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinini verdiği yetkiyi kullanarak a"
     },
     {
@@ -32715,7 +32715,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değiiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ve 25/1963 Sayılı Yasalar) Madde 43 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telekomünikasyon Servisi Yasası'nın 43'üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -32723,7 +32723,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "alar) 43’üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinini verdiği yetkiyi kullanarak a"
     },
     {
@@ -32731,7 +32731,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ar) 43’üncü Madde Altında Yapılan Tüzük. Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu , Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
@@ -32739,7 +32739,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43’üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinini verdiği yetkiyi kullanarak a"
     },
     {
@@ -32747,7 +32747,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ve 25/1963 Sayılı Yasalar) Madde 43 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telekomünikasyon Servisi Yasası'nın 43'üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -32755,7 +32755,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "alar) 43’üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinini verdiği yetkiyi kullanarak a"
     },
     {
@@ -32763,7 +32763,7 @@
      "title": "Geçici İthaller (Özel Taşıt Araçları) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43’üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
@@ -32771,7 +32771,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "alar) 43’üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinini verdiği yetkiyi kullanarak a"
     },
     {
@@ -32779,7 +32779,7 @@
      "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "alar) 43’üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinini verdiği yetkiyi kullanarak a"
     },
     {
@@ -32787,7 +32787,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretler ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "e 25/1963 Sayılı Yasalar) Madde 43 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telekomünikasyon Servisi Yasası 'nın 43 'üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -32795,7 +32795,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "e 25/1963 Sayılı Yasalar) Madde 43 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kuıulu, Telekomünikasyon Servisi Yasası ' nın 43 'üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -32803,7 +32803,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ar) 43’üncü Madde Altında Yapılan Tüzük. Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu , Fasıl 302 sayılı Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
@@ -32811,7 +32811,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43'üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası'nın 43'üncü maddesini verdiği yetkiyi kullanarak aşa"
     },
     {
@@ -32819,7 +32819,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "1960, 34/1962 ve 25/1963 Sayılı Yasalar 43'üncü Madde Altında Tüzük) Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası'nın 43'üncü maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
@@ -32827,7 +32827,7 @@
      "title": "Telekomünikasyon Hizmetleri (Genel Telefon, Telgraf, Teleks ve Teleteks) Ücretleri ve Telefon/Teleks Tesis ve Nakil Ücretleri (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43. Madde Altında Yapılan Tüzük. Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Hizmetleri Yasası'nın 43. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -32835,7 +32835,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ve 25/1963 Sayılı Yasalar) Madde 43 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telekomünikasyon Servisi Yasası'nın 43'üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -32843,7 +32843,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43'üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası'nın 43'üncü maddesini verdiği yetkiyi kullanarak aşa"
     },
     {
@@ -32851,7 +32851,7 @@
      "title": "Telekomünikasyon Hizmetleri (Genel Telefon, Telgraf, Teleks ve Teleteks) Ücretleri ve Telefon/Teleks Tesis ve Nakil Ücretleri (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43. Madde Altında Yapılan Tüzük. Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Hizmetleri Yasası'nın 43'üncü maddesinin kendisine verdiği yetkiyi kul"
     },
     {
@@ -32859,7 +32859,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43'üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası'nın 43'üncü maddesini verdiği yetkiyi kullanarak aşa"
     },
     {
@@ -32867,7 +32867,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri Uygulanma Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "alar) 43'üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası'nın 43'üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
@@ -32875,7 +32875,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ve 25/1963 Sayılı Yasalar) Madde 43 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telekomünikasyon Servisi Yasası'nın 43'üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -32883,7 +32883,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43'üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası'nın 43'üncü maddesini verdiği yetkiyi kullanarak aşa"
     },
     {
@@ -32891,7 +32891,7 @@
      "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "ve 25/1963 Sayılı Yasalar) Madde 43 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Telekomünikasyon Servisi Yasası’nın 43’üncü maddesinin kendisine verdiği yetkiye day"
     },
     {
@@ -32899,7 +32899,7 @@
      "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
+     "status": "ok",
      "snippet": "lar) 43'üncü Madde altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fasıl 302 sayılı Telekomünikasyon Servisi Yasası'nın 43'üncü maddesinin verdiği yetkiyi kullanarak aş"
     }
    ]
@@ -33137,7 +33137,7 @@
  "yasa-fasil-351": {
   "title": "Kuyular Yasası",
   "type": "yasa",
-  "sections": 14,
+  "sections": 15,
   "articles": {
    "body:2": [
     {

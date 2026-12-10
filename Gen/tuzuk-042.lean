@@ -404,13 +404,13 @@ def d_tuzuk_962_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_962_2019_internal_faults : internalFaults d_tuzuk_962_2019 = [] := by decide
 theorem d_tuzuk_962_2019_external_faults : externalFaults docIndex d_tuzuk_962_2019 = [] := by decide
 theorem d_tuzuk_962_2019_numbering : orderFaults d_tuzuk_962_2019 = [] := by decide
 theorem d_tuzuk_962_2019_repealed_refs : repealedRefs d_tuzuk_962_2019 = [] := by decide
-theorem d_tuzuk_962_2019_cross_faults : crossFaults d_tuzuk_962_2019 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_962_2019_cross_faults : crossFaults d_tuzuk_962_2019 = [] := by decide
 theorem d_tuzuk_962_2019_cross_repealed : crossRepealed d_tuzuk_962_2019 = [] := by decide
 
 /-- Pul Vergileri (Değişiklik) Emirnamesi -/
@@ -924,14 +924,14 @@ def d_tuzuk_98_2012 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-302", 4977)],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_98_2012_internal_faults : internalFaults d_tuzuk_98_2012 = [] := by decide
 theorem d_tuzuk_98_2012_external_faults : externalFaults docIndex d_tuzuk_98_2012 = [] := by decide
 theorem d_tuzuk_98_2012_parent_faults : parentFaults docIndex d_tuzuk_98_2012 = [] := by decide
 theorem d_tuzuk_98_2012_numbering : orderFaults d_tuzuk_98_2012 = [] := by decide
 theorem d_tuzuk_98_2012_repealed_refs : repealedRefs d_tuzuk_98_2012 = [] := by decide
-theorem d_tuzuk_98_2012_cross_faults : crossFaults d_tuzuk_98_2012 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_98_2012_cross_faults : crossFaults d_tuzuk_98_2012 = [] := by decide
 theorem d_tuzuk_98_2012_cross_repealed : crossRepealed d_tuzuk_98_2012 = [] := by decide
 
 /-- Devlet İhale (Değişiklik) Tüzüğü -/

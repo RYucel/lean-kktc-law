@@ -153,13 +153,13 @@ def d_tuzuk_499_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_499_2025_internal_faults : internalFaults d_tuzuk_499_2025 = [] := by decide
 theorem d_tuzuk_499_2025_external_faults : externalFaults docIndex d_tuzuk_499_2025 = [] := by decide
 theorem d_tuzuk_499_2025_numbering : orderFaults d_tuzuk_499_2025 = [] := by decide
 theorem d_tuzuk_499_2025_repealed_refs : repealedRefs d_tuzuk_499_2025 = [] := by decide
-theorem d_tuzuk_499_2025_cross_faults : crossFaults d_tuzuk_499_2025 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_499_2025_cross_faults : crossFaults d_tuzuk_499_2025 = [] := by decide
 theorem d_tuzuk_499_2025_cross_repealed : crossRepealed d_tuzuk_499_2025 = [] := by decide
 
 /-- İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü -/

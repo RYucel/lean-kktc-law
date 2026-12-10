@@ -505,13 +505,13 @@ def d_tuzuk_546_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_546_2024_internal_faults : internalFaults d_tuzuk_546_2024 = [] := by decide
 theorem d_tuzuk_546_2024_external_faults : externalFaults docIndex d_tuzuk_546_2024 = [] := by decide
 theorem d_tuzuk_546_2024_numbering : orderFaults d_tuzuk_546_2024 = [] := by decide
 theorem d_tuzuk_546_2024_repealed_refs : repealedRefs d_tuzuk_546_2024 = [] := by decide
-theorem d_tuzuk_546_2024_cross_faults : crossFaults d_tuzuk_546_2024 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_546_2024_cross_faults : crossFaults d_tuzuk_546_2024 = [] := by decide
 theorem d_tuzuk_546_2024_cross_repealed : crossRepealed d_tuzuk_546_2024 = [] := by decide
 
 /-- Güvenlik Kuvvetleri Komutanlığı Konut (Değişiklik) Tüzüğü -/

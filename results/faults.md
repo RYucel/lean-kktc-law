@@ -4,9 +4,9 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `191bfe9727bf9da3…`, API derlemesi 2026-12-10T15:20:59Z
-- Generator: `6e7a17015b`, 61 shard
-- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 51981, iç atıf: 5568, dış atıf: 397, dayanak atfı: 869
+- Girdi: `lean-input.db.gz` sha256 `e0ffdb48d7f064ef…`, API derlemesi 2026-12-10T16:41:44Z
+- Generator: `22a1d73b4a`, 61 shard
+- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 51980, iç atıf: 5568, dış atıf: 397, dayanak atfı: 869
 - Maddelere bölünemeyen belge: 257; atlanan: metin_yok 236, mukerrer_belge 92
 
 ## Bulgular
@@ -16,7 +16,7 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 219 | 0 | ölçülmedi |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 182 | 0 | ölçülmedi |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 2 | 0 | ölçülmedi |
 | `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 49 | 47 | %0 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 248 | 49 | %2–4 |

@@ -1177,7 +1177,7 @@ theorem d_tuzuk_117_2015_internal_faults : internalFaults d_tuzuk_117_2015 = [] 
 theorem d_tuzuk_117_2015_external_faults : externalFaults docIndex d_tuzuk_117_2015 = [] := by decide
 theorem d_tuzuk_117_2015_numbering : orderFaults d_tuzuk_117_2015 = [] := by decide
 theorem d_tuzuk_117_2015_repealed_refs : repealedRefs d_tuzuk_117_2015 = [] := by decide
-theorem d_tuzuk_117_2015_cross_faults : crossFaults d_tuzuk_117_2015 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_117_2015_cross_faults : crossFaults d_tuzuk_117_2015 = [] := by decide
 theorem d_tuzuk_117_2015_cross_repealed : crossRepealed d_tuzuk_117_2015 = [] := by decide
 
 /-- 2004 Gümrük Vergileri ( Kişisel Muafiyetler) (Değişiklik) Tüzüğü -/

@@ -98,7 +98,7 @@ theorem d_tuzuk_206_2013_internal_faults : internalFaults d_tuzuk_206_2013 = [] 
 theorem d_tuzuk_206_2013_external_faults : externalFaults docIndex d_tuzuk_206_2013 = [] := by decide
 theorem d_tuzuk_206_2013_numbering : orderFaults d_tuzuk_206_2013 = [] := by decide
 theorem d_tuzuk_206_2013_repealed_refs : repealedRefs d_tuzuk_206_2013 = [] := by decide
-theorem d_tuzuk_206_2013_cross_faults : crossFaults d_tuzuk_206_2013 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_206_2013_cross_faults : crossFaults d_tuzuk_206_2013 = [] := by decide
 theorem d_tuzuk_206_2013_cross_repealed : crossRepealed d_tuzuk_206_2013 = [] := by decide
 
 /-- Ambalajlanmış Kaynak Suyu ve İçme Suyu Üretim Tesislerinde Çalışacak Sorumlu Yöneticinin Niteliklerinin ve Çalışma Koşullarının Belirlenmesine İlişkin Kuralları Düzenleyen Tüzük -/

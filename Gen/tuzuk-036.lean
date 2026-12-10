@@ -187,13 +187,13 @@ def d_tuzuk_787_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_787_2008_internal_faults : internalFaults d_tuzuk_787_2008 = [] := by decide
 theorem d_tuzuk_787_2008_external_faults : externalFaults docIndex d_tuzuk_787_2008 = [] := by decide
 theorem d_tuzuk_787_2008_numbering : orderFaults d_tuzuk_787_2008 = [] := by decide
 theorem d_tuzuk_787_2008_repealed_refs : repealedRefs d_tuzuk_787_2008 = [] := by decide
-theorem d_tuzuk_787_2008_cross_faults : crossFaults d_tuzuk_787_2008 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_787_2008_cross_faults : crossFaults d_tuzuk_787_2008 = [] := by decide
 theorem d_tuzuk_787_2008_cross_repealed : crossRepealed d_tuzuk_787_2008 = [] := by decide
 
 /-- 2015 İnşaat Mühendisleri Odası Mesleki Kontrollük Tüzüğü -/
@@ -497,14 +497,14 @@ def d_tuzuk_794_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-302", 4977)],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_794_2023_internal_faults : internalFaults d_tuzuk_794_2023 = [] := by decide
 theorem d_tuzuk_794_2023_external_faults : externalFaults docIndex d_tuzuk_794_2023 = [] := by decide
 theorem d_tuzuk_794_2023_parent_faults : parentFaults docIndex d_tuzuk_794_2023 = [] := by decide
 theorem d_tuzuk_794_2023_numbering : orderFaults d_tuzuk_794_2023 = [] := by decide
 theorem d_tuzuk_794_2023_repealed_refs : repealedRefs d_tuzuk_794_2023 = [] := by decide
-theorem d_tuzuk_794_2023_cross_faults : crossFaults d_tuzuk_794_2023 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_794_2023_cross_faults : crossFaults d_tuzuk_794_2023 = [] := by decide
 theorem d_tuzuk_794_2023_cross_repealed : crossRepealed d_tuzuk_794_2023 = [] := by decide
 
 /-- Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/

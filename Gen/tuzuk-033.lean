@@ -631,14 +631,14 @@ def d_tuzuk_724_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-302", 4977)],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_724_2018_internal_faults : internalFaults d_tuzuk_724_2018 = [] := by decide
 theorem d_tuzuk_724_2018_external_faults : externalFaults docIndex d_tuzuk_724_2018 = [] := by decide
 theorem d_tuzuk_724_2018_parent_faults : parentFaults docIndex d_tuzuk_724_2018 = [] := by decide
 theorem d_tuzuk_724_2018_numbering : orderFaults d_tuzuk_724_2018 = [] := by decide
 theorem d_tuzuk_724_2018_repealed_refs : repealedRefs d_tuzuk_724_2018 = [] := by decide
-theorem d_tuzuk_724_2018_cross_faults : crossFaults d_tuzuk_724_2018 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_724_2018_cross_faults : crossFaults d_tuzuk_724_2018 = [] := by decide
 theorem d_tuzuk_724_2018_cross_repealed : crossRepealed d_tuzuk_724_2018 = [] := by decide
 
 /-- Yapım İşleri İhalelerinde Uygulanacak Esaslar ve Usuller Tüzüğü -/

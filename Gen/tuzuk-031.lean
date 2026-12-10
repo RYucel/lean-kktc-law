@@ -941,13 +941,13 @@ def d_tuzuk_691_2007 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_691_2007_internal_faults : internalFaults d_tuzuk_691_2007 = [] := by decide
 theorem d_tuzuk_691_2007_external_faults : externalFaults docIndex d_tuzuk_691_2007 = [] := by decide
 theorem d_tuzuk_691_2007_numbering : orderFaults d_tuzuk_691_2007 = [] := by decide
 theorem d_tuzuk_691_2007_repealed_refs : repealedRefs d_tuzuk_691_2007 = [] := by decide
-theorem d_tuzuk_691_2007_cross_faults : crossFaults d_tuzuk_691_2007 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_691_2007_cross_faults : crossFaults d_tuzuk_691_2007 = [] := by decide
 theorem d_tuzuk_691_2007_cross_repealed : crossRepealed d_tuzuk_691_2007 = [] := by decide
 
 /-- Radyo ve Televizyon Ruhsat Harçları Tüzüğü -/

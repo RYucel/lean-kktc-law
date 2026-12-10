@@ -1002,7 +1002,7 @@ theorem d_tuzuk_95_2008_internal_faults : internalFaults d_tuzuk_95_2008 = [] :=
 theorem d_tuzuk_95_2008_external_faults : externalFaults docIndex d_tuzuk_95_2008 = [] := by decide
 theorem d_tuzuk_95_2008_numbering : orderFaults d_tuzuk_95_2008 = [] := by decide
 theorem d_tuzuk_95_2008_repealed_refs : repealedRefs d_tuzuk_95_2008 = [] := by decide
-theorem d_tuzuk_95_2008_cross_faults : crossFaults d_tuzuk_95_2008 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_95_2008_cross_faults : crossFaults d_tuzuk_95_2008 = [] := by decide
 theorem d_tuzuk_95_2008_cross_repealed : crossRepealed d_tuzuk_95_2008 = [] := by decide
 
 /-- Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonu Yönetim Kurulu'nun Çalışma Usul ve Esasları Tüzüğü -/

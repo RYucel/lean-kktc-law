@@ -1032,7 +1032,7 @@ theorem d_tuzuk_898_2024_internal_faults : internalFaults d_tuzuk_898_2024 = [] 
 theorem d_tuzuk_898_2024_external_faults : externalFaults docIndex d_tuzuk_898_2024 = [] := by decide
 theorem d_tuzuk_898_2024_numbering : orderFaults d_tuzuk_898_2024 = [] := by decide
 theorem d_tuzuk_898_2024_repealed_refs : repealedRefs d_tuzuk_898_2024 = [] := by decide
-theorem d_tuzuk_898_2024_cross_faults : crossFaults d_tuzuk_898_2024 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_898_2024_cross_faults : crossFaults d_tuzuk_898_2024 = [] := by decide
 theorem d_tuzuk_898_2024_cross_repealed : crossRepealed d_tuzuk_898_2024 = [] := by decide
 
 /-- Hali Araziler (İcarlama ve Yönetim) Usul ve Esasları (Değişiklik) Tüzüğü -/
@@ -1157,7 +1157,7 @@ theorem d_tuzuk_90_2008_internal_faults : internalFaults d_tuzuk_90_2008 = [] :=
 theorem d_tuzuk_90_2008_external_faults : externalFaults docIndex d_tuzuk_90_2008 = [] := by decide
 theorem d_tuzuk_90_2008_numbering : orderFaults d_tuzuk_90_2008 = [] := by decide
 theorem d_tuzuk_90_2008_repealed_refs : repealedRefs d_tuzuk_90_2008 = [] := by decide
-theorem d_tuzuk_90_2008_cross_faults : crossFaults d_tuzuk_90_2008 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_90_2008_cross_faults : crossFaults d_tuzuk_90_2008 = [] := by decide
 theorem d_tuzuk_90_2008_cross_repealed : crossRepealed d_tuzuk_90_2008 = [] := by decide
 
 /-- Devlet İhale (Değişiklik) Tüzüğü -/
@@ -1221,7 +1221,7 @@ theorem d_tuzuk_90_2015_internal_faults : internalFaults d_tuzuk_90_2015 = [] :=
 theorem d_tuzuk_90_2015_external_faults : externalFaults docIndex d_tuzuk_90_2015 = [] := by decide
 theorem d_tuzuk_90_2015_numbering : orderFaults d_tuzuk_90_2015 = [] := by decide
 theorem d_tuzuk_90_2015_repealed_refs : repealedRefs d_tuzuk_90_2015 = [] := by decide
-theorem d_tuzuk_90_2015_cross_faults : crossFaults d_tuzuk_90_2015 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_90_2015_cross_faults : crossFaults d_tuzuk_90_2015 = [] := by decide
 theorem d_tuzuk_90_2015_cross_repealed : crossRepealed d_tuzuk_90_2015 = [] := by decide
 
 /-- Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü -/

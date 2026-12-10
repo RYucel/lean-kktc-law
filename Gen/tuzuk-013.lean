@@ -393,13 +393,13 @@ def d_tuzuk_294_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_294_2009_internal_faults : internalFaults d_tuzuk_294_2009 = [] := by decide
 theorem d_tuzuk_294_2009_external_faults : externalFaults docIndex d_tuzuk_294_2009 = [] := by decide
 theorem d_tuzuk_294_2009_numbering : orderFaults d_tuzuk_294_2009 = [] := by decide
 theorem d_tuzuk_294_2009_repealed_refs : repealedRefs d_tuzuk_294_2009 = [] := by decide
-theorem d_tuzuk_294_2009_cross_faults : crossFaults d_tuzuk_294_2009 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_294_2009_cross_faults : crossFaults d_tuzuk_294_2009 = [] := by decide
 theorem d_tuzuk_294_2009_cross_repealed : crossRepealed d_tuzuk_294_2009 = [] := by decide
 
 /-- Yurt Dışında Görev Yapan Dışişleri Dairesi Personeline Verilecek Ek Ödenekler Tüzüğü -/
@@ -1144,13 +1144,13 @@ def d_tuzuk_304_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40), ("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:34", 31)] }
+    crossRefs := [("body:3", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41), ("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:34", 31)] }
 
 theorem d_tuzuk_304_2023_internal_faults : internalFaults d_tuzuk_304_2023 = [] := by decide
 theorem d_tuzuk_304_2023_external_faults : externalFaults docIndex d_tuzuk_304_2023 = [] := by decide
 theorem d_tuzuk_304_2023_numbering : orderFaults d_tuzuk_304_2023 = [] := by decide
 theorem d_tuzuk_304_2023_repealed_refs : repealedRefs d_tuzuk_304_2023 = [] := by decide
-theorem d_tuzuk_304_2023_cross_faults : crossFaults d_tuzuk_304_2023 = [("body:3", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_304_2023_cross_faults : crossFaults d_tuzuk_304_2023 = [] := by decide
 theorem d_tuzuk_304_2023_cross_repealed : crossRepealed d_tuzuk_304_2023 = [] := by decide
 
 /-- KKTC Kalkınma Bankası Krediler (Değişiklik) Tüzüğü -/

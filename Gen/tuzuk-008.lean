@@ -22,7 +22,7 @@ theorem d_tuzuk_192_2024_internal_faults : internalFaults d_tuzuk_192_2024 = [] 
 theorem d_tuzuk_192_2024_external_faults : externalFaults docIndex d_tuzuk_192_2024 = [] := by decide
 theorem d_tuzuk_192_2024_numbering : orderFaults d_tuzuk_192_2024 = [] := by decide
 theorem d_tuzuk_192_2024_repealed_refs : repealedRefs d_tuzuk_192_2024 = [] := by decide
-theorem d_tuzuk_192_2024_cross_faults : crossFaults d_tuzuk_192_2024 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_192_2024_cross_faults : crossFaults d_tuzuk_192_2024 = [] := by decide
 theorem d_tuzuk_192_2024_cross_repealed : crossRepealed d_tuzuk_192_2024 = [] := by decide
 
 /-- Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar ( Değişiklik ) Tüzüğü -/

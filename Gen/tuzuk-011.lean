@@ -133,13 +133,13 @@ def d_tuzuk_247_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_247_2008_internal_faults : internalFaults d_tuzuk_247_2008 = [] := by decide
 theorem d_tuzuk_247_2008_external_faults : externalFaults docIndex d_tuzuk_247_2008 = [] := by decide
 theorem d_tuzuk_247_2008_numbering : orderFaults d_tuzuk_247_2008 = [] := by decide
 theorem d_tuzuk_247_2008_repealed_refs : repealedRefs d_tuzuk_247_2008 = [] := by decide
-theorem d_tuzuk_247_2008_cross_faults : crossFaults d_tuzuk_247_2008 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_247_2008_cross_faults : crossFaults d_tuzuk_247_2008 = [] := by decide
 theorem d_tuzuk_247_2008_cross_repealed : crossRepealed d_tuzuk_247_2008 = [] := by decide
 
 /-- 2009 Bakanlıklara Bağlı Kadrolar (Değişiklik) Tüzüğü -/
@@ -484,13 +484,13 @@ def d_tuzuk_253_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_253_2009_internal_faults : internalFaults d_tuzuk_253_2009 = [] := by decide
 theorem d_tuzuk_253_2009_external_faults : externalFaults docIndex d_tuzuk_253_2009 = [] := by decide
 theorem d_tuzuk_253_2009_numbering : orderFaults d_tuzuk_253_2009 = [] := by decide
 theorem d_tuzuk_253_2009_repealed_refs : repealedRefs d_tuzuk_253_2009 = [] := by decide
-theorem d_tuzuk_253_2009_cross_faults : crossFaults d_tuzuk_253_2009 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_253_2009_cross_faults : crossFaults d_tuzuk_253_2009 = [] := by decide
 theorem d_tuzuk_253_2009_cross_repealed : crossRepealed d_tuzuk_253_2009 = [] := by decide
 
 /-- Milli Arşiv ve Araştırma Dairesi "Milli Arşiv Kurulu Çalışma Esasları ve İşlemleri (Değişiklik) Tüzüğü -/
@@ -1009,13 +1009,13 @@ def d_tuzuk_264_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_264_2020_internal_faults : internalFaults d_tuzuk_264_2020 = [] := by decide
 theorem d_tuzuk_264_2020_external_faults : externalFaults docIndex d_tuzuk_264_2020 = [] := by decide
 theorem d_tuzuk_264_2020_numbering : orderFaults d_tuzuk_264_2020 = [] := by decide
 theorem d_tuzuk_264_2020_repealed_refs : repealedRefs d_tuzuk_264_2020 = [] := by decide
-theorem d_tuzuk_264_2020_cross_faults : crossFaults d_tuzuk_264_2020 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_264_2020_cross_faults : crossFaults d_tuzuk_264_2020 = [] := by decide
 theorem d_tuzuk_264_2020_cross_repealed : crossRepealed d_tuzuk_264_2020 = [] := by decide
 
 /-- Kısmi Sokağa Çıkma Yasağı Emirnamesi -/

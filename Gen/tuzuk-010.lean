@@ -450,13 +450,13 @@ def d_tuzuk_230_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_230_2009_internal_faults : internalFaults d_tuzuk_230_2009 = [] := by decide
 theorem d_tuzuk_230_2009_external_faults : externalFaults docIndex d_tuzuk_230_2009 = [] := by decide
 theorem d_tuzuk_230_2009_numbering : orderFaults d_tuzuk_230_2009 = [] := by decide
 theorem d_tuzuk_230_2009_repealed_refs : repealedRefs d_tuzuk_230_2009 = [] := by decide
-theorem d_tuzuk_230_2009_cross_faults : crossFaults d_tuzuk_230_2009 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_230_2009_cross_faults : crossFaults d_tuzuk_230_2009 = [] := by decide
 theorem d_tuzuk_230_2009_cross_repealed : crossRepealed d_tuzuk_230_2009 = [] := by decide
 
 /-- Yolcu Taşıyan Araç Mesleki Sürücü Belgesi verilmesi ve Uyulması Gereken Kurallar Tüzüğü -/

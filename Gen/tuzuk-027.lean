@@ -781,13 +781,13 @@ def d_tuzuk_592_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_592_2008_internal_faults : internalFaults d_tuzuk_592_2008 = [] := by decide
 theorem d_tuzuk_592_2008_external_faults : externalFaults docIndex d_tuzuk_592_2008 = [] := by decide
 theorem d_tuzuk_592_2008_numbering : orderFaults d_tuzuk_592_2008 = [] := by decide
 theorem d_tuzuk_592_2008_repealed_refs : repealedRefs d_tuzuk_592_2008 = [] := by decide
-theorem d_tuzuk_592_2008_cross_faults : crossFaults d_tuzuk_592_2008 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_592_2008_cross_faults : crossFaults d_tuzuk_592_2008 = [] := by decide
 theorem d_tuzuk_592_2008_cross_repealed : crossRepealed d_tuzuk_592_2008 = [] := by decide
 
 /-- Diplomatik Misyon Üyelerinin Kaydı (Değişiklik) Tüzüğü -/
@@ -875,13 +875,13 @@ def d_tuzuk_595_2013 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_595_2013_internal_faults : internalFaults d_tuzuk_595_2013 = [] := by decide
 theorem d_tuzuk_595_2013_external_faults : externalFaults docIndex d_tuzuk_595_2013 = [] := by decide
 theorem d_tuzuk_595_2013_numbering : orderFaults d_tuzuk_595_2013 = [] := by decide
 theorem d_tuzuk_595_2013_repealed_refs : repealedRefs d_tuzuk_595_2013 = [] := by decide
-theorem d_tuzuk_595_2013_cross_faults : crossFaults d_tuzuk_595_2013 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_595_2013_cross_faults : crossFaults d_tuzuk_595_2013 = [] := by decide
 theorem d_tuzuk_595_2013_cross_repealed : crossRepealed d_tuzuk_595_2013 = [] := by decide
 
 /-- Su Ürünleri Perakende Satış Tüzüğü -/

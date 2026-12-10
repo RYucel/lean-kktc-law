@@ -741,7 +741,7 @@ theorem d_tuzuk_86_2008_internal_faults : internalFaults d_tuzuk_86_2008 = [] :=
 theorem d_tuzuk_86_2008_external_faults : externalFaults docIndex d_tuzuk_86_2008 = [] := by decide
 theorem d_tuzuk_86_2008_numbering : orderFaults d_tuzuk_86_2008 = [] := by decide
 theorem d_tuzuk_86_2008_repealed_refs : repealedRefs d_tuzuk_86_2008 = [] := by decide
-theorem d_tuzuk_86_2008_cross_faults : crossFaults d_tuzuk_86_2008 = [("body:1", "yasa-fasil-171", "body:44"), ("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_86_2008_cross_faults : crossFaults d_tuzuk_86_2008 = [] := by decide
 theorem d_tuzuk_86_2008_cross_repealed : crossRepealed d_tuzuk_86_2008 = [] := by decide
 
 /-- KTMMOB Elektrik Mühendisliği Mesleki Hizmet ve Denetim Tüzüğü -/

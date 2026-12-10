@@ -83,7 +83,7 @@ theorem d_tuzuk_736_2012_internal_faults : internalFaults d_tuzuk_736_2012 = [("
 theorem d_tuzuk_736_2012_external_faults : externalFaults docIndex d_tuzuk_736_2012 = [] := by decide
 theorem d_tuzuk_736_2012_numbering : orderFaults d_tuzuk_736_2012 = [] := by decide
 theorem d_tuzuk_736_2012_repealed_refs : repealedRefs d_tuzuk_736_2012 = [] := by decide
-theorem d_tuzuk_736_2012_cross_faults : crossFaults d_tuzuk_736_2012 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_736_2012_cross_faults : crossFaults d_tuzuk_736_2012 = [] := by decide
 theorem d_tuzuk_736_2012_cross_repealed : crossRepealed d_tuzuk_736_2012 = [] := by decide
 
 /-- Orman Yangınlarını Önleme ve Mücadele (Değişiklik) Tüzüğü -/
@@ -405,13 +405,13 @@ def d_tuzuk_740_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_740_2008_internal_faults : internalFaults d_tuzuk_740_2008 = [] := by decide
 theorem d_tuzuk_740_2008_external_faults : externalFaults docIndex d_tuzuk_740_2008 = [] := by decide
 theorem d_tuzuk_740_2008_numbering : orderFaults d_tuzuk_740_2008 = [] := by decide
 theorem d_tuzuk_740_2008_repealed_refs : repealedRefs d_tuzuk_740_2008 = [] := by decide
-theorem d_tuzuk_740_2008_cross_faults : crossFaults d_tuzuk_740_2008 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_740_2008_cross_faults : crossFaults d_tuzuk_740_2008 = [] := by decide
 theorem d_tuzuk_740_2008_cross_repealed : crossRepealed d_tuzuk_740_2008 = [] := by decide
 
 /-- Avukat Harçları (Değişiklik) Tüzüğü -/

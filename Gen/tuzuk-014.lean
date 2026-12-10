@@ -459,13 +459,13 @@ def d_tuzuk_317_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_317_2009_internal_faults : internalFaults d_tuzuk_317_2009 = [] := by decide
 theorem d_tuzuk_317_2009_external_faults : externalFaults docIndex d_tuzuk_317_2009 = [] := by decide
 theorem d_tuzuk_317_2009_numbering : orderFaults d_tuzuk_317_2009 = [] := by decide
 theorem d_tuzuk_317_2009_repealed_refs : repealedRefs d_tuzuk_317_2009 = [] := by decide
-theorem d_tuzuk_317_2009_cross_faults : crossFaults d_tuzuk_317_2009 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_317_2009_cross_faults : crossFaults d_tuzuk_317_2009 = [] := by decide
 theorem d_tuzuk_317_2009_cross_repealed : crossRepealed d_tuzuk_317_2009 = [] := by decide
 
 /-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
@@ -1092,13 +1092,13 @@ def d_tuzuk_33_2009 : Instr :=
     internalRefs := [("body:3", "body:20", 4)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41)] }
 
 theorem d_tuzuk_33_2009_internal_faults : internalFaults d_tuzuk_33_2009 = [("body:3", "body:20")] := by decide
 theorem d_tuzuk_33_2009_external_faults : externalFaults docIndex d_tuzuk_33_2009 = [] := by decide
 theorem d_tuzuk_33_2009_numbering : orderFaults d_tuzuk_33_2009 = [] := by decide
 theorem d_tuzuk_33_2009_repealed_refs : repealedRefs d_tuzuk_33_2009 = [] := by decide
-theorem d_tuzuk_33_2009_cross_faults : crossFaults d_tuzuk_33_2009 = [("baslangic", "yasa-fasil-302", "body:43")] := by decide
+theorem d_tuzuk_33_2009_cross_faults : crossFaults d_tuzuk_33_2009 = [] := by decide
 theorem d_tuzuk_33_2009_cross_repealed : crossRepealed d_tuzuk_33_2009 = [] := by decide
 
 /-- 2025 Mahkeme Harçlar (Değişiklik) Tüzüğü -/
