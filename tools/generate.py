@@ -432,7 +432,7 @@ def write_sections(kktc: Path, scope: list[Doc]) -> None:
         (sec_dir / f"{mod}.lean").write_text("\n".join(head + body + ["end KKTCLaw.Sec\n"]), encoding="utf-8")
         mods.append(mod)
     (kktc / "Sec.lean").write_text(
-        "/-! tools/generate.py tarafından üretildi. Her belgenin madde listesi. -/\n"
+        "-- tools/generate.py tarafından üretildi. Her belgenin madde listesi.\n"
         + "".join(f"import KKTCLaw.Sec.{m}\n" for m in mods), encoding="utf-8")
 
 
