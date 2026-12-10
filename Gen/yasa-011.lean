@@ -59,15 +59,17 @@ theorem d_yasa_57_1977_cross_repealed : crossRepealed d_yasa_57_1977 = [] := by 
 def d_yasa_57_1987 : Instr :=
   { id := "yasa-57-1987",
     sections := Sec.s_yasa_57_1987,
-    internalRefs := [("body:63", "body:15", 14), ("body:90", "body:52", 49), ("body:94", "body:90", 86), ("body:95", "body:10", 9)],
+    internalRefs := [("body:63", "body:15", 96), ("body:90", "body:52", 48), ("body:94", "body:90", 85), ("body:95", "body:10", 9)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:27", "yasa-7-1979", Sec.s_yasa_7_1979, "body:24A", 19)] }
 
-theorem d_yasa_57_1987_internal_faults : internalFaults d_yasa_57_1987 = [] := by decide
+theorem d_yasa_57_1987_internal_faults : internalFaults d_yasa_57_1987 = [("body:63", "body:15")] := by decide
 theorem d_yasa_57_1987_external_faults : externalFaults docIndex d_yasa_57_1987 = [] := by decide
 theorem d_yasa_57_1987_numbering : orderFaults d_yasa_57_1987 = [] := by decide
 theorem d_yasa_57_1987_repealed_refs : repealedRefs d_yasa_57_1987 = [] := by decide
+theorem d_yasa_57_1987_cross_faults : crossFaults d_yasa_57_1987 = [] := by decide
+theorem d_yasa_57_1987_cross_repealed : crossRepealed d_yasa_57_1987 = [] := by decide
 
 /-- Temel Sağlık Hizmetleri Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası -/
 def d_yasa_57_1989 : Instr :=
@@ -758,7 +760,7 @@ def d_yasa_60_2010 : Instr :=
     internalRefs := [("body:2", "body:64", 63), ("body:2", "body:8", 7), ("body:9", "body:8", 7), ("body:9", "body:8", 7), ("body:14", "body:13", 12), ("body:18", "body:13", 12), ("body:18", "body:13", 12), ("body:18", "body:13", 12), ("body:19", "body:13", 12), ("body:20", "body:13", 12), ("body:21", "body:27", 26), ("body:21", "body:25", 24), ("body:44", "body:18", 17), ("body:50", "body:51", 50), ("body:51", "body:39", 38), ("body:58", "body:13", 12), ("body:59", "body:13", 12), ("body:59", "body:13", 12), ("body:60", "body:45", 44), ("body:60", "body:13", 12), ("body:61", "body:13", 12), ("body:61", "body:13", 12), ("body:61", "body:66", 65), ("body:66", "body:12", 11), ("body:66", "body:13", 12), ("body:66", "body:16", 15), ("body:66", "body:20", 19), ("body:66", "body:21", 20), ("body:66", "body:26", 25), ("body:66", "body:39", 38), ("body:66", "body:48", 47), ("body:66", "body:61", 60), ("body:66", "body:62", 61), ("body:66", "body:71", 70), ("body:66", "body:72", 71), ("body:66", "body:73", 72), ("body:66", "body:78", 77), ("body:67", "body:13", 12), ("body:68", "body:13", 12), ("body:68", "body:13", 12), ("body:78", "body:70", 69), ("body:78", "body:22", 21), ("body:78", "body:13", 12), ("body:78", "body:18", 17), ("body:78", "body:18", 17), ("body:78", "body:26", 25), ("body:78", "body:21", 20), ("body:78", "body:61", 60), ("body:78", "body:62", 61)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:67", "yasa-fasil-333", Sec.s_yasa_fasil_333, "body:4", 2), ("body:78", "yasa-19-1963", Sec.s_yasa_19_1963, "body:4", 3)] }
+    crossRefs := [("body:67", "yasa-fasil-333", Sec.s_yasa_fasil_333, "body:4", 3), ("body:78", "yasa-19-1963", Sec.s_yasa_19_1963, "body:4", 3)] }
 
 theorem d_yasa_60_2010_internal_faults : internalFaults d_yasa_60_2010 = [] := by decide
 theorem d_yasa_60_2010_external_faults : externalFaults docIndex d_yasa_60_2010 = [] := by decide

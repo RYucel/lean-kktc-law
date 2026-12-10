@@ -71,11 +71,6 @@
    "title": "Öğretmen Kadrolarının Eğitim ve Öğretim Kurum ve Kuruluşlarına Dağılımı Tüzüğü"
   },
   {
-   "doc": "tuzuk-143-2025",
-   "kept": "tuzuk-gazilik-karti-ile-gazi-yakini-kartina-iliskin-tuzuk",
-   "title": "Gazilik Kartı ile Gazi Yakını Kartına İlişkin Tüzük"
-  },
-  {
    "doc": "tuzuk-155-2015",
    "kept": "tuzuk-atik-yakma-tuzugu",
    "title": "Atık Yakma Tüzüğü"
@@ -331,9 +326,14 @@
    "title": "Motorlu Taşıt Egzoz Emisyon Kontrolü Tüzüğü"
   },
   {
-   "doc": "tuzuk-588-2021",
-   "kept": "tuzuk-meslek-kurslari-tuzugu",
-   "title": "Meslek Kursları Tüzüğü"
+   "doc": "tuzuk-597-2001",
+   "kept": "tuzuk-2001-izinlerin-kullanimi-ve-uygulanacak-yontem-ile-ilgili-us",
+   "title": "2001 İzinlerin Kullanımı ve Uygulanacak Yöntem ile İlgili Usül ve Esaslar Tüzüğü"
+  },
+  {
+   "doc": "tuzuk-676-2019",
+   "kept": "tuzuk-885-2024",
+   "title": "İnşaat İşlerinde İş Sağlığı ve Güvenliği Tüzüğü"
   },
   {
    "doc": "tuzuk-694-2014",
@@ -347,7 +347,7 @@
   },
   {
    "doc": "tuzuk-713-2022",
-   "kept": "tuzuk-341-2025",
+   "kept": "tuzuk-1102-2018",
    "title": "2022 Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarlar) Tüzüğü"
   },
   {
@@ -424,6 +424,11 @@
    "doc": "tuzuk-951-2026",
    "kept": "tuzuk-satranc-federasyonu-calisma-usul-ve-esaslari-tuzugu",
    "title": "Satranç Federasyonu Çalışma, Usul ve Esasları Tüzüğü"
+  },
+  {
+   "doc": "tuzuk-birlestirilmis",
+   "kept": "tuzuk-1997-yuksek-idare-mahkemesi-tuzugu",
+   "title": "1997 Yüksek İdare Mahkemesi Tüzüğü"
   },
   {
    "doc": "yasa-18-2009",
@@ -544,9 +549,7 @@
     {
      "id": "tuzuk-73-2023",
      "date": "2023-01-27",
-     "articles": [
-      "2"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-477-2024",
@@ -580,9 +583,7 @@
     {
      "id": "tuzuk-258-2024",
      "date": "2024-03-18",
-     "articles": [
-      "6"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-462-2024",
@@ -782,9 +783,7 @@
     {
      "id": "tuzuk-655-2026",
      "date": "2026-07-17",
-     "articles": [
-      "4"
-     ]
+     "articles": []
     }
    ]
   },
@@ -885,16 +884,16 @@
     {
      "id": "tuzuk-870-2021",
      "date": "2021-11-23",
-     "articles": [
-      "5"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-208-2024",
      "date": "2024-02-29",
      "articles": [
+      "6",
       "8",
-      "11"
+      "11",
+      "20"
      ]
     },
     {
@@ -913,13 +912,7 @@
     {
      "id": "tuzuk-461-2026",
      "date": "2026-05-25",
-     "articles": [
-      "2",
-      "6",
-      "7",
-      "16",
-      "17"
-     ]
+     "articles": []
     }
    ]
   },
@@ -1380,9 +1373,7 @@
     {
      "id": "tuzuk-73-2023",
      "date": "2023-01-27",
-     "articles": [
-      "2"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-477-2024",
@@ -1558,9 +1549,7 @@
     {
      "id": "tuzuk-853-2025",
      "date": "2025-10-14",
-     "articles": [
-      "9"
-     ]
+     "articles": []
     }
    ]
   },
@@ -2354,7 +2343,10 @@
     {
      "id": "tuzuk-1143-2026",
      "date": "2026-11-25",
-     "articles": []
+     "articles": [
+      "7",
+      "16"
+     ]
     }
    ]
   },
@@ -2397,9 +2389,7 @@
     {
      "id": "tuzuk-385-2025",
      "date": "2025-05-15",
-     "articles": [
-      "3"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-186-2026",
@@ -2424,6 +2414,7 @@
      "date": "2024-09-21",
      "articles": [
       "6",
+      "7",
       "9",
       "11",
       "12"
@@ -2485,12 +2476,7 @@
     {
      "id": "tuzuk-555-2024",
      "date": "2024-06-27",
-     "articles": [
-      "9",
-      "37",
-      "38",
-      "43"
-     ]
+     "articles": []
     }
    ]
   },
@@ -2806,9 +2792,7 @@
     {
      "id": "tuzuk-1057-2025",
      "date": "2025-12-26",
-     "articles": [
-      "63"
-     ]
+     "articles": []
     }
    ]
   },
@@ -3618,20 +3602,12 @@
     {
      "id": "tuzuk-492-2022",
      "date": "2022-06-30",
-     "articles": [
-      "9"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-47-2025",
      "date": "2025-01-15",
-     "articles": [
-      "13",
-      "16",
-      "17",
-      "18",
-      "19"
-     ]
+     "articles": []
     }
    ]
   },
@@ -3953,9 +3929,7 @@
     {
      "id": "tuzuk-362-2006",
      "date": "2006-06-15",
-     "articles": [
-      "26"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-752-2006",
@@ -4187,14 +4161,7 @@
     {
      "id": "tuzuk-286-2024",
      "date": "2024-03-26",
-     "articles": [
-      "12",
-      "13",
-      "19",
-      "22",
-      "23",
-      "25"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-475-2024",
@@ -4245,9 +4212,7 @@
     {
      "id": "tuzuk-619-2025",
      "date": "2025-08-15",
-     "articles": [
-      "5"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-918-2025",
@@ -4654,12 +4619,7 @@
     {
      "id": "tuzuk-682-2006",
      "date": "2006-12-11",
-     "articles": [
-      "5",
-      "10",
-      "11",
-      "31"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-567-2007",
@@ -4757,16 +4717,16 @@
     {
      "id": "tuzuk-870-2021",
      "date": "2021-11-23",
-     "articles": [
-      "5"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-208-2024",
      "date": "2024-02-29",
      "articles": [
+      "6",
       "8",
-      "11"
+      "11",
+      "20"
      ]
     },
     {
@@ -4785,13 +4745,7 @@
     {
      "id": "tuzuk-461-2026",
      "date": "2026-05-25",
-     "articles": [
-      "2",
-      "6",
-      "7",
-      "16",
-      "17"
-     ]
+     "articles": []
     }
    ]
   },
@@ -4930,9 +4884,7 @@
     {
      "id": "tuzuk-589-2022",
      "date": "2022-08-05",
-     "articles": [
-      "2"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-745-2023",
@@ -5027,10 +4979,7 @@
     {
      "id": "tuzuk-128-2025",
      "date": "2025-02-04",
-     "articles": [
-      "13",
-      "21"
-     ]
+     "articles": []
     }
    ]
   },
@@ -5118,6 +5067,100 @@
     {
      "id": "tuzuk-193-2017",
      "date": "2017-03-30",
+     "articles": []
+    }
+   ]
+  },
+  {
+   "doc": "tuzuk-713-2006",
+   "title": "Avukat Harçları Tüzüğü",
+   "amendments": [
+    {
+     "id": "tuzuk-928-2007",
+     "date": "2007-12-24",
+     "articles": []
+    },
+    {
+     "id": "tuzuk-846-2009",
+     "date": "2009-12-17",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-740-2010",
+     "date": "2010-12-21",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-680-2011",
+     "date": "2011-12-27",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-699-2012",
+     "date": "2012-12-25",
+     "articles": []
+    },
+    {
+     "id": "tuzuk-70-2014",
+     "date": "2014-02-11",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-37-2015",
+     "date": "2015-01-20",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-46-2016",
+     "date": "2016-01-21",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-38-2017",
+     "date": "2017-01-11",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-176-2018",
+     "date": "2018-02-28",
+     "articles": []
+    },
+    {
+     "id": "tuzuk-1073-2018",
+     "date": "2018-12-27",
+     "articles": []
+    },
+    {
+     "id": "tuzuk-971-2019",
+     "date": "2019-12-31",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-62-2023",
+     "date": "2023-01-27",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "id": "tuzuk-126-2024",
+     "date": "2024-02-13",
      "articles": []
     }
    ]
@@ -5263,9 +5306,7 @@
     {
      "id": "tuzuk-638-2021",
      "date": "2021-08-25",
-     "articles": [
-      "51"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-627-2022",
@@ -5502,10 +5543,7 @@
     {
      "id": "tuzuk-185-2026",
      "date": "2026-02-19",
-     "articles": [
-      "6",
-      "8"
-     ]
+     "articles": []
     }
    ]
   },
@@ -5570,9 +5608,7 @@
     {
      "id": "tuzuk-538-2021",
      "date": "2021-07-14",
-     "articles": [
-      "5"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-484-2022",
@@ -5867,9 +5903,7 @@
     {
      "id": "tuzuk-1124-2024",
      "date": "2024-12-30",
-     "articles": [
-      "6"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-638-2025",
@@ -5954,23 +5988,17 @@
     {
      "id": "tuzuk-651-22",
      "date": "2022-08-24",
-     "articles": [
-      "10"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-230-2023",
      "date": "2023-03-30",
-     "articles": [
-      "7"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-149-2024",
      "date": "2024-02-13",
-     "articles": [
-      "7"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-45-2026",
@@ -6128,9 +6156,7 @@
     {
      "id": "tuzuk-892-2021",
      "date": "2021-11-25",
-     "articles": [
-      "14"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-1119-2024",
@@ -6151,9 +6177,7 @@
     {
      "id": "tuzuk-803-2026",
      "date": "2026-08-27",
-     "articles": [
-      "15"
-     ]
+     "articles": []
     }
    ]
   },
@@ -6215,9 +6239,7 @@
     {
      "id": "tuzuk-233-2023",
      "date": "2023-03-30",
-     "articles": [
-      "5"
-     ]
+     "articles": []
     }
    ]
   },
@@ -6273,9 +6295,7 @@
     {
      "id": "tuzuk-231-2023",
      "date": "2023-11-02",
-     "articles": [
-      "4"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-989-2023",
@@ -6300,12 +6320,7 @@
     {
      "id": "tuzuk-295-2025",
      "date": "2025-04-10",
-     "articles": [
-      "2",
-      "5",
-      "7",
-      "19"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-794-2025",
@@ -6336,9 +6351,7 @@
     {
      "id": "tuzuk-233-2023",
      "date": "2023-03-30",
-     "articles": [
-      "5"
-     ]
+     "articles": []
     }
    ]
   },
@@ -6354,9 +6367,7 @@
     {
      "id": "tuzuk-594-2026",
      "date": "2026-07-03",
-     "articles": [
-      "5"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-654-2026",
@@ -6497,17 +6508,12 @@
     {
      "id": "tuzuk-85-2023",
      "date": "2023-01-27",
-     "articles": [
-      "2",
-      "3"
-     ]
+     "articles": []
     },
     {
      "id": "tuzuk-134-2024",
      "date": "2024-02-13",
-     "articles": [
-      "2"
-     ]
+     "articles": []
     }
    ]
   },
@@ -6518,10 +6524,7 @@
     {
      "id": "tuzuk-185-2026",
      "date": "2026-02-19",
-     "articles": [
-      "6",
-      "8"
-     ]
+     "articles": []
     }
    ]
   },
@@ -6697,9 +6700,7 @@
     {
      "id": "tuzuk-655-2026",
      "date": "2026-07-17",
-     "articles": [
-      "4"
-     ]
+     "articles": []
     }
    ]
   }
@@ -6876,10 +6877,6 @@
   {
    "doc": "tuzuk-1024-2020",
    "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri için Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-1024-2026",
-   "title": "Cezaevi (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-1025-2020",
@@ -7498,10 +7495,6 @@
    "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-136-2014",
-   "title": "KKTC Herkes İçin Spor Federasyonu Tüzüğü"
-  },
-  {
    "doc": "tuzuk-136-2016",
    "title": "Maden, Metalurji, Jeoloji, Jeofizik ve Petrol Mühendisleri Mesleki Hizmet ve Denetim (Değişiklik) Tüzüğü"
   },
@@ -7872,10 +7865,6 @@
   {
    "doc": "tuzuk-163-2016",
    "title": "Yabancılar ve Muhaceret (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-164-1979",
-   "title": "Teknik Kurulların Çalışma Usul ve Esasları Tüzüğü"
   },
   {
    "doc": "tuzuk-164-2006",
@@ -9078,10 +9067,6 @@
    "title": "Doğu Akdeniz Ünivesitesi Yönetsel Hizmetler Personelinin Kadro ve Çalışma (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-251-2006",
-   "title": "Ortaokulları ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-251-2009",
    "title": "Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü"
   },
@@ -9290,10 +9275,6 @@
    "title": "İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-275-2006",
-   "title": "Petrol Ürünlerini Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-275-2009",
    "title": "Kamu Sağlık Çalışanları Ek Çalışma ve Nöbet Ödeneği Tüzüğü"
   },
@@ -9442,10 +9423,6 @@
    "title": "Yatırımların Teşvik ve Yönlendirilmesine İlişkin ( Değişiklik ) Tüzüğü"
   },
   {
-   "doc": "tuzuk-284-2006",
-   "title": "Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-284-2011",
    "title": "2011 Vadili Belediyesi Vidanjör Ücreti (Değişiklik) Tüzüğü"
   },
@@ -9566,10 +9543,6 @@
    "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-295-2006",
-   "title": "2006 Taşınmaz Mal Komisyonu (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-295-2009",
    "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü"
   },
@@ -9580,14 +9553,6 @@
   {
    "doc": "tuzuk-295-2014",
    "title": "Yetkilendirme, Numaralandırma ve Spektrum Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-295-2025",
-   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-296-2006",
-   "title": "Sosyal Yardımlar (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-296-2007",
@@ -9612,10 +9577,6 @@
   {
    "doc": "tuzuk-296-2019",
    "title": "Yapım İşleri İhalelerinde Uygulanacak Esaslar ve Usuller (Değişikler) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-297-2006",
-   "title": "Ortaokulları ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-297-2008",
@@ -9690,14 +9651,6 @@
    "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-304-2006",
-   "title": "Vakıflar İdaresi ve Bağlı İşletmelerinin Satınalma, İhale ve İnşaat Hizmetleri Temin Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-305-2006",
-   "title": "KKTC Kalkınma Bankası Krediler (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-305-2008",
    "title": "Yatırımların Teşviki ve Yönlendirilmesine İlişkin ( Değişiklik ) Tüzüğü"
   },
@@ -9736,10 +9689,6 @@
   {
    "doc": "tuzuk-308-2013",
    "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-309-2006",
-   "title": "Gümrük Vergileri Tarife (Muafiyet) (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-309-2009",
@@ -9876,10 +9825,6 @@
   {
    "doc": "tuzuk-325-2014",
    "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-326-2006",
-   "title": "KKTC Yükseköğretim Kurumları Öğrenci Kayıt ve Kabul Koşulları Tüzüğü"
   },
   {
    "doc": "tuzuk-326-2013",
@@ -10098,10 +10043,6 @@
    "title": "İş (Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-341-2006",
-   "title": "2001 İzinlerin Kullanımı ve Uygulanacak Yöntem ile İlgili Usul ve Esaslar (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-341-2008",
    "title": "2008 Akdoğan Belediyesi, Vidanjör Ücreti (Değişiklik) Tüzüğü"
   },
@@ -10190,10 +10131,6 @@
    "title": "Kıbrıs Türk Tabipleri Uzmanlık Denkliğinin Verilmesini Düzenleyen (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-349-2011",
-   "title": "Uyuşturucu Maddeler Yasası Madde 13 b Tahtında Emirname"
-  },
-  {
    "doc": "tuzuk-349-2012",
    "title": "Kamu Taşımacılığında Kullanılan Motorlu Araçların Sağ Tarafında Bulunan Kapıların Manuel Tehlike Çıkış Kapısı Olarak Kullanımı (Değişiklik) Tüzüğü"
   },
@@ -10266,10 +10203,6 @@
    "title": "2008 Tatlısu Belediyesi, Temizlik ve Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-359-2006",
-   "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-359-2008",
    "title": "2008 Tatlısu Belediyesi, İhale (Değişiklik) Tüzüğü"
   },
@@ -10284,10 +10217,6 @@
   {
    "doc": "tuzuk-360-2008",
    "title": "2008 Tatlısu Belediyesi, İçme Suyu (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-362-2006",
-   "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-362-2015",
@@ -10398,10 +10327,6 @@
    "title": "Serbest Liman ve Bölge Güvenlik Koruma ve Denetim (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-374-2006",
-   "title": "Kuzey Kıbrıs Türk Cumhuriyeti'nde İkamet Etmeyen Yolculara Tanınan İhracat İstisnası (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-374-2011",
    "title": "Serdarlı Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü"
   },
@@ -10436,10 +10361,6 @@
   {
    "doc": "tuzuk-376-2005",
    "title": "Serbest Liman ve Bölge Çalışma Koşulları (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-376-2006",
-   "title": "Motorlu Araçlara Özel Tahsisli Plaka Verilmesi Esas ve Usulleri (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-376-2011",
@@ -10504,10 +10425,6 @@
   {
    "doc": "tuzuk-381-1959",
    "title": "Subsidiary Legislation"
-  },
-  {
-   "doc": "tuzuk-381-2006",
-   "title": "2006 Yargıç Yetkileri ve Ağır Ceza Mahkemelerinin Tazminatla İlgili Yetki Miktarını Düzenleyen Tüzük"
   },
   {
    "doc": "tuzuk-381-2016",
@@ -10858,14 +10775,6 @@
    "title": "Onaylanmış Kuruluşlar ve Uygunluk Değerlendirme Kuruluşları Tüzüğü"
   },
   {
-   "doc": "tuzuk-410-2006-ilga-761-2006",
-   "title": "Telekomünikasyon Hizmetleri (Genel Telefon, Telgraf, Teleks ve Teleteks) Ücretleri ve Telefon/Teleks Tesis ve Nakil Ücretleri (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-411-2006",
-   "title": "Telekomünikasyon Dairesi, Geniş Band Kablosuz Erişim Hizmetleri Tüzüğü"
-  },
-  {
    "doc": "tuzuk-411-2010",
    "title": "Gümrük Vergileri Tarife (Vergi Oranları) (Değişiklik) Tüzüğü"
   },
@@ -10900,10 +10809,6 @@
   {
    "doc": "tuzuk-416-2018",
    "title": "Üstlenilen Risklere İlişkin Tebliğ"
-  },
-  {
-   "doc": "tuzuk-417-2006",
-   "title": "İthal Gümrük Vergisi Muafiyet (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-417-2013",
@@ -11134,20 +11039,12 @@
    "title": "Doğu Akdeniz Üniversitesi Öğretim, Sınav ve Başarı (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-436-2006",
-   "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-436-2010",
    "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-436-2017",
    "title": "Gümrük Vergileri Tarife (Muafiyet) (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-437-2006",
-   "title": "Kuzey Kıbrıs Türk Cumhuriyeti Hava Sporları Federasyonu Geçici Kuruluş Tüzüğü"
   },
   {
    "doc": "tuzuk-437-2011",
@@ -11418,24 +11315,12 @@
    "title": "2011 İskele Belediyesi Temizlik ve Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-453-2006",
-   "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-453-2013",
    "title": "Milli Günleri Kutlama ve Anma Törenleri (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-453-2017",
    "title": "Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Krediler (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-454-2006",
-   "title": "İthal Gümrük Vergisi Muafiyet (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-455-2006",
-   "title": "Yatırımların Teşviki ve Yönlendirilmesine İlişkin (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-455-2008",
@@ -11464,10 +11349,6 @@
   {
    "doc": "tuzuk-457-2020",
    "title": "Polis Örgütü Sınav Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-458-2006",
-   "title": "Bakanlıklara Bağlı Kadrolar (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-458-2015",
@@ -11512,10 +11393,6 @@
   {
    "doc": "tuzuk-46-2017",
    "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-461-2006",
-   "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması Tüzüğü"
   },
   {
    "doc": "tuzuk-461-2010",
@@ -11586,10 +11463,6 @@
    "title": "2005 Rıhtım Harçlarının Oranları (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-469-2006",
-   "title": "Motorlu Araçlara Özel Seçilmiş Normal Kayıt Sıra Numaralı Plaka Verilmesi (Esas ve Usulleri) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-469-2011",
    "title": "Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü"
   },
@@ -11616,10 +11489,6 @@
   {
    "doc": "tuzuk-47-2019",
    "title": "Öğretmenler Sınav Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-470-2006",
-   "title": "Sivil Savunma Teşkilat Başkanlığı Lojman Tüzüğü"
   },
   {
    "doc": "tuzuk-470-2013",
@@ -11834,20 +11703,12 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi"
   },
   {
-   "doc": "tuzuk-488-2006",
-   "title": "Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen Tüzük"
-  },
-  {
    "doc": "tuzuk-488-2020",
    "title": "2020 Grev Yasağı (Hava ve Deniz Limanları) Emirnamesi"
   },
   {
    "doc": "tuzuk-488-2021",
    "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüüğü"
-  },
-  {
-   "doc": "tuzuk-489-2006",
-   "title": "Gönendere Yeni Dere Göleti Sulama Bölgesi Tüzüğü"
   },
   {
    "doc": "tuzuk-489-2015",
@@ -11902,10 +11763,6 @@
    "title": "Tüketici Kredileri (Değişiklik) Tebliği"
   },
   {
-   "doc": "tuzuk-495-2006",
-   "title": "2006 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-495-2012",
    "title": "Geçitkale Belediyesi Sağlık Harcı (Değişiklik) Tüzüğü"
   },
@@ -11916,10 +11773,6 @@
   {
    "doc": "tuzuk-495-2021",
    "title": "Üstlenilen Risklere İlişkin (Değişiklik) Tebliği"
-  },
-  {
-   "doc": "tuzuk-496-2006",
-   "title": "Kuzey Kıbrıs Satranç Federasyonu (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-496-2009",
@@ -11940,10 +11793,6 @@
   {
    "doc": "tuzuk-496-2020",
    "title": "Vakıflar İdaresi ve Bağlı İşletmelerin Satın Alma, İhale ve İnşaat Hizmetleri Temin (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-497-2006",
-   "title": "Lisanslı Harita Kadastro Mühendislik Büroları ve Şirketleri Tüzüğü"
   },
   {
    "doc": "tuzuk-497-2012",
@@ -12032,10 +11881,6 @@
   {
    "doc": "tuzuk-503-2005",
    "title": "Seferberlik (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-503-2006",
-   "title": "Besin Maddeleri (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-503-2016",
@@ -12190,10 +12035,6 @@
    "title": "Sivil Savunma Teşkilat, Donatım ve Tedbirler (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-521-2006",
-   "title": "2005 Öğretmenler Sınav (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-521-2011",
    "title": "2011 Mahkeme Harçlar (Değişiklik No:2) Tüzüğü"
   },
@@ -12228,10 +12069,6 @@
   {
    "doc": "tuzuk-523-2020",
    "title": "Plaj Hizmetlerinin Kullanım Ücretlerine İlişkin Emirname"
-  },
-  {
-   "doc": "tuzuk-524-2006",
-   "title": "Yabancılar ve Muhaceret (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-524-2008",
@@ -12622,10 +12459,6 @@
    "title": "2015 Gönyeli Belediyesi, İçme Suyu (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-552-2006",
-   "title": "Basın Kartı Tüzüğü"
-  },
-  {
    "doc": "tuzuk-552-2011",
    "title": "Kapıdan Satışlar Tüzüğü"
   },
@@ -12682,10 +12515,6 @@
    "title": "Yerel İşgücü İstihdamının Desteklenmesi (Değ No 8) Tüzüğü"
   },
   {
-   "doc": "tuzuk-557-2006",
-   "title": "2006 Bakanlıklara Bağlı Daireler Tüzüğü"
-  },
-  {
    "doc": "tuzuk-557-2020",
    "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü"
   },
@@ -12716,10 +12545,6 @@
   {
    "doc": "tuzuk-56-2017",
    "title": "Tarımsal Ürünler (İhraç) (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-560-2006",
-   "title": "2006 İhtiyat Sandığı Avans (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-560-2008",
@@ -12776,14 +12601,6 @@
   {
    "doc": "tuzuk-564-2010",
    "title": "Gümrük Komisyoncuları ve Komisyoncu Yardımcıları (Ruhsatlandırma) (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-565-2006",
-   "title": "2006 Bakanlıklara Bağlı Kadrolar Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-566-2006",
-   "title": "Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-566-2011",
@@ -13058,10 +12875,6 @@
    "title": "Gümrük ve İstihsal (Harçlar ve Ücretler) Oran ve Miktarları) (Değ) Tüzüğü"
   },
   {
-   "doc": "tuzuk-590-2006",
-   "title": "Telif Hakkı (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-590-2008",
    "title": "Lefkoşa Türk Belediyesi Temizlik ve Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü"
   },
@@ -13072,10 +12885,6 @@
   {
    "doc": "tuzuk-591-2009",
    "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-592-2006",
-   "title": "KKTC Üniversite Sporları Federasyonu Tüzüğü"
   },
   {
    "doc": "tuzuk-592-2008",
@@ -13198,10 +13007,6 @@
    "title": "Yabancılar ve Muhaceret (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-610-2006",
-   "title": "Geçici İthaller (Özel Taşıt Araçları) (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-610-2013",
    "title": "Gönyeli Belediyesi \"Reklamların Denetimi\" Tüzüğü"
   },
@@ -13292,10 +13097,6 @@
   {
    "doc": "tuzuk-618-2015",
    "title": "2015 Geçitkale Belediyesi, Sağlık Resmi (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-619-2006",
-   "title": "Burs Tüzüğü"
   },
   {
    "doc": "tuzuk-619-2013",
@@ -13554,10 +13355,6 @@
    "title": "Su Ürünleri Avcılık Bilgi Kayıtlarına İlişkin Kurallar Tüzüğü"
   },
   {
-   "doc": "tuzuk-649-2006",
-   "title": "KKTC Turing ve Otomobil Kurumu (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-65-2016",
    "title": "Telsiz Telgraf (Değişiklik) Tüzüğü"
   },
@@ -13668,10 +13465,6 @@
   {
    "doc": "tuzuk-662-2017",
    "title": "Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-663-2006",
-   "title": "Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-663-2015",
@@ -13822,10 +13615,6 @@
    "title": "İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-676-2006",
-   "title": "Zorunlu Taşımacılık (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-676-2011",
    "title": "D Sınıfı Akaryakıtın Nakliyesi, İthali, Depolanmasının Düzenlenmesi, Muhafaza Edilmesi, Satışı ve Gaz Tüplerinin Denetlenmesi (Değişiklik) Tüzüğü"
   },
@@ -13838,24 +13627,12 @@
    "title": "Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-676-2019",
-   "title": "İnşaat İşlerinde İş Sağlığı ve Güvenliği Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-677-2006",
-   "title": "KKTC Yüksek Öğretim Kurumları Öğretime Başlama İzni Tüzüğü (BAK. AE. 837-2007)"
-  },
-  {
    "doc": "tuzuk-677-2011",
    "title": "Akaryakıt Satış ve İştigali (Denetim Düzenleme) (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-677-2014",
    "title": "Mahkeme Harçlar (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-678-2006",
-   "title": "2006 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-678-2011",
@@ -13924,10 +13701,6 @@
   {
    "doc": "tuzuk-681-2016",
    "title": "Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-682-2006",
-   "title": "Burs (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-682-2011",
@@ -14058,10 +13831,6 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-695-2006",
-   "title": "Postalar (Genel Posta Ücreti) (Değişiklik) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-695-2010",
    "title": "Güzelyurt Belediyesi İhale (Değişiklik) Tüzüğü"
   },
@@ -14138,10 +13907,6 @@
    "title": "Yollar ve Binalar (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-700-1981",
-   "title": "1981 Avukatlar (İcrai-Meslek ve Etiket) Tüzüğü"
-  },
-  {
    "doc": "tuzuk-700-2001",
    "title": "İş (Asansörler Denetim) (Değişiklik) Tüzüğü"
   },
@@ -14206,20 +13971,12 @@
    "title": "Maden ve Taş Ocakları (Değişiklik) Tüzüğü"
   },
   {
-   "doc": "tuzuk-705-2006",
-   "title": "2007 Av ve Yabani Kuşları Koruma Ruhsat ve Harçlarını Belirleyen Tüzük"
-  },
-  {
    "doc": "tuzuk-705-2008",
    "title": "Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-705-2012",
    "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-706-2006",
-   "title": "2007 Ateşli Silahlar Ruhsat ve Harçlarının Yeniden Belirlenmesi Tüzüğü"
   },
   {
    "doc": "tuzuk-706-2012",
@@ -15520,10 +15277,6 @@
   {
    "doc": "tuzuk-85-2021",
    "title": "Sosyal Yardımlar (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-85-2025",
-   "title": "Yetkilendirme Numaralandırma ve Spektrum (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-850-2009",

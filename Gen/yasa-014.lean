@@ -894,14 +894,12 @@ def d_yasa_fasil_327 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:4", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:121", 120), ("body:4", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:17", 16)] }
+    crossRefs := [] }
 
 theorem d_yasa_fasil_327_internal_faults : internalFaults d_yasa_fasil_327 = [] := by decide
 theorem d_yasa_fasil_327_external_faults : externalFaults docIndex d_yasa_fasil_327 = [] := by decide
 theorem d_yasa_fasil_327_numbering : orderFaults d_yasa_fasil_327 = [] := by decide
 theorem d_yasa_fasil_327_repealed_refs : repealedRefs d_yasa_fasil_327 = [] := by decide
-theorem d_yasa_fasil_327_cross_faults : crossFaults d_yasa_fasil_327 = [] := by decide
-theorem d_yasa_fasil_327_cross_repealed : crossRepealed d_yasa_fasil_327 = [] := by decide
 
 /-- Çanlar (Düzenleme) Yasası -/
 def d_yasa_fasil_33 : Instr :=

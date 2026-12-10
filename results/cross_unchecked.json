@@ -239,7 +239,18 @@
   "article": "body:30",
   "reason": "hedef kapsam dışı",
   "name": "20/2015 sayılı",
-  "snippet": "Sayı : 154 26 Temmuz, 2023 (1453) Sayı : 576 BİTKİ SAĞLIĞI YASASI (20/2015 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Bitki Sağ lığı Yasası'nın 30'uncu maddesinin (17). fıkrasının kendisine ve"
+  "snippet": "6 Temmuz, 2023 TEBLİĞ VE İLANLAR Sayı : 576 BİTKİ SAĞLIĞI YASASI (20/2015 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Bitki Sağlığı Yasası'nın 30'uncu maddesinin (17). fıkrasının kendisine ve"
+ },
+ {
+  "doc": "tuzuk-576-2023",
+  "title": "Tarımsal Karantina Müfettiş Tüzüğü",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-20-2015",
+  "article": "body:30",
+  "reason": "hedef kapsam dışı",
+  "name": "bitki sağlığı",
+  "snippet": "Ğ VE İLANLAR Sayı : 576 BİTKİ SAĞLIĞI YASASI (20/2015 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Bitki Sağlığı Yasası'nın 30'uncu maddesinin (17). fıkrasının kendisine ve"
  },
  {
   "doc": "yasa-17-2016",
@@ -660,6 +671,17 @@
   "snippet": "ı Yasalar) Madde 23 Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 41/2008 sayılı Uluslararası Bankacılık Birimleri Yasasının 23’üncü maddesinin kendisine verdiği yetkiye day"
  },
  {
+  "doc": "tuzuk-1-2021",
+  "title": "Finansal Kiralama Faktoring ve Finansman Şirketleri ile Tefeciliğin Önlenmesine İlişkin Yasa altında yapılan Tebliğ",
+  "type": "tuzuk",
+  "site": "ek",
+  "target": "yasa-43-2020",
+  "article": "body:18",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "43/2020 sayılı",
+  "snippet": "iLDİ R iM BEY AN N A M ES İ MAL BİLDİRİMİ ŞİRKET GÖREVİ KİMLİK Nü 43/2020 sayılı Finansal Kiralama, Faktoring ve Finansman Ş irketleri ile Tefeciliğin Önlenmesine İlişkin Yasasının 18'inci maddesinin (3)'üncü fıkrası gereği mal b"
+ },
+ {
   "doc": "tuzuk-187-2021",
   "title": "Sanayi Sicil Yasası Uygulama Usul ve Esasları Tüzüğü",
   "type": "tuzuk",
@@ -1012,10 +1034,21 @@
   "snippet": "oktası, ürünün ithal edildiği ihraçatçı [56/2014] 450 ülkedeki gıda ve/veya yemden sorumlu yetkili makamların, Genel Gıda ve Yem Yasası'nın 12'nci maddesi ve bu Tüzüğün 19'uncu maddesinde"
  },
  {
+  "doc": "tuzuk-199-2022",
+  "title": "Hayvansal Gıda İşletmelerinin Genel Hijyen Kuralları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:12",
+  "target": "yasa-56-2014",
+  "article": "body:12",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "genel gıda ve yem",
+  "snippet": "İthalat ve İhracat İthalat 12. İthal edilen gıdaların hijyeni, Genel Gıda ve Yem Yasası'nın 12'nci maddesi ve bu Tüzüğün 5'inci, 6'ncı ve 7"
+ },
+ {
   "doc": "tuzuk-893-2021",
   "title": "Gıda Hijyen Tüzüğü",
   "type": "tuzuk",
-  "site": "body:21",
+  "site": "body:22",
   "target": "yasa-56-2014",
   "article": "body:12",
   "reason": "hedef maddelere bölünmemiş",
@@ -1031,7 +1064,7 @@
   "article": "body:12",
   "reason": "hedef maddelere bölünmemiş",
   "name": "genel gıda ve yem",
-  "snippet": "ijyen gereklilikleri, bu Tüzüğün 5'inci, 6'ncı 19'uncu ve 20'nci maddelerinde beliıtilen gerekliliklere, ayrıca Genel Gıda ve Yem Yasası'nın 12'nci maddesine uygun olmak zorundadır. YEDİN"
+  "snippet": "hijyen gereklilikleri, bu Tüzüğün 5'inci, 6'ncı 19'uncu ve 20'nci maddelerinde beliıtilen gerekliliklere, ayrıca Genel Gıda ve Yem Yasası'nın 12'nci maddesine uygun olmak zorundadır. YEDİN"
  },
  {
   "doc": "yasa-38-2023",
@@ -1048,12 +1081,12 @@
   "doc": "tuzuk-199-2022",
   "title": "Hayvansal Gıda İşletmelerinin Genel Hijyen Kuralları Tüzüğü",
   "type": "tuzuk",
-  "site": "body:9",
+  "site": "body:13",
   "target": "yasa-56-2014",
   "article": "body:13",
   "reason": "hedef maddelere bölünmemiş",
   "name": "genel gıda ve yem",
-  "snippet": "'nci maddelerinde belirtilen kurallara uygun olmak zorundadır. İhraç veya tekrar ihraç edilen gıdaların hijyeni, Genel Gıda ve Yem Yasasının 13'üncü maddesi ve bu Tüzüğün 5' inci, 6 ' ncı v"
+  "snippet": "İhracat 13. İhraç veya tekrar ihraç edilen gıdaların hijyeni, Genel Gıda ve Yem Yasasının 13 'üncü maddesi ve bu Tüzüğün 5' inci, 6 ' ncı v"
  },
  {
   "doc": "yasa-1-2020",
@@ -1076,6 +1109,17 @@
   "reason": "hedef maddelere bölünmemiş",
   "name": "genel gıda ve yem",
   "snippet": "ayıtlı işletme adı veya işletmenin tescilli markası olması zorunludur. 56/2014 (2) Genel Gıda ve Yem Yasasının 14’üncü maddesinde belirtilen gıda güvenliği kur"
+ },
+ {
+  "doc": "tuzuk-893-2021",
+  "title": "Gıda Hijyen Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-56-2014",
+  "article": "body:18",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "genel gıda ve yem",
+  "snippet": "ye satışı veya arzını da içeren herhangi bir aşamayı anlatır. Amaç 2. Bu Tüzüğün amacı , Genel Gıda ve Yem Yasası ' nın 18'inci maddesi uyarınca Bakanlığın denetiminden"
  },
  {
   "doc": "yasa-1-2020",
@@ -1108,7 +1152,7 @@
   "article": "body:19",
   "reason": "hedef maddelere bölünmemiş",
   "name": "genel gıda ve yem",
-  "snippet": "arda paketleme merke zinin kodu uygulanınışsa tanım işareti gerekmez . 56/2014 (Ç) Gıda işletmecileri , Genel Gıda ve Yem Yasası'nın 19'uncu Maddesi uyarmca hayvansal ürünlerin hang"
+  "snippet": "alarda paketleme merkezinin kodu uygulanınışsa tanım işareti gerekmez. 56/2014 (Ç) Gıda işletmecileri , Genel Gıda ve Yem Yasası'nın 19 'uncu Maddesi uyarmca hayvansal ürünlerin hang"
  },
  {
   "doc": "yasa-1-2020",
@@ -1246,7 +1290,7 @@
   "doc": "tuzuk-969-2024",
   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
   "type": "tuzuk",
-  "site": "ek",
+  "site": "body:5",
   "target": "yasa-62-2017",
   "article": "body:17",
   "reason": "hedef maddelere bölünmemiş",
@@ -1257,12 +1301,12 @@
   "doc": "tuzuk-1-2021",
   "title": "Finansal Kiralama Faktoring ve Finansman Şirketleri ile Tefeciliğin Önlenmesine İlişkin Yasa altında yapılan Tebliğ",
   "type": "tuzuk",
-  "site": "baslangic",
+  "site": "body:2",
   "target": "yasa-62-2017",
   "article": "body:23",
   "reason": "hedef maddelere bölünmemiş",
   "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
-  "snippet": "on\", Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonunu anlatır. \"Finansal Kuruluş\", Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 23'üncü maddesinin (2)'nci fıkrasında yer alan f"
+  "snippet": "n\", Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonunu anlatır. \"Finansal Kuruluş\", Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 23'üncü maddesinin (2)'nci fıkrasında yer alan f"
  },
  {
   "doc": "tuzuk-281-2020",
@@ -1295,7 +1339,7 @@
   "article": "body:28",
   "reason": "hedef maddelere bölünmemiş",
   "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
-  "snippet": "Nitelikleri ve Karşılıklar Tebliği\" kapsamında sınıflandırmak ve karşılık ayırmakla, (3) Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 28'inci maddesi altında çıkarılan Müşteri Haklar"
+  "snippet": "arşılıklar Tebliği\" kapsamında sınıflandırmak ve karşılık ayırmakla, (3) Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 28'inci maddesi altında çıkarılan Müşteri Haklar"
  },
  {
   "doc": "yasa-42-2009",
@@ -1312,12 +1356,12 @@
   "doc": "tuzuk-120-2023",
   "title": "Bankaların Sermaye Yeterliliğinin Ölçülmesine ve Değerlendirilmesine İlişkin (Değişiklik) Tebliği",
   "type": "tuzuk",
-  "site": "metin",
+  "site": "baslangic",
   "target": "yasa-62-2017",
   "article": "body:46",
   "reason": "hedef maddelere bölünmemiş",
   "name": "62/2017 sayılı",
-  "snippet": "ve 49 Altında Tebl i ğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 62/2017 sayılı Bankacılık Yasasının 46'ncı maddesinin (l)'inci fıkrasının (B) bendi"
+  "snippet": "8 ve 49 Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 62/2017 sayılı Bankacılık Yasasının 46'ncı maddesinin (l)'inci fıkrasının (B) bendi"
  },
  {
   "doc": "tuzuk-133-2020",
@@ -1334,7 +1378,7 @@
   "doc": "tuzuk-974-2022",
   "title": "Bankaların Sermaye Yeterliliğinin Ölçülmesine ve Değerlendirilmesine İlişkin (Değişiklik) Tebliği",
   "type": "tuzuk",
-  "site": "metin",
+  "site": "baslangic",
   "target": "yasa-62-2017",
   "article": "body:46",
   "reason": "hedef maddelere bölünmemiş",
@@ -1488,11 +1532,11 @@
   "doc": "tuzuk-892-2021",
   "title": "İskeleler Değişiklik Tüzüğü",
   "type": "tuzuk",
-  "site": "metin",
+  "site": "baslangic",
   "target": "yasa-fasil-78",
   "article": "body:13",
   "reason": "hedef maddelere bölünmemiş",
   "name": "iskeleler",
-  "snippet": "Sayı : 892 İSKELELER YASASI FASIL 78 (Madde 13 Altında Yapılan Tüzük) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İskeleler Yasası'nın 13'üncü maddesinin kendisine verdiği yetkiye day"
+  "snippet": ": 892 İSKELELER YASASI FASIL 78 (Madde 13 Altında Yapılan Tüzük) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İskeleler Yasası'nın 13'üncü maddesinin kendisine verdiği yetkiye day"
  }
 ]

@@ -9,6 +9,82 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Elektrik İnkişaf (Değişiklik) Nizamnamesi -/
+def d_tuzuk_192_2024 : Instr :=
+  { id := "tuzuk-192-2024",
+    sections := Sec.s_tuzuk_192_2024,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 42)] }
+
+theorem d_tuzuk_192_2024_internal_faults : internalFaults d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_external_faults : externalFaults docIndex d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_numbering : orderFaults d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_repealed_refs : repealedRefs d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_cross_faults : crossFaults d_tuzuk_192_2024 = [("baslangic", "yasa-fasil-171", "body:44")] := by decide
+theorem d_tuzuk_192_2024_cross_repealed : crossRepealed d_tuzuk_192_2024 = [] := by decide
+
+/-- Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar ( Değişiklik ) Tüzüğü -/
+def d_tuzuk_193_1996 : Instr :=
+  { id := "tuzuk-193-1996",
+    sections := Sec.s_tuzuk_193_1996,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_193_1996_internal_faults : internalFaults d_tuzuk_193_1996 = [] := by decide
+theorem d_tuzuk_193_1996_external_faults : externalFaults docIndex d_tuzuk_193_1996 = [] := by decide
+theorem d_tuzuk_193_1996_numbering : orderFaults d_tuzuk_193_1996 = [] := by decide
+theorem d_tuzuk_193_1996_repealed_refs : repealedRefs d_tuzuk_193_1996 = [] := by decide
+
+/-- Basınçlı Kaplar Denetim (Değişiklik) Tüzüğü -/
+def d_tuzuk_193_2015 : Instr :=
+  { id := "tuzuk-193-2015",
+    sections := Sec.s_tuzuk_193_2015,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:8", "yasa-18-2012", Sec.s_yasa_18_2012, "body:28", 27)] }
+
+theorem d_tuzuk_193_2015_internal_faults : internalFaults d_tuzuk_193_2015 = [] := by decide
+theorem d_tuzuk_193_2015_external_faults : externalFaults docIndex d_tuzuk_193_2015 = [] := by decide
+theorem d_tuzuk_193_2015_numbering : orderFaults d_tuzuk_193_2015 = [] := by decide
+theorem d_tuzuk_193_2015_repealed_refs : repealedRefs d_tuzuk_193_2015 = [] := by decide
+theorem d_tuzuk_193_2015_cross_faults : crossFaults d_tuzuk_193_2015 = [] := by decide
+theorem d_tuzuk_193_2015_cross_repealed : crossRepealed d_tuzuk_193_2015 = [] := by decide
+
+/-- Yatlar ve Benzeri Eğlence ve Turistik Teknelerle İlgili Ücretler ve Bunlarla İlgili Kurallar (Değişiklik) Tüzüğü -/
+def d_tuzuk_193_2017 : Instr :=
+  { id := "tuzuk-193-2017",
+    sections := Sec.s_tuzuk_193_2017,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-83-2007", Sec.s_yasa_83_2007, "body:32", 30)] }
+
+theorem d_tuzuk_193_2017_internal_faults : internalFaults d_tuzuk_193_2017 = [] := by decide
+theorem d_tuzuk_193_2017_external_faults : externalFaults docIndex d_tuzuk_193_2017 = [] := by decide
+theorem d_tuzuk_193_2017_numbering : orderFaults d_tuzuk_193_2017 = [] := by decide
+theorem d_tuzuk_193_2017_repealed_refs : repealedRefs d_tuzuk_193_2017 = [] := by decide
+theorem d_tuzuk_193_2017_cross_faults : crossFaults d_tuzuk_193_2017 = [] := by decide
+theorem d_tuzuk_193_2017_cross_repealed : crossRepealed d_tuzuk_193_2017 = [] := by decide
+
+/-- Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü -/
+def d_tuzuk_193_2018 : Instr :=
+  { id := "tuzuk-193-2018",
+    sections := Sec.s_tuzuk_193_2018,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_193_2018_internal_faults : internalFaults d_tuzuk_193_2018 = [] := by decide
+theorem d_tuzuk_193_2018_external_faults : externalFaults docIndex d_tuzuk_193_2018 = [] := by decide
+theorem d_tuzuk_193_2018_numbering : orderFaults d_tuzuk_193_2018 = [] := by decide
+theorem d_tuzuk_193_2018_repealed_refs : repealedRefs d_tuzuk_193_2018 = [] := by decide
+
 /-- Meteoroloji Özel Hizmet Ücretleri Emirnamesi -/
 def d_tuzuk_193_2024 : Instr :=
   { id := "tuzuk-193-2024",
@@ -554,7 +630,7 @@ theorem d_tuzuk_199_2021_repealed_refs : repealedRefs d_tuzuk_199_2021 = [] := b
 def d_tuzuk_199_2022 : Instr :=
   { id := "tuzuk-199-2022",
     sections := Sec.s_tuzuk_199_2022,
-    internalRefs := [("body:9", "body:8", 3)],
+    internalRefs := [("body:10", "body:8", 7)],
     externalRefs := [("baslangic", "yasa-5-2017", 4583)],
     parentRefs := [("baslik", "yasa-5-2017", 4583)],
     crossRefs := [("baslangic", "yasa-5-2017", Sec.s_yasa_5_2017, "body:27", 23), ("baslangic", "yasa-5-2017", Sec.s_yasa_5_2017, "body:27", 23)] }
@@ -1185,81 +1261,5 @@ theorem d_tuzuk_205_2015_internal_faults : internalFaults d_tuzuk_205_2015 = [] 
 theorem d_tuzuk_205_2015_external_faults : externalFaults docIndex d_tuzuk_205_2015 = [] := by decide
 theorem d_tuzuk_205_2015_numbering : orderFaults d_tuzuk_205_2015 = [] := by decide
 theorem d_tuzuk_205_2015_repealed_refs : repealedRefs d_tuzuk_205_2015 = [] := by decide
-
-/-- Ambalajlanmış Kaynak Suyu ve İçme Suyu Üretim Tesislerinde Kurulacak Laboratuvarların Teknik Özelliklerinin Ve Çalışan Personelin Niteliklerinin Belirlenmesine İlişkin Tüzük -/
-def d_tuzuk_205_2016 : Instr :=
-  { id := "tuzuk-205-2016",
-    sections := Sec.s_tuzuk_205_2016,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-88-2009", 4812)],
-    crossRefs := [("baslangic", "yasa-88-2009", Sec.s_yasa_88_2009, "body:27", 26)] }
-
-theorem d_tuzuk_205_2016_internal_faults : internalFaults d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_external_faults : externalFaults docIndex d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_parent_faults : parentFaults docIndex d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_numbering : orderFaults d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_repealed_refs : repealedRefs d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_cross_faults : crossFaults d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_cross_repealed : crossRepealed d_tuzuk_205_2016 = [] := by decide
-
-/-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
-def d_tuzuk_205_2018 : Instr :=
-  { id := "tuzuk-205-2018",
-    sections := Sec.s_tuzuk_205_2018,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_205_2018_internal_faults : internalFaults d_tuzuk_205_2018 = [] := by decide
-theorem d_tuzuk_205_2018_external_faults : externalFaults docIndex d_tuzuk_205_2018 = [] := by decide
-theorem d_tuzuk_205_2018_numbering : orderFaults d_tuzuk_205_2018 = [] := by decide
-theorem d_tuzuk_205_2018_repealed_refs : repealedRefs d_tuzuk_205_2018 = [] := by decide
-
-/-- Üstlenilen Risklere İlişkin (Değişiklik) Tebliği -/
-def d_tuzuk_205_2025 : Instr :=
-  { id := "tuzuk-205-2025",
-    sections := Sec.s_tuzuk_205_2025,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_205_2025_internal_faults : internalFaults d_tuzuk_205_2025 = [] := by decide
-theorem d_tuzuk_205_2025_external_faults : externalFaults docIndex d_tuzuk_205_2025 = [] := by decide
-theorem d_tuzuk_205_2025_numbering : orderFaults d_tuzuk_205_2025 = [] := by decide
-theorem d_tuzuk_205_2025_repealed_refs : repealedRefs d_tuzuk_205_2025 = [] := by decide
-
-/-- Kapıdan Satışlar Tüzüğü -/
-def d_tuzuk_206_2005 : Instr :=
-  { id := "tuzuk-206-2005",
-    sections := Sec.s_tuzuk_206_2005,
-    internalRefs := [("body:12", "body:4", 3)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-40-2003", 4469)],
-    crossRefs := [("baslangic", "yasa-40-2003", Sec.s_yasa_40_2003, "body:15", 14)] }
-
-theorem d_tuzuk_206_2005_internal_faults : internalFaults d_tuzuk_206_2005 = [] := by decide
-theorem d_tuzuk_206_2005_external_faults : externalFaults docIndex d_tuzuk_206_2005 = [] := by decide
-theorem d_tuzuk_206_2005_parent_faults : parentFaults docIndex d_tuzuk_206_2005 = [] := by decide
-theorem d_tuzuk_206_2005_numbering : orderFaults d_tuzuk_206_2005 = [] := by decide
-theorem d_tuzuk_206_2005_repealed_refs : repealedRefs d_tuzuk_206_2005 = [] := by decide
-theorem d_tuzuk_206_2005_cross_faults : crossFaults d_tuzuk_206_2005 = [] := by decide
-theorem d_tuzuk_206_2005_cross_repealed : crossRepealed d_tuzuk_206_2005 = [] := by decide
-
-/-- Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü -/
-def d_tuzuk_206_2009 : Instr :=
-  { id := "tuzuk-206-2009",
-    sections := Sec.s_tuzuk_206_2009,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_206_2009_internal_faults : internalFaults d_tuzuk_206_2009 = [] := by decide
-theorem d_tuzuk_206_2009_external_faults : externalFaults docIndex d_tuzuk_206_2009 = [] := by decide
-theorem d_tuzuk_206_2009_numbering : orderFaults d_tuzuk_206_2009 = [] := by decide
-theorem d_tuzuk_206_2009_repealed_refs : repealedRefs d_tuzuk_206_2009 = [] := by decide
 
 end KKTCLaw.Gen

@@ -4,10 +4,10 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `a70e09034ea04ed2…`, API derlemesi 2026-12-10T10:29:03Z
-- Generator: `1af12e2a21`, 61 shard
-- Belge: 4709 (anayasa 4, tuzuk 3541, yasa 1164), madde: 50854, iç atıf: 5571, dış atıf: 407, dayanak atfı: 866
-- Maddelere bölünemeyen belge: 322; atlanan: metin_yok 252, mukerrer_belge 91
+- Girdi: `lean-input.db.gz` sha256 `191bfe9727bf9da3…`, API derlemesi 2026-12-10T15:20:59Z
+- Generator: `6e7a17015b`, 61 shard
+- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 51981, iç atıf: 5568, dış atıf: 397, dayanak atfı: 869
+- Maddelere bölünemeyen belge: 257; atlanan: metin_yok 236, mukerrer_belge 92
 
 ## Bulgular
 
@@ -16,18 +16,17 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 222 | 0 | ölçülmedi |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 219 | 0 | ölçülmedi |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 2 | 0 | ölçülmedi |
-| `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 50 | 48 | %0 |
-| `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 234 | 50 | %2–4 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 256 | 40 | %2–10 |
-| `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 13 | 13 | %0 |
-| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 92 | 50 | %0–2 |
+| `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 49 | 47 | %0 |
+| `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 248 | 49 | %2–4 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 229 | 34 | %3–12 |
+| `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 4 | 4 | %0 |
+| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 106 | 49 | %0–2 |
 
 ## En çok bulgu olan belgeler
 
 - `tuzuk-1024-2018` Kanatlı Kümes Hayvancılığı Sektöründe Önemli Hastalıkların Kontrolü Tüzüğü: 32
-- `tuzuk-164-2020` Organik Tarım Yasası: 13
 - `yasa-16-1976` Kıbrıs Türk Sosyal Sigortalar Yasası: 12
 - `yasa-54-2025` 54/2025 SAYILI TATİL EVLERİ YASASI: 12
 - `tuzuk-674-2019` Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik) Tüzüğü: 10
@@ -41,11 +40,12 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 - `yasa-60-1994` Eski Eserler Yasası: 6
 - `yasa-6-2009` Kamu Sağlık Çalışanları Yasası: 5
 - `yasa-fasil-262` Poliçeler Yasası: 5
+- `tuzuk-1029-2020` Pul Vergileri (Değişiklik) Emirnamesi: 5
 
 ## Lean dışı bulgular
 
-- Aynı metnin iki kimlikle tutulması (`duplicate_instrument`): 91
-- Metninden sonra değişiklik tüzüğü çıkmış tüzük (`amended_after`): 184
-- Metni OCR ile okunmuş belge (`ocr_text`, bulguları düşük güvenli): 2795
+- Aynı metnin iki kimlikle tutulması (`duplicate_instrument`): 92
+- Metninden sonra değişiklik tüzüğü çıkmış tüzük (`amended_after`): 185
+- Metni OCR ile okunmuş belge (`ocr_text`, bulguları düşük güvenli): 2733
 
 Tüm kayıtlar: `results/faults.json`. Düzeltme ve itiraz: README'deki “Düzeltmeler” bölümü.

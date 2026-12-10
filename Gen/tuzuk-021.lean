@@ -9,18 +9,168 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Gerçek ve Tüzel Kişilere Ait Vinçler ve Araç Gereçler ile İlgili Çalışma (Değişiklik) Tüzüğü -/
+def d_tuzuk_46_2006 : Instr :=
+  { id := "tuzuk-46-2006",
+    sections := Sec.s_tuzuk_46_2006,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-83-2007", Sec.s_yasa_83_2007, "body:21", 19)] }
+
+theorem d_tuzuk_46_2006_internal_faults : internalFaults d_tuzuk_46_2006 = [] := by decide
+theorem d_tuzuk_46_2006_external_faults : externalFaults docIndex d_tuzuk_46_2006 = [] := by decide
+theorem d_tuzuk_46_2006_numbering : orderFaults d_tuzuk_46_2006 = [] := by decide
+theorem d_tuzuk_46_2006_repealed_refs : repealedRefs d_tuzuk_46_2006 = [] := by decide
+theorem d_tuzuk_46_2006_cross_faults : crossFaults d_tuzuk_46_2006 = [] := by decide
+theorem d_tuzuk_46_2006_cross_repealed : crossRepealed d_tuzuk_46_2006 = [] := by decide
+
+/-- Postalar (Genel Posta Ücreti) (Değişiklik) Tüzüğü -/
+def d_tuzuk_46_2008 : Instr :=
+  { id := "tuzuk-46-2008",
+    sections := Sec.s_tuzuk_46_2008,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-28-1984", Sec.s_yasa_28_1984, "body:12", 11)] }
+
+theorem d_tuzuk_46_2008_internal_faults : internalFaults d_tuzuk_46_2008 = [] := by decide
+theorem d_tuzuk_46_2008_external_faults : externalFaults docIndex d_tuzuk_46_2008 = [] := by decide
+theorem d_tuzuk_46_2008_numbering : orderFaults d_tuzuk_46_2008 = [] := by decide
+theorem d_tuzuk_46_2008_repealed_refs : repealedRefs d_tuzuk_46_2008 = [] := by decide
+theorem d_tuzuk_46_2008_cross_faults : crossFaults d_tuzuk_46_2008 = [] := by decide
+theorem d_tuzuk_46_2008_cross_repealed : crossRepealed d_tuzuk_46_2008 = [] := by decide
+
+/-- Lapta Belediyesi Vidanjör Ücreti (Değişiklik) Tüzüğü -/
+def d_tuzuk_46_2014 : Instr :=
+  { id := "tuzuk-46-2014",
+    sections := Sec.s_tuzuk_46_2014,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_46_2014_internal_faults : internalFaults d_tuzuk_46_2014 = [] := by decide
+theorem d_tuzuk_46_2014_external_faults : externalFaults docIndex d_tuzuk_46_2014 = [] := by decide
+theorem d_tuzuk_46_2014_numbering : orderFaults d_tuzuk_46_2014 = [] := by decide
+theorem d_tuzuk_46_2014_repealed_refs : repealedRefs d_tuzuk_46_2014 = [] := by decide
+
+/-- Oteller (Değişiklik) Tüzüğü -/
+def d_tuzuk_46_2015 : Instr :=
+  { id := "tuzuk-46-2015",
+    sections := Sec.s_tuzuk_46_2015,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_46_2015_internal_faults : internalFaults d_tuzuk_46_2015 = [] := by decide
+theorem d_tuzuk_46_2015_external_faults : externalFaults docIndex d_tuzuk_46_2015 = [] := by decide
+theorem d_tuzuk_46_2015_numbering : orderFaults d_tuzuk_46_2015 = [] := by decide
+theorem d_tuzuk_46_2015_repealed_refs : repealedRefs d_tuzuk_46_2015 = [] := by decide
+
+/-- Avukat Harçları (Değişiklik) Tüzüğü -/
+def d_tuzuk_46_2016 : Instr :=
+  { id := "tuzuk-46-2016",
+    sections := Sec.s_tuzuk_46_2016,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:6", 6)] }
+
+theorem d_tuzuk_46_2016_internal_faults : internalFaults d_tuzuk_46_2016 = [] := by decide
+theorem d_tuzuk_46_2016_external_faults : externalFaults docIndex d_tuzuk_46_2016 = [] := by decide
+theorem d_tuzuk_46_2016_numbering : orderFaults d_tuzuk_46_2016 = [] := by decide
+theorem d_tuzuk_46_2016_repealed_refs : repealedRefs d_tuzuk_46_2016 = [] := by decide
+theorem d_tuzuk_46_2016_cross_faults : crossFaults d_tuzuk_46_2016 = [] := by decide
+theorem d_tuzuk_46_2016_cross_repealed : crossRepealed d_tuzuk_46_2016 = [] := by decide
+
+/-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
+def d_tuzuk_46_2017 : Instr :=
+  { id := "tuzuk-46-2017",
+    sections := Sec.s_tuzuk_46_2017,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_46_2017_internal_faults : internalFaults d_tuzuk_46_2017 = [] := by decide
+theorem d_tuzuk_46_2017_external_faults : externalFaults docIndex d_tuzuk_46_2017 = [] := by decide
+theorem d_tuzuk_46_2017_numbering : orderFaults d_tuzuk_46_2017 = [] := by decide
+theorem d_tuzuk_46_2017_repealed_refs : repealedRefs d_tuzuk_46_2017 = [] := by decide
+
+/-- Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
+def d_tuzuk_46_2023 : Instr :=
+  { id := "tuzuk-46-2023",
+    sections := Sec.s_tuzuk_46_2023,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_46_2023_internal_faults : internalFaults d_tuzuk_46_2023 = [] := by decide
+theorem d_tuzuk_46_2023_external_faults : externalFaults docIndex d_tuzuk_46_2023 = [] := by decide
+theorem d_tuzuk_46_2023_numbering : orderFaults d_tuzuk_46_2023 = [] := by decide
+theorem d_tuzuk_46_2023_repealed_refs : repealedRefs d_tuzuk_46_2023 = [] := by decide
+
+/-- Atatürk Öğretmen Akademisi Ders Yükümlülükleri (Değişiklik) Tüzüğü -/
+def d_tuzuk_46_2025 : Instr :=
+  { id := "tuzuk-46-2025",
+    sections := Sec.s_tuzuk_46_2025,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-60-2000", Sec.s_yasa_60_2000, "body:55", 54)] }
+
+theorem d_tuzuk_46_2025_internal_faults : internalFaults d_tuzuk_46_2025 = [] := by decide
+theorem d_tuzuk_46_2025_external_faults : externalFaults docIndex d_tuzuk_46_2025 = [] := by decide
+theorem d_tuzuk_46_2025_numbering : orderFaults d_tuzuk_46_2025 = [] := by decide
+theorem d_tuzuk_46_2025_repealed_refs : repealedRefs d_tuzuk_46_2025 = [] := by decide
+theorem d_tuzuk_46_2025_cross_faults : crossFaults d_tuzuk_46_2025 = [] := by decide
+theorem d_tuzuk_46_2025_cross_repealed : crossRepealed d_tuzuk_46_2025 = [] := by decide
+
+/-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik) Tüzüğü -/
+def d_tuzuk_460_2024 : Instr :=
+  { id := "tuzuk-460-2024",
+    sections := Sec.s_tuzuk_460_2024,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_460_2024_internal_faults : internalFaults d_tuzuk_460_2024 = [] := by decide
+theorem d_tuzuk_460_2024_external_faults : externalFaults docIndex d_tuzuk_460_2024 = [] := by decide
+theorem d_tuzuk_460_2024_numbering : orderFaults d_tuzuk_460_2024 = [] := by decide
+theorem d_tuzuk_460_2024_repealed_refs : repealedRefs d_tuzuk_460_2024 = [] := by decide
+
+/-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
+def d_tuzuk_460_2026 : Instr :=
+  { id := "tuzuk-460-2026",
+    sections := Sec.s_tuzuk_460_2026,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 17)] }
+
+theorem d_tuzuk_460_2026_internal_faults : internalFaults d_tuzuk_460_2026 = [] := by decide
+theorem d_tuzuk_460_2026_external_faults : externalFaults docIndex d_tuzuk_460_2026 = [] := by decide
+theorem d_tuzuk_460_2026_numbering : orderFaults d_tuzuk_460_2026 = [] := by decide
+theorem d_tuzuk_460_2026_repealed_refs : repealedRefs d_tuzuk_460_2026 = [] := by decide
+theorem d_tuzuk_460_2026_cross_faults : crossFaults d_tuzuk_460_2026 = [] := by decide
+theorem d_tuzuk_460_2026_cross_repealed : crossRepealed d_tuzuk_460_2026 = [] := by decide
+
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması Tüzüğü -/
 def d_tuzuk_461_2006 : Instr :=
   { id := "tuzuk-461-2006",
     sections := Sec.s_tuzuk_461_2006,
-    internalRefs := [("body:2", "body:4", 3), ("body:6", "body:6", 5), ("body:6", "body:6", 5), ("body:6", "body:3", 2)],
+    internalRefs := [("body:2", "body:4", 3), ("body:5", "body:3", 2)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-12-1983", 3834)],
+    parentRefs := [("baslik", "", 5052)],
     crossRefs := [] }
 
 theorem d_tuzuk_461_2006_internal_faults : internalFaults d_tuzuk_461_2006 = [] := by decide
 theorem d_tuzuk_461_2006_external_faults : externalFaults docIndex d_tuzuk_461_2006 = [] := by decide
-theorem d_tuzuk_461_2006_parent_faults : parentFaults docIndex d_tuzuk_461_2006 = [] := by decide
+theorem d_tuzuk_461_2006_parent_faults : parentFaults docIndex d_tuzuk_461_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_461_2006_numbering : orderFaults d_tuzuk_461_2006 = [] := by decide
 theorem d_tuzuk_461_2006_repealed_refs : repealedRefs d_tuzuk_461_2006 = [] := by decide
 
@@ -56,12 +206,12 @@ theorem d_tuzuk_461_2016_repealed_refs : repealedRefs d_tuzuk_461_2016 = [] := b
 def d_tuzuk_461_2026 : Instr :=
   { id := "tuzuk-461-2026",
     sections := Sec.s_tuzuk_461_2026,
-    internalRefs := [("body:4", "body:5", 2), ("body:4", "body:5", 2), ("baslangic", "body:5", 2)],
+    internalRefs := [("body:2", "body:5", 6), ("body:3", "body:5", 6), ("body:3", "body:5", 6)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-12-1990", Sec.s_yasa_12_1990, "body:12", 11)] }
 
-theorem d_tuzuk_461_2026_internal_faults : internalFaults d_tuzuk_461_2026 = [("body:4", "body:5"), ("body:4", "body:5"), ("baslangic", "body:5")] := by decide
+theorem d_tuzuk_461_2026_internal_faults : internalFaults d_tuzuk_461_2026 = [("body:2", "body:5"), ("body:3", "body:5"), ("body:3", "body:5")] := by decide
 theorem d_tuzuk_461_2026_external_faults : externalFaults docIndex d_tuzuk_461_2026 = [] := by decide
 theorem d_tuzuk_461_2026_numbering : orderFaults d_tuzuk_461_2026 = [] := by decide
 theorem d_tuzuk_461_2026_repealed_refs : repealedRefs d_tuzuk_461_2026 = [] := by decide
@@ -603,16 +753,14 @@ def d_tuzuk_470_2006 : Instr :=
     sections := Sec.s_tuzuk_470_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-2-1980", 4027)],
-    crossRefs := [("baslangic", "yasa-2-1980", Sec.s_yasa_2_1980, "body:4", 3)] }
+    parentRefs := [("baslik", "", 5052)],
+    crossRefs := [] }
 
 theorem d_tuzuk_470_2006_internal_faults : internalFaults d_tuzuk_470_2006 = [] := by decide
 theorem d_tuzuk_470_2006_external_faults : externalFaults docIndex d_tuzuk_470_2006 = [] := by decide
-theorem d_tuzuk_470_2006_parent_faults : parentFaults docIndex d_tuzuk_470_2006 = [] := by decide
+theorem d_tuzuk_470_2006_parent_faults : parentFaults docIndex d_tuzuk_470_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_470_2006_numbering : orderFaults d_tuzuk_470_2006 = [] := by decide
 theorem d_tuzuk_470_2006_repealed_refs : repealedRefs d_tuzuk_470_2006 = [] := by decide
-theorem d_tuzuk_470_2006_cross_faults : crossFaults d_tuzuk_470_2006 = [] := by decide
-theorem d_tuzuk_470_2006_cross_repealed : crossRepealed d_tuzuk_470_2006 = [] := by decide
 
 /-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
 def d_tuzuk_470_2013 : Instr :=
@@ -1071,153 +1219,5 @@ theorem d_tuzuk_477_2009_numbering : orderFaults d_tuzuk_477_2009 = [] := by dec
 theorem d_tuzuk_477_2009_repealed_refs : repealedRefs d_tuzuk_477_2009 = [] := by decide
 theorem d_tuzuk_477_2009_cross_faults : crossFaults d_tuzuk_477_2009 = [] := by decide
 theorem d_tuzuk_477_2009_cross_repealed : crossRepealed d_tuzuk_477_2009 = [] := by decide
-
-/-- Atatürk Öğretmen Akademisi Akademik Personel Yayın Ödülü Tüzüğü -/
-def d_tuzuk_477_2010 : Instr :=
-  { id := "tuzuk-477-2010",
-    sections := Sec.s_tuzuk_477_2010,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
-    crossRefs := [] }
-
-theorem d_tuzuk_477_2010_internal_faults : internalFaults d_tuzuk_477_2010 = [] := by decide
-theorem d_tuzuk_477_2010_external_faults : externalFaults docIndex d_tuzuk_477_2010 = [] := by decide
-theorem d_tuzuk_477_2010_parent_faults : parentFaults docIndex d_tuzuk_477_2010 = [("baslik", "")] := by decide
-theorem d_tuzuk_477_2010_numbering : orderFaults d_tuzuk_477_2010 = [] := by decide
-theorem d_tuzuk_477_2010_repealed_refs : repealedRefs d_tuzuk_477_2010 = [] := by decide
-
-/-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
-def d_tuzuk_477_2011 : Instr :=
-  { id := "tuzuk-477-2011",
-    sections := Sec.s_tuzuk_477_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 11), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
-
-theorem d_tuzuk_477_2011_internal_faults : internalFaults d_tuzuk_477_2011 = [] := by decide
-theorem d_tuzuk_477_2011_external_faults : externalFaults docIndex d_tuzuk_477_2011 = [] := by decide
-theorem d_tuzuk_477_2011_numbering : orderFaults d_tuzuk_477_2011 = [] := by decide
-theorem d_tuzuk_477_2011_repealed_refs : repealedRefs d_tuzuk_477_2011 = [] := by decide
-theorem d_tuzuk_477_2011_cross_faults : crossFaults d_tuzuk_477_2011 = [] := by decide
-theorem d_tuzuk_477_2011_cross_repealed : crossRepealed d_tuzuk_477_2011 = [] := by decide
-
-/-- Alkolsüz İçecekler Standardı Tüzüğü -/
-def d_tuzuk_477_2022 : Instr :=
-  { id := "tuzuk-477-2022",
-    sections := Sec.s_tuzuk_477_2022,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-1-2020", 3785)],
-    crossRefs := [("body:2", "yasa-1-2020", Sec.s_yasa_1_2020, "body:83", 78), ("body:2", "yasa-18-2012", Sec.s_yasa_18_2012, "body:17", 16), ("body:2", "yasa-1-2020", Sec.s_yasa_1_2020, "body:83", 78), ("body:5", "yasa-1-2020", Sec.s_yasa_1_2020, "body:83", 78), ("body:6", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:8", "yasa-1-2020", Sec.s_yasa_1_2020, "body:70", 65), ("body:8", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:10", "yasa-1-2020", Sec.s_yasa_1_2020, "body:7", 93), ("body:10", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:11", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:12", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:7", 93), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:13", "yasa-1-2020", Sec.s_yasa_1_2020, "body:42", 39), ("body:14", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:70", 65), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90), ("body:15", "yasa-1-2020", Sec.s_yasa_1_2020, "body:96", 90)] }
-
-theorem d_tuzuk_477_2022_internal_faults : internalFaults d_tuzuk_477_2022 = [] := by decide
-theorem d_tuzuk_477_2022_external_faults : externalFaults docIndex d_tuzuk_477_2022 = [] := by decide
-theorem d_tuzuk_477_2022_parent_faults : parentFaults docIndex d_tuzuk_477_2022 = [] := by decide
-theorem d_tuzuk_477_2022_numbering : orderFaults d_tuzuk_477_2022 = [] := by decide
-theorem d_tuzuk_477_2022_repealed_refs : repealedRefs d_tuzuk_477_2022 = [] := by decide
-theorem d_tuzuk_477_2022_cross_faults : crossFaults d_tuzuk_477_2022 = [("body:10", "yasa-1-2020", "body:7"), ("body:13", "yasa-1-2020", "body:7")] := by decide
-theorem d_tuzuk_477_2022_cross_repealed : crossRepealed d_tuzuk_477_2022 = [] := by decide
-
-/-- Motorlu Araçlarla Yolcu ve Eşya Taşınması Harçları (Değişiklik) Tüzüğü -/
-def d_tuzuk_477_2024 : Instr :=
-  { id := "tuzuk-477-2024",
-    sections := Sec.s_tuzuk_477_2024,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-2000", Sec.s_yasa_50_2000, "body:22", 20)] }
-
-theorem d_tuzuk_477_2024_internal_faults : internalFaults d_tuzuk_477_2024 = [] := by decide
-theorem d_tuzuk_477_2024_external_faults : externalFaults docIndex d_tuzuk_477_2024 = [] := by decide
-theorem d_tuzuk_477_2024_numbering : orderFaults d_tuzuk_477_2024 = [] := by decide
-theorem d_tuzuk_477_2024_repealed_refs : repealedRefs d_tuzuk_477_2024 = [] := by decide
-theorem d_tuzuk_477_2024_cross_faults : crossFaults d_tuzuk_477_2024 = [] := by decide
-theorem d_tuzuk_477_2024_cross_repealed : crossRepealed d_tuzuk_477_2024 = [] := by decide
-
-/-- Zorunlu Taşımacılık (Değişiklik) Tüzüğü -/
-def d_tuzuk_478_2011 : Instr :=
-  { id := "tuzuk-478-2011",
-    sections := Sec.s_tuzuk_478_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_478_2011_internal_faults : internalFaults d_tuzuk_478_2011 = [] := by decide
-theorem d_tuzuk_478_2011_external_faults : externalFaults docIndex d_tuzuk_478_2011 = [] := by decide
-theorem d_tuzuk_478_2011_numbering : orderFaults d_tuzuk_478_2011 = [] := by decide
-theorem d_tuzuk_478_2011_repealed_refs : repealedRefs d_tuzuk_478_2011 = [] := by decide
-
-/-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
-def d_tuzuk_478_2024 : Instr :=
-  { id := "tuzuk-478-2024",
-    sections := Sec.s_tuzuk_478_2024,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_478_2024_internal_faults : internalFaults d_tuzuk_478_2024 = [] := by decide
-theorem d_tuzuk_478_2024_external_faults : externalFaults docIndex d_tuzuk_478_2024 = [] := by decide
-theorem d_tuzuk_478_2024_numbering : orderFaults d_tuzuk_478_2024 = [] := by decide
-theorem d_tuzuk_478_2024_repealed_refs : repealedRefs d_tuzuk_478_2024 = [] := by decide
-
-/-- 2015 Şehit Aileleri ve Malüllere Yardım (Değişiklik No:2) Tüzüğü -/
-def d_tuzuk_479_2015 : Instr :=
-  { id := "tuzuk-479-2015",
-    sections := Sec.s_tuzuk_479_2015,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_479_2015_internal_faults : internalFaults d_tuzuk_479_2015 = [] := by decide
-theorem d_tuzuk_479_2015_external_faults : externalFaults docIndex d_tuzuk_479_2015 = [] := by decide
-theorem d_tuzuk_479_2015_numbering : orderFaults d_tuzuk_479_2015 = [] := by decide
-theorem d_tuzuk_479_2015_repealed_refs : repealedRefs d_tuzuk_479_2015 = [] := by decide
-
-/-- Şartlı Tahliye (Değişiklik)Tüzüğü -/
-def d_tuzuk_479_2019 : Instr :=
-  { id := "tuzuk-479-2019",
-    sections := Sec.s_tuzuk_479_2019,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_479_2019_internal_faults : internalFaults d_tuzuk_479_2019 = [] := by decide
-theorem d_tuzuk_479_2019_external_faults : externalFaults docIndex d_tuzuk_479_2019 = [] := by decide
-theorem d_tuzuk_479_2019_numbering : orderFaults d_tuzuk_479_2019 = [] := by decide
-theorem d_tuzuk_479_2019_repealed_refs : repealedRefs d_tuzuk_479_2019 = [] := by decide
-
-/-- Rıhtım Harçlarının Oranları (2021) (Değişiklik) Tüzüğü -/
-def d_tuzuk_479_2021 : Instr :=
-  { id := "tuzuk-479-2021",
-    sections := Sec.s_tuzuk_479_2021,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_479_2021_internal_faults : internalFaults d_tuzuk_479_2021 = [] := by decide
-theorem d_tuzuk_479_2021_external_faults : externalFaults docIndex d_tuzuk_479_2021 = [] := by decide
-theorem d_tuzuk_479_2021_numbering : orderFaults d_tuzuk_479_2021 = [] := by decide
-theorem d_tuzuk_479_2021_repealed_refs : repealedRefs d_tuzuk_479_2021 = [] := by decide
-
-/-- Pasaport ve Seyahat Belgesi Harçları (Değişiklik) Tüzüğü -/
-def d_tuzuk_479_2024 : Instr :=
-  { id := "tuzuk-479-2024",
-    sections := Sec.s_tuzuk_479_2024,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_479_2024_internal_faults : internalFaults d_tuzuk_479_2024 = [] := by decide
-theorem d_tuzuk_479_2024_external_faults : externalFaults docIndex d_tuzuk_479_2024 = [] := by decide
-theorem d_tuzuk_479_2024_numbering : orderFaults d_tuzuk_479_2024 = [] := by decide
-theorem d_tuzuk_479_2024_repealed_refs : repealedRefs d_tuzuk_479_2024 = [] := by decide
 
 end KKTCLaw.Gen

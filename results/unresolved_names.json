@@ -1,15 +1,19 @@
 [
  {
   "name": "rk cumhuriyeti bakanlar kurulu motorlu araçlar ve yol trafik",
-  "count": 103
+  "count": 100
  },
  {
   "name": "cumhuriyeti bakanlar kurulu dış ticaret düzenleme ve denetim",
-  "count": 26
+  "count": 27
  },
  {
   "name": "bakanlar kurulu motorlu araçlar ve yol trafik",
   "count": 20
+ },
+ {
+  "name": "bir arama ruhsatı sahibi",
+  "count": 17
  },
  {
   "name": "imtiyaz ücretleri",
@@ -24,8 +28,8 @@
   "count": 17
  },
  {
-  "name": "bir arama ruhsatı sahibi",
-  "count": 16
+  "name": "cumhuriyeti anayasasının 154üncü maddesi ile 1976 mahkemeler",
+  "count": 15
  },
  {
   "name": "n ve tarımsal ilaçlar ile kendilerine bu hak verilen kişiler",
@@ -33,10 +37,6 @@
  },
  {
   "name": "değeri üzerinden 5 muhafaza etme halinde geçer piyasa değeri",
-  "count": 14
- },
- {
-  "name": "cumhuriyeti anayasasının 154üncü maddesi ile 1976 mahkemeler",
   "count": 14
  },
  {
@@ -56,11 +56,11 @@
   "count": 12
  },
  {
-  "name": "yi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
-  "count": 12
+  "name": "kktc bakanlar kurulu limanlar dairesi yasal yetki devri",
+  "count": 10
  },
  {
-  "name": "kktc bakanlar kurulu limanlar dairesi yasal yetki devri",
+  "name": "yi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
   "count": 10
  },
  {
@@ -108,10 +108,6 @@
   "count": 6
  },
  {
-  "name": "kanlar kurulu kuzey kıbrıs türk cumhuriyeti kalkınma bankası",
-  "count": 6
- },
- {
   "name": " ilişkin çerçeve protokolünün uygun bulunmasına ilişkin onay",
   "count": 6
  },
@@ -132,11 +128,19 @@
   "count": 5
  },
  {
+  "name": "sinin hastaneleri kontrol",
+  "count": 5
+ },
+ {
   "name": "mhuriyeti bakanlar kurulu 1974 motorlu araçlar ve yol trafik",
   "count": 5
  },
  {
   "name": "kapalı mevsim",
+  "count": 5
+ },
+ {
+  "name": "kanlar kurulu kuzey kıbrıs türk cumhuriyeti kalkınma bankası",
   "count": 5
  },
  {
@@ -156,15 +160,7 @@
   "count": 5
  },
  {
-  "name": "sinin hastaneleri kontrol",
-  "count": 4
- },
- {
   "name": "si uyarınca söz konusu",
-  "count": 4
- },
- {
-  "name": "elden çıkarılmaları veya amaç dışı kullanılmaları halinde",
   "count": 4
  },
  {
@@ -173,6 +169,10 @@
  },
  {
   "name": "a daire personelinin tercihleri arasında yer alan misyonlara",
+  "count": 4
+ },
+ {
+  "name": "rk cumhuriyeti anayasasının 154üncü maddesi ile tereke idare",
   "count": 4
  },
  {
@@ -201,6 +201,10 @@
  },
  {
   "name": "a devir üzerine",
+  "count": 3
+ },
+ {
+  "name": "elden çıkarılmaları veya amaç dışı kullanılmaları halinde",
   "count": 3
  },
  {
@@ -272,10 +276,6 @@
   "count": 3
  },
  {
-  "name": "rk cumhuriyeti anayasasının 154üncü maddesi ile tereke idare",
-  "count": 3
- },
- {
   "name": "bilişim sistemi",
   "count": 3
  },
@@ -340,10 +340,6 @@
   "count": 2
  },
  {
-  "name": "ancak bu durumda olanlar",
-  "count": 2
- },
- {
   "name": "hane gibi her türlü mal satılan veya hizmet sunulan yerlerde",
   "count": 2
  },
@@ -397,6 +393,10 @@
  },
  {
   "name": "değiştirilmiş şekli ile motorlu araçlar ve yol trafik",
+  "count": 2
+ },
+ {
+  "name": "i bir şekilde dağıtımı ve bu amaçlarla ilgili kura l öngören",
   "count": 2
  },
  {
@@ -476,6 +476,10 @@
   "count": 2
  },
  {
+  "name": "hal devlete ait ve devlet tarafından",
+  "count": 2
+ },
+ {
   "name": "nlığı 1976 güvenlik kuvvetlerinin kuruluş görev ve yetkileri",
   "count": 2
  },
@@ -496,10 +500,6 @@
   "count": 2
  },
  {
-  "name": "k cumhuriyeti bakanlar kurulu motorlu araçl ar ve yol trafik",
-  "count": 2
- },
- {
   "name": "e 1978 ve eklerinin onaylanmasının uygun bulunmasına ilişkin",
   "count": 2
  },
@@ -513,10 +513,6 @@
  },
  {
   "name": "işgücü planlama ve geliştirme merkezi iş",
-  "count": 2
- },
- {
-  "name": "iyeti bakanlar kurulu av ve yabani kuşları koruma değişiklik",
   "count": 2
  },
  {
@@ -545,10 +541,6 @@
  },
  {
   "name": "bilerek ve hileli yollarla yalan beyanda bulunanlar hakkında",
-  "count": 2
- },
- {
-  "name": "mallarının vergilendirilmesi",
   "count": 2
  },
  {
@@ -648,7 +640,7 @@
   "count": 2
  },
  {
-  "name": "inansman ş i rketleri ile tefeci l iği n önlenmesine ilişkin",
+  "name": "ve finansman ş irketleri ile tefeciliğin önlenmesine ilişkin",
   "count": 1
  },
  {
@@ -656,7 +648,7 @@
   "count": 1
  },
  {
-  "name": "ki yönetmelikler yürürlüğe konması yönünde gerekli işlemleri",
+  "name": "yürürlüğe konması yönünde gerekli işlemleri",
   "count": 1
  },
  {
@@ -684,7 +676,7 @@
   "count": 1
  },
  {
-  "name": " her markası için b bir tek ticaret markasına sahip kimsenin",
+  "name": "rkası için 250 20 b bir tek ticaret markasına sahip kimsenin",
   "count": 1
  },
  {
@@ -701,6 +693,10 @@
  },
  {
   "name": "n özel kurallar dışında",
+  "count": 1
+ },
+ {
+  "name": "eti bakanlar kurulu kooperatif tasamıf mevduatı sigorta fonu",
   "count": 1
  },
  {
@@ -748,15 +744,35 @@
   "count": 1
  },
  {
-  "name": "b ir arama ruhsatı sahibi",
+  "name": "rk cum huriyeti bakanlar kurulu rekl amların teşhiri denetim",
   "count": 1
  },
  {
-  "name": "ğe r i üzerinden 5 muhafaza etme halinde geçer piyasa değeri",
+  "name": "i takip eden 75 gün süre içerisinde konut arsa hak edindirme",
+  "count": 1
+ },
+ {
+  "name": "eğer i üzerinden 5 muhafaza etme halinde geçer piyasa değeri",
+  "count": 1
+ },
+ {
+  "name": "ile vefat ile devreden vergisi mallarının vergilendirilmes i",
+  "count": 1
+ },
+ {
+  "name": "lirleri ile vefat il e devreden mallarının vergilendirilmesi",
+  "count": 1
+ },
+ {
+  "name": "sayili beden egitimi ve spor",
   "count": 1
  },
  {
   "name": "2nci maddesinin değiştirilmesi oda",
+  "count": 1
+ },
+ {
+  "name": " kıbns türk cumlmıiyeti bakanlar kurulu taşınmaz mal vergisi",
   "count": 1
  },
  {
@@ -780,15 +796,15 @@
   "count": 1
  },
  {
-  "name": "bakanlar kurulu bakanlıkların kurulu ş ilkeleri",
-  "count": 1
- },
- {
   "name": "görev ve çalışma esasları",
   "count": 1
  },
  {
   "name": "ve yem katkılan ve işlemeye yardımcı maddeler organik tarırn",
+  "count": 1
+ },
+ {
+  "name": "yayımlanması da dahil olmak üzere organik yayımlanması tarım",
   "count": 1
  },
  {
@@ -860,14 +876,6 @@
   "count": 1
  },
  {
-  "name": "nıflanclırıııa yapıldıktan hemen sonra bilgiler anlık olarak",
-  "count": 1
- },
- {
-  "name": "ci örgütü üretici örgühhiretici arasında çıkan uyuşmazlıklar",
-  "count": 1
- },
- {
   "name": "yüksek mahkeme 1976 mahkemeler",
   "count": 1
  },
@@ -889,6 +897,10 @@
  },
  {
   "name": "kıbrıs türk cumhuriyeti bakanlar kurulu veteriner hizmetleıi",
+  "count": 1
+ },
+ {
+  "name": "ancak bu durumda olanlar",
   "count": 1
  },
  {
@@ -936,6 +948,10 @@
   "count": 1
  },
  {
+  "name": "im ve dışilişkiler dairesi kuruluş görev ve çalışına esaslan",
+  "count": 1
+ },
+ {
   "name": "h ecza ve zehirler",
   "count": 1
  },
@@ -964,7 +980,7 @@
   "count": 1
  },
  {
-  "name": "graf yasasmın 6ncı ve telsiz telgraf geçic i geçici hükümler",
+  "name": "lgraf yasasmın 6ncı ve telsiz telgraf geçici geçici hükümler",
   "count": 1
  },
  {
@@ -1012,15 +1028,11 @@
   "count": 1
  },
  {
-  "name": "inceleme ve denetim sonuçlarına göre",
+  "name": "e 481 ve veya",
   "count": 1
  },
  {
-  "name": " ve ilanları durdum1a ve veya aynı yöntemle düzeltme ve veya",
-  "count": 1
- },
- {
-  "name": " yetkisi yüıürlüğe giriş 2 reklam denetleme kurulu üyelerine",
+  "name": "2 reklam denetleme kurulu üyelerine",
   "count": 1
  },
  {
@@ -1033,10 +1045,6 @@
  },
  {
   "name": "erinin onayı ile hazırlayacağı rapor doğrultusunda restorana",
-  "count": 1
- },
- {
-  "name": "k cumhuriyeti bakanlar kurulu yabancı ların çalışma izinleri",
   "count": 1
  },
  {
@@ -1148,7 +1156,7 @@
   "count": 1
  },
  {
-  "name": " kıbrıs türk cumhuriyeti bakanlar kurulu gümrük ve istihs al",
+  "name": "ı tarafından yabancıların resimli belge ile çalışma izinleri",
   "count": 1
  },
  {
@@ -1157,10 +1165,6 @@
  },
  {
   "name": "bu bilgiler kamu ile paylaşılırken",
-  "count": 1
- },
- {
-  "name": "tıran öğrenciler kuzey kıbrıs türk cumhuriyeti yükseköğretim",
   "count": 1
  },
  {
@@ -1192,11 +1196,15 @@
   "count": 1
  },
  {
-  "name": "kuzey kıbrıs türk cumhuriyeti bakanlar kurulu gelir vergis i",
+  "name": "iyeti bakanlar kurulu mal ve h izmetler düzenleme ve denetim",
   "count": 1
  },
  {
   "name": "ik ve istihsal",
+  "count": 1
+ },
+ {
+  "name": "kod n unıarası nm atanması 2",
   "count": 1
  },
  {
@@ -1208,7 +1216,7 @@
   "count": 1
  },
  {
-  "name": "ilgi ve belgeler d ı şında deneti m sistemin in amaçlan için",
+  "name": "i bilgi ve belgeler dı şında denetim sisteminin amaçlan için",
   "count": 1
  },
  {
@@ -1216,15 +1224,15 @@
   "count": 1
  },
  {
-  "name": "rtılacak tüzük kurallarına uygunluk halinde müteşebbis grubu",
+  "name": "uygunluk halinde müteşebbis grubu",
   "count": 1
  },
  {
-  "name": "etkisiz ortamın bi l eşenlerine",
+  "name": "bi l eşenlerine",
   "count": 1
  },
  {
-  "name": "yetiştirme ortamının kullanı lmasına sadece bileşenlerinin",
+  "name": "yetiştirme ortamının kullanılmasına sadece bileşenlerinin",
   "count": 1
  },
  {
@@ -1252,15 +1260,15 @@
   "count": 1
  },
  {
-  "name": "azami derinlik on 10 santimetre gibi yöntem ler 2 bitkilerin",
+  "name": " azami derinlik on 10 santimetre gibi yöntemler 2 bitkilerin",
   "count": 1
  },
  {
-  "name": "in maddeler ek besinler ve işlenmiş yardımcı maddeler sadece",
+  "name": "yardımcı maddeler sadece",
   "count": 1
  },
  {
-  "name": "lanılmak üzere izinlendirilmiş ürünl er ve maddelerden başka",
+  "name": "llanılmak üzere izinlendirilmiş ürünler ve maddelerden başka",
   "count": 1
  },
  {
@@ -1268,15 +1276,7 @@
   "count": 1
  },
  {
-  "name": "derogasyon l arın veri ldiği koşullar",
-  "count": 1
- },
- {
-  "name": "tkisel ürünlerin üretiminde organ ik veya dönüşüm tesisi nde",
-  "count": 1
- },
- {
-  "name": "kayıtlı bilgi bilgiye erişim veya son müteşebbisin",
+  "name": "veya son müteşebbisin",
   "count": 1
  },
  {
@@ -1284,7 +1284,7 @@
   "count": 1
  },
  {
-  "name": "umlarda kontrol kuruluşunun organik tarımda kullamlması için",
+  "name": "trol kuruluşunun maddelerin organik tarımda kullamlması için",
   "count": 1
  },
  {
@@ -1304,7 +1304,7 @@
   "count": 1
  },
  {
-  "name": "durumunda almacak önlemler organik tarımda kullanılması için",
+  "name": "rol kuruluşunun maddelerin organik tarımda kullanılması için",
   "count": 1
  },
  {
@@ -1316,10 +1316,6 @@
   "count": 1
  },
  {
-  "name": "tkiye dayanarak aşag ıdaki nizam sı l _ 171 elektrık lnkışaf",
-  "count": 1
- },
- {
   "name": "iştirilmiş şekliyle türk hastahaneleri inşa ve techizat fonu",
   "count": 1
  },
@@ -1328,11 +1324,7 @@
   "count": 1
  },
  {
-  "name": "türk cumhuriyeti anayasasının 154üncü maddesi ile mahkemeler",
-  "count": 1
- },
- {
-  "name": "asansörler 1 asansör sistemleri iş",
+  "name": "1 asansör sistemleri iş",
   "count": 1
  },
  {
@@ -1508,19 +1500,15 @@
   "count": 1
  },
  {
-  "name": "ile kiracı arasında yapı l an bu tüzüğün 9w1cu maddesinde ve",
+  "name": "e ile kiracı arasında yapılan bu tüzüğün 9w1cu maddesinde ve",
   "count": 1
  },
  {
-  "name": "e kiracı arasında yapı lan ve bu tüzüğün 8inci maddesinde ve",
+  "name": "le kiracı arasında yapılan ve bu tüzüğün 8inci maddesinde ve",
   "count": 1
  },
  {
   "name": "iı acı arasında yapılan bu tüzüğün 10 uncu maddesinde ve",
-  "count": 1
- },
- {
-  "name": " türk cumhuriyeti bakanlar kurulu organize sanayi bölge leri",
   "count": 1
  },
  {
@@ -1548,7 +1536,7 @@
   "count": 1
  },
  {
-  "name": "k cumhuriyeti bakanlar kurulu bakanlıkların kuruluş tlkcleri",
+  "name": "cumhuriyeti bakan lar kuru lu bakanlıkların kuruluş tlkcleri",
   "count": 1
  },
  {
@@ -1576,15 +1564,15 @@
   "count": 1
  },
  {
+  "name": " kı brıs türk cumhuriyeti bakanlar kurulu i htiyat sand ı ğı",
+  "count": 1
+ },
+ {
   "name": "siyasi ve veya nüfuz sahibi kişiler",
   "count": 1
  },
  {
-  "name": "amaç kapsam müşteri tanı prensibi üçüncü taraflar",
-  "count": 1
- },
- {
-  "name": "şterileri tarafından kötüye kullanılmalarını engellemek için",
+  "name": "üçüncü taraflar",
   "count": 1
  },
  {
@@ -1644,14 +1632,6 @@
   "count": 1
  },
  {
-  "name": "erin korunmasına ilişkin gıdaların r esmi kontrolü ve hijyen",
-  "count": 1
- },
- {
-  "name": "ve yetkileri 1",
-  "count": 1
- },
- {
   "name": "ve yasalar bakanlar kurulu taşınmaz mal vergisi",
   "count": 1
  },
@@ -1664,15 +1644,7 @@
   "count": 1
  },
  {
-  "name": "sin in hastaneleri kontrol",
-  "count": 1
- },
- {
   "name": "e 1 ekim 2021 tarihleri arasında yapılandırılan riskler için",
-  "count": 1
- },
- {
-  "name": "idare konut edindirme yasasını uygulamak üzere",
   "count": 1
  },
  {
@@ -1680,7 +1652,7 @@
   "count": 1
  },
  {
-  "name": "bedelini bir tamam ödeyerek kullanan ikamet eden kiracıların",
+  "name": " tamam ödeyerek kullanan ikamet eden uygulanacak kiracıların",
   "count": 1
  },
  {
@@ -1688,7 +1660,7 @@
   "count": 1
  },
  {
-  "name": "ancak konutu satın alan kişilere",
+  "name": "nacak harç ve ancak konutu satın alan kişilere",
   "count": 1
  },
  {
@@ -1776,15 +1748,7 @@
   "count": 1
  },
  {
-  "name": "rleme uzmanı ya da bağımsız denetçi olarak görev yapmaması b",
-  "count": 1
- },
- {
-  "name": "a da değerleme uzman yardımcısı sıfatı ile görev yapmaması e",
-  "count": 1
- },
- {
-  "name": "öğrendikleri bilgilerin",
+  "name": "ı değerleme faaliyetleri dolayısıyla öğrendikleri bilgilerin",
   "count": 1
  },
  {
@@ -1820,10 +1784,6 @@
   "count": 1
  },
  {
-  "name": "ahip vasıtaları anlatır hal devlete ait ve devlet tarafından",
-  "count": 1
- },
- {
   "name": "yalar beratı ve rozeti ile birlikte düzenlenecek bir törenle",
   "count": 1
  },
@@ -1848,10 +1808,6 @@
   "count": 1
  },
  {
-  "name": "kuzey kıbrıs türk cumhuriyeti bakanlar kurulu bitki sağ lığı",
-  "count": 1
- },
- {
   "name": "kuzey kıbrıs türk cumhuriyeti bakanlar kurulu genel muhasebe",
   "count": 1
  },
@@ -1868,19 +1824,11 @@
   "count": 1
  },
  {
-  "name": "umhuriyeti bakanlar kurulu dış ticaret düz enleme ve denetim",
-  "count": 1
- },
- {
   "name": "garanti belgesi",
   "count": 1
  },
  {
   "name": "diğer şart hakkında yanıltıcı bilgiler içeremez ve bu konuda",
-  "count": 1
- },
- {
-  "name": "nlar kurulu posta dairesi k uruluş görev ve çalışma esasları",
   "count": 1
  },
  {
@@ -1984,10 +1932,6 @@
   "count": 1
  },
  {
-  "name": "genel ortaöğreti m dairesi kuruluş görev ve çalışma esasları",
-  "count": 1
- },
- {
   "name": "rulu bütçenin hazırlanması ve uygulanmasına ilişkin kurallar",
   "count": 1
  },
@@ -2008,7 +1952,7 @@
   "count": 1
  },
  {
-  "name": "piyasa gözetimi ve denetimi kurulu",
+  "name": "6 piyasa gözetimi ve denetimi kurulu",
   "count": 1
  },
  {
@@ -2020,7 +1964,11 @@
   "count": 1
  },
  {
-  "name": "üreticiler genel olarak",
+  "name": "4 üreticiler genel olarak",
+  "count": 1
+ },
+ {
+  "name": "kuzey kıbrıs türk cumhu riyeti bakanl ar kurulu ürün güvenli",
   "count": 1
  },
  {
@@ -2048,7 +1996,7 @@
   "count": 1
  },
  {
-  "name": " brı s eğitim vakfı ve d oğu akdeniz üniversitesi kuru l u ş",
+  "name": " kıbrı s eğitim vakfı ve d oğu akdeniz üniversitesi kuru luş",
   "count": 1
  },
  {
@@ -2057,18 +2005,6 @@
  },
  {
   "name": "u değiştirilmiş şekliyle akaryakit depolama nakliye ve satış",
-  "count": 1
- },
- {
-  "name": "müfettiş çalışma dairesinin tayini müfettişini anlatır ve iş",
-  "count": 1
- },
- {
-  "name": "2 2 inşaat alanında görev yapan her işverenin iş",
-  "count": 1
- },
- {
-  "name": "1 inşaat alanında görev yapan her alt işverenin iş",
   "count": 1
  },
  {
@@ -2244,11 +2180,15 @@
   "count": 1
  },
  {
-  "name": "başka n",
+  "name": "ı lunun",
   "count": 1
  },
  {
-  "name": "şlenmesiyle ilgili kontrolöre veri len tüm yükümlülükler ile",
+  "name": "işlenmesiyle ilgili kontrolöre verilen tüm yükümlülükler ile",
+  "count": 1
+ },
+ {
+  "name": "rk cumhuriyeti bakanlar kuıulu ki şisel veıi lerin koıunması",
   "count": 1
  },
  {
@@ -2264,10 +2204,6 @@
   "count": 1
  },
  {
-  "name": "yödak kuzey kıbrıs türk curnlıur iyet i yükscköğretim",
-  "count": 1
- },
- {
   "name": "kuzey kıbrıs türk cumhuriyeti bakanlar kurulu sivil savunma",
   "count": 1
  },
@@ -2276,7 +2212,7 @@
   "count": 1
  },
  {
-  "name": "elin ve öğretmenin yurt dışında yetiştirilmesi öğretmen l er",
+  "name": "e öğretmenin yurt dışında yetiştirilmesi öğretmen ler eğitim",
   "count": 1
  },
  {
@@ -2297,6 +2233,10 @@
  },
  {
   "name": " cumhuriyeti bakanlar kurul dış ticaret düzenleme ve denetim",
+  "count": 1
+ },
+ {
+  "name": "y kıbrıs türk cumhuriyeti bakanlar ku rulu iht i yat sandığı",
   "count": 1
  },
  {
@@ -2325,10 +2265,6 @@
  },
  {
   "name": "3 bankalar",
-  "count": 1
- },
- {
-  "name": "etleri yürütmek üzere görevlendirilen bir çalışan veya ayn ı",
   "count": 1
  },
  {
@@ -2361,6 +2297,10 @@
  },
  {
   "name": "fsiri yapılan deniz ticaret gemilerin kaydı satış ve ipotegi",
+  "count": 1
+ },
+ {
+  "name": "r dalı ile ilgilenen ve beden sorumlulukları eğitimi ve spor",
   "count": 1
  },
  {
@@ -2416,6 +2356,10 @@
   "count": 1
  },
  {
+  "name": "in kredi kullanımma ilişkin kurallardan muaftır ve adı geçen",
+  "count": 1
+ },
+ {
   "name": "2 bakanlık yasanın kendisine verdiği yetkiler ve",
   "count": 1
  },
@@ -2436,7 +2380,7 @@
   "count": 1
  },
  {
-  "name": "1 2 3 4 hak sahiplerinin saptanmas ı",
+  "name": "1 hak sahiplerinin saptanması",
   "count": 1
  },
  {
@@ -2465,10 +2409,6 @@
  },
  {
   "name": "rehberlik belgesi",
-  "count": 1
- },
- {
-  "name": "kıbrıs türk cumhuriyeti bakanlar kurulu katma değer verg isi",
   "count": 1
  },
  {
@@ -2501,6 +2441,14 @@
  },
  {
   "name": "rk cumhuriyeti bakanlar kurulu bakanlıkların kuruluş ilkeeri",
+  "count": 1
+ },
+ {
+  "name": " ile vefat ile devreden vergisi mallarının vergilendirilmesi",
+  "count": 1
+ },
+ {
+  "name": "i ile vefat ile devreden tereke mallarının vergilendirilmesi",
   "count": 1
  },
  {
@@ -2540,7 +2488,19 @@
   "count": 1
  },
  {
+  "name": "4 yasalar bakanlar kurulu kooperatif şi rketl er",
+  "count": 1
+ },
+ {
+  "name": "iyeti bakanlar kurulu av ve yabani kuşları koruma değişiklik",
+  "count": 1
+ },
+ {
   "name": "üfettiş çalışma dairesinin tayinli müfettişini anlatır ve iş",
+  "count": 1
+ },
+ {
+  "name": "kurallar güvenliği",
   "count": 1
  },
  {
@@ -2584,7 +2544,7 @@
   "count": 1
  },
  {
-  "name": "bınaen 1962 zorla mal l ktısabı",
+  "name": "1962 zorla mal lktısabı",
   "count": 1
  },
  {
@@ -2813,10 +2773,6 @@
  },
  {
   "name": "a kadrosuzluk nedeni ile terfi edemeyen subay ve astsubaylar",
-  "count": 1
- },
- {
-  "name": "hal devlete ait ve devlet tarafından",
   "count": 1
  },
  {
@@ -3208,10 +3164,6 @@
   "count": 1
  },
  {
-  "name": "ri dairesi kuruluş görev ve çalışma vakıflar örgütü esasları",
-  "count": 1
- },
- {
   "name": "dairesi kuruluş görev ve çalışma esasları",
   "count": 1
  },
@@ -3428,6 +3380,14 @@
   "count": 1
  },
  {
+  "name": "ceza usulü",
+  "count": 1
+ },
+ {
+  "name": "i bir kişi aleyhine açılan cezai bir kovuşturmada ceza usulü",
+  "count": 1
+ },
+ {
   "name": "rda dairenin tüm personelini kamu rotasyon usulü görevlileri",
   "count": 1
  },
@@ -3541,10 +3501,6 @@
  },
  {
   "name": "i bir orta öğretim kurumunu bitirmiş olmak ve kamu görevleri",
-  "count": 1
- },
- {
-  "name": " personeline yönetim kurulunca her yıl kamu maaş görevlileri",
   "count": 1
  },
  {
@@ -3748,6 +3704,10 @@
   "count": 1
  },
  {
+  "name": "ancak 1918 vasiyetnameler askerler ve denizciler",
+  "count": 1
+ },
+ {
   "name": "eza işlemi hukuk işlemi ve mahkeme terimleri 1976 mahkemeler",
   "count": 1
  },
@@ -3832,7 +3792,7 @@
   "count": 1
  },
  {
-  "name": "veya b işçi tazminat",
+  "name": "b işçi tazminat",
   "count": 1
  },
  {

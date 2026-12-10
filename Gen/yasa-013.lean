@@ -952,13 +952,13 @@ def d_yasa_fasil_189 : Instr :=
     internalRefs := [("body:25", "body:49", 50)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:51", "yasa-fasil-195", Sec.s_yasa_fasil_195, "body:47", 3), ("body:55", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
+    crossRefs := [("body:51", "yasa-fasil-195", Sec.s_yasa_fasil_195, "body:47", 44), ("body:55", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
 
 theorem d_yasa_fasil_189_internal_faults : internalFaults d_yasa_fasil_189 = [("body:25", "body:49")] := by decide
 theorem d_yasa_fasil_189_external_faults : externalFaults docIndex d_yasa_fasil_189 = [] := by decide
 theorem d_yasa_fasil_189_numbering : orderFaults d_yasa_fasil_189 = [] := by decide
 theorem d_yasa_fasil_189_repealed_refs : repealedRefs d_yasa_fasil_189 = [] := by decide
-theorem d_yasa_fasil_189_cross_faults : crossFaults d_yasa_fasil_189 = [("body:51", "yasa-fasil-195", "body:47")] := by decide
+theorem d_yasa_fasil_189_cross_faults : crossFaults d_yasa_fasil_189 = [] := by decide
 theorem d_yasa_fasil_189_cross_repealed : crossRepealed d_yasa_fasil_189 = [] := by decide
 
 /-- Davacıların Korunması Yasası -/
@@ -1037,12 +1037,12 @@ theorem d_yasa_fasil_193_cross_repealed : crossRepealed d_yasa_fasil_193 = [] :=
 def d_yasa_fasil_195 : Instr :=
   { id := "yasa-fasil-195",
     sections := Sec.s_yasa_fasil_195,
-    internalRefs := [],
+    internalRefs := [("body:18", "body:17", 15), ("body:21", "body:23", 21), ("body:28", "body:23", 21), ("body:39", "body:23", 21), ("body:41", "body:42", 51)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
-theorem d_yasa_fasil_195_internal_faults : internalFaults d_yasa_fasil_195 = [] := by decide
+theorem d_yasa_fasil_195_internal_faults : internalFaults d_yasa_fasil_195 = [("body:41", "body:42")] := by decide
 theorem d_yasa_fasil_195_external_faults : externalFaults docIndex d_yasa_fasil_195 = [] := by decide
 theorem d_yasa_fasil_195_numbering : orderFaults d_yasa_fasil_195 = [] := by decide
 theorem d_yasa_fasil_195_repealed_refs : repealedRefs d_yasa_fasil_195 = [] := by decide

@@ -9,6 +9,80 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Hastahane Yönetim Kurulları'nın Çalışma Usul ve Esasları Tüzüğü -/
+def d_tuzuk_243_2009 : Instr :=
+  { id := "tuzuk-243-2009",
+    sections := Sec.s_tuzuk_243_2009,
+    internalRefs := [],
+    externalRefs := [("baslangic", "6/2006", 5052)],
+    parentRefs := [("baslik", "yasa-6-2009", 4688)],
+    crossRefs := [] }
+
+theorem d_tuzuk_243_2009_internal_faults : internalFaults d_tuzuk_243_2009 = [] := by decide
+theorem d_tuzuk_243_2009_external_faults : externalFaults docIndex d_tuzuk_243_2009 = [("baslangic", "6/2006")] := by decide
+theorem d_tuzuk_243_2009_parent_faults : parentFaults docIndex d_tuzuk_243_2009 = [] := by decide
+theorem d_tuzuk_243_2009_numbering : orderFaults d_tuzuk_243_2009 = [] := by decide
+theorem d_tuzuk_243_2009_repealed_refs : repealedRefs d_tuzuk_243_2009 = [] := by decide
+
+/-- 2015 Serdarlı Belediyesi İçme Suyu (Değişiklik) Tüzüğü -/
+def d_tuzuk_243_2015 : Instr :=
+  { id := "tuzuk-243-2015",
+    sections := Sec.s_tuzuk_243_2015,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_243_2015_internal_faults : internalFaults d_tuzuk_243_2015 = [] := by decide
+theorem d_tuzuk_243_2015_external_faults : externalFaults docIndex d_tuzuk_243_2015 = [] := by decide
+theorem d_tuzuk_243_2015_numbering : orderFaults d_tuzuk_243_2015 = [] := by decide
+theorem d_tuzuk_243_2015_repealed_refs : repealedRefs d_tuzuk_243_2015 = [] := by decide
+
+/-- Postalar (Genel Posta Ücretleri) (Değişiklik) Tüzüğü -/
+def d_tuzuk_244_2008 : Instr :=
+  { id := "tuzuk-244-2008",
+    sections := Sec.s_tuzuk_244_2008,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_244_2008_internal_faults : internalFaults d_tuzuk_244_2008 = [] := by decide
+theorem d_tuzuk_244_2008_external_faults : externalFaults docIndex d_tuzuk_244_2008 = [] := by decide
+theorem d_tuzuk_244_2008_numbering : orderFaults d_tuzuk_244_2008 = [] := by decide
+theorem d_tuzuk_244_2008_repealed_refs : repealedRefs d_tuzuk_244_2008 = [] := by decide
+
+/-- Kamu Sağlık Çalışanları Teknik Kurulu Çalışma Usul ve Esasları Tüzüğü -/
+def d_tuzuk_244_2009 : Instr :=
+  { id := "tuzuk-244-2009",
+    sections := Sec.s_tuzuk_244_2009,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-6-2009", 4688)],
+    crossRefs := [("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:120", 117)] }
+
+theorem d_tuzuk_244_2009_internal_faults : internalFaults d_tuzuk_244_2009 = [] := by decide
+theorem d_tuzuk_244_2009_external_faults : externalFaults docIndex d_tuzuk_244_2009 = [] := by decide
+theorem d_tuzuk_244_2009_parent_faults : parentFaults docIndex d_tuzuk_244_2009 = [] := by decide
+theorem d_tuzuk_244_2009_numbering : orderFaults d_tuzuk_244_2009 = [] := by decide
+theorem d_tuzuk_244_2009_repealed_refs : repealedRefs d_tuzuk_244_2009 = [] := by decide
+theorem d_tuzuk_244_2009_cross_faults : crossFaults d_tuzuk_244_2009 = [] := by decide
+theorem d_tuzuk_244_2009_cross_repealed : crossRepealed d_tuzuk_244_2009 = [] := by decide
+
+/-- Dış Ticaret (Düzenleme ve Denetim) Yasası -/
+def d_tuzuk_244_2020 : Instr :=
+  { id := "tuzuk-244-2020",
+    sections := Sec.s_tuzuk_244_2020,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_244_2020_internal_faults : internalFaults d_tuzuk_244_2020 = [] := by decide
+theorem d_tuzuk_244_2020_external_faults : externalFaults docIndex d_tuzuk_244_2020 = [] := by decide
+theorem d_tuzuk_244_2020_numbering : orderFaults d_tuzuk_244_2020 = [] := by decide
+theorem d_tuzuk_244_2020_repealed_refs : repealedRefs d_tuzuk_244_2020 = [] := by decide
+
 /-- Hastahane Konseylerinin Çalışma Usul ve Esasları Tüzüğü -/
 def d_tuzuk_245_2009 : Instr :=
   { id := "tuzuk-245-2009",
@@ -1149,77 +1223,5 @@ theorem d_tuzuk_267_2019_numbering : orderFaults d_tuzuk_267_2019 = [] := by dec
 theorem d_tuzuk_267_2019_repealed_refs : repealedRefs d_tuzuk_267_2019 = [] := by decide
 theorem d_tuzuk_267_2019_cross_faults : crossFaults d_tuzuk_267_2019 = [] := by decide
 theorem d_tuzuk_267_2019_cross_repealed : crossRepealed d_tuzuk_267_2019 = [] := by decide
-
-/-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
-def d_tuzuk_267_2021 : Instr :=
-  { id := "tuzuk-267-2021",
-    sections := Sec.s_tuzuk_267_2021,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 11), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
-
-theorem d_tuzuk_267_2021_internal_faults : internalFaults d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_external_faults : externalFaults docIndex d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_numbering : orderFaults d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_repealed_refs : repealedRefs d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_cross_faults : crossFaults d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_cross_repealed : crossRepealed d_tuzuk_267_2021 = [] := by decide
-
-/-- 2012 Gümrük Vergileri Tarife (Vergi Oranları) (Değişiklik) Tüzüğü -/
-def d_tuzuk_268_2012 : Instr :=
-  { id := "tuzuk-268-2012",
-    sections := Sec.s_tuzuk_268_2012,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_268_2012_internal_faults : internalFaults d_tuzuk_268_2012 = [] := by decide
-theorem d_tuzuk_268_2012_external_faults : externalFaults docIndex d_tuzuk_268_2012 = [] := by decide
-theorem d_tuzuk_268_2012_numbering : orderFaults d_tuzuk_268_2012 = [] := by decide
-theorem d_tuzuk_268_2012_repealed_refs : repealedRefs d_tuzuk_268_2012 = [] := by decide
-
-/-- 2011 Gümrük Vergileri Tarife (Vergi Oranları) (Değişiklik) Tüzüğü -/
-def d_tuzuk_269_2011 : Instr :=
-  { id := "tuzuk-269-2011",
-    sections := Sec.s_tuzuk_269_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_269_2011_internal_faults : internalFaults d_tuzuk_269_2011 = [] := by decide
-theorem d_tuzuk_269_2011_external_faults : externalFaults docIndex d_tuzuk_269_2011 = [] := by decide
-theorem d_tuzuk_269_2011_numbering : orderFaults d_tuzuk_269_2011 = [] := by decide
-theorem d_tuzuk_269_2011_repealed_refs : repealedRefs d_tuzuk_269_2011 = [] := by decide
-
-/-- 2008 Gazimağusa Belediyesi Kesimhane ve Et Taşıma Ücretleri (Değişiklik) Tüzüğü -/
-def d_tuzuk_27_2008 : Instr :=
-  { id := "tuzuk-27-2008",
-    sections := Sec.s_tuzuk_27_2008,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_27_2008_internal_faults : internalFaults d_tuzuk_27_2008 = [] := by decide
-theorem d_tuzuk_27_2008_external_faults : externalFaults docIndex d_tuzuk_27_2008 = [] := by decide
-theorem d_tuzuk_27_2008_numbering : orderFaults d_tuzuk_27_2008 = [] := by decide
-theorem d_tuzuk_27_2008_repealed_refs : repealedRefs d_tuzuk_27_2008 = [] := by decide
-
-/-- Postalar (Genel Posta Ücretleri) (Değişiklik) Tüzüğü -/
-def d_tuzuk_27_2010 : Instr :=
-  { id := "tuzuk-27-2010",
-    sections := Sec.s_tuzuk_27_2010,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_27_2010_internal_faults : internalFaults d_tuzuk_27_2010 = [] := by decide
-theorem d_tuzuk_27_2010_external_faults : externalFaults docIndex d_tuzuk_27_2010 = [] := by decide
-theorem d_tuzuk_27_2010_numbering : orderFaults d_tuzuk_27_2010 = [] := by decide
-theorem d_tuzuk_27_2010_repealed_refs : repealedRefs d_tuzuk_27_2010 = [] := by decide
 
 end KKTCLaw.Gen
