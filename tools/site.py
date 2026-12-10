@@ -22,7 +22,9 @@ PAGE = r"""<!DOCTYPE html>
 @media (prefers-color-scheme: dark) { :root { --fg:#ecebe7; --mut:#9a9893; --bg:#17171a; --line:#2c2c30; --acc:#e08a6e; } }
 * { box-sizing:border-box }
 body { margin:0; font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--fg); background:var(--bg) }
-main { max-width:1100px; margin:0 auto; padding:28px 18px 60px }
+main { max-width:1100px; margin:0 auto; padding:20px 18px 60px }
+nav { display:flex; gap:16px; padding:12px 18px; border-bottom:1px solid var(--line); max-width:1100px; margin:0 auto; font-size:14px }
+nav a { color:var(--mut); text-decoration:none } nav a.on { color:var(--fg); font-weight:600 }
 h1 { font-size:26px; margin:0 0 4px } h2 { font-size:18px; margin:32px 0 10px }
 .mut { color:var(--mut) } .note { border-left:3px solid var(--acc); padding:8px 12px; margin:16px 0; }
 .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:18px 0 }
@@ -37,7 +39,7 @@ select,input { font:inherit; padding:6px 8px; border:1px solid var(--line); bord
 .snip { color:var(--mut); font-size:13px }
 </style>
 </head>
-<body><main>
+<body>__NAV__<main>
 <h1>KKTC mevzuatı: Lean yapısal kontrol</h1>
 <p class="mut" id="src"></p>
 <div class="note">Resmî değildir; bağlayıcı metin kaynak kurumun yayımladığıdır. Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey <b>çıkarılmış veriye göre</b> atfın çözülmediğidir. Gerçek bir hata mı, çıkarıcı ya da madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür; kesinlik ölçülmemiş kategoriler “aday” olarak okunmalıdır.</div>
@@ -79,7 +81,7 @@ Promise.all(["counts","precision","source","faults"].map(n => fetch(`results/${n
     body.innerHTML = rows.slice(0, 500).map(f => `<tr>
       <td><a href="${esc(f.source_url)}">${esc(f.title)}</a><br><code class="mut">${esc(f.doc)}</code></td>
       <td><code>${esc(f.site)}</code></td>
-      <td><code>${esc(f.target || "—")}</code>${f.snippet ? `<div class="snip">${esc(f.snippet)}</div>` : ""}</td>
+      <td><code>${esc(f.target || "—")}</code>${f.target_doc ? ` <a class="mut" href="ag.html?doc=${encodeURIComponent(f.target_doc)}">ağ</a>` : ""}${f.snippet ? `<div class="snip">${esc(f.snippet)}</div>` : ""}</td>
       <td><code>${f.code}</code><br><a class="mut" href="${REPO}/blob/main/Gen/${f.shard}.lean">${esc(f.theorem)}</a></td>
       <td>${esc(f.verdict || "—")}</td></tr>`).join("");
   }
@@ -108,8 +110,12 @@ def main() -> None:
     (out / "results").mkdir(parents=True)
     for p in (ROOT / "results").glob("*.json"):
         shutil.copy(p, out / "results" / p.name)
-    page = PAGE.replace("CODES_JSON", json.dumps(CODES, ensure_ascii=False)).replace("__REPO__", args.repo)
+    import site_pages
+    nav = site_pages.NAV.format(a=' class="on"', b="", c="")
+    page = PAGE.replace("CODES_JSON", json.dumps(CODES, ensure_ascii=False)).replace("__REPO__", args.repo).replace("__NAV__", nav)
     (out / "index.html").write_text(page, encoding="utf-8")
+    (out / "etki.html").write_text(site_pages.render(site_pages.ETKI, "etki"), encoding="utf-8")
+    (out / "ag.html").write_text(site_pages.render(site_pages.AG, "ag"), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     print(f"site -> {out}")
 

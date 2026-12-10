@@ -374,6 +374,11 @@ def run(args: argparse.Namespace) -> dict:
     dump(results / "graph.json", graph)
     dump(results / "cross_unchecked.json", sorted(unchecked, key=lambda x: (x["target"], x["article"], x["doc"])))
     dump(results / "unresolved_names.json", [{"name": n, "count": k} for n, k in unresolved.most_common()])
+    # etki analizi sayfası için: normalleştirilmiş yasa adı -> belge kimliği (sitedeki çözücü)
+    dump(results / "law_keys.json", {"keys": resolver.by_key,
+                                     "fasil": {k: v for k, v in numbers.items() if k.startswith("Fasıl ")},
+                                     "numbers": {k: v for k, v in numbers.items() if "/" in k},
+                                     "titles": {d.id: d.title for d in scope if d.type in ("yasa", "anayasa")}})
     dump(results / "ignored.json", sorted(ignored, key=lambda x: (x["doc"], x["site"], x["target"])))
     dump(results / "precision.json", report.precision(faults))
     (results / "faults.md").write_text(report.markdown(faults, counts, source, extras), encoding="utf-8")
