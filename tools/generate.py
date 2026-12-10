@@ -158,7 +158,9 @@ def is_amendment(title: str) -> bool:
 
 
 def is_parent_expected(d: Doc) -> bool:
-    return d.type == "tuzuk" and not is_amendment(d.title)
+    """Yalnızca adı tüzük olan belgeler: 'tuzuk' türü duyuru, kurul kararı ve
+    ilanları da içerir; onlardan dayanak yasası beklenmez."""
+    return d.type == "tuzuk" and "tüzü" in extract.fold(d.title) and not is_amendment(d.title)
 
 
 # ---------------------------------------------------------------- hesap (Lean'in yaptığının aynısı)

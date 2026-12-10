@@ -89,6 +89,14 @@ class TestExtract(unittest.TestCase):
         long = "Madde 4. " + "Bu maddenin (2)'nci fıkrası kaldırılmıştır ve yerine yeni hüküm konmuştur. " * 5
         self.assertEqual(extract.classify_status(long), "yururlukte")
 
+    def test_amendment_lists_are_not_targets(self) -> None:
+        text = ("Bakanlar Kurulu 30/1993, 25/2000 sayılı Değişiklik Yasaları ile değiştirilmiş şekilde 22/1992 sayılı "
+                "İş Yasasının 5'inci maddesi ... ÇEVRE YASASI (18/2012 ve 30/2014 Sayılı Yasalar) 47 Maddeler Altında")
+        targets = [r.target for r in extract.find_refs("baslangic", text) if r.kind == "external"]
+        self.assertNotIn("25/2000", targets)
+        self.assertNotIn("30/2014", targets)
+        self.assertIn("22/1992", targets)
+
     def test_refs(self) -> None:
         refs = extract.find_refs("body:1", "Bu Yasanın 15'inci maddesi ile 51/1995 sayılı Belediyeler Yasasının 95'inci maddesi.")
         self.assertEqual([(r.kind, r.target, r.number) for r in refs], [("internal", "body:15", 15), ("external", "51/1995", 95)])

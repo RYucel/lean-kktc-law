@@ -27,6 +27,9 @@ ARTICLE_REF = re.compile(r"^Madde\s+(\d+)\s*([A-Za-zÇĞİÖŞÜçğıöşü]?)(
 # Maddenin başlığı ve numarası: "Madde 12.", "MADDE 12-", "12.", "Kısa İsim 1."
 _HEAD = re.compile(r"^\s*(?:[^\n]{0,80}?\b)?(?:MADDE|Madde)?\s*\d{1,3}\s*[A-Za-z]?\s*[.\-–:)]\s*", re.S)
 
+# Değişiklik yasası listesi ya da çoğul "Yasalar": numara atfın hedefi değil
+_AMENDMENT_LIST = re.compile(r"sayılı\s+(?:[^\n]{0,40}?)?(?:Değişiklik|DEĞİŞİKLİK)|Yasalar|Yasaları\b|YASALAR", re.I)
+
 SITE_PREAMBLE = "baslangic"
 SITE_ANNEX = "ek"
 SITE_TEXT = "metin"
@@ -158,7 +161,14 @@ def find_refs(site: str, text: str) -> list[Ref]:
     for m in INTERNAL.finditer(text):
         n, suf = int(m.group(1)), (m.group(2) or "")
         refs.append(Ref("internal", site, f"body:{n}{suf}", n, f"Madde {n}{suf}", m.start(), m.end(), "bu_X_N_madde"))
-    for m in EXTERNAL.finditer(text):
+    pos = 0
+    while (m := EXTERNAL.search(text, pos)) is not None:
+        if _AMENDMENT_LIST.search(m.group(0)):
+            # "25/2000 sayılı Değişiklik Yasaları ile değiştirilmiş … 22/1992 sayılı İş Yasası":
+            # bu numara hedef değil; aramayı numaradan hemen sonra sürdür
+            pos = m.end(2)
+            continue
+        pos = m.end()
         law = f"{int(m.group(1))}/{m.group(2)}"
         n, suf = int(m.group(3)), (m.group(4) or "")
         refs.append(Ref("external", site, law, n, f"Madde {n}{suf}", m.start(), m.end(), "N_YYYY_sayili_yasa"))
