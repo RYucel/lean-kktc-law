@@ -438,11 +438,10 @@ def d_tuzuk_86_1940 : Instr :=
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .yururlukte }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }, { key := "body:17", ord := 1700, status := .yururlukte }, { key := "body:18", ord := 1800, status := .yururlukte }, { key := "body:19", ord := 1900, status := .yururlukte }, { key := "body:20", ord := 2000, status := .yururlukte }, { key := "body:21", ord := 2100, status := .yururlukte }, { key := "body:22", ord := 2200, status := .yururlukte }, { key := "body:23", ord := 2300, status := .yururlukte }, { key := "body:25", ord := 2500, status := .yururlukte }, { key := "body:27", ord := 2700, status := .yururlukte }, { key := "body:28", ord := 2800, status := .yururlukte }, { key := "body:29", ord := 2900, status := .yururlukte }, { key := "body:30", ord := 3000, status := .yururlukte }, { key := "body:31", ord := 3100, status := .yururlukte }, { key := "body:32", ord := 3200, status := .yururlukte }, { key := "body:33", ord := 3300, status := .yururlukte }, { key := "body:38", ord := 3800, status := .yururlukte }, { key := "body:40", ord := 4000, status := .yururlukte }, { key := "body:41", ord := 4100, status := .yururlukte }, { key := "body:43", ord := 4300, status := .yururlukte }, { key := "body:44", ord := 4400, status := .yururlukte }, { key := "body:45", ord := 4500, status := .yururlukte }, { key := "body:46", ord := 4600, status := .yururlukte }, { key := "body:47", ord := 4700, status := .yururlukte }, { key := "body:50", ord := 5000, status := .yururlukte }, { key := "body:52", ord := 5200, status := .yururlukte }, { key := "body:56", ord := 5600, status := .yururlukte }, { key := "body:57", ord := 5700, status := .yururlukte }, { key := "body:58", ord := 5800, status := .yururlukte }, { key := "body:59", ord := 5900, status := .yururlukte }, { key := "body:60", ord := 6000, status := .yururlukte }, { key := "body:61", ord := 6100, status := .yururlukte }, { key := "body:62", ord := 6200, status := .yururlukte }, { key := "body:63", ord := 6300, status := .yururlukte }, { key := "body:64", ord := 6400, status := .yururlukte }, { key := "body:65", ord := 6500, status := .yururlukte }, { key := "body:67", ord := 6700, status := .yururlukte }, { key := "body:68", ord := 6800, status := .yururlukte }, { key := "body:70", ord := 7000, status := .yururlukte }, { key := "body:74", ord := 7400, status := .yururlukte }, { key := "body:75", ord := 7500, status := .yururlukte }, { key := "body:76", ord := 7600, status := .yururlukte }, { key := "body:77", ord := 7700, status := .yururlukte }, { key := "body:78", ord := 7800, status := .yururlukte }, { key := "body:80", ord := 8000, status := .yururlukte }, { key := "body:82", ord := 8200, status := .yururlukte }, { key := "body:84", ord := 8400, status := .yururlukte }, { key := "body:85", ord := 8500, status := .yururlukte }, { key := "body:86", ord := 8600, status := .yururlukte }, { key := "body:87", ord := 8700, status := .yururlukte }, { key := "body:88", ord := 8800, status := .yururlukte }, { key := "body:91", ord := 9100, status := .yururlukte }, { key := "body:93", ord := 9300, status := .yururlukte }, { key := "body:97", ord := 9700, status := .yururlukte }, { key := "body:101", ord := 10100, status := .yururlukte }, { key := "body:102", ord := 10200, status := .yururlukte }, { key := "body:103", ord := 10300, status := .yururlukte }, { key := "body:104", ord := 10400, status := .yururlukte }, { key := "body:106", ord := 10600, status := .yururlukte }, { key := "body:107", ord := 10700, status := .yururlukte }, { key := "body:109", ord := 10900, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_86_1940_internal_faults : internalFaults d_tuzuk_86_1940 = [] := by decide
 theorem d_tuzuk_86_1940_external_faults : externalFaults docIndex d_tuzuk_86_1940 = [] := by decide
-theorem d_tuzuk_86_1940_parent_faults : parentFaults docIndex d_tuzuk_86_1940 = [("baslik", "")] := by decide
 theorem d_tuzuk_86_1940_numbering : orderFaults d_tuzuk_86_1940 = [] := by decide
 theorem d_tuzuk_86_1940_repealed_refs : repealedRefs d_tuzuk_86_1940 = [] := by decide
 
@@ -757,11 +756,10 @@ def d_tuzuk_863_2020 : Instr :=
     sections := [],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_863_2020_internal_faults : internalFaults d_tuzuk_863_2020 = [] := by decide
 theorem d_tuzuk_863_2020_external_faults : externalFaults docIndex d_tuzuk_863_2020 = [] := by decide
-theorem d_tuzuk_863_2020_parent_faults : parentFaults docIndex d_tuzuk_863_2020 = [("baslik", "")] := by decide
 theorem d_tuzuk_863_2020_numbering : orderFaults d_tuzuk_863_2020 = [] := by decide
 theorem d_tuzuk_863_2020_repealed_refs : repealedRefs d_tuzuk_863_2020 = [] := by decide
 
@@ -862,11 +860,10 @@ def d_tuzuk_865_2025 : Instr :=
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-fasil-105", 4844)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_865_2025_internal_faults : internalFaults d_tuzuk_865_2025 = [] := by decide
 theorem d_tuzuk_865_2025_external_faults : externalFaults docIndex d_tuzuk_865_2025 = [] := by decide
-theorem d_tuzuk_865_2025_parent_faults : parentFaults docIndex d_tuzuk_865_2025 = [] := by decide
 theorem d_tuzuk_865_2025_numbering : orderFaults d_tuzuk_865_2025 = [] := by decide
 theorem d_tuzuk_865_2025_repealed_refs : repealedRefs d_tuzuk_865_2025 = [] := by decide
 

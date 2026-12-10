@@ -27,11 +27,10 @@ def d_tuzuk_997_2024 : Instr :=
     sections := [],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_997_2024_internal_faults : internalFaults d_tuzuk_997_2024 = [] := by decide
 theorem d_tuzuk_997_2024_external_faults : externalFaults docIndex d_tuzuk_997_2024 = [] := by decide
-theorem d_tuzuk_997_2024_parent_faults : parentFaults docIndex d_tuzuk_997_2024 = [("baslik", "")] := by decide
 theorem d_tuzuk_997_2024_numbering : orderFaults d_tuzuk_997_2024 = [] := by decide
 theorem d_tuzuk_997_2024_repealed_refs : repealedRefs d_tuzuk_997_2024 = [] := by decide
 

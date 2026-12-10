@@ -806,11 +806,11 @@ def d_yasa_30_2002 : Instr :=
   { id := "yasa-30-2002",
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
     internalRefs := [],
-    externalRefs := [("body:1", "38/2001", 5052)],
+    externalRefs := [],
     parentRefs := [] }
 
 theorem d_yasa_30_2002_internal_faults : internalFaults d_yasa_30_2002 = [] := by decide
-theorem d_yasa_30_2002_external_faults : externalFaults docIndex d_yasa_30_2002 = [("body:1", "38/2001")] := by decide
+theorem d_yasa_30_2002_external_faults : externalFaults docIndex d_yasa_30_2002 = [] := by decide
 theorem d_yasa_30_2002_numbering : orderFaults d_yasa_30_2002 = [] := by decide
 theorem d_yasa_30_2002_repealed_refs : repealedRefs d_yasa_30_2002 = [] := by decide
 

@@ -69,11 +69,11 @@ def d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu : Instr :=
   { id := "tuzuk-su-ortamlarinin-ve-sulak-alanlarin-korunmasi-tuzugu",
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .yururlukte }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }, { key := "body:17", ord := 1700, status := .yururlukte }, { key := "body:18", ord := 1800, status := .yururlukte }, { key := "body:19", ord := 1900, status := .yururlukte }, { key := "body:20", ord := 2000, status := .yururlukte }, { key := "body:21", ord := 2100, status := .yururlukte }],
     internalRefs := [],
-    externalRefs := [("baslangic", "30/2014", 5052)],
+    externalRefs := [],
     parentRefs := [("baslik", "yasa-18-2012", 3983)] }
 
 theorem d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu_internal_faults : internalFaults d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu = [] := by decide
-theorem d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu_external_faults : externalFaults docIndex d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu = [("baslangic", "30/2014")] := by decide
+theorem d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu_external_faults : externalFaults docIndex d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu = [] := by decide
 theorem d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu = [] := by decide
 theorem d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu_numbering : orderFaults d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu = [] := by decide
 theorem d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu_repealed_refs : repealedRefs d_tuzuk_su_ortamlarinin_ve_sulak_alanlarin_korunmasi_tuzugu = [] := by decide

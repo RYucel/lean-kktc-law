@@ -1,6 +1,6 @@
 {
  "external_no_doc": {
-  "faults": 101,
+  "faults": 51,
   "judged": 0,
   "verdicts": {},
   "precision": null
@@ -24,7 +24,7 @@
   "precision": null
  },
  "parent_missing": {
-  "faults": 146,
+  "faults": 92,
   "judged": 0,
   "verdicts": {},
   "precision": null

@@ -321,11 +321,10 @@ def d_tuzuk_682_2020 : Instr :=
     sections := [{ key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_682_2020_internal_faults : internalFaults d_tuzuk_682_2020 = [] := by decide
 theorem d_tuzuk_682_2020_external_faults : externalFaults docIndex d_tuzuk_682_2020 = [] := by decide
-theorem d_tuzuk_682_2020_parent_faults : parentFaults docIndex d_tuzuk_682_2020 = [("baslik", "")] := by decide
 theorem d_tuzuk_682_2020_numbering : orderFaults d_tuzuk_682_2020 = [] := by decide
 theorem d_tuzuk_682_2020_repealed_refs : repealedRefs d_tuzuk_682_2020 = [] := by decide
 

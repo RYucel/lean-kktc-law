@@ -13,17 +13,17 @@
    "yururlukte": 49634
   },
   "internal_refs": 5463,
-  "external_refs": 456,
-  "parent_refs": 1055,
-  "faults": 857,
+  "external_refs": 410,
+  "parent_refs": 868,
+  "faults": 753,
   "index_size": 5052
  },
  "faults_by_code": {
-  "external_no_doc": 101,
+  "external_no_doc": 51,
   "internal_beyond": 236,
   "internal_missing": 358,
   "internal_no_sections": 15,
-  "parent_missing": 146,
+  "parent_missing": 92,
   "ref_to_repealed": 1
  },
  "skipped": {

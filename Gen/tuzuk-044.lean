@@ -70,11 +70,10 @@ def d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi : Instr :=
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .mulga }, { key := "body:6", ord := 600, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-9-1987", 4818)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_internal_faults : internalFaults d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
 theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_external_faults : externalFaults docIndex d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
-theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_parent_faults : parentFaults docIndex d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
 theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_numbering : orderFaults d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
 theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_repealed_refs : repealedRefs d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
 
@@ -517,11 +516,10 @@ def d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma : Instr
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-33-1977", 4345)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma_internal_faults : internalFaults d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma = [] := by decide
 theorem d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma_external_faults : externalFaults docIndex d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma = [] := by decide
-theorem d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma_parent_faults : parentFaults docIndex d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma = [] := by decide
 theorem d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma_numbering : orderFaults d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma = [] := by decide
 theorem d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma_repealed_refs : repealedRefs d_tuzuk_kibris_turk_petrolleri_ltd_in_gorev_ve_yetkilerinin_saptanma = [] := by decide
 

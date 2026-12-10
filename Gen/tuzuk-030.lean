@@ -553,11 +553,10 @@ def d_tuzuk_67_2019 : Instr :=
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-21-1977", 4060)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_67_2019_internal_faults : internalFaults d_tuzuk_67_2019 = [] := by decide
 theorem d_tuzuk_67_2019_external_faults : externalFaults docIndex d_tuzuk_67_2019 = [] := by decide
-theorem d_tuzuk_67_2019_parent_faults : parentFaults docIndex d_tuzuk_67_2019 = [] := by decide
 theorem d_tuzuk_67_2019_numbering : orderFaults d_tuzuk_67_2019 = [] := by decide
 theorem d_tuzuk_67_2019_repealed_refs : repealedRefs d_tuzuk_67_2019 = [] := by decide
 

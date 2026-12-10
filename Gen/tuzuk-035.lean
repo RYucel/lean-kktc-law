@@ -646,11 +646,10 @@ def d_tuzuk_771_2019 : Instr :=
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .mulga }, { key := "body:13", ord := 1300, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-62-2017", 4717)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_771_2019_internal_faults : internalFaults d_tuzuk_771_2019 = [] := by decide
 theorem d_tuzuk_771_2019_external_faults : externalFaults docIndex d_tuzuk_771_2019 = [] := by decide
-theorem d_tuzuk_771_2019_parent_faults : parentFaults docIndex d_tuzuk_771_2019 = [] := by decide
 theorem d_tuzuk_771_2019_numbering : orderFaults d_tuzuk_771_2019 = [] := by decide
 theorem d_tuzuk_771_2019_repealed_refs : repealedRefs d_tuzuk_771_2019 = [] := by decide
 
@@ -699,11 +698,10 @@ def d_tuzuk_774_2020 : Instr :=
     sections := [{ key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_774_2020_internal_faults : internalFaults d_tuzuk_774_2020 = [] := by decide
 theorem d_tuzuk_774_2020_external_faults : externalFaults docIndex d_tuzuk_774_2020 = [] := by decide
-theorem d_tuzuk_774_2020_parent_faults : parentFaults docIndex d_tuzuk_774_2020 = [("baslik", "")] := by decide
 theorem d_tuzuk_774_2020_numbering : orderFaults d_tuzuk_774_2020 = [] := by decide
 theorem d_tuzuk_774_2020_repealed_refs : repealedRefs d_tuzuk_774_2020 = [] := by decide
 

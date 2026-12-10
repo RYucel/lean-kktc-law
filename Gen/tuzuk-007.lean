@@ -53,11 +53,10 @@ def d_tuzuk_178_2021 : Instr :=
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-21-1974", 4058)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_178_2021_internal_faults : internalFaults d_tuzuk_178_2021 = [] := by decide
 theorem d_tuzuk_178_2021_external_faults : externalFaults docIndex d_tuzuk_178_2021 = [] := by decide
-theorem d_tuzuk_178_2021_parent_faults : parentFaults docIndex d_tuzuk_178_2021 = [] := by decide
 theorem d_tuzuk_178_2021_numbering : orderFaults d_tuzuk_178_2021 = [] := by decide
 theorem d_tuzuk_178_2021_repealed_refs : repealedRefs d_tuzuk_178_2021 = [] := by decide
 
@@ -305,11 +304,10 @@ def d_tuzuk_181_2024 : Instr :=
     sections := [{ key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-18-1986", 3976)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_181_2024_internal_faults : internalFaults d_tuzuk_181_2024 = [] := by decide
 theorem d_tuzuk_181_2024_external_faults : externalFaults docIndex d_tuzuk_181_2024 = [] := by decide
-theorem d_tuzuk_181_2024_parent_faults : parentFaults docIndex d_tuzuk_181_2024 = [] := by decide
 theorem d_tuzuk_181_2024_numbering : orderFaults d_tuzuk_181_2024 = [] := by decide
 theorem d_tuzuk_181_2024_repealed_refs : repealedRefs d_tuzuk_181_2024 = [] := by decide
 
@@ -697,11 +695,10 @@ def d_tuzuk_187_2020 : Instr :=
     sections := [],
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)] }
+    parentRefs := [] }
 
 theorem d_tuzuk_187_2020_internal_faults : internalFaults d_tuzuk_187_2020 = [] := by decide
 theorem d_tuzuk_187_2020_external_faults : externalFaults docIndex d_tuzuk_187_2020 = [] := by decide
-theorem d_tuzuk_187_2020_parent_faults : parentFaults docIndex d_tuzuk_187_2020 = [("baslik", "")] := by decide
 theorem d_tuzuk_187_2020_numbering : orderFaults d_tuzuk_187_2020 = [] := by decide
 theorem d_tuzuk_187_2020_repealed_refs : repealedRefs d_tuzuk_187_2020 = [] := by decide
 
@@ -998,11 +995,11 @@ def d_tuzuk_192_2024 : Instr :=
   { id := "tuzuk-192-2024",
     sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
     internalRefs := [],
-    externalRefs := [("baslangic", "16/1960", 5052)],
+    externalRefs := [],
     parentRefs := [] }
 
 theorem d_tuzuk_192_2024_internal_faults : internalFaults d_tuzuk_192_2024 = [] := by decide
-theorem d_tuzuk_192_2024_external_faults : externalFaults docIndex d_tuzuk_192_2024 = [("baslangic", "16/1960")] := by decide
+theorem d_tuzuk_192_2024_external_faults : externalFaults docIndex d_tuzuk_192_2024 = [] := by decide
 theorem d_tuzuk_192_2024_numbering : orderFaults d_tuzuk_192_2024 = [] := by decide
 theorem d_tuzuk_192_2024_repealed_refs : repealedRefs d_tuzuk_192_2024 = [] := by decide
 
