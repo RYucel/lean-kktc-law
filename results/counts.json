@@ -15,10 +15,15 @@
   "internal_refs": 5571,
   "external_refs": 407,
   "parent_refs": 866,
-  "faults": 645,
-  "index_size": 5052
+  "faults": 869,
+  "index_size": 5052,
+  "cross_refs": 3881,
+  "cross_unchecked": 136,
+  "unresolved_names": 1583
  },
  "faults_by_code": {
+  "cross_missing": 222,
+  "cross_repealed": 2,
   "external_no_doc": 50,
   "internal_beyond": 234,
   "internal_missing": 256,

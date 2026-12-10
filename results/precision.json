@@ -1,4 +1,20 @@
 {
+ "cross_missing": {
+  "faults": 222,
+  "judged": 0,
+  "verdicts": {},
+  "precision_low": null,
+  "precision_high": null,
+  "precision": null
+ },
+ "cross_repealed": {
+  "faults": 2,
+  "judged": 0,
+  "verdicts": {},
+  "precision_low": null,
+  "precision_high": null,
+  "precision": null
+ },
  "external_no_doc": {
   "faults": 50,
   "judged": 48,
