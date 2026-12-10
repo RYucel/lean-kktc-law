@@ -120,6 +120,7 @@ class Doc:
         self.title: str = row["title"]
         self.number: str | None = row["number"]
         self.year: int | None = row["year"]
+        self.date: str | None = row["date"] if "date" in row.keys() else None
         self.source: str = row["source"]
         self.source_url: str = row["source_url"]
         self.pdf_url: str | None = row["pdf_url"]

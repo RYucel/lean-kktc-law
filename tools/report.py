@@ -9,6 +9,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import extract
+import tarihce
 
 VERDICTS = ("gercek_hata", "cikarici_hatasi", "bolme_hatasi", "ocr_hatasi", "kulliyat_eksik", "belirsiz")
 
@@ -101,6 +102,17 @@ def fault_records(d, f_int, f_ext, f_par, f_ord, f_rep, thm, shard) -> list[dict
     return out
 
 
+_HISTORY: dict = {}
+HISTORY_CLASSES = {
+    "sonradan_degisti": "Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir",
+    "ayni_yil": "Değişiklik atıfla aynı yılda; sıra bilinemiyor",
+    "atif_tarihinde_yoktu": "Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu",
+    "hedef_atiftan_yeni": "Atıf yapan metin hedef yasadan eski; atıf yerine geçilen eski yasaya yazılmış",
+    "tarihce_yok": "Değişiklik bilgisi ya da atıf tarihi yok",
+    "metinde_gomulu": "Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı",
+}
+
+
 def cross_records(d, f_cross, f_xrep, thm, shard, by_id) -> list[dict]:
     """Yasalar arası bulgular; hedef 'belge#madde' biçiminde."""
     out: list[dict] = []
@@ -130,6 +142,14 @@ def cross_records(d, f_cross, f_xrep, thm, shard, by_id) -> list[dict]:
                 mnum = re.match(r"body:(\d+)", key)
                 n = int(mnum.group(1)) if mnum else 0
                 rec["target_position"] = "son_maddeden_sonra" if n > max(nums) else "numara_boslugunda"
+                # Atıf yazıldığında hedef madde var mıydı? (tools/tarihce.py)
+                if tgt not in _HISTORY:
+                    _HISTORY[tgt] = tarihce.history(t)
+                rec["cited_year"] = tarihce.citing_year(d)
+                if rec["target_position"] == "numara_boslugunda" and tarihce.embedded(t, n):
+                    rec.update({"history_class": "metinde_gomulu", "candidate_acts": []})
+                else:
+                    rec.update(tarihce.classify(rec["cited_year"], _HISTORY[tgt], n, t.year))
             if code == "cross_repealed":
                 rec["target_status"] = next((x.status for x in t.parsed.sections if x.key == key), None)
             out.append(rec)
@@ -139,9 +159,13 @@ def cross_records(d, f_cross, f_xrep, thm, shard, by_id) -> list[dict]:
 def citation_index(scope, by_id, faults) -> tuple[dict, dict]:
     """'Bu maddeye kim atıf yapıyor': hedef belge -> madde -> atıf yapan hükümler; ve belge grafiği."""
     bad = {}
+    hist = {}
     for f in faults:
         if f["code"] in ("cross_missing", "cross_repealed"):
             bad[(f["doc"], f["site"], f["target"])] = "kirik" if f["code"] == "cross_missing" else "mulga"
+            if f["code"] == "cross_missing":
+                hist[(f["doc"], f["site"], f["target"])] = {
+                    k: f[k] for k in ("history_class", "candidate_acts", "near_acts", "cited_year") if f.get(k)}
     cites: dict = {}
     edges: Counter = Counter()
     broken: Counter = Counter()
@@ -150,8 +174,9 @@ def citation_index(scope, by_id, faults) -> tuple[dict, dict]:
             st = bad.get((d.id, site, f"{tgt}#{key}"), "ok")
             t = by_id[tgt]
             entry = cites.setdefault(tgt, {"title": t.title, "type": t.type, "sections": len(t.parsed.sections), "articles": {}})
-            entry["articles"].setdefault(key, []).append(
-                {"doc": d.id, "title": d.title, "type": d.type, "site": site, "status": st, "snippet": m.get("snippet", "")})
+            row = {"doc": d.id, "title": d.title, "type": d.type, "site": site, "status": st, "snippet": m.get("snippet", "")}
+            row.update(hist.get((d.id, site, f"{tgt}#{key}"), {}))
+            entry["articles"].setdefault(key, []).append(row)
             edges[(d.id, tgt)] += 1
             if st != "ok":
                 broken[(d.id, tgt)] += 1
@@ -245,6 +270,7 @@ def counts(scope, faults, skipped, ignored, extras, index_size) -> dict:
             "index_size": index_size,
         },
         "faults_by_code": dict(sorted(per_code.items())),
+        "cross_missing_history": dict(sorted(Counter(f.get("history_class") for f in faults if f["code"] == "cross_missing").items())),
         "skipped": dict(sorted(skipped.items())),
         "ignored_refs": len(ignored),
         "extras": {k: len(v) for k, v in extras.items()},
@@ -289,6 +315,30 @@ def markdown(faults, counts, source, extras) -> str:
         lines.append(f"| `{code}` | {CODES.get(code, '')} | {n} | {p.get('judged', 0)} | {pr} |")
     if not counts["faults_by_code"]:
         lines.append("| | bulgu yok | 0 | 0 | |")
+    hist = counts.get("cross_missing_history") or {}
+    if hist:
+        lines += [
+            "",
+            "## Kırık yasalar arası atıfların tarihçesi",
+            "",
+            "Atıf yazıldığında hedef madde var mıydı? Atıf yapan metnin yayım yılı, hedef yasanın değişiklik listesi ve madde",
+            "kenar notlarıyla karşılaştırılır (`tools/tarihce.py`, yıl düzeyinde). `sonradan_degisti`: bağı sonraki bir değişiklik",
+            "koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.",
+            "",
+            "| Sınıf | Açıklama | Bulgu |",
+            "|---|---|---:|",
+        ]
+        for cls, n in hist.items():
+            lines.append(f"| `{cls}` | {HISTORY_CLASSES.get(cls, '')} | {n} |")
+        top = Counter(
+            (f["candidate_acts"][0], f["target_title"][:60])
+            for f in faults
+            if f["code"] == "cross_missing" and f.get("history_class") == "sonradan_degisti" and f.get("near_acts")
+        )
+        if top:
+            lines += ["", "Komşu madde notuna göre en olası bağ koparan değişiklikler:", ""]
+            for (act, title), n in top.most_common(10):
+                lines.append(f"- {act} ({title}): {n} atıf")
     lines += ["", "## En çok bulgu olan belgeler", ""]
     per_doc = Counter((f["doc"], f["title"]) for f in faults)
     for (doc, title), n in per_doc.most_common(15):

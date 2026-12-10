@@ -90,12 +90,27 @@ Promise.all(["citations", "law_keys", "cross_unchecked"].map(n => fetch(`results
     const arts = key ? { [key]: e.articles[key] || [] } : e.articles;
     return Object.entries(arts).flatMap(([k, xs]) => xs.map(x => ({ ...x, key: k })));
   }
+  // kırık atfın tarihçesi (tools/tarihce.py): atıf yazıldığında madde var mıydı?
+  function histNote(r) {
+    if (r.status !== "kirik" || !r.history_class) return "";
+    const y = r.cited_year ? `atıf ${r.cited_year}` : "";
+    const acts = (r.near_acts && r.near_acts.length ? r.near_acts : r.candidate_acts || []).slice(0, 3).join(", ");
+    const t = {
+      sonradan_degisti: `${y}; sonra değişti${acts ? ": " + acts : ""}${r.near_acts && r.near_acts.length ? " (komşu madde notu)" : ""}. Bağı değişiklik koparmış olabilir.`,
+      ayni_yil: `${y}; aynı yıl değişiklik${acts ? ": " + acts : ""}`,
+      atif_tarihinde_yoktu: `${y}; madde atıf yazıldığında da yoktu`,
+      hedef_atiftan_yeni: `${y}; atıf hedef yasadan eski (eski yasaya yazılmış)`,
+      tarihce_yok: "tarihçe bilinmiyor",
+      metinde_gomulu: "madde metinde var gibi; büyük olasılıkla bizim bölme hatamız",
+    }[r.history_class] || "";
+    return t ? `<div class="snip">${esc(t)}</div>` : "";
+  }
   function table(rows) {
     if (!rows.length) return `<p class="mut">Bu maddeye çıkarılabilmiş bir atıf yok.</p>`;
     return `<table><thead><tr><th>Madde</th><th>Atıf yapan</th><th>Yer</th><th>Durum</th></tr></thead><tbody>` + rows.map(r => `<tr>
       <td>${esc(artNum(r.key))}</td><td>${esc(r.title)}<br><code class="mut">${esc(r.doc)}</code></td>
       <td><code>${esc(r.site)}</code><div class="snip">${esc(r.snippet)}</div></td>
-      <td class="st-${r.status}">${({ok:"sağlam",kirik:"kırık",mulga:"mülga",kontrol:"kontrol edilemedi"})[r.status] || r.status}</td></tr>`).join("") + `</tbody></table>`;
+      <td class="st-${r.status}">${({ok:"sağlam",kirik:"kırık",mulga:"mülga",kontrol:"kontrol edilemedi"})[r.status] || r.status}${histNote(r)}</td></tr>`).join("") + `</tbody></table>`;
   }
   // 2) seçim
   const lawIn = document.getElementById("law"), artSel = document.getElementById("art");

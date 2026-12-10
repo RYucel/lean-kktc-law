@@ -27,6 +27,24 @@ Hangisinin ne sıklıkta olduğu örneklem kararlarıyla ölçülür ve her kate
 kesinliği `results/precision.json` ile sitede gösterilir. Kesinliği ölçülmemiş
 bir kategori **aday** listesidir.
 
+### Kırık yasalar arası atıfın tarihçesi
+
+Bir tüzük bir yasanın maddesine atıf yapıyor ama o madde bugünkü metinde yoksa
+iki çok farklı durum olabilir: madde atıf yazıldığında da yoktu (atıf yanlış),
+ya da vardı ve sonradan bir değişiklik yasası onu kaldırdı ya da numarasını
+değiştirdi. İkincisinde kırık olan atıf yapan metin değil, değişikliktir: değişiklik
+hazırlanırken o maddeye başka metinlerin atıf yaptığı görülmemiştir.
+(Bu ayrımı Hollanda mevzuatı için [Bron](https://bron.steddle.com) gösterdi.)
+
+`tools/tarihce.py` her `cross_missing` bulgusuna bir `history_class` verir:
+atıf yapan metnin yayım yılını hedef yasanın değişiklik listesi ("… sayılı
+Değişiklik Yasaları ile Değiştirilmiş Şekliyle") ve madde kenar notlarıyla
+("[29/1995; 14/2006]") karşılaştırır. `sonradan_degisti` bulgularında bağı
+koparmış olabilecek değişiklikler `candidate_acts` alanında, eksik maddenin komşu
+maddelerinin notunda geçenler önde. Eksik madde önceki maddenin metninde duruyorsa
+`metinde_gomulu` denir: bu büyük olasılıkla bizim bölme hatamızdır. Karşılaştırma
+yıl düzeyindedir; maddelerin gün gün sürümleri elimizde yok.
+
 ## Nasıl çalışır (hepsi GitHub Actions'ta)
 
 ```
