@@ -6,6 +6,8 @@
    "cikarici_hatasi": 18,
    "kulliyat_eksik": 32
   },
+  "precision_low": 0.0,
+  "precision_high": 0.0,
   "precision": 0.0
  },
  "internal_beyond": {
@@ -16,7 +18,9 @@
    "bolme_hatasi": 2,
    "cikarici_hatasi": 44
   },
-  "precision": 0.0
+  "precision_low": 0.0,
+  "precision_high": 0.08,
+  "precision": null
  },
  "internal_missing": {
   "faults": 358,
@@ -26,7 +30,9 @@
    "bolme_hatasi": 8,
    "cikarici_hatasi": 5
   },
-  "precision": 0.0
+  "precision_low": 0.0,
+  "precision_high": 0.74,
+  "precision": null
  },
  "internal_no_sections": {
   "faults": 15,
@@ -36,7 +42,9 @@
    "bolme_hatasi": 1,
    "cikarici_hatasi": 9
   },
-  "precision": 0.0
+  "precision_low": 0.0,
+  "precision_high": 0.333,
+  "precision": null
  },
  "parent_missing": {
   "faults": 92,
@@ -46,7 +54,9 @@
    "cikarici_hatasi": 16,
    "ocr_hatasi": 17
   },
-  "precision": 0.0
+  "precision_low": 0.0,
+  "precision_high": 0.34,
+  "precision": null
  },
  "ref_to_repealed": {
   "faults": 1,
@@ -54,6 +64,8 @@
   "verdicts": {
    "belirsiz": 1
   },
+  "precision_low": 0.0,
+  "precision_high": 1.0,
   "precision": null
  }
 }
