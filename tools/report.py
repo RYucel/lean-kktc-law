@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import re
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -22,6 +23,8 @@ CODES = {
     "duplicate_section": "Aynı madde numarası iki kez",
     "section_order": "Madde numarası geriye gidiyor (önceki maddeden küçük)",
     "ref_to_repealed": "Mülga ya da iptal edilmiş maddeye atıf",
+    "cross_missing": "Yasalar arası: atıf yapılan yasada o madde yok",
+    "cross_repealed": "Yasalar arası: atıf yapılan madde mülga ya da iptal",
 }
 
 
@@ -96,6 +99,75 @@ def fault_records(d, f_int, f_ext, f_par, f_ord, f_rep, thm, shard) -> list[dict
         add("ref_to_repealed", site, target, thm["repealed"], r.article,
             extract.snippet(p.site_texts.get(site, ""), r.start, r.end), {"target_status": status})
     return out
+
+
+def cross_records(d, f_cross, f_xrep, thm, shard, by_id) -> list[dict]:
+    """Yasalar arası bulgular; hedef 'belge#madde' biçiminde."""
+    out: list[dict] = []
+    occ: Counter = Counter()
+    meta = {}
+    for (site, tgt, key, _pos), m in zip(d.cross, d.cross_meta):
+        meta.setdefault((site, tgt, key), m)
+    for code, items, theorem in (("cross_missing", f_cross, thm["cross"]), ("cross_repealed", f_xrep, thm["cross_repealed"])):
+        for site, tgt, key in items:
+            target = f"{tgt}#{key}"
+            occ[(code, site, target)] += 1
+            m = meta.get((site, tgt, key), {})
+            t = by_id[tgt]
+            rec = {
+                "id": _fid(d.id, code, site, target, occ[(code, site, target)]),
+                "code": code, "doc": d.id, "title": d.title, "type": d.type, "site": site, "target": target,
+                "article": f"{t.title[:60]}, Madde {key.split(':', 1)[1]}", "snippet": m.get("snippet", ""),
+                "theorem": theorem, "shard": shard, "source": d.source, "source_url": d.source_url,
+                "text_method": d.text_method, "consolidated_through": d.consolidated_through,
+                "target_doc": tgt, "target_title": t.title, "target_sections": len(t.parsed.sections),
+                "cited_as": m.get("name"),
+            }
+            # Önceliklendirme: hedef madde numarası hedef belgenin kendi numara boşluğunda
+            # mı (muhtemel bölme kaybı) yoksa son maddesinin ötesinde mi (gerçek kırık bağ adayı)
+            if code == "cross_missing":
+                nums = [x.number for x in t.parsed.sections]
+                mnum = re.match(r"body:(\d+)", key)
+                n = int(mnum.group(1)) if mnum else 0
+                rec["target_position"] = "son_maddeden_sonra" if n > max(nums) else "numara_boslugunda"
+            if code == "cross_repealed":
+                rec["target_status"] = next((x.status for x in t.parsed.sections if x.key == key), None)
+            out.append(rec)
+    return out
+
+
+def citation_index(scope, by_id, faults) -> tuple[dict, dict]:
+    """'Bu maddeye kim atıf yapıyor': hedef belge -> madde -> atıf yapan hükümler; ve belge grafiği."""
+    bad = {}
+    for f in faults:
+        if f["code"] in ("cross_missing", "cross_repealed"):
+            bad[(f["doc"], f["site"], f["target"])] = "kirik" if f["code"] == "cross_missing" else "mulga"
+    cites: dict = {}
+    edges: Counter = Counter()
+    broken: Counter = Counter()
+    for d in scope:
+        for (site, tgt, key, _pos), m in zip(d.cross, d.cross_meta):
+            st = bad.get((d.id, site, f"{tgt}#{key}"), "ok")
+            t = by_id[tgt]
+            entry = cites.setdefault(tgt, {"title": t.title, "type": t.type, "sections": len(t.parsed.sections), "articles": {}})
+            entry["articles"].setdefault(key, []).append(
+                {"doc": d.id, "title": d.title, "type": d.type, "site": site, "status": st, "snippet": m.get("snippet", "")})
+            edges[(d.id, tgt)] += 1
+            if st != "ok":
+                broken[(d.id, tgt)] += 1
+    for entry in cites.values():
+        entry["articles"] = dict(sorted(entry["articles"].items(), key=lambda kv: (int(re.match(r"body:(\d+)", kv[0]).group(1)) if re.match(r"body:(\d+)", kv[0]) else 0, kv[0])))
+    deg_in: Counter = Counter()
+    deg_out: Counter = Counter()
+    bin_: Counter = Counter()
+    for (a, b), n in edges.items():
+        deg_out[a] += n
+        deg_in[b] += n
+        bin_[b] += broken[(a, b)]
+    nodes = [{"id": i, "title": by_id[i].title, "type": by_id[i].type, "in": deg_in[i], "out": deg_out[i], "broken_in": bin_[i]}
+             for i in sorted(set(deg_in) | set(deg_out))]
+    graph = {"nodes": nodes, "edges": [{"source": a, "target": b, "count": n, "broken": broken[(a, b)]} for (a, b), n in sorted(edges.items())]}
+    return dict(sorted(cites.items())), graph
 
 
 # ---------------------------------------------------------------- kararlar

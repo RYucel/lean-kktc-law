@@ -37,6 +37,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import extract  # noqa: E402
+import names  # noqa: E402
 import report  # noqa: E402
 
 TYPES = ("anayasa", "yasa", "tuzuk")
@@ -118,6 +119,7 @@ class Doc:
         self.type: str = row["type"]
         self.title: str = row["title"]
         self.number: str | None = row["number"]
+        self.year: int | None = row["year"]
         self.source: str = row["source"]
         self.source_url: str = row["source_url"]
         self.pdf_url: str | None = row["pdf_url"]
@@ -132,6 +134,8 @@ class Doc:
         self.internal: list[tuple[str, str, int]] = []
         self.external: list[tuple[str, str, int]] = []
         self.parent: list[tuple[str, str, int]] = []
+        self.cross: list[tuple[str, str, str, int]] = []  # (yer, hedef belge, hedef madde, konum)
+        self.cross_meta: list[dict] = []
         self.ref_meta: list[dict] = []  # her Lean atfı için kaynak bilgisi (aynı sırayla, tür bazında)
 
 
@@ -212,6 +216,11 @@ def run(args: argparse.Namespace) -> dict:
     index = sorted(d.id for d in all_docs)
     index_pos = {x: i for i, x in enumerate(index)}
     numbers = law_number_map(all_docs, aliases)
+    for d in all_docs:
+        m = re.match(r"yasa-fasil-(\d+)$", d.id)
+        if m:
+            numbers.setdefault(f"Fasıl {int(m.group(1))}", d.id)
+    resolver = names.Resolver(all_docs, numbers)
 
     types = tuple(t for t in (args.types.split(",") if args.types else TYPES))
     only = set(args.only.split(",")) if args.only else None
@@ -243,6 +252,28 @@ def run(args: argparse.Namespace) -> dict:
             if fix:
                 sec.status, sec.status_source = fix, "fixes"
         d.parsed = p
+    by_id = {d.id: d for d in scope}
+    first_pos = {d.id: {} for d in scope}
+    for d in scope:
+        for i, sec in enumerate(d.parsed.sections):
+            first_pos[d.id].setdefault(sec.key, i)
+    unchecked: list[dict] = []      # hedef bölünmemiş ya da kapsam dışı
+    unresolved: Counter = Counter()  # belgeye bağlanamayan yasa adları
+
+    def add_cross(d: Doc, site: str, target: str, key: str, meta: dict) -> None:
+        if (d.id, site, f"{target}#{key}") in ignore_keys:
+            ignored.append({"doc": d.id, "site": site, "target": f"{target}#{key}", "reason": ignore_keys[(d.id, site, f"{target}#{key}")]})
+            return
+        t = by_id.get(target)
+        if t is None or not t.parsed.sections:
+            unchecked.append({"doc": d.id, "site": site, "target": target, "article": key,
+                              "reason": "hedef kapsam dışı" if t is None else "hedef maddelere bölünmemiş", **{k: meta[k] for k in ("name", "snippet")}})
+            return
+        d.cross.append((site, target, key, first_pos[target].get(key, len(t.parsed.sections))))
+        d.cross_meta.append(meta)
+
+    for d in scope:
+        p = d.parsed
         keys = [s.key for s in p.sections]
         first = {}
         for i, k in enumerate(keys):
@@ -261,6 +292,19 @@ def run(args: argparse.Namespace) -> dict:
                 tgt = target_id or r.target
                 d.external.append((r.site, tgt, index_pos.get(tgt, len(index))))
                 d.ref_meta.append({"lean": "external", "ref": r, "resolved": target_id})
+                if target_id:
+                    suf = r.article.split(" ", 1)[1][len(str(r.number)):]
+                    add_cross(d, r.site, target_id, f"body:{r.number}{suf}",
+                              {"name": r.target + " sayılı", "pattern": r.pattern,
+                               "snippet": extract.snippet(p.site_texts.get(r.site, ""), r.start, r.end)})
+        for site, txt in p.site_texts.items():
+            for nr in names.find_named_refs(site, txt, resolver, d.id):
+                snip = extract.snippet(txt, nr.start, nr.end)
+                if not nr.target_doc:
+                    if len(nr.name.split()) >= 2:
+                        unresolved[nr.name] += 1
+                    continue
+                add_cross(d, site, nr.target_doc, nr.article, {"name": nr.name, "pattern": nr.pattern, "snippet": snip})
         if is_parent_expected(d):
             tgt = d.parent_law or ""
             d.parent.append(("baslik", tgt, index_pos.get(tgt, len(index))))
@@ -272,6 +316,7 @@ def run(args: argparse.Namespace) -> dict:
     gen.mkdir(parents=True)
     (root / "KKTCLaw").mkdir(exist_ok=True)
     write_index(root / "KKTCLaw" / "Index.lean", index)
+    write_sections(root / "KKTCLaw", scope)
 
     shards = make_shards(scope)
     faults: list[dict] = []
@@ -281,6 +326,7 @@ def run(args: argparse.Namespace) -> dict:
             f"-- {name}: tools/generate.py tarafından üretildi. Elle düzenlemeyin.",
             "import KKTCLaw.Basic",
             "import KKTCLaw.Index",
+            "import KKTCLaw.Sec",
             "",
             "set_option maxRecDepth 16384",
             "set_option maxHeartbeats 0",
@@ -290,7 +336,7 @@ def run(args: argparse.Namespace) -> dict:
             "",
         ]
         for d in docs:
-            faults.extend(emit_doc(d, index, lines, name))
+            faults.extend(emit_doc(d, index, lines, name, by_id))
         lines.append("end KKTCLaw.Gen\n")
         (gen / f"{name}.lean").write_text("\n".join(lines), encoding="utf-8")
         shard_list.append({"name": name, "file": f"Gen/{name}.lean", "docs": len(docs)})
@@ -306,6 +352,9 @@ def run(args: argparse.Namespace) -> dict:
         "ocr_text": [{"doc": d.id, "title": d.title} for d in scope if d.text_method == "ocr"],
     }
     counts = report.counts(scope, faults, skipped, ignored, extras, len(index))
+    counts["totals"]["cross_refs"] = sum(len(d.cross) for d in scope)
+    counts["totals"]["cross_unchecked"] = len(unchecked)
+    counts["totals"]["unresolved_names"] = sum(unresolved.values())
     source = {
         "input_sha256": input_sha,
         "input_file": input_path.name,
@@ -320,6 +369,11 @@ def run(args: argparse.Namespace) -> dict:
     dump(results / "counts.json", counts)
     dump(results / "source.json", source)
     dump(results / "extras.json", extras)
+    citations, graph = report.citation_index(scope, by_id, faults)
+    dump(results / "citations.json", citations)
+    dump(results / "graph.json", graph)
+    dump(results / "cross_unchecked.json", sorted(unchecked, key=lambda x: (x["target"], x["article"], x["doc"])))
+    dump(results / "unresolved_names.json", [{"name": n, "count": k} for n, k in unresolved.most_common()])
     dump(results / "ignored.json", sorted(ignored, key=lambda x: (x["doc"], x["site"], x["target"])))
     dump(results / "precision.json", report.precision(faults))
     (results / "faults.md").write_text(report.markdown(faults, counts, source, extras), encoding="utf-8")
@@ -344,8 +398,64 @@ def write_index(path: Path, index: list[str]) -> None:
     path.write_text("\n".join(lines), encoding="utf-8")
 
 
+SEC_PART = 4000  # Sec/PartNNN.lean başına madde
+
+
+def secname(doc_id: str) -> str:
+    return "s_" + re.sub(r"[^A-Za-z0-9_]", "_", doc_id)
+
+
+def write_sections(kktc: Path, scope: list[Doc]) -> None:
+    """Her belgenin madde listesi KKTCLaw.Sec altında bir sabit: shard'lar hem kendi
+    belgelerinde hem yasalar arası atıflarda bunu kullanır."""
+    sec_dir = kktc / "Sec"
+    if sec_dir.exists():
+        shutil.rmtree(sec_dir)
+    sec_dir.mkdir(parents=True)
+    parts: list[list[str]] = [[]]
+    size = 0
+    for d in sorted(scope, key=lambda d: d.id):
+        n = len(d.parsed.sections)
+        if size and size + n > SEC_PART:
+            parts.append([])
+            size = 0
+        secs = [f"{{ key := {lean_str(x.key)}, ord := {x.ord}, status := .{x.status} }}" for x in d.parsed.sections]
+        lines = parts[-1]
+        expr = split_def(secname(d.id), "List Section", secs, lines)
+        lines.append(f"def {secname(d.id)} : List Section :=\n  {expr}\n")
+        size += n
+    mods = []
+    for i, body in enumerate(parts, 1):
+        mod = f"Part{i:03d}"
+        head = ["-- tools/generate.py tarafından üretildi. Elle düzenlemeyin.", "import KKTCLaw.Basic", "",
+                "set_option maxRecDepth 16384", "", "namespace KKTCLaw.Sec", "open KKTCLaw", ""]
+        (sec_dir / f"{mod}.lean").write_text("\n".join(head + body + ["end KKTCLaw.Sec\n"]), encoding="utf-8")
+        mods.append(mod)
+    (kktc / "Sec.lean").write_text(
+        "/-! tools/generate.py tarafından üretildi. Her belgenin madde listesi. -/\n"
+        + "".join(f"import KKTCLaw.Sec.{m}\n" for m in mods), encoding="utf-8")
+
+
+def cross_faults(by_id: dict, cross: list[tuple[str, str, str, int]]) -> list[tuple[str, str, str]]:
+    out = []
+    for site, tgt, key, pos in cross:
+        secs = by_id[tgt].parsed.sections
+        if not (pos < len(secs) and secs[pos].key == key):
+            out.append((site, tgt, key))
+    return out
+
+
+def cross_repealed(by_id: dict, cross: list[tuple[str, str, str, int]]) -> list[tuple[str, str, str]]:
+    out = []
+    for site, tgt, key, pos in cross:
+        secs = by_id[tgt].parsed.sections
+        if pos < len(secs) and secs[pos].key == key and secs[pos].status != "yururlukte":
+            out.append((site, tgt, key))
+    return out
+
+
 def weight(d: Doc) -> int:
-    return 20 + len(d.parsed.sections) + 3 * (len(d.internal) + len(d.external) + len(d.parent))
+    return 20 + len(d.parsed.sections) + 3 * (len(d.internal) + len(d.external) + len(d.parent) + len(d.cross))
 
 
 def make_shards(scope: list[Doc]) -> list[tuple[str, list[Doc]]]:
@@ -369,18 +479,20 @@ def make_shards(scope: list[Doc]) -> list[tuple[str, list[Doc]]]:
     return out
 
 
-def emit_doc(d: Doc, index: list[str], lines: list[str], shard: str) -> list[dict]:
+def emit_doc(d: Doc, index: list[str], lines: list[str], shard: str, by_id: dict) -> list[dict]:
     p = d.parsed
     name = ident(d.id)
-    secs = [f"{{ key := {lean_str(s.key)}, ord := {s.ord}, status := .{s.status} }}" for s in p.sections]
-    sec_expr = split_def(f"{name}_sections", "List Section", secs, lines)
+    sec_expr = f"Sec.{secname(d.id)}"
+    cross_items = [f"({lean_str(site)}, {lean_str(tgt)}, Sec.{secname(tgt)}, {lean_str(key)}, {pos})" for site, tgt, key, pos in d.cross]
+    cross_expr = split_def(f"{name}_cross", "List CrossRef", cross_items, lines)
     int_expr = split_def(f"{name}_internal", "List (String × String × Nat)", [ref_triple(r) for r in d.internal], lines)
     ext_expr = split_def(f"{name}_external", "List (String × String × Nat)", [ref_triple(r) for r in d.external], lines)
     par_expr = lean_list([ref_triple(r) for r in d.parent])
     lines.append(f"/-- {d.title.replace('-/', '- /')} -/")
     lines.append(
         f"def {name} : Instr :=\n  {{ id := {lean_str(d.id)},\n    sections := {sec_expr},\n"
-        f"    internalRefs := {int_expr},\n    externalRefs := {ext_expr},\n    parentRefs := {par_expr} }}\n"
+        f"    internalRefs := {int_expr},\n    externalRefs := {ext_expr},\n    parentRefs := {par_expr},\n"
+        f"    crossRefs := {cross_expr} }}\n"
     )
     keys = [s.key for s in p.sections]
     sec_pairs = [(s.key, s.status) for s in p.sections]
@@ -402,8 +514,18 @@ def emit_doc(d: Doc, index: list[str], lines: list[str], shard: str) -> list[dic
         lines.append(f"theorem {thm['parent']} : parentFaults docIndex {name} = {lean_list([pair(x) for x in f_par])} := by decide")
     lines.append(f"theorem {thm['order']} : orderFaults {name} = {lean_list([lean_str(x[0]) for x in f_ord])} := by decide")
     lines.append(f"theorem {thm['repealed']} : repealedRefs {name} = {lean_list([pair(x) for x in f_rep])} := by decide")
+    f_cross = cross_faults(by_id, d.cross)
+    f_xrep = cross_repealed(by_id, d.cross)
+    thm["cross"] = f"{name}_cross_faults"
+    thm["cross_repealed"] = f"{name}_cross_repealed"
+    if d.cross:
+        tri = lambda x: f"({lean_str(x[0])}, {lean_str(x[1])}, {lean_str(x[2])})"  # noqa: E731
+        lines.append(f"theorem {thm['cross']} : crossFaults {name} = {lean_list([tri(x) for x in f_cross])} := by decide")
+        lines.append(f"theorem {thm['cross_repealed']} : crossRepealed {name} = {lean_list([tri(x) for x in f_xrep])} := by decide")
     lines.append("")
-    return report.fault_records(d, f_int, f_ext, f_par, f_ord, f_rep, thm, shard)
+    recs = report.fault_records(d, f_int, f_ext, f_par, f_ord, f_rep, thm, shard)
+    recs += report.cross_records(d, f_cross, f_xrep, thm, shard, by_id)
+    return recs
 
 
 def main() -> None:

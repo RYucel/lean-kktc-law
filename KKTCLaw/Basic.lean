@@ -51,12 +51,21 @@ structure Section where
     listede yoksa konum listenin uzunluğudur (aralık dışı) ve atıf
     bulgu olur. Kanada projesinde "her atıf için tüm listeyi tara"
     biçimi büyük yasalarda belleği tüketmişti; bu biçim onun yerine. -/
+/-- Başka bir belgenin maddesine atıf:
+    `(yer, hedef belge, hedef belgenin maddeleri, hedef madde, konum)`.
+    Hedefin madde listesi `KKTCLaw.Sec` modülündeki sabittir, böylece her
+    shard her belgenin maddelerine erişir. Yalnızca maddelere bölünmüş
+    hedefler kontrol edilir; bölünmemiş hedefe atıf sonuçlarda ayrı
+    raporlanır (kontrol edilemez, bulgu sayılmaz). -/
+abbrev CrossRef := String × String × List Section × String × Nat
+
 structure Instr where
   id : String
   sections : List Section
   internalRefs : List (String × String × Nat)
   externalRefs : List (String × String × Nat)
   parentRefs : List (String × String × Nat)
+  crossRefs : List CrossRef := []
   deriving Repr
 
 /-- Listenin `n`'inci elemanı (0'dan). Kendi tanımımız: çekirdekte
@@ -107,6 +116,20 @@ def repealedRefs (i : Instr) : List (String × String) :=
   i.internalRefs.filterMap fun r =>
     match nth? i.sections r.2.2 with
     | some s => if s.key == r.2.1 && s.status != Status.yururlukte then some (r.1, r.2.1) else none
+    | none => none
+
+/-- Yasalar arası kırık bağ: atıf yapılan belgede o madde yok. `(yer, hedef belge, hedef madde)` -/
+def crossFaults (i : Instr) : List (String × String × String) :=
+  i.crossRefs.filterMap fun r =>
+    match nth? r.2.2.1 r.2.2.2.2 with
+    | some s => if s.key == r.2.2.2.1 then none else some (r.1, r.2.1, r.2.2.2.1)
+    | none => some (r.1, r.2.1, r.2.2.2.1)
+
+/-- Başka belgenin mülga ya da iptal edilmiş maddesine atıf. -/
+def crossRepealed (i : Instr) : List (String × String × String) :=
+  i.crossRefs.filterMap fun r =>
+    match nth? r.2.2.1 r.2.2.2.2 with
+    | some s => if s.key == r.2.2.2.1 && s.status != Status.yururlukte then some (r.1, r.2.1, r.2.2.2.1) else none
     | none => none
 
 end KKTCLaw

@@ -61,6 +61,8 @@ CHUNKS = {
         ("article", "Madde 1", "Kısa İsim 1. Bu Yasa İkinci Yasa olarak isimlendirilir." + LONG),
         ("article", "Madde 2", "Kendi numarasıyla atıf: 11/2001 sayılı İkinci Yasanın 1'inci maddesi." + LONG),
         ("article", "Madde 3", "Hüküm 3." + LONG),
+        # tohum: adla yasalar arası atıf: sağlam (6), kayıp (4), mülga (5)
+        ("article", "Madde 4", "Atıf 4. Bakanlar Kurulu, Örnek Ana Yasanın 6'ncı maddesi, Örnek Ana Yasasının 4'üncü maddesi ve Örnek Ana Yasası'nın 5'inci maddesi uyarınca." + LONG),
     ],
     "yasa-12-2002": [("article", "Madde 1", "Kopya." + LONG)],
     "tuzuk-1-2010": [
@@ -87,6 +89,8 @@ EXPECTED = sorted(
         ("section_order", "yasa-10-2000", "body:6B", "body:6B"),
         ("parent_missing", "tuzuk-2-2011", "baslik", ""),
         ("ref_to_repealed", "anayasa-ornek", "body:1", "body:2"),
+        ("cross_missing", "yasa-11-2001", "body:4", "yasa-10-2000#body:4"),
+        ("cross_repealed", "yasa-11-2001", "body:4", "yasa-10-2000#body:5"),
     ]
 )
 
