@@ -170,7 +170,7 @@ fetch("results/graph.json").then(r => r.json()).then(G => {
     const sim = d3.forceSimulation(nodes)
       .force("link", d3.forceLink(links).id(d => d.id).distance(120).strength(0.4))
       .force("charge", d3.forceManyBody().strength(-260))
-      .force("y", d3.forceY(H / 2).strength(0.05))
+      .force("y", d3.forceY(H / 2).strength(0.08))
       .force("x", d3.forceX(d => d.side === "in" ? W() * 0.2 : d.side === "out" ? W() * 0.8 : W() / 2).strength(d => d.side ? 0.25 : 0.05))
       .force("collide", d3.forceCollide(18));
     const link = g.append("g").selectAll("line").data(links).join("line")
@@ -183,7 +183,13 @@ fetch("results/graph.json").then(r => r.json()).then(G => {
       .on("click", (e, d) => ego(d.id));
     nd.append("circle").attr("r", d => d.id === center ? 12 : 5 + Math.min(10, Math.sqrt(d.in || 1)))
       .attr("fill", d => color(d.type)).attr("stroke", d => d.broken_in ? "var(--bad)" : "none").attr("stroke-width", 2);
-    nd.append("text").attr("dx", 12).attr("dy", 4).text(d => d.title.length > 42 ? d.title.slice(0, 40) + "…" : d.title);
+    // kalabalıkta yalnız merkez ve en çok atıf alan 12 düğüm etiketlenir; diğerleri üzerine gelince
+    const labelled = new Set(nodes.length <= 20 ? nodes.map(d => d.id)
+      : [center, ...[...nodes].sort((a, b) => (b.in || 0) - (a.in || 0)).slice(0, 12).map(d => d.id)]);
+    nd.append("text").attr("dx", 12).attr("dy", 4).attr("opacity", d => labelled.has(d.id) ? 1 : 0)
+      .text(d => d.title.length > 42 ? d.title.slice(0, 40) + "…" : d.title);
+    nd.on("mouseenter", function () { d3.select(this).select("text").attr("opacity", 1); })
+      .on("mouseleave", function (e, d) { if (!labelled.has(d.id)) d3.select(this).select("text").attr("opacity", 0); });
     nd.append("title").text(d => `${d.title}\n${d.id}\n${d.in} gelen, ${d.out} giden atıf${d.broken_in ? `, ${d.broken_in} kırık gelen` : ""}`);
     sim.on("tick", () => {
       link.attr("x1", d => d.source.x).attr("y1", d => d.source.y).attr("x2", d => d.target.x).attr("y2", d => d.target.y);
