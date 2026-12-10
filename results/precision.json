@@ -1,0 +1,38 @@
+{
+ "external_no_doc": {
+  "faults": 101,
+  "judged": 0,
+  "verdicts": {},
+  "precision": null
+ },
+ "internal_beyond": {
+  "faults": 236,
+  "judged": 0,
+  "verdicts": {},
+  "precision": null
+ },
+ "internal_missing": {
+  "faults": 358,
+  "judged": 0,
+  "verdicts": {},
+  "precision": null
+ },
+ "internal_no_sections": {
+  "faults": 15,
+  "judged": 0,
+  "verdicts": {},
+  "precision": null
+ },
+ "parent_missing": {
+  "faults": 146,
+  "judged": 0,
+  "verdicts": {},
+  "precision": null
+ },
+ "ref_to_repealed": {
+  "faults": 1,
+  "judged": 0,
+  "verdicts": {},
+  "precision": null
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "input_sha256": "b57967ff04ce737e248b4935f1bf4cf62d4b6e3ae9201f5886cf0ca91aaf89e9",
+ "input_file": "lean-input.db.gz",
+ "api_built_at": "2026-12-10T04:58:52Z",
+ "api_commit": "6a8852a7996204bd385744154de38024d0411e47",
+ "generator_commit": "6d5b393e00d703d5c525506923d13c00b16634b0",
+ "types": [
+  "anayasa",
+  "yasa",
+  "tuzuk"
+ ],
+ "only": null,
+ "shards": 61
+}
