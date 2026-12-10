@@ -43,7 +43,7 @@ select,input { font:inherit; padding:6px 8px; border:1px solid var(--line); bord
 <div class="note">Resmî değildir; bağlayıcı metin kaynak kurumun yayımladığıdır. Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey <b>çıkarılmış veriye göre</b> atfın çözülmediğidir. Gerçek bir hata mı, çıkarıcı ya da madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür; kesinlik ölçülmemiş kategoriler “aday” olarak okunmalıdır.</div>
 <div class="stats" id="stats"></div>
 <h2>Kategoriler</h2>
-<table id="codes"><thead><tr><th>Kod</th><th>Açıklama</th><th class="n">Bulgu</th><th class="n">Karar</th><th class="n">Kesinlik</th></tr></thead><tbody></tbody></table>
+<table id="codes"><thead><tr><th>Kod</th><th>Açıklama</th><th class="n">Bulgu</th><th class="n">Karar</th><th class="n" title="Alt sınır: doğrulanmış gerçek hata; üst sınır: + henüz karar verilemeyenler">Kesinlik</th></tr></thead><tbody></tbody></table>
 <h2>Bulgular</h2>
 <div class="filters">
   <select id="fcode"><option value="">Tüm kategoriler</option></select>
@@ -67,7 +67,7 @@ Promise.all(["counts","precision","source","faults"].map(n => fetch(`results/${n
   const tb = document.querySelector("#codes tbody"), sel = document.getElementById("fcode");
   for (const [code, n] of Object.entries(counts.faults_by_code)) {
     const p = prec[code] || {};
-    const pr = p.precision == null ? "ölçülmedi" : "%" + Math.round(p.precision * 100);
+    const pr = p.precision_low == null ? "ölçülmedi" : (p.precision_low === p.precision_high ? "%" + Math.round(p.precision_low * 100) : "%" + Math.round(p.precision_low * 100) + "–" + Math.round(p.precision_high * 100));
     tb.insertAdjacentHTML("beforeend", `<tr><td><code>${code}</code></td><td>${esc(CODES[code] || "")}</td><td class="n">${num(n)}</td><td class="n">${num(p.judged || 0)}</td><td class="n">${pr}</td></tr>`);
     sel.insertAdjacentHTML("beforeend", `<option>${code}</option>`);
   }

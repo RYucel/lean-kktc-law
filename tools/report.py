@@ -140,11 +140,15 @@ def precision(faults: list[dict]) -> dict:
         judged = [f for f in fs if f["verdict"]]
         c = Counter(f["verdict"] for f in judged)
         decided = sum(c[k] for k in VERDICTS if k != "belirsiz")
+        n = len(judged)
         out[code] = {
             "faults": len(fs),
-            "judged": len(judged),
+            "judged": n,
             "verdicts": dict(sorted(c.items())),
-            "precision": round(c["gercek_hata"] / decided, 3) if decided else None,
+            # kesinlik aralığı: alt = doğrulanmış gerçek hata, üst = + henüz karar verilemeyenler
+            "precision_low": round(c["gercek_hata"] / n, 3) if n else None,
+            "precision_high": round((c["gercek_hata"] + c["belirsiz"]) / n, 3) if n else None,
+            "precision": round(c["gercek_hata"] / decided, 3) if decided and not c["belirsiz"] else None,
         }
     return out
 
@@ -175,6 +179,13 @@ def counts(scope, faults, skipped, ignored, extras, index_size) -> dict:
     }
 
 
+def _prec(p: dict) -> str:
+    if not p or p.get("precision_low") is None:
+        return "ölçülmedi"
+    lo, hi = p["precision_low"] * 100, p["precision_high"] * 100
+    return f"%{lo:.0f}" if lo == hi else f"%{lo:.0f}–{hi:.0f}"
+
+
 def markdown(faults, counts, source, extras) -> str:
     t = counts["totals"]
     prec = precision(faults)
@@ -194,12 +205,15 @@ def markdown(faults, counts, source, extras) -> str:
         "",
         "## Bulgular",
         "",
+        "Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. Aralık gösteriliyorsa alt sınır doğrulanmış gerçek hatalar,",
+        "üst sınır bunlara henüz karar verilemeyenlerin (`belirsiz`) eklenmesidir; resmî PDF incelemesi aralığı daraltır.",
+        "",
         "| Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |",
         "|---|---|---:|---:|---:|",
     ]
     for code, n in counts["faults_by_code"].items():
         p = prec.get(code, {})
-        pr = "ölçülmedi" if p.get("precision") is None else f"%{p['precision'] * 100:.0f}"
+        pr = _prec(p)
         lines.append(f"| `{code}` | {CODES.get(code, '')} | {n} | {p.get('judged', 0)} | {pr} |")
     if not counts["faults_by_code"]:
         lines.append("| | bulgu yok | 0 | 0 | |")
