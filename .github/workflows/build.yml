@@ -18,6 +18,8 @@ on:
       - "Gen/**"
       - "results/**"
       - "KKTCLaw/Index.lean"
+      - "KKTCLaw/Sec.lean"
+      - "KKTCLaw/Sec/**"
       - "**.md"
   pull_request:
   workflow_dispatch:
@@ -59,7 +61,8 @@ jobs:
           python tests/fixture.py build/fixture.db
           python tools/generate.py --input build/fixture.db --out build/fx --fixes build/nofixes
           # derleme için fixture çıktısını çalışma kopyasına koy (bu iş bitince atılır)
-          rm -rf Gen && cp -r build/fx/Gen Gen && cp build/fx/KKTCLaw/Index.lean KKTCLaw/Index.lean
+          rm -rf Gen KKTCLaw/Sec && cp -r build/fx/Gen Gen && cp build/fx/KKTCLaw/Index.lean KKTCLaw/Index.lean
+          cp build/fx/KKTCLaw/Sec.lean KKTCLaw/Sec.lean && cp -r build/fx/KKTCLaw/Sec KKTCLaw/Sec
       - uses: ./.github/actions/setup-lean
       - name: Fixture Lean derlemesi (tohumlanmış hataların hepsi kanıtlanmalı)
         run: sh tools/build.sh
@@ -123,6 +126,8 @@ jobs:
           path: |
             Gen/
             KKTCLaw/Index.lean
+            KKTCLaw/Sec.lean
+            KKTCLaw/Sec/
             results/
             build/shards.json
           retention-days: 14
@@ -168,7 +173,7 @@ jobs:
           set -euo pipefail
           git config user.name "kktc-lean-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A Gen KKTCLaw/Index.lean results
+          git add -A Gen KKTCLaw/Index.lean KKTCLaw/Sec.lean KKTCLaw/Sec results
           if git diff --cached --quiet; then
             echo "Sonuçlar değişmedi."
           else
