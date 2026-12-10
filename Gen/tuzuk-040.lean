@@ -8,32 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Tüketici Kredileri Değişiklik Tebliği -/
-def d_tuzuk_905_2021 : Instr :=
-  { id := "tuzuk-905-2021",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [("baslangic", "yasa-31-2020", 4305)],
-    parentRefs := [] }
-
-theorem d_tuzuk_905_2021_internal_faults : internalFaults d_tuzuk_905_2021 = [] := by decide
-theorem d_tuzuk_905_2021_external_faults : externalFaults docIndex d_tuzuk_905_2021 = [] := by decide
-theorem d_tuzuk_905_2021_numbering : orderFaults d_tuzuk_905_2021 = [] := by decide
-theorem d_tuzuk_905_2021_repealed_refs : repealedRefs d_tuzuk_905_2021 = [] := by decide
-
-/-- Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
-def d_tuzuk_905_2022 : Instr :=
-  { id := "tuzuk-905-2022",
-    sections := [{ key := "body:6", ord := 600, status := .yururlukte }],
-    internalRefs := [("body:6", "body:6", 0)],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_905_2022_internal_faults : internalFaults d_tuzuk_905_2022 = [] := by decide
-theorem d_tuzuk_905_2022_external_faults : externalFaults docIndex d_tuzuk_905_2022 = [] := by decide
-theorem d_tuzuk_905_2022_numbering : orderFaults d_tuzuk_905_2022 = [] := by decide
-theorem d_tuzuk_905_2022_repealed_refs : repealedRefs d_tuzuk_905_2022 = [] := by decide
-
 /-- Üstlenilen Risklere İlişkin Değişiklik Tebliği -/
 def d_tuzuk_906_2021 : Instr :=
   { id := "tuzuk-906-2021",
@@ -1053,5 +1027,31 @@ theorem d_tuzuk_932_2026_internal_faults : internalFaults d_tuzuk_932_2026 = [] 
 theorem d_tuzuk_932_2026_external_faults : externalFaults docIndex d_tuzuk_932_2026 = [] := by decide
 theorem d_tuzuk_932_2026_numbering : orderFaults d_tuzuk_932_2026 = [] := by decide
 theorem d_tuzuk_932_2026_repealed_refs : repealedRefs d_tuzuk_932_2026 = [] := by decide
+
+/-- 2008 Maden ve Taşocakları (Değişiklik) Tüzüğü -/
+def d_tuzuk_933_2007 : Instr :=
+  { id := "tuzuk-933-2007",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_933_2007_internal_faults : internalFaults d_tuzuk_933_2007 = [] := by decide
+theorem d_tuzuk_933_2007_external_faults : externalFaults docIndex d_tuzuk_933_2007 = [] := by decide
+theorem d_tuzuk_933_2007_numbering : orderFaults d_tuzuk_933_2007 = [] := by decide
+theorem d_tuzuk_933_2007_repealed_refs : repealedRefs d_tuzuk_933_2007 = [] := by decide
+
+/-- Yollar ve Binalar (Değişiklik Tüzüğü) -/
+def d_tuzuk_933_2008 : Instr :=
+  { id := "tuzuk-933-2008",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_933_2008_internal_faults : internalFaults d_tuzuk_933_2008 = [] := by decide
+theorem d_tuzuk_933_2008_external_faults : externalFaults docIndex d_tuzuk_933_2008 = [] := by decide
+theorem d_tuzuk_933_2008_numbering : orderFaults d_tuzuk_933_2008 = [] := by decide
+theorem d_tuzuk_933_2008_repealed_refs : repealedRefs d_tuzuk_933_2008 = [] := by decide
 
 end KKTCLaw.Gen

@@ -8,20 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Milli Mücadele Madalyaları Tüzüğü -/
-def d_tuzuk_56_2012 : Instr :=
-  { id := "tuzuk-56-2012",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .yururlukte }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }, { key := "body:17", ord := 1700, status := .yururlukte }, { key := "body:18", ord := 1800, status := .yururlukte }, { key := "body:19", ord := 1900, status := .yururlukte }, { key := "body:20", ord := 2000, status := .yururlukte }, { key := "body:21", ord := 2100, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-56-2000", 4647)] }
-
-theorem d_tuzuk_56_2012_internal_faults : internalFaults d_tuzuk_56_2012 = [] := by decide
-theorem d_tuzuk_56_2012_external_faults : externalFaults docIndex d_tuzuk_56_2012 = [] := by decide
-theorem d_tuzuk_56_2012_parent_faults : parentFaults docIndex d_tuzuk_56_2012 = [] := by decide
-theorem d_tuzuk_56_2012_numbering : orderFaults d_tuzuk_56_2012 = [] := by decide
-theorem d_tuzuk_56_2012_repealed_refs : repealedRefs d_tuzuk_56_2012 = [] := by decide
-
 /-- Teknik Kurulların Çalışma Usul ve Esasları Tüzüğü -/
 def d_tuzuk_56_2014 : Instr :=
   { id := "tuzuk-56-2014",
@@ -960,20 +946,6 @@ theorem d_tuzuk_581_2015_external_faults : externalFaults docIndex d_tuzuk_581_2
 theorem d_tuzuk_581_2015_numbering : orderFaults d_tuzuk_581_2015 = [] := by decide
 theorem d_tuzuk_581_2015_repealed_refs : repealedRefs d_tuzuk_581_2015 = [] := by decide
 
-/-- Sağlık Kurulları Tüzüğü -/
-def d_tuzuk_581_2016 : Instr :=
-  { id := "tuzuk-581-2016",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .yururlukte }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }, { key := "body:17", ord := 1700, status := .yururlukte }, { key := "body:18", ord := 1800, status := .yururlukte }, { key := "body:19", ord := 1900, status := .yururlukte }, { key := "body:20", ord := 2000, status := .yururlukte }, { key := "body:22", ord := 2200, status := .yururlukte }],
-    internalRefs := [("body:2", "body:13", 12), ("body:2", "body:8", 7), ("body:2", "body:6", 5), ("body:2", "body:4", 3), ("body:2", "body:12", 11), ("body:2", "body:11", 10)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-12-1969", 3831)] }
-
-theorem d_tuzuk_581_2016_internal_faults : internalFaults d_tuzuk_581_2016 = [] := by decide
-theorem d_tuzuk_581_2016_external_faults : externalFaults docIndex d_tuzuk_581_2016 = [] := by decide
-theorem d_tuzuk_581_2016_parent_faults : parentFaults docIndex d_tuzuk_581_2016 = [] := by decide
-theorem d_tuzuk_581_2016_numbering : orderFaults d_tuzuk_581_2016 = [] := by decide
-theorem d_tuzuk_581_2016_repealed_refs : repealedRefs d_tuzuk_581_2016 = [] := by decide
-
 /-- Kriz Yönetimi ve Acil Durum Önlemleri ile İlgili Tüzük -/
 def d_tuzuk_581_2018 : Instr :=
   { id := "tuzuk-581-2018",
@@ -1067,5 +1039,31 @@ theorem d_tuzuk_584_2005_internal_faults : internalFaults d_tuzuk_584_2005 = [] 
 theorem d_tuzuk_584_2005_external_faults : externalFaults docIndex d_tuzuk_584_2005 = [] := by decide
 theorem d_tuzuk_584_2005_numbering : orderFaults d_tuzuk_584_2005 = [] := by decide
 theorem d_tuzuk_584_2005_repealed_refs : repealedRefs d_tuzuk_584_2005 = [] := by decide
+
+/-- Sivil Savunma Teşkilat, Donatım ve Tedbirler (Değişiklik) Tüzüğü -/
+def d_tuzuk_584_2012 : Instr :=
+  { id := "tuzuk-584-2012",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_584_2012_internal_faults : internalFaults d_tuzuk_584_2012 = [] := by decide
+theorem d_tuzuk_584_2012_external_faults : externalFaults docIndex d_tuzuk_584_2012 = [] := by decide
+theorem d_tuzuk_584_2012_numbering : orderFaults d_tuzuk_584_2012 = [] := by decide
+theorem d_tuzuk_584_2012_repealed_refs : repealedRefs d_tuzuk_584_2012 = [] := by decide
+
+/-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No 9) Tüzüğü -/
+def d_tuzuk_584_2026 : Instr :=
+  { id := "tuzuk-584-2026",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_584_2026_internal_faults : internalFaults d_tuzuk_584_2026 = [] := by decide
+theorem d_tuzuk_584_2026_external_faults : externalFaults docIndex d_tuzuk_584_2026 = [] := by decide
+theorem d_tuzuk_584_2026_numbering : orderFaults d_tuzuk_584_2026 = [] := by decide
+theorem d_tuzuk_584_2026_repealed_refs : repealedRefs d_tuzuk_584_2026 = [] := by decide
 
 end KKTCLaw.Gen

@@ -8,33 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- İlaç Üretimi, Ruhsatı ve Tescili İle İlgili (Değişiklik) Tüzüğü -/
-def d_tuzuk_759_2008 : Instr :=
-  { id := "tuzuk-759-2008",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_759_2008_internal_faults : internalFaults d_tuzuk_759_2008 = [] := by decide
-theorem d_tuzuk_759_2008_external_faults : externalFaults docIndex d_tuzuk_759_2008 = [] := by decide
-theorem d_tuzuk_759_2008_numbering : orderFaults d_tuzuk_759_2008 = [] := by decide
-theorem d_tuzuk_759_2008_repealed_refs : repealedRefs d_tuzuk_759_2008 = [] := by decide
-
-/-- Yatırım Projelerini Değerlendirme Kriterleri, Öncelikleri, Yatırım İzin ve Onay İşlemleri ve İş Takibi Süreçleri Hakkında Tüzük -/
-def d_tuzuk_759_2009 : Instr :=
-  { id := "tuzuk-759-2009",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-37-2008", 4421)] }
-
-theorem d_tuzuk_759_2009_internal_faults : internalFaults d_tuzuk_759_2009 = [] := by decide
-theorem d_tuzuk_759_2009_external_faults : externalFaults docIndex d_tuzuk_759_2009 = [] := by decide
-theorem d_tuzuk_759_2009_parent_faults : parentFaults docIndex d_tuzuk_759_2009 = [] := by decide
-theorem d_tuzuk_759_2009_numbering : orderFaults d_tuzuk_759_2009 = [] := by decide
-theorem d_tuzuk_759_2009_repealed_refs : repealedRefs d_tuzuk_759_2009 = [] := by decide
-
 /-- Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü -/
 def d_tuzuk_759_2010 : Instr :=
   { id := "tuzuk-759-2010",
@@ -1061,5 +1034,31 @@ theorem d_tuzuk_787_2015_external_faults : externalFaults docIndex d_tuzuk_787_2
 theorem d_tuzuk_787_2015_parent_faults : parentFaults docIndex d_tuzuk_787_2015 = [] := by decide
 theorem d_tuzuk_787_2015_numbering : orderFaults d_tuzuk_787_2015 = [] := by decide
 theorem d_tuzuk_787_2015_repealed_refs : repealedRefs d_tuzuk_787_2015 = [] := by decide
+
+/-- Gümrük Vergileri Tarife (Muafiyet) (Değişiklik) Tüzüğü -/
+def d_tuzuk_787_2021 : Instr :=
+  { id := "tuzuk-787-2021",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_787_2021_internal_faults : internalFaults d_tuzuk_787_2021 = [] := by decide
+theorem d_tuzuk_787_2021_external_faults : externalFaults docIndex d_tuzuk_787_2021 = [] := by decide
+theorem d_tuzuk_787_2021_numbering : orderFaults d_tuzuk_787_2021 = [] := by decide
+theorem d_tuzuk_787_2021_repealed_refs : repealedRefs d_tuzuk_787_2021 = [] := by decide
+
+/-- İnönü Belediyesi Temizlik ve Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü -/
+def d_tuzuk_788_2008 : Instr :=
+  { id := "tuzuk-788-2008",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .yururlukte }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_788_2008_internal_faults : internalFaults d_tuzuk_788_2008 = [] := by decide
+theorem d_tuzuk_788_2008_external_faults : externalFaults docIndex d_tuzuk_788_2008 = [] := by decide
+theorem d_tuzuk_788_2008_numbering : orderFaults d_tuzuk_788_2008 = [] := by decide
+theorem d_tuzuk_788_2008_repealed_refs : repealedRefs d_tuzuk_788_2008 = [] := by decide
 
 end KKTCLaw.Gen

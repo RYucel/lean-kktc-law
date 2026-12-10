@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Turizm Amaçlı Kamu Emlaki Kira (Değişiklik) Tüzüğü -/
-def d_tuzuk_289_2025 : Instr :=
-  { id := "tuzuk-289-2025",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_289_2025_internal_faults : internalFaults d_tuzuk_289_2025 = [] := by decide
-theorem d_tuzuk_289_2025_external_faults : externalFaults docIndex d_tuzuk_289_2025 = [] := by decide
-theorem d_tuzuk_289_2025_numbering : orderFaults d_tuzuk_289_2025 = [] := by decide
-theorem d_tuzuk_289_2025_repealed_refs : repealedRefs d_tuzuk_289_2025 = [] := by decide
-
 /-- 2008 Gazimağusa Belediyesi İşyeri Bulundurma Harcı (Değişiklik) Tüzüğü -/
 def d_tuzuk_29_2008 : Instr :=
   { id := "tuzuk-29-2008",
@@ -1060,5 +1047,18 @@ theorem d_tuzuk_307_2005_internal_faults : internalFaults d_tuzuk_307_2005 = [] 
 theorem d_tuzuk_307_2005_external_faults : externalFaults docIndex d_tuzuk_307_2005 = [] := by decide
 theorem d_tuzuk_307_2005_numbering : orderFaults d_tuzuk_307_2005 = [] := by decide
 theorem d_tuzuk_307_2005_repealed_refs : repealedRefs d_tuzuk_307_2005 = [] := by decide
+
+/-- Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü -/
+def d_tuzuk_307_2013 : Instr :=
+  { id := "tuzuk-307-2013",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [("baslangic", "yasa-33-1977", 4345)],
+    parentRefs := [] }
+
+theorem d_tuzuk_307_2013_internal_faults : internalFaults d_tuzuk_307_2013 = [] := by decide
+theorem d_tuzuk_307_2013_external_faults : externalFaults docIndex d_tuzuk_307_2013 = [] := by decide
+theorem d_tuzuk_307_2013_numbering : orderFaults d_tuzuk_307_2013 = [] := by decide
+theorem d_tuzuk_307_2013_repealed_refs : repealedRefs d_tuzuk_307_2013 = [] := by decide
 
 end KKTCLaw.Gen

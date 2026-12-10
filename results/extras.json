@@ -151,6 +151,11 @@
    "title": "Tatlısu Belediyesi \"Döner Sermay İşletmeleri\" Tüzüğü"
   },
   {
+   "doc": "tuzuk-237-2025",
+   "kept": "tuzuk-konut-hak-sahipligi-icin-basvuru-ve-kura-cekimi-ile-ilgili-u",
+   "title": "Konut Hak Sahipliği İçin Başvuru ve Kura Çekimi ile İlgili Usul ve Esaslar Tüzüğü"
+  },
+  {
    "doc": "tuzuk-24-2020",
    "kept": "tuzuk-1013-2018",
    "title": "Gazimağusa,İskele,Yeniboğaziçi Geçiş Süreci 2 Emirnamesi"
@@ -314,6 +319,11 @@
    "doc": "tuzuk-576-2015",
    "kept": "tuzuk-cumhurbaskanligi-senfoni-orkestrasi-kabul-sinavi-tuzugu",
    "title": "Cumhurbaşkanlığı Senfoni Orkestrası Kabul Sınavı Tüzüğü"
+  },
+  {
+   "doc": "tuzuk-581-2016",
+   "kept": "tuzuk-saglik-kurullari-tuzugu",
+   "title": "Sağlık Kurulları Tüzüğü"
   },
   {
    "doc": "tuzuk-588-2013",
@@ -4539,36 +4549,6 @@
    ]
   },
   {
-   "doc": "tuzuk-581-2016",
-   "title": "Sağlık Kurulları Tüzüğü",
-   "amendments": [
-    {
-     "id": "tuzuk-629-2017",
-     "date": "2017-10-10",
-     "articles": []
-    },
-    {
-     "id": "tuzuk-524-2018",
-     "date": "2018-06-11",
-     "articles": [
-      "6",
-      "8",
-      "11"
-     ]
-    },
-    {
-     "id": "tuzuk-935-2018",
-     "date": "2018-11-01",
-     "articles": []
-    },
-    {
-     "id": "tuzuk-184-2026",
-     "date": "2026-02-19",
-     "articles": []
-    }
-   ]
-  },
-  {
    "doc": "tuzuk-582-2008",
    "title": "Polis Mensuplarının Kılık ve Kıyafet Tüzüğü",
    "amendments": [
@@ -6683,17 +6663,6 @@
       "5",
       "11"
      ]
-    }
-   ]
-  },
-  {
-   "doc": "tuzuk-avukat-harclari-tuzugu",
-   "title": "AVUKAT HARÇLARI TÜZÜĞÜ",
-   "amendments": [
-    {
-     "id": "tuzuk-126-2024",
-     "date": "2024-02-13",
-     "articles": []
     }
    ]
   },
@@ -12963,10 +12932,6 @@
   {
    "doc": "tuzuk-581-2015",
    "title": "Burs (Değişiklik) Tüzüğü"
-  },
-  {
-   "doc": "tuzuk-581-2016",
-   "title": "Sağlık Kurulları Tüzüğü"
   },
   {
    "doc": "tuzuk-581-2018",

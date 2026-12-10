@@ -8,32 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik)Tüzüğü -/
-def d_tuzuk_61_2016 : Instr :=
-  { id := "tuzuk-61-2016",
-    sections := [{ key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [("ek", "body:4", 2)],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_61_2016_internal_faults : internalFaults d_tuzuk_61_2016 = [("ek", "body:4")] := by decide
-theorem d_tuzuk_61_2016_external_faults : externalFaults docIndex d_tuzuk_61_2016 = [] := by decide
-theorem d_tuzuk_61_2016_numbering : orderFaults d_tuzuk_61_2016 = [] := by decide
-theorem d_tuzuk_61_2016_repealed_refs : repealedRefs d_tuzuk_61_2016 = [] := by decide
-
-/-- Yabancılar ve Muhaceret (Değişiklik) Tüzüğü -/
-def d_tuzuk_61_2017 : Instr :=
-  { id := "tuzuk-61-2017",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_61_2017_internal_faults : internalFaults d_tuzuk_61_2017 = [] := by decide
-theorem d_tuzuk_61_2017_external_faults : externalFaults docIndex d_tuzuk_61_2017 = [] := by decide
-theorem d_tuzuk_61_2017_numbering : orderFaults d_tuzuk_61_2017 = [] := by decide
-theorem d_tuzuk_61_2017_repealed_refs : repealedRefs d_tuzuk_61_2017 = [] := by decide
-
 /-- Eczacılık ve Zehirler Tüzüğü -/
 def d_tuzuk_61_2020 : Instr :=
   { id := "tuzuk-61-2020",
@@ -1057,5 +1031,31 @@ theorem d_tuzuk_632_2008_internal_faults : internalFaults d_tuzuk_632_2008 = [] 
 theorem d_tuzuk_632_2008_external_faults : externalFaults docIndex d_tuzuk_632_2008 = [] := by decide
 theorem d_tuzuk_632_2008_numbering : orderFaults d_tuzuk_632_2008 = [] := by decide
 theorem d_tuzuk_632_2008_repealed_refs : repealedRefs d_tuzuk_632_2008 = [] := by decide
+
+/-- Çevresel Etki Değerlendirmesi (ÇED) (Değişiklik) Tüzüğü -/
+def d_tuzuk_632_2014 : Instr :=
+  { id := "tuzuk-632-2014",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [("baslangic", "21/1997", 5052)],
+    parentRefs := [] }
+
+theorem d_tuzuk_632_2014_internal_faults : internalFaults d_tuzuk_632_2014 = [] := by decide
+theorem d_tuzuk_632_2014_external_faults : externalFaults docIndex d_tuzuk_632_2014 = [("baslangic", "21/1997")] := by decide
+theorem d_tuzuk_632_2014_numbering : orderFaults d_tuzuk_632_2014 = [] := by decide
+theorem d_tuzuk_632_2014_repealed_refs : repealedRefs d_tuzuk_632_2014 = [] := by decide
+
+/-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
+def d_tuzuk_632_2020 : Instr :=
+  { id := "tuzuk-632-2020",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_632_2020_internal_faults : internalFaults d_tuzuk_632_2020 = [] := by decide
+theorem d_tuzuk_632_2020_external_faults : externalFaults docIndex d_tuzuk_632_2020 = [] := by decide
+theorem d_tuzuk_632_2020_numbering : orderFaults d_tuzuk_632_2020 = [] := by decide
+theorem d_tuzuk_632_2020_repealed_refs : repealedRefs d_tuzuk_632_2020 = [] := by decide
 
 end KKTCLaw.Gen

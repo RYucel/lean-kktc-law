@@ -705,20 +705,6 @@ theorem d_tuzuk_237_2024_external_faults : externalFaults docIndex d_tuzuk_237_2
 theorem d_tuzuk_237_2024_numbering : orderFaults d_tuzuk_237_2024 = [] := by decide
 theorem d_tuzuk_237_2024_repealed_refs : repealedRefs d_tuzuk_237_2024 = [] := by decide
 
-/-- Konut Hak Sahipliği İçin Başvuru ve Kura Çekimi ile İlgili Usul ve Esaslar Tüzüğü -/
-def d_tuzuk_237_2025 : Instr :=
-  { id := "tuzuk-237-2025",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [("body:8", "yasa-63-2007", 4727)],
-    parentRefs := [("baslik", "yasa-63-2007", 4727)] }
-
-theorem d_tuzuk_237_2025_internal_faults : internalFaults d_tuzuk_237_2025 = [] := by decide
-theorem d_tuzuk_237_2025_external_faults : externalFaults docIndex d_tuzuk_237_2025 = [] := by decide
-theorem d_tuzuk_237_2025_parent_faults : parentFaults docIndex d_tuzuk_237_2025 = [] := by decide
-theorem d_tuzuk_237_2025_numbering : orderFaults d_tuzuk_237_2025 = [] := by decide
-theorem d_tuzuk_237_2025_repealed_refs : repealedRefs d_tuzuk_237_2025 = [] := by decide
-
 /-- Genel Tarım Sigortası Fonu Hayvancılık Zorunlu Sigorta (Değişiklik) Tüzüğü -/
 def d_tuzuk_238_2013 : Instr :=
   { id := "tuzuk-238-2013",
@@ -1062,5 +1048,18 @@ theorem d_tuzuk_244_2009_external_faults : externalFaults docIndex d_tuzuk_244_2
 theorem d_tuzuk_244_2009_parent_faults : parentFaults docIndex d_tuzuk_244_2009 = [] := by decide
 theorem d_tuzuk_244_2009_numbering : orderFaults d_tuzuk_244_2009 = [] := by decide
 theorem d_tuzuk_244_2009_repealed_refs : repealedRefs d_tuzuk_244_2009 = [] := by decide
+
+/-- Dış Ticaret (Düzenleme ve Denetim) Yasası -/
+def d_tuzuk_244_2020 : Instr :=
+  { id := "tuzuk-244-2020",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_244_2020_internal_faults : internalFaults d_tuzuk_244_2020 = [] := by decide
+theorem d_tuzuk_244_2020_external_faults : externalFaults docIndex d_tuzuk_244_2020 = [] := by decide
+theorem d_tuzuk_244_2020_numbering : orderFaults d_tuzuk_244_2020 = [] := by decide
+theorem d_tuzuk_244_2020_repealed_refs : repealedRefs d_tuzuk_244_2020 = [] := by decide
 
 end KKTCLaw.Gen

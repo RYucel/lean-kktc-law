@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
-def d_tuzuk_460_2026 : Instr :=
-  { id := "tuzuk-460-2026",
-    sections := [],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_460_2026_internal_faults : internalFaults d_tuzuk_460_2026 = [] := by decide
-theorem d_tuzuk_460_2026_external_faults : externalFaults docIndex d_tuzuk_460_2026 = [] := by decide
-theorem d_tuzuk_460_2026_numbering : orderFaults d_tuzuk_460_2026 = [] := by decide
-theorem d_tuzuk_460_2026_repealed_refs : repealedRefs d_tuzuk_460_2026 = [] := by decide
-
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması Tüzüğü -/
 def d_tuzuk_461_2006 : Instr :=
   { id := "tuzuk-461-2006",
@@ -1064,5 +1051,18 @@ theorem d_tuzuk_479_2021_internal_faults : internalFaults d_tuzuk_479_2021 = [] 
 theorem d_tuzuk_479_2021_external_faults : externalFaults docIndex d_tuzuk_479_2021 = [] := by decide
 theorem d_tuzuk_479_2021_numbering : orderFaults d_tuzuk_479_2021 = [] := by decide
 theorem d_tuzuk_479_2021_repealed_refs : repealedRefs d_tuzuk_479_2021 = [] := by decide
+
+/-- Pasaport ve Seyahat Belgesi Harçları (Değişiklik) Tüzüğü -/
+def d_tuzuk_479_2024 : Instr :=
+  { id := "tuzuk-479-2024",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_479_2024_internal_faults : internalFaults d_tuzuk_479_2024 = [] := by decide
+theorem d_tuzuk_479_2024_external_faults : externalFaults docIndex d_tuzuk_479_2024 = [] := by decide
+theorem d_tuzuk_479_2024_numbering : orderFaults d_tuzuk_479_2024 = [] := by decide
+theorem d_tuzuk_479_2024_repealed_refs : repealedRefs d_tuzuk_479_2024 = [] := by decide
 
 end KKTCLaw.Gen

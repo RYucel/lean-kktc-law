@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Postalar (Genel Posta Ücretleri) (Değişiklik) Tüzüğü -/
-def d_tuzuk_27_2010 : Instr :=
-  { id := "tuzuk-27-2010",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_27_2010_internal_faults : internalFaults d_tuzuk_27_2010 = [] := by decide
-theorem d_tuzuk_27_2010_external_faults : externalFaults docIndex d_tuzuk_27_2010 = [] := by decide
-theorem d_tuzuk_27_2010_numbering : orderFaults d_tuzuk_27_2010 = [] := by decide
-theorem d_tuzuk_27_2010_repealed_refs : repealedRefs d_tuzuk_27_2010 = [] := by decide
-
 /-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_27_2012 : Instr :=
   { id := "tuzuk-27-2012",
@@ -1064,5 +1051,18 @@ theorem d_tuzuk_289_2024_external_faults : externalFaults docIndex d_tuzuk_289_2
 theorem d_tuzuk_289_2024_parent_faults : parentFaults docIndex d_tuzuk_289_2024 = [] := by decide
 theorem d_tuzuk_289_2024_numbering : orderFaults d_tuzuk_289_2024 = [] := by decide
 theorem d_tuzuk_289_2024_repealed_refs : repealedRefs d_tuzuk_289_2024 = [] := by decide
+
+/-- Turizm Amaçlı Kamu Emlaki Kira (Değişiklik) Tüzüğü -/
+def d_tuzuk_289_2025 : Instr :=
+  { id := "tuzuk-289-2025",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_289_2025_internal_faults : internalFaults d_tuzuk_289_2025 = [] := by decide
+theorem d_tuzuk_289_2025_external_faults : externalFaults docIndex d_tuzuk_289_2025 = [] := by decide
+theorem d_tuzuk_289_2025_numbering : orderFaults d_tuzuk_289_2025 = [] := by decide
+theorem d_tuzuk_289_2025_repealed_refs : repealedRefs d_tuzuk_289_2025 = [] := by decide
 
 end KKTCLaw.Gen

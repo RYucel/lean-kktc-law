@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Dış Ticaret (Düzenleme ve Denetim) Yasası -/
-def d_tuzuk_244_2020 : Instr :=
-  { id := "tuzuk-244-2020",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_244_2020_internal_faults : internalFaults d_tuzuk_244_2020 = [] := by decide
-theorem d_tuzuk_244_2020_external_faults : externalFaults docIndex d_tuzuk_244_2020 = [] := by decide
-theorem d_tuzuk_244_2020_numbering : orderFaults d_tuzuk_244_2020 = [] := by decide
-theorem d_tuzuk_244_2020_repealed_refs : repealedRefs d_tuzuk_244_2020 = [] := by decide
-
 /-- Hastahane Konseylerinin Çalışma Usul ve Esasları Tüzüğü -/
 def d_tuzuk_245_2009 : Instr :=
   { id := "tuzuk-245-2009",
@@ -1058,5 +1045,18 @@ theorem d_tuzuk_27_2008_internal_faults : internalFaults d_tuzuk_27_2008 = [] :=
 theorem d_tuzuk_27_2008_external_faults : externalFaults docIndex d_tuzuk_27_2008 = [] := by decide
 theorem d_tuzuk_27_2008_numbering : orderFaults d_tuzuk_27_2008 = [] := by decide
 theorem d_tuzuk_27_2008_repealed_refs : repealedRefs d_tuzuk_27_2008 = [] := by decide
+
+/-- Postalar (Genel Posta Ücretleri) (Değişiklik) Tüzüğü -/
+def d_tuzuk_27_2010 : Instr :=
+  { id := "tuzuk-27-2010",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_27_2010_internal_faults : internalFaults d_tuzuk_27_2010 = [] := by decide
+theorem d_tuzuk_27_2010_external_faults : externalFaults docIndex d_tuzuk_27_2010 = [] := by decide
+theorem d_tuzuk_27_2010_numbering : orderFaults d_tuzuk_27_2010 = [] := by decide
+theorem d_tuzuk_27_2010_repealed_refs : repealedRefs d_tuzuk_27_2010 = [] := by decide
 
 end KKTCLaw.Gen

@@ -8,32 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Gümrük Vergileri Tarife (Muafiyet) (Değişiklik) Tüzüğü -/
-def d_tuzuk_787_2021 : Instr :=
-  { id := "tuzuk-787-2021",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_787_2021_internal_faults : internalFaults d_tuzuk_787_2021 = [] := by decide
-theorem d_tuzuk_787_2021_external_faults : externalFaults docIndex d_tuzuk_787_2021 = [] := by decide
-theorem d_tuzuk_787_2021_numbering : orderFaults d_tuzuk_787_2021 = [] := by decide
-theorem d_tuzuk_787_2021_repealed_refs : repealedRefs d_tuzuk_787_2021 = [] := by decide
-
-/-- İnönü Belediyesi Temizlik ve Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü -/
-def d_tuzuk_788_2008 : Instr :=
-  { id := "tuzuk-788-2008",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .yururlukte }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_788_2008_internal_faults : internalFaults d_tuzuk_788_2008 = [] := by decide
-theorem d_tuzuk_788_2008_external_faults : externalFaults docIndex d_tuzuk_788_2008 = [] := by decide
-theorem d_tuzuk_788_2008_numbering : orderFaults d_tuzuk_788_2008 = [] := by decide
-theorem d_tuzuk_788_2008_repealed_refs : repealedRefs d_tuzuk_788_2008 = [] := by decide
-
 /-- Belge Sayı Sistemi Yönetmeliği -/
 def d_tuzuk_788_2015 : Instr :=
   { id := "tuzuk-788-2015",
@@ -1069,5 +1043,32 @@ theorem d_tuzuk_815_2023_internal_faults : internalFaults d_tuzuk_815_2023 = [] 
 theorem d_tuzuk_815_2023_external_faults : externalFaults docIndex d_tuzuk_815_2023 = [] := by decide
 theorem d_tuzuk_815_2023_numbering : orderFaults d_tuzuk_815_2023 = [] := by decide
 theorem d_tuzuk_815_2023_repealed_refs : repealedRefs d_tuzuk_815_2023 = [] := by decide
+
+/-- Alçak Orman Tarlalarının Devrine İlişkin Tüzük -/
+def d_tuzuk_815_2024 : Instr :=
+  { id := "tuzuk-815-2024",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }],
+    internalRefs := [("body:6", "body:5", 4)],
+    externalRefs := [],
+    parentRefs := [("baslik", "", 5052)] }
+
+theorem d_tuzuk_815_2024_internal_faults : internalFaults d_tuzuk_815_2024 = [("body:6", "body:5")] := by decide
+theorem d_tuzuk_815_2024_external_faults : externalFaults docIndex d_tuzuk_815_2024 = [] := by decide
+theorem d_tuzuk_815_2024_parent_faults : parentFaults docIndex d_tuzuk_815_2024 = [("baslik", "")] := by decide
+theorem d_tuzuk_815_2024_numbering : orderFaults d_tuzuk_815_2024 = [] := by decide
+theorem d_tuzuk_815_2024_repealed_refs : repealedRefs d_tuzuk_815_2024 = [] := by decide
+
+/-- İş (Asansörler Denetim) (Değişiklik) Tüzüğü -/
+def d_tuzuk_816_2001 : Instr :=
+  { id := "tuzuk-816-2001",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [("baslangic", "yasa-22-1992", 4087), ("ek", "yasa-22-1992", 4087)],
+    parentRefs := [] }
+
+theorem d_tuzuk_816_2001_internal_faults : internalFaults d_tuzuk_816_2001 = [] := by decide
+theorem d_tuzuk_816_2001_external_faults : externalFaults docIndex d_tuzuk_816_2001 = [] := by decide
+theorem d_tuzuk_816_2001_numbering : orderFaults d_tuzuk_816_2001 = [] := by decide
+theorem d_tuzuk_816_2001_repealed_refs : repealedRefs d_tuzuk_816_2001 = [] := by decide
 
 end KKTCLaw.Gen

@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- İnönü Belediyesi İçme Suyu (Değişiklik) Tüzüğü -/
-def d_tuzuk_378_2012 : Instr :=
-  { id := "tuzuk-378-2012",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_378_2012_internal_faults : internalFaults d_tuzuk_378_2012 = [] := by decide
-theorem d_tuzuk_378_2012_external_faults : externalFaults docIndex d_tuzuk_378_2012 = [] := by decide
-theorem d_tuzuk_378_2012_numbering : orderFaults d_tuzuk_378_2012 = [] := by decide
-theorem d_tuzuk_378_2012_repealed_refs : repealedRefs d_tuzuk_378_2012 = [] := by decide
-
 /-- Yem İmalatı ve Buna İlişkin Sağlık ve Teknik Koşullar Tüzüğü -/
 def d_tuzuk_378_2014 : Instr :=
   { id := "tuzuk-378-2014",
@@ -1062,5 +1049,18 @@ theorem d_tuzuk_40_2019_external_faults : externalFaults docIndex d_tuzuk_40_201
 theorem d_tuzuk_40_2019_parent_faults : parentFaults docIndex d_tuzuk_40_2019 = [] := by decide
 theorem d_tuzuk_40_2019_numbering : orderFaults d_tuzuk_40_2019 = [] := by decide
 theorem d_tuzuk_40_2019_repealed_refs : repealedRefs d_tuzuk_40_2019 = [] := by decide
+
+/-- Tarımsal Ürünler Tağşiş (Değişiklik) Tüzüğü -/
+def d_tuzuk_40_2026 : Instr :=
+  { id := "tuzuk-40-2026",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_40_2026_internal_faults : internalFaults d_tuzuk_40_2026 = [] := by decide
+theorem d_tuzuk_40_2026_external_faults : externalFaults docIndex d_tuzuk_40_2026 = [] := by decide
+theorem d_tuzuk_40_2026_numbering : orderFaults d_tuzuk_40_2026 = [] := by decide
+theorem d_tuzuk_40_2026_repealed_refs : repealedRefs d_tuzuk_40_2026 = [] := by decide
 
 end KKTCLaw.Gen

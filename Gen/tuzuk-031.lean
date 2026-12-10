@@ -8,32 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Alkollü İçkiler Satış Ruhsat Ücretleri (Değişiklik) Tüzüğü -/
-def d_tuzuk_678_2011 : Instr :=
-  { id := "tuzuk-678-2011",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_678_2011_internal_faults : internalFaults d_tuzuk_678_2011 = [] := by decide
-theorem d_tuzuk_678_2011_external_faults : externalFaults docIndex d_tuzuk_678_2011 = [] := by decide
-theorem d_tuzuk_678_2011_numbering : orderFaults d_tuzuk_678_2011 = [] := by decide
-theorem d_tuzuk_678_2011_repealed_refs : repealedRefs d_tuzuk_678_2011 = [] := by decide
-
-/-- Pul Vergileri (Değişiklik) Emirnamesi -/
-def d_tuzuk_678_2020 : Instr :=
-  { id := "tuzuk-678-2020",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_678_2020_internal_faults : internalFaults d_tuzuk_678_2020 = [] := by decide
-theorem d_tuzuk_678_2020_external_faults : externalFaults docIndex d_tuzuk_678_2020 = [] := by decide
-theorem d_tuzuk_678_2020_numbering : orderFaults d_tuzuk_678_2020 = [] := by decide
-theorem d_tuzuk_678_2020_repealed_refs : repealedRefs d_tuzuk_678_2020 = [] := by decide
-
 /-- Hastaneler Enfeksiyon Kontrol Komitesi Tüzüğü -/
 def d_tuzuk_678_2021 : Instr :=
   { id := "tuzuk-678-2021",
@@ -1066,5 +1040,32 @@ theorem d_tuzuk_7_1998_internal_faults : internalFaults d_tuzuk_7_1998 = [] := b
 theorem d_tuzuk_7_1998_external_faults : externalFaults docIndex d_tuzuk_7_1998 = [] := by decide
 theorem d_tuzuk_7_1998_numbering : orderFaults d_tuzuk_7_1998 = [] := by decide
 theorem d_tuzuk_7_1998_repealed_refs : repealedRefs d_tuzuk_7_1998 = [] := by decide
+
+/-- Kent Güvenlik Yönetim Sistemleri Bilişim Verilerinin Kaydedilmesi, Muhafazası, Kullanılması, Verilmesi, Talep Edilmesi, Silinmesi ve İmha Yönetimine İlişkin Yöntemler Tüzüğü -/
+def d_tuzuk_7_2019 : Instr :=
+  { id := "tuzuk-7-2019",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-31-2018", 4304)] }
+
+theorem d_tuzuk_7_2019_internal_faults : internalFaults d_tuzuk_7_2019 = [] := by decide
+theorem d_tuzuk_7_2019_external_faults : externalFaults docIndex d_tuzuk_7_2019 = [] := by decide
+theorem d_tuzuk_7_2019_parent_faults : parentFaults docIndex d_tuzuk_7_2019 = [] := by decide
+theorem d_tuzuk_7_2019_numbering : orderFaults d_tuzuk_7_2019 = [] := by decide
+theorem d_tuzuk_7_2019_repealed_refs : repealedRefs d_tuzuk_7_2019 = [] := by decide
+
+/-- Avukat Harçları (Değişiklik) Tüzüğü -/
+def d_tuzuk_70_2014 : Instr :=
+  { id := "tuzuk-70-2014",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_70_2014_internal_faults : internalFaults d_tuzuk_70_2014 = [] := by decide
+theorem d_tuzuk_70_2014_external_faults : externalFaults docIndex d_tuzuk_70_2014 = [] := by decide
+theorem d_tuzuk_70_2014_numbering : orderFaults d_tuzuk_70_2014 = [] := by decide
+theorem d_tuzuk_70_2014_repealed_refs : repealedRefs d_tuzuk_70_2014 = [] := by decide
 
 end KKTCLaw.Gen

@@ -8,32 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Genel Tarım Sigortası Fonu Hayvancılık Zorunlu Sigorta (Değişiklik) Tüzüğü -/
-def d_tuzuk_659_2008 : Instr :=
-  { id := "tuzuk-659-2008",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_659_2008_internal_faults : internalFaults d_tuzuk_659_2008 = [] := by decide
-theorem d_tuzuk_659_2008_external_faults : externalFaults docIndex d_tuzuk_659_2008 = [] := by decide
-theorem d_tuzuk_659_2008_numbering : orderFaults d_tuzuk_659_2008 = [] := by decide
-theorem d_tuzuk_659_2008_repealed_refs : repealedRefs d_tuzuk_659_2008 = [] := by decide
-
-/-- Konsolosluk Harçları (Değişiklik) Tüzüğü -/
-def d_tuzuk_659_2022 : Instr :=
-  { id := "tuzuk-659-2022",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [("baslangic", "yasa-15-2013", 3904)],
-    parentRefs := [] }
-
-theorem d_tuzuk_659_2022_internal_faults : internalFaults d_tuzuk_659_2022 = [] := by decide
-theorem d_tuzuk_659_2022_external_faults : externalFaults docIndex d_tuzuk_659_2022 = [] := by decide
-theorem d_tuzuk_659_2022_numbering : orderFaults d_tuzuk_659_2022 = [] := by decide
-theorem d_tuzuk_659_2022_repealed_refs : repealedRefs d_tuzuk_659_2022 = [] := by decide
-
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü -/
 def d_tuzuk_659_2025 : Instr :=
   { id := "tuzuk-659-2025",
@@ -1061,5 +1035,31 @@ theorem d_tuzuk_678_2006_internal_faults : internalFaults d_tuzuk_678_2006 = [] 
 theorem d_tuzuk_678_2006_external_faults : externalFaults docIndex d_tuzuk_678_2006 = [] := by decide
 theorem d_tuzuk_678_2006_numbering : orderFaults d_tuzuk_678_2006 = [] := by decide
 theorem d_tuzuk_678_2006_repealed_refs : repealedRefs d_tuzuk_678_2006 = [] := by decide
+
+/-- Alkollü İçkiler Satış Ruhsat Ücretleri (Değişiklik) Tüzüğü -/
+def d_tuzuk_678_2011 : Instr :=
+  { id := "tuzuk-678-2011",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_678_2011_internal_faults : internalFaults d_tuzuk_678_2011 = [] := by decide
+theorem d_tuzuk_678_2011_external_faults : externalFaults docIndex d_tuzuk_678_2011 = [] := by decide
+theorem d_tuzuk_678_2011_numbering : orderFaults d_tuzuk_678_2011 = [] := by decide
+theorem d_tuzuk_678_2011_repealed_refs : repealedRefs d_tuzuk_678_2011 = [] := by decide
+
+/-- Pul Vergileri (Değişiklik) Emirnamesi -/
+def d_tuzuk_678_2020 : Instr :=
+  { id := "tuzuk-678-2020",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_678_2020_internal_faults : internalFaults d_tuzuk_678_2020 = [] := by decide
+theorem d_tuzuk_678_2020_external_faults : externalFaults docIndex d_tuzuk_678_2020 = [] := by decide
+theorem d_tuzuk_678_2020_numbering : orderFaults d_tuzuk_678_2020 = [] := by decide
+theorem d_tuzuk_678_2020_repealed_refs : repealedRefs d_tuzuk_678_2020 = [] := by decide
 
 end KKTCLaw.Gen

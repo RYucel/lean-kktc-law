@@ -8,32 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Çevresel Etki Değerlendirmesi (ÇED) (Değişiklik) Tüzüğü -/
-def d_tuzuk_632_2014 : Instr :=
-  { id := "tuzuk-632-2014",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [("baslangic", "21/1997", 5052)],
-    parentRefs := [] }
-
-theorem d_tuzuk_632_2014_internal_faults : internalFaults d_tuzuk_632_2014 = [] := by decide
-theorem d_tuzuk_632_2014_external_faults : externalFaults docIndex d_tuzuk_632_2014 = [("baslangic", "21/1997")] := by decide
-theorem d_tuzuk_632_2014_numbering : orderFaults d_tuzuk_632_2014 = [] := by decide
-theorem d_tuzuk_632_2014_repealed_refs : repealedRefs d_tuzuk_632_2014 = [] := by decide
-
-/-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
-def d_tuzuk_632_2020 : Instr :=
-  { id := "tuzuk-632-2020",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_632_2020_internal_faults : internalFaults d_tuzuk_632_2020 = [] := by decide
-theorem d_tuzuk_632_2020_external_faults : externalFaults docIndex d_tuzuk_632_2020 = [] := by decide
-theorem d_tuzuk_632_2020_numbering : orderFaults d_tuzuk_632_2020 = [] := by decide
-theorem d_tuzuk_632_2020_repealed_refs : repealedRefs d_tuzuk_632_2020 = [] := by decide
-
 /-- Yeni Erenköy Belediyesi İşyeri Bulundurma Harcı (Değişiklik) Tüzüğü -/
 def d_tuzuk_633_2008 : Instr :=
   { id := "tuzuk-633-2008",
@@ -1063,5 +1037,31 @@ theorem d_tuzuk_659_2007_internal_faults : internalFaults d_tuzuk_659_2007 = [] 
 theorem d_tuzuk_659_2007_external_faults : externalFaults docIndex d_tuzuk_659_2007 = [] := by decide
 theorem d_tuzuk_659_2007_numbering : orderFaults d_tuzuk_659_2007 = [] := by decide
 theorem d_tuzuk_659_2007_repealed_refs : repealedRefs d_tuzuk_659_2007 = [] := by decide
+
+/-- Genel Tarım Sigortası Fonu Hayvancılık Zorunlu Sigorta (Değişiklik) Tüzüğü -/
+def d_tuzuk_659_2008 : Instr :=
+  { id := "tuzuk-659-2008",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_659_2008_internal_faults : internalFaults d_tuzuk_659_2008 = [] := by decide
+theorem d_tuzuk_659_2008_external_faults : externalFaults docIndex d_tuzuk_659_2008 = [] := by decide
+theorem d_tuzuk_659_2008_numbering : orderFaults d_tuzuk_659_2008 = [] := by decide
+theorem d_tuzuk_659_2008_repealed_refs : repealedRefs d_tuzuk_659_2008 = [] := by decide
+
+/-- Konsolosluk Harçları (Değişiklik) Tüzüğü -/
+def d_tuzuk_659_2022 : Instr :=
+  { id := "tuzuk-659-2022",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [("baslangic", "yasa-15-2013", 3904)],
+    parentRefs := [] }
+
+theorem d_tuzuk_659_2022_internal_faults : internalFaults d_tuzuk_659_2022 = [] := by decide
+theorem d_tuzuk_659_2022_external_faults : externalFaults docIndex d_tuzuk_659_2022 = [] := by decide
+theorem d_tuzuk_659_2022_numbering : orderFaults d_tuzuk_659_2022 = [] := by decide
+theorem d_tuzuk_659_2022_repealed_refs : repealedRefs d_tuzuk_659_2022 = [] := by decide
 
 end KKTCLaw.Gen

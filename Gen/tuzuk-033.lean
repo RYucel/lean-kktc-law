@@ -8,33 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Geçici ve Kesin Teminat Mektupları ve Geçici Teminat Oranları Tüzüğü -/
-def d_tuzuk_719_2016 : Instr :=
-  { id := "tuzuk-719-2016",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-20-2016", 4040)] }
-
-theorem d_tuzuk_719_2016_internal_faults : internalFaults d_tuzuk_719_2016 = [] := by decide
-theorem d_tuzuk_719_2016_external_faults : externalFaults docIndex d_tuzuk_719_2016 = [] := by decide
-theorem d_tuzuk_719_2016_parent_faults : parentFaults docIndex d_tuzuk_719_2016 = [] := by decide
-theorem d_tuzuk_719_2016_numbering : orderFaults d_tuzuk_719_2016 = [] := by decide
-theorem d_tuzuk_719_2016_repealed_refs : repealedRefs d_tuzuk_719_2016 = [] := by decide
-
-/-- 2017 Rıhtım Harçlarının Oranları (Değişiklik) Tüzüğü -/
-def d_tuzuk_719_2017 : Instr :=
-  { id := "tuzuk-719-2017",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_719_2017_internal_faults : internalFaults d_tuzuk_719_2017 = [] := by decide
-theorem d_tuzuk_719_2017_external_faults : externalFaults docIndex d_tuzuk_719_2017 = [] := by decide
-theorem d_tuzuk_719_2017_numbering : orderFaults d_tuzuk_719_2017 = [] := by decide
-theorem d_tuzuk_719_2017_repealed_refs : repealedRefs d_tuzuk_719_2017 = [] := by decide
-
 /-- Kuzey Kıbrıs Masa Tenisi Federasyonu Antrenör Yönetmeliği -/
 def d_tuzuk_719_2023 : Instr :=
   { id := "tuzuk-719-2023",
@@ -1069,5 +1042,31 @@ theorem d_tuzuk_739_2010_external_faults : externalFaults docIndex d_tuzuk_739_2
 theorem d_tuzuk_739_2010_parent_faults : parentFaults docIndex d_tuzuk_739_2010 = [] := by decide
 theorem d_tuzuk_739_2010_numbering : orderFaults d_tuzuk_739_2010 = [] := by decide
 theorem d_tuzuk_739_2010_repealed_refs : repealedRefs d_tuzuk_739_2010 = [] := by decide
+
+/-- Üstlenilen Risklere İlişkin (Değişiklik) Tebliği -/
+def d_tuzuk_739_2020 : Instr :=
+  { id := "tuzuk-739-2020",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [("body:2", "body:13", 3)],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_739_2020_internal_faults : internalFaults d_tuzuk_739_2020 = [("body:2", "body:13")] := by decide
+theorem d_tuzuk_739_2020_external_faults : externalFaults docIndex d_tuzuk_739_2020 = [] := by decide
+theorem d_tuzuk_739_2020_numbering : orderFaults d_tuzuk_739_2020 = [] := by decide
+theorem d_tuzuk_739_2020_repealed_refs : repealedRefs d_tuzuk_739_2020 = [] := by decide
+
+/-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No.5) Tüzüğü -/
+def d_tuzuk_739_2022 : Instr :=
+  { id := "tuzuk-739-2022",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_739_2022_internal_faults : internalFaults d_tuzuk_739_2022 = [] := by decide
+theorem d_tuzuk_739_2022_external_faults : externalFaults docIndex d_tuzuk_739_2022 = [] := by decide
+theorem d_tuzuk_739_2022_numbering : orderFaults d_tuzuk_739_2022 = [] := by decide
+theorem d_tuzuk_739_2022_repealed_refs : repealedRefs d_tuzuk_739_2022 = [] := by decide
 
 end KKTCLaw.Gen

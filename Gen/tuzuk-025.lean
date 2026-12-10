@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü -/
-def d_tuzuk_540_2024 : Instr :=
-  { id := "tuzuk-540-2024",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_540_2024_internal_faults : internalFaults d_tuzuk_540_2024 = [] := by decide
-theorem d_tuzuk_540_2024_external_faults : externalFaults docIndex d_tuzuk_540_2024 = [] := by decide
-theorem d_tuzuk_540_2024_numbering : orderFaults d_tuzuk_540_2024 = [] := by decide
-theorem d_tuzuk_540_2024_repealed_refs : repealedRefs d_tuzuk_540_2024 = [] := by decide
-
 /-- 2000 Sağlik Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü -/
 def d_tuzuk_541_2005 : Instr :=
   { id := "tuzuk-541-2005",
@@ -1062,5 +1049,19 @@ theorem d_tuzuk_559_2023_external_faults : externalFaults docIndex d_tuzuk_559_2
 theorem d_tuzuk_559_2023_parent_faults : parentFaults docIndex d_tuzuk_559_2023 = [] := by decide
 theorem d_tuzuk_559_2023_numbering : orderFaults d_tuzuk_559_2023 = [] := by decide
 theorem d_tuzuk_559_2023_repealed_refs : repealedRefs d_tuzuk_559_2023 = [] := by decide
+
+/-- Milli Mücadele Madalyaları Tüzüğü -/
+def d_tuzuk_56_2012 : Instr :=
+  { id := "tuzuk-56-2012",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .yururlukte }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }, { key := "body:17", ord := 1700, status := .yururlukte }, { key := "body:18", ord := 1800, status := .yururlukte }, { key := "body:19", ord := 1900, status := .yururlukte }, { key := "body:20", ord := 2000, status := .yururlukte }, { key := "body:21", ord := 2100, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-56-2000", 4647)] }
+
+theorem d_tuzuk_56_2012_internal_faults : internalFaults d_tuzuk_56_2012 = [] := by decide
+theorem d_tuzuk_56_2012_external_faults : externalFaults docIndex d_tuzuk_56_2012 = [] := by decide
+theorem d_tuzuk_56_2012_parent_faults : parentFaults docIndex d_tuzuk_56_2012 = [] := by decide
+theorem d_tuzuk_56_2012_numbering : orderFaults d_tuzuk_56_2012 = [] := by decide
+theorem d_tuzuk_56_2012_repealed_refs : repealedRefs d_tuzuk_56_2012 = [] := by decide
 
 end KKTCLaw.Gen

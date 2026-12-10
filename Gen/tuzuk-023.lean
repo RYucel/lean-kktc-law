@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Telekomünikasyon Hizmetleri Ücretler ve Uygulama (Değişiklik) Tüzüğü -/
-def d_tuzuk_499_2025 : Instr :=
-  { id := "tuzuk-499-2025",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_499_2025_internal_faults : internalFaults d_tuzuk_499_2025 = [] := by decide
-theorem d_tuzuk_499_2025_external_faults : externalFaults docIndex d_tuzuk_499_2025 = [] := by decide
-theorem d_tuzuk_499_2025_numbering : orderFaults d_tuzuk_499_2025 = [] := by decide
-theorem d_tuzuk_499_2025_repealed_refs : repealedRefs d_tuzuk_499_2025 = [] := by decide
-
 /-- İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü -/
 def d_tuzuk_5_1998 : Instr :=
   { id := "tuzuk-5-1998",
@@ -1067,5 +1054,18 @@ theorem d_tuzuk_521_2011_internal_faults : internalFaults d_tuzuk_521_2011 = [] 
 theorem d_tuzuk_521_2011_external_faults : externalFaults docIndex d_tuzuk_521_2011 = [] := by decide
 theorem d_tuzuk_521_2011_numbering : orderFaults d_tuzuk_521_2011 = [] := by decide
 theorem d_tuzuk_521_2011_repealed_refs : repealedRefs d_tuzuk_521_2011 = [] := by decide
+
+/-- 2005 Öğretmenler Sınav (Değişiklik) Tüzüğü -/
+def d_tuzuk_521_2015 : Instr :=
+  { id := "tuzuk-521-2015",
+    sections := [{ key := "body:2", ord := 200, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }],
+    internalRefs := [("body:4", "body:7", 4)],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_521_2015_internal_faults : internalFaults d_tuzuk_521_2015 = [] := by decide
+theorem d_tuzuk_521_2015_external_faults : externalFaults docIndex d_tuzuk_521_2015 = [] := by decide
+theorem d_tuzuk_521_2015_numbering : orderFaults d_tuzuk_521_2015 = [] := by decide
+theorem d_tuzuk_521_2015_repealed_refs : repealedRefs d_tuzuk_521_2015 = [] := by decide
 
 end KKTCLaw.Gen

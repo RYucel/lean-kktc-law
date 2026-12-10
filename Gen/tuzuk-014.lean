@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü -/
-def d_tuzuk_307_2013 : Instr :=
-  { id := "tuzuk-307-2013",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [("baslangic", "yasa-33-1977", 4345)],
-    parentRefs := [] }
-
-theorem d_tuzuk_307_2013_internal_faults : internalFaults d_tuzuk_307_2013 = [] := by decide
-theorem d_tuzuk_307_2013_external_faults : externalFaults docIndex d_tuzuk_307_2013 = [] := by decide
-theorem d_tuzuk_307_2013_numbering : orderFaults d_tuzuk_307_2013 = [] := by decide
-theorem d_tuzuk_307_2013_repealed_refs : repealedRefs d_tuzuk_307_2013 = [] := by decide
-
 /-- Kırsal Kesim Bölgeleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_307_2025 : Instr :=
   { id := "tuzuk-307-2025",
@@ -1068,5 +1055,18 @@ theorem d_tuzuk_335_2009_external_faults : externalFaults docIndex d_tuzuk_335_2
 theorem d_tuzuk_335_2009_parent_faults : parentFaults docIndex d_tuzuk_335_2009 = [] := by decide
 theorem d_tuzuk_335_2009_numbering : orderFaults d_tuzuk_335_2009 = [] := by decide
 theorem d_tuzuk_335_2009_repealed_refs : repealedRefs d_tuzuk_335_2009 = [] := by decide
+
+/-- 2011 Gönyeli Belediyesi Kanalizasyon ve Kanalizasyon Harcı (Değişiklik) Tüzüğü -/
+def d_tuzuk_335_2011 : Instr :=
+  { id := "tuzuk-335-2011",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_335_2011_internal_faults : internalFaults d_tuzuk_335_2011 = [] := by decide
+theorem d_tuzuk_335_2011_external_faults : externalFaults docIndex d_tuzuk_335_2011 = [] := by decide
+theorem d_tuzuk_335_2011_numbering : orderFaults d_tuzuk_335_2011 = [] := by decide
+theorem d_tuzuk_335_2011_repealed_refs : repealedRefs d_tuzuk_335_2011 = [] := by decide
 
 end KKTCLaw.Gen

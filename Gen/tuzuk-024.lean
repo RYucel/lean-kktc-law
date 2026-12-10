@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- 2005 Öğretmenler Sınav (Değişiklik) Tüzüğü -/
-def d_tuzuk_521_2015 : Instr :=
-  { id := "tuzuk-521-2015",
-    sections := [{ key := "body:2", ord := 200, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }],
-    internalRefs := [("body:4", "body:7", 4)],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_521_2015_internal_faults : internalFaults d_tuzuk_521_2015 = [] := by decide
-theorem d_tuzuk_521_2015_external_faults : externalFaults docIndex d_tuzuk_521_2015 = [] := by decide
-theorem d_tuzuk_521_2015_numbering : orderFaults d_tuzuk_521_2015 = [] := by decide
-theorem d_tuzuk_521_2015_repealed_refs : repealedRefs d_tuzuk_521_2015 = [] := by decide
-
 /-- İthalatı ve İhracatı (Düzenleme ve Denetim) (Değişiklik) Tüzüğü -/
 def d_tuzuk_521_2020 : Instr :=
   { id := "tuzuk-521-2020",
@@ -1059,5 +1046,18 @@ theorem d_tuzuk_540_2017_external_faults : externalFaults docIndex d_tuzuk_540_2
 theorem d_tuzuk_540_2017_parent_faults : parentFaults docIndex d_tuzuk_540_2017 = [] := by decide
 theorem d_tuzuk_540_2017_numbering : orderFaults d_tuzuk_540_2017 = [] := by decide
 theorem d_tuzuk_540_2017_repealed_refs : repealedRefs d_tuzuk_540_2017 = [] := by decide
+
+/-- Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü -/
+def d_tuzuk_540_2024 : Instr :=
+  { id := "tuzuk-540-2024",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_540_2024_internal_faults : internalFaults d_tuzuk_540_2024 = [] := by decide
+theorem d_tuzuk_540_2024_external_faults : externalFaults docIndex d_tuzuk_540_2024 = [] := by decide
+theorem d_tuzuk_540_2024_numbering : orderFaults d_tuzuk_540_2024 = [] := by decide
+theorem d_tuzuk_540_2024_repealed_refs : repealedRefs d_tuzuk_540_2024 = [] := by decide
 
 end KKTCLaw.Gen

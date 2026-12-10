@@ -1,38 +1,38 @@
 {
  "totals": {
-  "documents": 4711,
+  "documents": 4709,
   "documents_by_type": {
    "anayasa": 4,
-   "tuzuk": 3543,
+   "tuzuk": 3541,
    "yasa": 1164
   },
-  "documents_without_sections": 327,
-  "sections": 49846,
+  "documents_without_sections": 322,
+  "sections": 50854,
   "sections_by_status": {
-   "mulga": 25,
-   "yururlukte": 49821
+   "mulga": 31,
+   "yururlukte": 50823
   },
-  "internal_refs": 5463,
-  "external_refs": 410,
-  "parent_refs": 868,
-  "faults": 752,
+  "internal_refs": 5571,
+  "external_refs": 407,
+  "parent_refs": 866,
+  "faults": 645,
   "index_size": 5052
  },
  "faults_by_code": {
-  "external_no_doc": 51,
-  "internal_beyond": 236,
-  "internal_missing": 358,
-  "internal_no_sections": 15,
+  "external_no_doc": 50,
+  "internal_beyond": 234,
+  "internal_missing": 256,
+  "internal_no_sections": 13,
   "parent_missing": 92
  },
  "skipped": {
   "metin_yok": 252,
-  "mukerrer_belge": 89
+  "mukerrer_belge": 91
  },
  "ignored_refs": 0,
  "extras": {
-  "duplicate_instrument": 89,
-  "amended_after": 186,
-  "ocr_text": 2796
+  "duplicate_instrument": 91,
+  "amended_after": 184,
+  "ocr_text": 2795
  }
 }

@@ -1,17 +1,17 @@
 {
  "external_no_doc": {
-  "faults": 51,
-  "judged": 50,
+  "faults": 50,
+  "judged": 48,
   "verdicts": {
-   "cikarici_hatasi": 18,
-   "kulliyat_eksik": 32
+   "cikarici_hatasi": 17,
+   "kulliyat_eksik": 31
   },
   "precision_low": 0.0,
   "precision_high": 0.0,
   "precision": 0.0
  },
  "internal_beyond": {
-  "faults": 236,
+  "faults": 234,
   "judged": 50,
   "verdicts": {
    "belirsiz": 1,
@@ -24,23 +24,23 @@
   "precision": null
  },
  "internal_missing": {
-  "faults": 358,
-  "judged": 50,
+  "faults": 256,
+  "judged": 40,
   "verdicts": {
    "belirsiz": 3,
-   "bolme_hatasi": 41,
+   "bolme_hatasi": 31,
    "cikarici_hatasi": 5,
    "gercek_hata": 1
   },
-  "precision_low": 0.02,
-  "precision_high": 0.08,
+  "precision_low": 0.025,
+  "precision_high": 0.1,
   "precision": null
  },
  "internal_no_sections": {
-  "faults": 15,
-  "judged": 15,
+  "faults": 13,
+  "judged": 13,
   "verdicts": {
-   "bolme_hatasi": 4,
+   "bolme_hatasi": 2,
    "cikarici_hatasi": 9,
    "ocr_hatasi": 2
   },

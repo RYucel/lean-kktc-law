@@ -8,33 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Kent Güvenlik Yönetim Sistemleri Bilişim Verilerinin Kaydedilmesi, Muhafazası, Kullanılması, Verilmesi, Talep Edilmesi, Silinmesi ve İmha Yönetimine İlişkin Yöntemler Tüzüğü -/
-def d_tuzuk_7_2019 : Instr :=
-  { id := "tuzuk-7-2019",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-31-2018", 4304)] }
-
-theorem d_tuzuk_7_2019_internal_faults : internalFaults d_tuzuk_7_2019 = [] := by decide
-theorem d_tuzuk_7_2019_external_faults : externalFaults docIndex d_tuzuk_7_2019 = [] := by decide
-theorem d_tuzuk_7_2019_parent_faults : parentFaults docIndex d_tuzuk_7_2019 = [] := by decide
-theorem d_tuzuk_7_2019_numbering : orderFaults d_tuzuk_7_2019 = [] := by decide
-theorem d_tuzuk_7_2019_repealed_refs : repealedRefs d_tuzuk_7_2019 = [] := by decide
-
-/-- Avukat Harçları (Değişiklik) Tüzüğü -/
-def d_tuzuk_70_2014 : Instr :=
-  { id := "tuzuk-70-2014",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_70_2014_internal_faults : internalFaults d_tuzuk_70_2014 = [] := by decide
-theorem d_tuzuk_70_2014_external_faults : externalFaults docIndex d_tuzuk_70_2014 = [] := by decide
-theorem d_tuzuk_70_2014_numbering : orderFaults d_tuzuk_70_2014 = [] := by decide
-theorem d_tuzuk_70_2014_repealed_refs : repealedRefs d_tuzuk_70_2014 = [] := by decide
-
 /-- Yollar ve Binalar (Değişiklik) Tüzüğü -/
 def d_tuzuk_70_2016 : Instr :=
   { id := "tuzuk-70-2016",
@@ -1064,5 +1037,32 @@ theorem d_tuzuk_719_2012_internal_faults : internalFaults d_tuzuk_719_2012 = [] 
 theorem d_tuzuk_719_2012_external_faults : externalFaults docIndex d_tuzuk_719_2012 = [] := by decide
 theorem d_tuzuk_719_2012_numbering : orderFaults d_tuzuk_719_2012 = [] := by decide
 theorem d_tuzuk_719_2012_repealed_refs : repealedRefs d_tuzuk_719_2012 = [] := by decide
+
+/-- Geçici ve Kesin Teminat Mektupları ve Geçici Teminat Oranları Tüzüğü -/
+def d_tuzuk_719_2016 : Instr :=
+  { id := "tuzuk-719-2016",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-20-2016", 4040)] }
+
+theorem d_tuzuk_719_2016_internal_faults : internalFaults d_tuzuk_719_2016 = [] := by decide
+theorem d_tuzuk_719_2016_external_faults : externalFaults docIndex d_tuzuk_719_2016 = [] := by decide
+theorem d_tuzuk_719_2016_parent_faults : parentFaults docIndex d_tuzuk_719_2016 = [] := by decide
+theorem d_tuzuk_719_2016_numbering : orderFaults d_tuzuk_719_2016 = [] := by decide
+theorem d_tuzuk_719_2016_repealed_refs : repealedRefs d_tuzuk_719_2016 = [] := by decide
+
+/-- 2017 Rıhtım Harçlarının Oranları (Değişiklik) Tüzüğü -/
+def d_tuzuk_719_2017 : Instr :=
+  { id := "tuzuk-719-2017",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_719_2017_internal_faults : internalFaults d_tuzuk_719_2017 = [] := by decide
+theorem d_tuzuk_719_2017_external_faults : externalFaults docIndex d_tuzuk_719_2017 = [] := by decide
+theorem d_tuzuk_719_2017_numbering : orderFaults d_tuzuk_719_2017 = [] := by decide
+theorem d_tuzuk_719_2017_repealed_refs : repealedRefs d_tuzuk_719_2017 = [] := by decide
 
 end KKTCLaw.Gen

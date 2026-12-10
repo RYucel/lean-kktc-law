@@ -8,32 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Üstlenilen Risklere İlişkin (Değişiklik) Tebliği -/
-def d_tuzuk_739_2020 : Instr :=
-  { id := "tuzuk-739-2020",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [("body:2", "body:13", 3)],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_739_2020_internal_faults : internalFaults d_tuzuk_739_2020 = [("body:2", "body:13")] := by decide
-theorem d_tuzuk_739_2020_external_faults : externalFaults docIndex d_tuzuk_739_2020 = [] := by decide
-theorem d_tuzuk_739_2020_numbering : orderFaults d_tuzuk_739_2020 = [] := by decide
-theorem d_tuzuk_739_2020_repealed_refs : repealedRefs d_tuzuk_739_2020 = [] := by decide
-
-/-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No.5) Tüzüğü -/
-def d_tuzuk_739_2022 : Instr :=
-  { id := "tuzuk-739-2022",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_739_2022_internal_faults : internalFaults d_tuzuk_739_2022 = [] := by decide
-theorem d_tuzuk_739_2022_external_faults : externalFaults docIndex d_tuzuk_739_2022 = [] := by decide
-theorem d_tuzuk_739_2022_numbering : orderFaults d_tuzuk_739_2022 = [] := by decide
-theorem d_tuzuk_739_2022_repealed_refs : repealedRefs d_tuzuk_739_2022 = [] := by decide
-
 /-- Öğretmenler Yasası Hizmetiçi Eğitim Tüzüğü -/
 def d_tuzuk_739_2024 : Instr :=
   { id := "tuzuk-739-2024",
@@ -1067,5 +1041,32 @@ theorem d_tuzuk_759_2005_internal_faults : internalFaults d_tuzuk_759_2005 = [] 
 theorem d_tuzuk_759_2005_external_faults : externalFaults docIndex d_tuzuk_759_2005 = [] := by decide
 theorem d_tuzuk_759_2005_numbering : orderFaults d_tuzuk_759_2005 = [] := by decide
 theorem d_tuzuk_759_2005_repealed_refs : repealedRefs d_tuzuk_759_2005 = [] := by decide
+
+/-- İlaç Üretimi, Ruhsatı ve Tescili İle İlgili (Değişiklik) Tüzüğü -/
+def d_tuzuk_759_2008 : Instr :=
+  { id := "tuzuk-759-2008",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_759_2008_internal_faults : internalFaults d_tuzuk_759_2008 = [] := by decide
+theorem d_tuzuk_759_2008_external_faults : externalFaults docIndex d_tuzuk_759_2008 = [] := by decide
+theorem d_tuzuk_759_2008_numbering : orderFaults d_tuzuk_759_2008 = [] := by decide
+theorem d_tuzuk_759_2008_repealed_refs : repealedRefs d_tuzuk_759_2008 = [] := by decide
+
+/-- Yatırım Projelerini Değerlendirme Kriterleri, Öncelikleri, Yatırım İzin ve Onay İşlemleri ve İş Takibi Süreçleri Hakkında Tüzük -/
+def d_tuzuk_759_2009 : Instr :=
+  { id := "tuzuk-759-2009",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-37-2008", 4421)] }
+
+theorem d_tuzuk_759_2009_internal_faults : internalFaults d_tuzuk_759_2009 = [] := by decide
+theorem d_tuzuk_759_2009_external_faults : externalFaults docIndex d_tuzuk_759_2009 = [] := by decide
+theorem d_tuzuk_759_2009_parent_faults : parentFaults docIndex d_tuzuk_759_2009 = [] := by decide
+theorem d_tuzuk_759_2009_numbering : orderFaults d_tuzuk_759_2009 = [] := by decide
+theorem d_tuzuk_759_2009_repealed_refs : repealedRefs d_tuzuk_759_2009 = [] := by decide
 
 end KKTCLaw.Gen

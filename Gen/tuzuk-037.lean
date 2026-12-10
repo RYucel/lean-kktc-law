@@ -8,33 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Alçak Orman Tarlalarının Devrine İlişkin Tüzük -/
-def d_tuzuk_815_2024 : Instr :=
-  { id := "tuzuk-815-2024",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }],
-    internalRefs := [("body:6", "body:5", 4)],
-    externalRefs := [],
-    parentRefs := [("baslik", "", 5052)] }
-
-theorem d_tuzuk_815_2024_internal_faults : internalFaults d_tuzuk_815_2024 = [("body:6", "body:5")] := by decide
-theorem d_tuzuk_815_2024_external_faults : externalFaults docIndex d_tuzuk_815_2024 = [] := by decide
-theorem d_tuzuk_815_2024_parent_faults : parentFaults docIndex d_tuzuk_815_2024 = [("baslik", "")] := by decide
-theorem d_tuzuk_815_2024_numbering : orderFaults d_tuzuk_815_2024 = [] := by decide
-theorem d_tuzuk_815_2024_repealed_refs : repealedRefs d_tuzuk_815_2024 = [] := by decide
-
-/-- İş (Asansörler Denetim) (Değişiklik) Tüzüğü -/
-def d_tuzuk_816_2001 : Instr :=
-  { id := "tuzuk-816-2001",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [("baslangic", "yasa-22-1992", 4087), ("ek", "yasa-22-1992", 4087)],
-    parentRefs := [] }
-
-theorem d_tuzuk_816_2001_internal_faults : internalFaults d_tuzuk_816_2001 = [] := by decide
-theorem d_tuzuk_816_2001_external_faults : externalFaults docIndex d_tuzuk_816_2001 = [] := by decide
-theorem d_tuzuk_816_2001_numbering : orderFaults d_tuzuk_816_2001 = [] := by decide
-theorem d_tuzuk_816_2001_repealed_refs : repealedRefs d_tuzuk_816_2001 = [] := by decide
-
 /-- Buharlı Nikotin Ürünü (Likit Sigara) Emirnamesi -/
 def d_tuzuk_816_2023 : Instr :=
   { id := "tuzuk-816-2023",
@@ -1060,5 +1033,32 @@ theorem d_tuzuk_85_2023_internal_faults : internalFaults d_tuzuk_85_2023 = [] :=
 theorem d_tuzuk_85_2023_external_faults : externalFaults docIndex d_tuzuk_85_2023 = [] := by decide
 theorem d_tuzuk_85_2023_numbering : orderFaults d_tuzuk_85_2023 = [] := by decide
 theorem d_tuzuk_85_2023_repealed_refs : repealedRefs d_tuzuk_85_2023 = [] := by decide
+
+/-- Yetkilendirme Numaralandırma ve Spektrum (Değişiklik) Tüzüğü -/
+def d_tuzuk_85_2025 : Instr :=
+  { id := "tuzuk-85-2025",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_85_2025_internal_faults : internalFaults d_tuzuk_85_2025 = [] := by decide
+theorem d_tuzuk_85_2025_external_faults : externalFaults docIndex d_tuzuk_85_2025 = [] := by decide
+theorem d_tuzuk_85_2025_numbering : orderFaults d_tuzuk_85_2025 = [] := by decide
+theorem d_tuzuk_85_2025_repealed_refs : repealedRefs d_tuzuk_85_2025 = [] := by decide
+
+/-- Kamu Görevlileri Sınav Harçları Tüzüğü -/
+def d_tuzuk_850_2009 : Instr :=
+  { id := "tuzuk-850-2009",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-7-1979", 4758)] }
+
+theorem d_tuzuk_850_2009_internal_faults : internalFaults d_tuzuk_850_2009 = [] := by decide
+theorem d_tuzuk_850_2009_external_faults : externalFaults docIndex d_tuzuk_850_2009 = [] := by decide
+theorem d_tuzuk_850_2009_parent_faults : parentFaults docIndex d_tuzuk_850_2009 = [] := by decide
+theorem d_tuzuk_850_2009_numbering : orderFaults d_tuzuk_850_2009 = [] := by decide
+theorem d_tuzuk_850_2009_repealed_refs : repealedRefs d_tuzuk_850_2009 = [] := by decide
 
 end KKTCLaw.Gen

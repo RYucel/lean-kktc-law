@@ -8,33 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Yetkilendirme Numaralandırma ve Spektrum (Değişiklik) Tüzüğü -/
-def d_tuzuk_85_2025 : Instr :=
-  { id := "tuzuk-85-2025",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_85_2025_internal_faults : internalFaults d_tuzuk_85_2025 = [] := by decide
-theorem d_tuzuk_85_2025_external_faults : externalFaults docIndex d_tuzuk_85_2025 = [] := by decide
-theorem d_tuzuk_85_2025_numbering : orderFaults d_tuzuk_85_2025 = [] := by decide
-theorem d_tuzuk_85_2025_repealed_refs : repealedRefs d_tuzuk_85_2025 = [] := by decide
-
-/-- Kamu Görevlileri Sınav Harçları Tüzüğü -/
-def d_tuzuk_850_2009 : Instr :=
-  { id := "tuzuk-850-2009",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-7-1979", 4758)] }
-
-theorem d_tuzuk_850_2009_internal_faults : internalFaults d_tuzuk_850_2009 = [] := by decide
-theorem d_tuzuk_850_2009_external_faults : externalFaults docIndex d_tuzuk_850_2009 = [] := by decide
-theorem d_tuzuk_850_2009_parent_faults : parentFaults docIndex d_tuzuk_850_2009 = [] := by decide
-theorem d_tuzuk_850_2009_numbering : orderFaults d_tuzuk_850_2009 = [] := by decide
-theorem d_tuzuk_850_2009_repealed_refs : repealedRefs d_tuzuk_850_2009 = [] := by decide
-
 /-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No.6) Tüzüğü -/
 def d_tuzuk_850_2022 : Instr :=
   { id := "tuzuk-850-2022",
@@ -1065,5 +1038,31 @@ theorem d_tuzuk_87_2021_external_faults : externalFaults docIndex d_tuzuk_87_202
 theorem d_tuzuk_87_2021_parent_faults : parentFaults docIndex d_tuzuk_87_2021 = [] := by decide
 theorem d_tuzuk_87_2021_numbering : orderFaults d_tuzuk_87_2021 = [] := by decide
 theorem d_tuzuk_87_2021_repealed_refs : repealedRefs d_tuzuk_87_2021 = [] := by decide
+
+/-- Yollar ve Binalar (Değişiklik) Tüzüğü -/
+def d_tuzuk_87_2023 : Instr :=
+  { id := "tuzuk-87-2023",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_87_2023_internal_faults : internalFaults d_tuzuk_87_2023 = [] := by decide
+theorem d_tuzuk_87_2023_external_faults : externalFaults docIndex d_tuzuk_87_2023 = [] := by decide
+theorem d_tuzuk_87_2023_numbering : orderFaults d_tuzuk_87_2023 = [] := by decide
+theorem d_tuzuk_87_2023_repealed_refs : repealedRefs d_tuzuk_87_2023 = [] := by decide
+
+/-- Burs (Değişiklik) Tüzüğü -/
+def d_tuzuk_870_2021 : Instr :=
+  { id := "tuzuk-870-2021",
+    sections := [],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_870_2021_internal_faults : internalFaults d_tuzuk_870_2021 = [] := by decide
+theorem d_tuzuk_870_2021_external_faults : externalFaults docIndex d_tuzuk_870_2021 = [] := by decide
+theorem d_tuzuk_870_2021_numbering : orderFaults d_tuzuk_870_2021 = [] := by decide
+theorem d_tuzuk_870_2021_repealed_refs : repealedRefs d_tuzuk_870_2021 = [] := by decide
 
 end KKTCLaw.Gen

@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Pasaport ve Seyahat Belgesi Harçları (Değişiklik) Tüzüğü -/
-def d_tuzuk_479_2024 : Instr :=
-  { id := "tuzuk-479-2024",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_479_2024_internal_faults : internalFaults d_tuzuk_479_2024 = [] := by decide
-theorem d_tuzuk_479_2024_external_faults : externalFaults docIndex d_tuzuk_479_2024 = [] := by decide
-theorem d_tuzuk_479_2024_numbering : orderFaults d_tuzuk_479_2024 = [] := by decide
-theorem d_tuzuk_479_2024_repealed_refs : repealedRefs d_tuzuk_479_2024 = [] := by decide
-
 /-- Şehit Aileleri ve Malüllere Yardım (Değişiklik) Tüzüğü -/
 def d_tuzuk_48_2013 : Instr :=
   { id := "tuzuk-48-2013",
@@ -1063,5 +1050,18 @@ theorem d_tuzuk_499_2012_internal_faults : internalFaults d_tuzuk_499_2012 = [] 
 theorem d_tuzuk_499_2012_external_faults : externalFaults docIndex d_tuzuk_499_2012 = [] := by decide
 theorem d_tuzuk_499_2012_numbering : orderFaults d_tuzuk_499_2012 = [] := by decide
 theorem d_tuzuk_499_2012_repealed_refs : repealedRefs d_tuzuk_499_2012 = [] := by decide
+
+/-- Telekomünikasyon Hizmetleri Ücretler ve Uygulama (Değişiklik) Tüzüğü -/
+def d_tuzuk_499_2025 : Instr :=
+  { id := "tuzuk-499-2025",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_499_2025_internal_faults : internalFaults d_tuzuk_499_2025 = [] := by decide
+theorem d_tuzuk_499_2025_external_faults : externalFaults docIndex d_tuzuk_499_2025 = [] := by decide
+theorem d_tuzuk_499_2025_numbering : orderFaults d_tuzuk_499_2025 = [] := by decide
+theorem d_tuzuk_499_2025_repealed_refs : repealedRefs d_tuzuk_499_2025 = [] := by decide
 
 end KKTCLaw.Gen

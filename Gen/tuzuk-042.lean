@@ -8,33 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Ehliyet Sınav ve Sürüş Ehliyet Müfettişleri ile İlgili Usul ve Kurallar Tüzüğünün Yürürlükten Kaldırılmasına İlişkin Tüzük -/
-def d_tuzuk_958_2020 : Instr :=
-  { id := "tuzuk-958-2020",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-21-1974", 4058)] }
-
-theorem d_tuzuk_958_2020_internal_faults : internalFaults d_tuzuk_958_2020 = [] := by decide
-theorem d_tuzuk_958_2020_external_faults : externalFaults docIndex d_tuzuk_958_2020 = [] := by decide
-theorem d_tuzuk_958_2020_parent_faults : parentFaults docIndex d_tuzuk_958_2020 = [] := by decide
-theorem d_tuzuk_958_2020_numbering : orderFaults d_tuzuk_958_2020 = [] := by decide
-theorem d_tuzuk_958_2020_repealed_refs : repealedRefs d_tuzuk_958_2020 = [] := by decide
-
-/-- Akaryakıt Satışı ve İştigali (Denetim ve Düzenleme) (Değişiklik) Tüzüğü -/
-def d_tuzuk_959_2019 : Instr :=
-  { id := "tuzuk-959-2019",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_959_2019_internal_faults : internalFaults d_tuzuk_959_2019 = [] := by decide
-theorem d_tuzuk_959_2019_external_faults : externalFaults docIndex d_tuzuk_959_2019 = [] := by decide
-theorem d_tuzuk_959_2019_numbering : orderFaults d_tuzuk_959_2019 = [] := by decide
-theorem d_tuzuk_959_2019_repealed_refs : repealedRefs d_tuzuk_959_2019 = [] := by decide
-
 /-- Sürüş Eğitim İzni ve Sürüş Ehliyetleri Sağlık Tüzüğünün Yürürlükten Kaldırılmasına İlişkin Tüzük -/
 def d_tuzuk_959_2020 : Instr :=
   { id := "tuzuk-959-2020",
@@ -1065,5 +1038,31 @@ theorem d_tuzuk_996_2019_internal_faults : internalFaults d_tuzuk_996_2019 = [] 
 theorem d_tuzuk_996_2019_external_faults : externalFaults docIndex d_tuzuk_996_2019 = [] := by decide
 theorem d_tuzuk_996_2019_numbering : orderFaults d_tuzuk_996_2019 = [] := by decide
 theorem d_tuzuk_996_2019_repealed_refs : repealedRefs d_tuzuk_996_2019 = [] := by decide
+
+/-- Yollar ve Binalar (Değişiklik) Tüzüğü -/
+def d_tuzuk_997_2019 : Instr :=
+  { id := "tuzuk-997-2019",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_997_2019_internal_faults : internalFaults d_tuzuk_997_2019 = [] := by decide
+theorem d_tuzuk_997_2019_external_faults : externalFaults docIndex d_tuzuk_997_2019 = [] := by decide
+theorem d_tuzuk_997_2019_numbering : orderFaults d_tuzuk_997_2019 = [] := by decide
+theorem d_tuzuk_997_2019_repealed_refs : repealedRefs d_tuzuk_997_2019 = [] := by decide
+
+/-- Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası Sınav Tebliği -/
+def d_tuzuk_997_2024 : Instr :=
+  { id := "tuzuk-997-2024",
+    sections := [],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_997_2024_internal_faults : internalFaults d_tuzuk_997_2024 = [] := by decide
+theorem d_tuzuk_997_2024_external_faults : externalFaults docIndex d_tuzuk_997_2024 = [] := by decide
+theorem d_tuzuk_997_2024_numbering : orderFaults d_tuzuk_997_2024 = [] := by decide
+theorem d_tuzuk_997_2024_repealed_refs : repealedRefs d_tuzuk_997_2024 = [] := by decide
 
 end KKTCLaw.Gen

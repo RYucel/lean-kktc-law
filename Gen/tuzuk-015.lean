@@ -8,19 +8,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- 2011 Gönyeli Belediyesi Kanalizasyon ve Kanalizasyon Harcı (Değişiklik) Tüzüğü -/
-def d_tuzuk_335_2011 : Instr :=
-  { id := "tuzuk-335-2011",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }],
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [] }
-
-theorem d_tuzuk_335_2011_internal_faults : internalFaults d_tuzuk_335_2011 = [] := by decide
-theorem d_tuzuk_335_2011_external_faults : externalFaults docIndex d_tuzuk_335_2011 = [] := by decide
-theorem d_tuzuk_335_2011_numbering : orderFaults d_tuzuk_335_2011 = [] := by decide
-theorem d_tuzuk_335_2011_repealed_refs : repealedRefs d_tuzuk_335_2011 = [] := by decide
-
 /-- Onaylanmış Diplomatik Misyonlara Tanınacak Hak, Dokunulmazlık ve Ayrıcalıklar Tüzüğü -/
 def d_tuzuk_335_2013 : Instr :=
   { id := "tuzuk-335-2013",
@@ -1067,5 +1054,18 @@ theorem d_tuzuk_351_2021_external_faults : externalFaults docIndex d_tuzuk_351_2
 theorem d_tuzuk_351_2021_parent_faults : parentFaults docIndex d_tuzuk_351_2021 = [] := by decide
 theorem d_tuzuk_351_2021_numbering : orderFaults d_tuzuk_351_2021 = [] := by decide
 theorem d_tuzuk_351_2021_repealed_refs : repealedRefs d_tuzuk_351_2021 = [] := by decide
+
+/-- Yerel İşgücü İstihdamının Desteklenmesi (Değ No.4) Emirnamesi -/
+def d_tuzuk_351_2024 : Instr :=
+  { id := "tuzuk-351-2024",
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [] }
+
+theorem d_tuzuk_351_2024_internal_faults : internalFaults d_tuzuk_351_2024 = [] := by decide
+theorem d_tuzuk_351_2024_external_faults : externalFaults docIndex d_tuzuk_351_2024 = [] := by decide
+theorem d_tuzuk_351_2024_numbering : orderFaults d_tuzuk_351_2024 = [] := by decide
+theorem d_tuzuk_351_2024_repealed_refs : repealedRefs d_tuzuk_351_2024 = [] := by decide
 
 end KKTCLaw.Gen
