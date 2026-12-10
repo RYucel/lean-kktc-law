@@ -436,7 +436,7 @@ theorem d_tuzuk_340_2011_repealed_refs : repealedRefs d_tuzuk_340_2011 = [] := b
 /-- Katma Değer Vergisi Oranlar (Değişiklik) Tüzüğü -/
 def d_tuzuk_340_2014 : Instr :=
   { id := "tuzuk-340-2014",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .mulga }, { key := "body:4", ord := 400, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [] }
@@ -540,7 +540,7 @@ theorem d_tuzuk_341_2020_repealed_refs : repealedRefs d_tuzuk_341_2020 = [] := b
 /-- 2025 Gümrük ve İstihsal (Harçlar ve Ücretler) (Oran ve Miktarları) Tüzüğü -/
 def d_tuzuk_341_2025 : Instr :=
   { id := "tuzuk-341-2025",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .mulga }, { key := "body:11", ord := 1100, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-37-1983", 4417)] }

@@ -937,7 +937,7 @@ theorem d_tuzuk_755_2023_repealed_refs : repealedRefs d_tuzuk_755_2023 = [] := b
 /-- Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçları Yeniden Belirlenmesi Tüzüğü -/
 def d_tuzuk_756_2005 : Instr :=
   { id := "tuzuk-756-2005",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .mulga }, { key := "body:4", ord := 400, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "", 5052)] }

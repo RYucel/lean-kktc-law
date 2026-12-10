@@ -168,7 +168,7 @@ theorem d_tuzuk_291_2014_repealed_refs : repealedRefs d_tuzuk_291_2014 = [] := b
 /-- Mal ve Hizmetler (Düzenleme ve Denetim) D Sınıfı Akaryakıt (LPG) Azami Satış Fiyatı Emirnamesi -/
 def d_tuzuk_291_2022 : Instr :=
   { id := "tuzuk-291-2022",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .mulga }, { key := "body:5", ord := 500, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [] }
@@ -1037,7 +1037,7 @@ theorem d_tuzuk_306_2013_repealed_refs : repealedRefs d_tuzuk_306_2013 = [] := b
 /-- 2018 Taşınmaz Mal Vergisi Vergi Miktarları ve Vergi Oranları Tüzüğü -/
 def d_tuzuk_306_2018 : Instr :=
   { id := "tuzuk-306-2018",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .mulga }, { key := "body:3", ord := 300, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-50-1995", 4591)] }

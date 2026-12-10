@@ -24,7 +24,7 @@ theorem d_tuzuk_460_2026_repealed_refs : repealedRefs d_tuzuk_460_2026 = [] := b
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması Tüzüğü -/
 def d_tuzuk_461_2006 : Instr :=
   { id := "tuzuk-461-2006",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .mulga }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }],
     internalRefs := [("body:2", "body:4", 3), ("body:6", "body:6", 5), ("body:6", "body:6", 5), ("body:6", "body:3", 2)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1983", 3834)] }
@@ -340,7 +340,7 @@ theorem d_tuzuk_467_2013_repealed_refs : repealedRefs d_tuzuk_467_2013 = [] := b
 /-- Nakdi Para Limitini Aşan İşlemlerin Bildirim Usul ve Esasları Tüzüğü -/
 def d_tuzuk_467_2025 : Instr :=
   { id := "tuzuk-467-2025",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .mulga }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:10", ord := 1000, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-1-2024", 3787)] }
@@ -435,7 +435,7 @@ theorem d_tuzuk_469_2018_repealed_refs : repealedRefs d_tuzuk_469_2018 = [] := b
 /-- Uyum Görevlileri ve Uyum Görevlisi Yardımcılarının Çalışma Usul ve Esasları ile Eğitim Yükümlülüğü Tüzüğü -/
 def d_tuzuk_469_2025 : Instr :=
   { id := "tuzuk-469-2025",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .mulga }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:5", ord := 500, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }, { key := "body:8", ord := 800, status := .yururlukte }, { key := "body:9", ord := 900, status := .yururlukte }, { key := "body:11", ord := 1100, status := .yururlukte }, { key := "body:12", ord := 1200, status := .yururlukte }, { key := "body:13", ord := 1300, status := .yururlukte }, { key := "body:14", ord := 1400, status := .yururlukte }, { key := "body:15", ord := 1500, status := .yururlukte }, { key := "body:16", ord := 1600, status := .yururlukte }],
     internalRefs := [("body:5", "body:7", 6), ("body:5", "body:7", 6), ("body:8", "body:5", 4), ("body:9", "body:9", 8)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-1-2024", 3787)] }

@@ -128,7 +128,7 @@ theorem d_tuzuk_179_2018_repealed_refs : repealedRefs d_tuzuk_179_2018 = [] := b
 /-- Telekomünikasyon Hizmetleri (Genel Telefon, Telgraf, Teleks ve Teleteks) Ücretleri ve Telefon /Teleks Tesis ve Nakil Ücretleri Tüzüğü -/
 def d_tuzuk_18_2006_ilga_761_2006 : Instr :=
   { id := "tuzuk-18-2006-ilga-761-2006",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .mulga }, { key := "body:4", ord := 400, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "", 5052)] }

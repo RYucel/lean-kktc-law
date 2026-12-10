@@ -2463,34 +2463,6 @@
   "verdict": null
  },
  {
-  "id": "b73862352d19",
-  "code": "ref_to_repealed",
-  "doc": "yasa-41-2008-doc",
-  "title": "Uluslararası Bankacılık Birimleri Yasası",
-  "type": "yasa",
-  "site": "body:28",
-  "target": "body:29",
-  "article": "Madde 29",
-  "snippet": ". Geçici Madde Sermayenin Bu Yasanın Öngördüğü Düzeye Getirilmesi 2. Bu Yasanın 29’uncu maddesi ile yürürlükten kalkacak olan Of",
-  "theorem": "d_yasa_41_2008_doc_repealed_refs",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=858",
-  "text_method": "soffice",
-  "consolidated_through": "44/2011",
-  "target_status": "mulga",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
   "id": "d74b76d6bb68",
   "code": "internal_missing",
   "doc": "yasa-41-2011",

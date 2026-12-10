@@ -11,7 +11,7 @@ open KKTCLaw
 /-- Ehliyet Sınav ve Sürüş Ehliyet Müfettişleri ile İlgili Usul ve Kurallar Tüzüğünün Yürürlükten Kaldırılmasına İlişkin Tüzük -/
 def d_tuzuk_958_2020 : Instr :=
   { id := "tuzuk-958-2020",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .mulga }, { key := "body:3", ord := 300, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-21-1974", 4058)] }
@@ -38,7 +38,7 @@ theorem d_tuzuk_959_2019_repealed_refs : repealedRefs d_tuzuk_959_2019 = [] := b
 /-- Sürüş Eğitim İzni ve Sürüş Ehliyetleri Sağlık Tüzüğünün Yürürlükten Kaldırılmasına İlişkin Tüzük -/
 def d_tuzuk_959_2020 : Instr :=
   { id := "tuzuk-959-2020",
-    sections := [{ key := "body:1", ord := 100, status := .mulga }, { key := "body:2", ord := 200, status := .mulga }, { key := "body:3", ord := 300, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:3", ord := 300, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-21-1974", 4058)] }

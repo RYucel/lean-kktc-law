@@ -57,15 +57,5 @@
   "precision_low": 0.0,
   "precision_high": 0.34,
   "precision": null
- },
- "ref_to_repealed": {
-  "faults": 1,
-  "judged": 1,
-  "verdicts": {
-   "belirsiz": 1
-  },
-  "precision_low": 0.0,
-  "precision_high": 1.0,
-  "precision": null
  }
 }

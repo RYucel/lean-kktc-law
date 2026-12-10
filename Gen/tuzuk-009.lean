@@ -1020,7 +1020,7 @@ theorem d_tuzuk_224_2024_repealed_refs : repealedRefs d_tuzuk_224_2024 = [] := b
 /-- Tatlısu Belediyesi Yol Harcamalarına Katılma Payı Tüzüğü -/
 def d_tuzuk_224_2026 : Instr :=
   { id := "tuzuk-224-2026",
-    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:6", ord := 600, status := .mulga }, { key := "body:7", ord := 700, status := .yururlukte }],
+    sections := [{ key := "body:1", ord := 100, status := .yururlukte }, { key := "body:2", ord := 200, status := .yururlukte }, { key := "body:4", ord := 400, status := .yururlukte }, { key := "body:6", ord := 600, status := .yururlukte }, { key := "body:7", ord := 700, status := .yururlukte }],
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-51-1995", 4601)] }
