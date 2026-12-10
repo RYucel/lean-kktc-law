@@ -111,8 +111,11 @@ Promise.all(["citations", "law_keys"].map(n => fetch(`results/${n}.json`).then(r
   const ACT = /(kaldırıl|yürürlükten|mülga|değiştiril|yerine|yeniden düzenlen|yeniden numaralan|eklen)/i;
   document.getElementById("go").addEventListener("click", () => {
     const t = document.getElementById("prop").value;
-    const baseM = t.match(/([^\n.;:]{3,140}?)\s*\(\s*De[gğ]i[sş]iklik\s*\)\s*Yasa/i);
-    const base = baseM ? resolve(baseM[1]) : null;
+    // Türkçe büyük harf ("DEĞİŞİKLİK", "ESAS YASANIN") için aramalar küçük harfli kopyada;
+    // fold() harf sayısını değiştirmez, konumlar asıl metinle aynıdır
+    const tf = fold(t);
+    const baseM = tf.match(/([^\n.;:]{3,140}?)\s*\(\s*değişiklik\s*\)\s*yasa/u);
+    const base = baseM ? resolve(t.slice(baseM.index, baseM.index + baseM[1].length)) : null;
     document.getElementById("base").textContent = base ? `Değiştirilen yasa: ${title(base)}` : (baseM ? "Değiştirilen yasa bulunamadı; “Esas Yasa” atıfları atlanacak." : "");
     const hits = new Map();
     const add = (id, n, suf, idx) => {
@@ -121,7 +124,7 @@ Promise.all(["citations", "law_keys"].map(n => fetch(`results/${n}.json`).then(r
       const act = (sent.match(ACT) || [])[1] || "";
       if (!hits.has(k)) hits.set(k, { id, key, act });
     };
-    for (const m of t.matchAll(new RegExp(String.raw`\bEsas\s+Yasa(?:s[ıi])?\s*['’]?\s*n[ıi]n\s+(\d{1,3})` + ORD + String.raw`\s*([A-Z])?\s*madde`, "giu"))) add(base, m[1], m[2], m.index);
+    for (const m of tf.matchAll(new RegExp(String.raw`(?<![\p{L}])esas\s+yasa(?:s[ıi])?\s*['’]?\s*n[ıi]n\s+(\d{1,3})` + ORD + String.raw`\s*([a-zçğıöşü])?\s*madde`, "gu"))) add(base, m[1], m[2] && m[2].toLocaleUpperCase("tr"), m.index);
     for (const m of t.matchAll(new RegExp(String.raw`([^\n.;:]{2,110}?)\s+(?:Yasa|YASA|Kanun)(?:s[ıi]|u)?\s*['’]?\s*n[ıiu]n\s+(\d{1,3})` + ORD + String.raw`\s*([A-Z])?\s*(?:\(\d+\)\s*)?[Mm]adde`, "gu"))) {
       if (/(?:^|\W)(?:bu|işbu|esas)\s*$/i.test(m[1])) continue;
       add(resolve(m[1]), m[2], m[3], m.index);
