@@ -41,7 +41,7 @@ kktc-mevzuat-api ──(lean-input.db.gz + sha256)──► plan ──► gener
 |---|---|
 | `main`'e push (kod, `fixes/`, `verifications/`) | Aynı girdiyle yeniden üretir, derler, yayımlar |
 | Actions › build › **Run workflow** | İstendiği an; `force` açıkken girdi değişmese de |
-| 3 saatte bir | API'deki girdinin sha256'sı değiştiyse üretir, değişmediyse hiçbir şey yapmaz |
+| Saatte bir | API'deki girdinin sha256'sı değiştiyse üretir, değişmediyse hiçbir şey yapmaz |
 | Pull request | Testler + tohumlanmış hatalı fixture'ın Lean derlemesi |
 
 Lean derlemesi geçmezse hiçbir şey yayımlanmaz. Üretilen dosyalar (`Gen/`,
@@ -61,7 +61,7 @@ Commit, yeniden üretimi ve yayını başlatır.
 | Çıkarma ya da bölme kodunun kendisi | `tools/extract.py` (bu repo) ya da kktc-mevzuat-api'deki bölücü |
 
 API tarafında bölme düzeltilirse, API'nin `Lean input` iş akışı yeni girdiyi
-yayımlar ve buradaki zamanlanmış kontrol en geç 3 saat içinde yeniden üretir
+yayımlar ve buradaki zamanlanmış kontrol en geç 1 saat içinde yeniden üretir
 (beklemek istemezsen build'i elle çalıştır).
 
 Yayımlanmış bir sayı yanlış çıkarsa `CORRECTIONS.md`'ye tarih, eski ve yeni

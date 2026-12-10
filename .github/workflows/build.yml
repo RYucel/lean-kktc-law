@@ -5,7 +5,7 @@ name: build
 # Ne zaman çalışır:
 #   - main'e push (kod, Basic.lean, fixes/, verifications/ değişince): yeniden üret, derle, yayımla
 #   - elle (Actions > build > Run workflow): istendiği an; "force" girdi değişmese de üretir
-#   - 3 saatte bir: kktc-mevzuat-api'nin lean-input manifestine bakar; sha256 değiştiyse üretir
+#   - saatte bir: kktc-mevzuat-api'nin lean-input manifestine bakar; sha256 değiştiyse üretir
 #   - pull request: yalnızca testler ve tohumlanmış fixture'ın Lean derlemesi
 #
 # Yayın: üretilen Gen/, KKTCLaw/Index.lean ve results/ main'e bot commit'i olarak
@@ -29,7 +29,7 @@ on:
         type: boolean
         default: true
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
