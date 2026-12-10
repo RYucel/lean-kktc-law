@@ -40,6 +40,14 @@ structure Section where
   status : Status
   deriving Repr
 
+/-- Başka bir belgenin maddesine atıf:
+    `(yer, hedef belge, hedef belgenin maddeleri, hedef madde, konum)`.
+    Hedefin madde listesi `KKTCLaw.Sec` modülündeki sabittir, böylece her
+    shard her belgenin maddelerine erişir. Yalnızca maddelere bölünmüş
+    hedefler kontrol edilir; bölünmemiş hedefe atıf sonuçlarda ayrı
+    raporlanır (kontrol edilemez, bulgu sayılmaz). -/
+abbrev CrossRef := String × String × List Section × String × Nat
+
 /-- Bir yasa, tüzük ya da Anayasa metni.
 
     Atıflar `(site, hedef, konum)` üçlüleridir. `site` atfın geçtiği
@@ -51,14 +59,6 @@ structure Section where
     listede yoksa konum listenin uzunluğudur (aralık dışı) ve atıf
     bulgu olur. Kanada projesinde "her atıf için tüm listeyi tara"
     biçimi büyük yasalarda belleği tüketmişti; bu biçim onun yerine. -/
-/-- Başka bir belgenin maddesine atıf:
-    `(yer, hedef belge, hedef belgenin maddeleri, hedef madde, konum)`.
-    Hedefin madde listesi `KKTCLaw.Sec` modülündeki sabittir, böylece her
-    shard her belgenin maddelerine erişir. Yalnızca maddelere bölünmüş
-    hedefler kontrol edilir; bölünmemiş hedefe atıf sonuçlarda ayrı
-    raporlanır (kontrol edilemez, bulgu sayılmaz). -/
-abbrev CrossRef := String × String × List Section × String × Nat
-
 structure Instr where
   id : String
   sections : List Section
