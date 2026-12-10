@@ -27,9 +27,12 @@ COMMON_JS = r"""
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fold = s => s.replace(/İ/g,"i").replace(/I/g,"ı").toLocaleLowerCase("tr");
 // tools/names.py key() ile aynı normalleştirme
+// JS'te \b yalnız ASCII harfleri tanır ("yasası", "100'üncü" kaçar): Unicode sınırları
+const B0 = String.raw`(?<![\p{L}\p{N}])`, B1 = String.raw`(?![\p{L}\p{N}])`;
+const DROP = new RegExp(`${B0}\\d{1,3}\\s*\\/\\s*\\d{4}${B1}|${B0}sayılı${B1}|${B0}(?:fasıl|bölüm)\\s*\\d+${B1}|${B0}(?:yasası|yasa|kanunu|kanun)${B1}`, "gu");
 function lawKey(t) {
   t = fold(t).replace(/[’'`´]/g, "");
-  t = t.replace(/\b\d{1,3}\s*\/\s*\d{4}\b|\bsayılı\b|\b(?:fasıl|bölüm)\s*\d+\b|\b(?:yasası|yasa|kanunu|kanun)\b/g, " ");
+  t = t.replace(DROP, " ");
   return t.replace(/[^\p{L}\p{N}]+/gu, " ").replace(/\s+/g, " ").trim();
 }
 function makeResolver(lk) {
@@ -104,7 +107,7 @@ Promise.all(["citations", "law_keys"].map(n => fetch(`results/${n}.json`).then(r
   });
   artSel.addEventListener("change", show2);
   // 1) öneri metni
-  const ORD = String.raw`(?:\s*['’]?\s*(?:[iıuü]?nc[iıuü]|c[iıuü])\b|\.)?`;
+  const ORD = String.raw`(?:\s*['’]?\s*(?:[iıuü]?nc[iıuü]|c[iıuü])(?![\p{L}])|\.)?`;
   const ACT = /(kaldırıl|yürürlükten|mülga|değiştiril|yerine|yeniden düzenlen|yeniden numaralan|eklen)/i;
   document.getElementById("go").addEventListener("click", () => {
     const t = document.getElementById("prop").value;
@@ -118,8 +121,8 @@ Promise.all(["citations", "law_keys"].map(n => fetch(`results/${n}.json`).then(r
       const act = (sent.match(ACT) || [])[1] || "";
       if (!hits.has(k)) hits.set(k, { id, key, act });
     };
-    for (const m of t.matchAll(new RegExp(String.raw`\bEsas\s+Yasa(?:s[ıi])?\s*['’]?\s*n[ıi]n\s+(\d{1,3})` + ORD + String.raw`\s*([A-Z])?\s*madde`, "gi"))) add(base, m[1], m[2], m.index);
-    for (const m of t.matchAll(new RegExp(String.raw`([^\n.;:]{2,110}?)\s+(?:Yasa|YASA|Kanun)(?:s[ıi]|u)?\s*['’]?\s*n[ıiu]n\s+(\d{1,3})` + ORD + String.raw`\s*([A-Z])?\s*(?:\(\d+\)\s*)?[Mm]adde`, "g"))) {
+    for (const m of t.matchAll(new RegExp(String.raw`\bEsas\s+Yasa(?:s[ıi])?\s*['’]?\s*n[ıi]n\s+(\d{1,3})` + ORD + String.raw`\s*([A-Z])?\s*madde`, "giu"))) add(base, m[1], m[2], m.index);
+    for (const m of t.matchAll(new RegExp(String.raw`([^\n.;:]{2,110}?)\s+(?:Yasa|YASA|Kanun)(?:s[ıi]|u)?\s*['’]?\s*n[ıiu]n\s+(\d{1,3})` + ORD + String.raw`\s*([A-Z])?\s*(?:\(\d+\)\s*)?[Mm]adde`, "gu"))) {
       if (/(?:^|\W)(?:bu|işbu|esas)\s*$/i.test(m[1])) continue;
       add(resolve(m[1]), m[2], m[3], m.index);
     }
