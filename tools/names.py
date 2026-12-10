@@ -63,6 +63,13 @@ class NamedRef:
     pattern: str
 
 
+def _same(a: str, b: str) -> bool:
+    if a == b:
+        return True
+    short, long_ = sorted((a, b), key=len)
+    return len(short) >= 4 and long_.startswith(short)
+
+
 class Resolver:
     def __init__(self, docs, numbers: dict[str, str]):
         """docs: generate.Doc listesi (yasa + anayasa); numbers: 'N/YYYY' ve 'Fasıl N' -> kimlik."""
@@ -103,26 +110,37 @@ class Resolver:
                 if fid:
                     return fid, m[-1].group(0)
         k = key(phrase)
-        for cand in self.keys:
-            if k == cand or k.endswith(" " + cand):
-                return self.by_key[cand], cand
-        # Bulanık: ifadenin son n kelimesi ile n kelimelik başlık, kök düzeyinde
-        # (çoğul ekleri atılmış) en az %85 örtüşüyorsa ve ilk/son kelimeleri tutuyorsa.
+        exact = next((c for c in self.keys if k == c or k.endswith(" " + c)), None)
+        if exact is not None:
+            # "Turizm Endüstrisi Teşvik Yasası" kısa "Teşvik Yasası"na son ek olarak uyar; başlığı
+            # "Turizm Endüstri Teşvik Yasası" olan daha uzun yasa bulanık eşleşiyorsa o seçilir
+            # (tuzuk-114-2010, 47/2000'e bağlanıp 19. maddesi "kırık" sayılmıştı)
+            longer = self._fuzzy(k, min_words=len(self.stems[exact]) + 1)
+            if longer:
+                return self.by_key[longer], longer
+            return self.by_key[exact], exact
+        best = self._fuzzy(k)
+        if best:
+            return self.by_key[best], best
+        return None, k[-60:]
+
+    def _fuzzy(self, k: str, min_words: int = 2) -> str | None:
+        """Bulanık: ifadenin son n kelimesi ile n kelimelik başlık, kök düzeyinde (çoğul ekleri
+        atılmış, ya da biri ötekinin en az 4 harflik başı: "endüstrisi"/"endüstri") en az %85
+        örtüşüyorsa ve ilk/son kelimeleri tutuyorsa."""
         words = _stems(k)
         best, best_score = None, 0.0
         for cand, cs in self.stems.items():
             n = len(cs)
-            if n < 2 or len(words) < n:
+            if n < min_words or len(words) < n:
                 continue
             tail = words[-n:]
             if tail[-1] != cs[-1] or tail[0] != cs[0]:
                 continue
-            score = sum(1 for a, b in zip(tail, cs) if a == b) / n
+            score = sum(1 for a, b in zip(tail, cs) if _same(a, b)) / n
             if score >= 0.85 and score > best_score:
                 best, best_score = cand, score
-        if best:
-            return self.by_key[best], best
-        return None, k[-60:]
+        return best
 
 
 def find_named_refs(site: str, text: str, resolver: Resolver, self_id: str) -> list[NamedRef]:

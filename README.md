@@ -36,7 +36,7 @@ değiştirdi. İkincisinde kırık olan atıf yapan metin değil, değişiklikti
 hazırlanırken o maddeye başka metinlerin atıf yaptığı görülmemiştir.
 (Bu ayrımı Hollanda mevzuatı için [Bron](https://bron.steddle.com) gösterdi.)
 
-`tools/tarihce.py` her `cross_missing` bulgusuna bir `history_class` verir:
+`tools/tarihce.py` her `cross_missing` bulgusuna bir `history_class` verir. Hedefin metni maddenin bir değişiklikle kaldırıldığını kendisi söylüyorsa ("31. 57/2024 sayılı Yasa ile yürürlükten kaldırıldı") sınıf `degisiklikle_kaldirildi` olur. Yoksa
 atıf yapan metnin yayım yılını hedef yasanın değişiklik listesi ("… sayılı
 Değişiklik Yasaları ile Değiştirilmiş Şekliyle") ve madde kenar notlarıyla
 ("[29/1995; 14/2006]") karşılaştırır. `sonradan_degisti` bulgularında bağı

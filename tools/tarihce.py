@@ -25,6 +25,9 @@ Bunlardan her kırık atıfa bir sınıf verilir:
   hedef_atiftan_yeni    atıf yapan metin hedef yasadan eski: atıf, yerine geçtiği eski
                         yasaya yazılmış; numaralar eski yasanınki olabilir.
   tarihce_yok           hedefin değişiklik bilgisi ya da atfın tarihi yok.
+  degisiklikle_kaldirildi  hedefin kendi metni maddenin bir değişiklikle kaldırıldığını
+                        söylüyor ("31. 57/2024 sayılı Yasa ile yürürlükten kaldırıldı");
+                        kaldıran yasa candidate_acts'te. Atıf ondan önceyse bağı o kırdı.
   metinde_gomulu        önce bu bakılır: eksik madde numarası bir önceki maddenin metninde
                         madde başı gibi duruyor ("... 64. 63’üncü maddede"); büyük olasılıkla
                         bizim bölme kaybımız, tarihçe sınıfı anlamsız.
@@ -114,6 +117,28 @@ def history(doc) -> History:
         if y:
             h.dated.append((item.get("id", ""), int(y.group(1)), list(item.get("articles") or [])))
     return h
+
+
+def removal_note(doc, article: str) -> str | None:
+    """Metin, maddenin bir değişiklikle kaldırıldığını kendisi söylüyor mu? Kaldıran yasayı döndürür.
+
+    "31. 19.57/2024 sayılı Yasa İle yürürlükten kaldırıldı." (63/2007, madde kalıntısı) ya da
+    içindekilerde "Madde 29. Hizmetin birleştirilmesi. (23/2002 ile yürürlükten kaldırıldı)" (26/1977).
+    """
+    parsed = doc.parsed
+    if parsed is None:
+        return None
+    pat = re.compile(
+        rf"(?:^|\n|\s)(?:Madde\s+)?{re.escape(article)}(?![\dA-Z])\.?[^\n]{{0,120}}?"
+        rf"(\d{{1,3}}\s*/\s*(?:19|20)\d{{2}})[^\n]{{0,40}}?(?:yürürlükten\s+kaldırıl|mülga|kaldırılmıştır)",
+        re.I,
+    )
+    for text in parsed.site_texts.values():
+        m = pat.search(text)
+        if m:
+            a = ACT.search(m.group(1))
+            return f"{int(a.group(1))}/{a.group(2)}"
+    return None
 
 
 def embedded(doc, article: int) -> bool:

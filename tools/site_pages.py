@@ -101,6 +101,7 @@ Promise.all(["citations", "law_keys", "cross_unchecked"].map(n => fetch(`results
       atif_tarihinde_yoktu: `${y}; madde atıf yazıldığında da yoktu`,
       hedef_atiftan_yeni: `${y}; atıf hedef yasadan eski (eski yasaya yazılmış)`,
       tarihce_yok: "tarihçe bilinmiyor",
+      degisiklikle_kaldirildi: `${y}; madde ${acts} ile kaldırıldı. Bağı bu değişiklik kırdı.`,
       metinde_gomulu: "madde metinde var gibi; büyük olasılıkla bizim bölme hatamız",
     }[r.history_class] || "";
     return t ? `<div class="snip">${esc(t)}</div>` : "";

@@ -54,3 +54,20 @@ class TarihceTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RemovalNoteTest(unittest.TestCase):
+    def test_stub_of_removed_article(self):
+        d = doc([(30, "30. Metin.\n\n31. 19.57/2024 sayılı Yasa İle yürürlükten kaldırıldı.\n"), (32, "32. Metin")])
+        d.parsed.site_texts["body:30"] = d.parsed.sections[0].text
+        self.assertEqual(tarihce.removal_note(d, "31"), "57/2024")
+        self.assertIsNone(tarihce.removal_note(d, "3"))
+
+
+class ResolverTest(unittest.TestCase):
+    def test_longer_title_beats_short_suffix(self):
+        import names
+        mk = lambda i, t: SimpleNamespace(id=i, type="yasa", title=t, duplicate_of=None, source="gov", year=2000)
+        r = names.Resolver([mk("a", "Teşvik Yasası"), mk("b", "Turizm Endüstri Teşvik Yasası")], {})
+        self.assertEqual(r.resolve("Turizm Endüstrisi Teşvik Yasası")[0], "b")
+        self.assertEqual(r.resolve("bu konuda Teşvik Yasası")[0], "a")

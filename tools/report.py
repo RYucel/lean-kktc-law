@@ -109,6 +109,7 @@ HISTORY_CLASSES = {
     "atif_tarihinde_yoktu": "Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu",
     "hedef_atiftan_yeni": "Atıf yapan metin hedef yasadan eski; atıf yerine geçilen eski yasaya yazılmış",
     "tarihce_yok": "Değişiklik bilgisi ya da atıf tarihi yok",
+    "degisiklikle_kaldirildi": "Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı",
     "metinde_gomulu": "Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı",
 }
 
@@ -146,7 +147,11 @@ def cross_records(d, f_cross, f_xrep, thm, shard, by_id) -> list[dict]:
                 if tgt not in _HISTORY:
                     _HISTORY[tgt] = tarihce.history(t)
                 rec["cited_year"] = tarihce.citing_year(d)
-                if rec["target_position"] == "numara_boslugunda" and tarihce.embedded(t, n):
+                removed_by = tarihce.removal_note(t, key.split(":", 1)[1])
+                if removed_by:
+                    rec.update({"history_class": "degisiklikle_kaldirildi", "candidate_acts": [removed_by],
+                                "removed_year": int(removed_by.split("/")[1])})
+                elif rec["target_position"] == "numara_boslugunda" and tarihce.embedded(t, n):
                     rec.update({"history_class": "metinde_gomulu", "candidate_acts": []})
                 else:
                     rec.update(tarihce.classify(rec["cited_year"], _HISTORY[tgt], n, t.year))
