@@ -1,0 +1,75 @@
+# L4 kurallarını Google Cloud Run'a yayımlar: salt okunur REST + MCP sunucusu.
+# l4.yml'deki denetimler geçmeden yayın yapılmaz (needs). GCP değişkenleri girilmemişse iş atlanır.
+# Kurulum: deploy/setup-gcp.sh (bir kez, Cloud Shell'de).
+name: L4 yayını
+
+on:
+  push:
+    branches: [main]
+    paths: ["l4/**", "deploy/**", ".github/workflows/deploy-l4.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: deploy-l4
+  cancel-in-progress: false
+
+env:
+  SERVICE: kktc-l4
+  REGION: europe-west1
+  L4_RELEASE: l4-ide-build-114
+  L4_VSIX: l4-vscode-linux-x64-1.6.114.vsix
+  L4_VSIX_SHA256: 9d689010affc5e27b950940b07666ac97d33826b5d0c92086f46c7442f82e2ab
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      configured: ${{ steps.cfg.outputs.configured }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: cfg
+        run: echo "configured=${{ vars.GCP_PROJECT != '' && vars.GCP_WIF_PROVIDER != '' && vars.GCP_SA != '' }}" >> "$GITHUB_OUTPUT"
+      - name: Kuralları denetle
+        run: |
+          curl -sfLo l4.vsix "https://github.com/legalese/l4-ide/releases/download/${L4_RELEASE}/${L4_VSIX}"
+          echo "${L4_VSIX_SHA256}  l4.vsix" | sha256sum -c -
+          unzip -q l4.vsix -d l4vsix && chmod +x l4vsix/extension/bin/linux-x64/*
+          for f in l4/*.l4; do
+            l4vsix/extension/bin/linux-x64/l4 run "$f" --json > out.json
+            python3 -c "import json,sys; d=json.load(open('out.json')); bad=[r for r in d['results'] if r.get('kind')=='assertion' and r.get('value') is not True]; sys.exit(0 if d['ok'] and not bad else 1)"
+          done
+
+  deploy:
+    needs: check
+    if: needs.check.outputs.configured == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kuralları imaja koy
+        run: cp l4/*.l4 deploy/rules/
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SA }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Cloud Run'a yayımla
+        run: |
+          gcloud run deploy "$SERVICE" --project "${{ vars.GCP_PROJECT }}" --region "$REGION" \
+            --source deploy --allow-unauthenticated \
+            --memory 512Mi --cpu 1 --min-instances 0 --max-instances 2 --concurrency 20 --timeout 30 \
+            --quiet
+      - name: Duman testi
+        run: |
+          URL="$(gcloud run services describe "$SERVICE" --project "${{ vars.GCP_PROJECT }}" --region "$REGION" --format 'value(status.url)')"
+          echo "Adres: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
+          r="$(curl -sf -X POST "$URL/deployments/kktc-izin/functions/izinden-düşülecek-gün/evaluation" \
+                -H 'Content-Type: application/json' \
+                -d '{"arguments":{"izindeki iş günü":5,"araya giren tatil ve hafta sonu":2}}')"
+          echo "$r"; echo "$r" | grep -q '"value":7'
+          code="$(curl -s -o /dev/null -w '%{http_code}' -X DELETE "$URL/deployments/kktc-izin")"
+          echo "DELETE -> $code"; test "$code" = 403
+          echo "MCP: $URL/deployments/kktc-izin/.mcp" | tee -a "$GITHUB_STEP_SUMMARY"
