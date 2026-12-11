@@ -5,8 +5,8 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `47c875d38c78e06b…`, API derlemesi 2026-12-11T05:04:39Z
-- Generator: `509d734646`, 61 shard
-- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53291, iç atıf: 5271, dış atıf: 397, dayanak atfı: 869
+- Generator: `248f196e70`, 61 shard
+- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53291, iç atıf: 5271, dış atıf: 380, dayanak atfı: 869
 - Maddelere bölünemeyen belge: 255; atlanan: metin_yok 236, mukerrer_belge 92
 
 ## Bulgular
@@ -18,7 +18,7 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 |---|---|---:|---:|---:|
 | `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 52 | 22 | %9–50 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 2 | 0 | ölçülmedi |
-| `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 49 | 47 | %0 |
+| `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 33 | 32 | %0 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 14 | 4 | %25–50 |
 | `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 78 | 8 | %12–25 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
@@ -52,20 +52,20 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 ## En çok bulgu olan belgeler
 
 - `yasa-16-1976` Kıbrıs Türk Sosyal Sigortalar Yasası: 12
-- `yasa-41-1977` İskan, Topraklandırma Ve Eşdeğer Mal Yasası: 6
 - `yasa-60-1994` Eski Eserler Yasası: 6
 - `yasa-fasil-262` Poliçeler Yasası: 5
 - `tuzuk-132-2008` Coğrafi İşaretler ve Geleneksel Özellikli Ürün Adlarının Korunması Tüzüğü: 5
 - `yasa-13-1976` Kıbrıs Türk Tabipleri Birliği Yasası: 3
-- `yasa-5-1976` Seçim Ve Halkoylaması Yasası: 3
 - `tuzuk-290-2016` Bankaların Sermaye Yeterliliği Standart Oranı ile Kaldıraç Standart Oranının Ölçülmesine, Değerlendirilmesine ve Diğer Yükümlülüklerine İlişkin Usul ve Esaslar Hakkında Tebliğ: 3
 - `tuzuk-619-2013` Koyun ve Keçi Cinsi Hayvanlarda Brusellozun Kontrol ve Eradikasyon Önlemlerine İlişkin Tüzük: 3
 - `yasa-11-1978` Taşınmaz Mal (Devir ve İpotek) Yasası: 2
-- `yasa-13-1971` Sendikalar Yasası: 2
 - `yasa-15-1962` Zorla Mal İktisabı Yasası: 2
 - `yasa-16-1987` Turizm Endüstri Teşvik Yasası: 2
-- `yasa-2-1980` Sivil Savunma Teşkilatı Personel Yasası: 2
 - `yasa-20-2022` 20/2022 SAYILI ORGANİZE SANAYİ BÖLGELERİ YASASI: 2
+- `yasa-29-1993` Din İşleri Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası: 2
+- `yasa-50-2000` Motorlu Araçlarla Yolcu Ve Eşya Taşınması (Denetim) Yasası: 2
+- `yasa-57-2014` 57/2014 SAYILI İNSAN HÜCRE, DOKU VE ORGAN NAKLİ İLE İLGİLİ KURALLARI DÜZENLEYEN YASA: 2
+- `yasa-9-1976` Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa: 2
 
 ## Lean dışı bulgular
 

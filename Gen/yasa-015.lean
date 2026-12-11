@@ -242,12 +242,12 @@ def d_yasa_fasil_6 : Instr :=
   { id := "yasa-fasil-6",
     sections := Sec.s_yasa_fasil_6,
     internalRefs := [("body:14", "body:13", 12), ("body:21", "body:21", 22), ("body:21", "body:21", 22), ("body:44", "body:45", 48), ("body:56", "body:54", 57), ("body:65", "body:67", 70), ("body:75A", "body:91A", 107), ("body:75A", "body:75", 78), ("body:75A", "body:21", 22), ("body:91", "body:75", 78), ("body:102", "body:19", 20), ("body:102", "body:56", 59)],
-    externalRefs := [("body:11", "14/1960", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
 theorem d_yasa_fasil_6_internal_faults : internalFaults d_yasa_fasil_6 = [("body:75A", "body:91A")] := by decide
-theorem d_yasa_fasil_6_external_faults : externalFaults docIndex d_yasa_fasil_6 = [("body:11", "14/1960")] := by decide
+theorem d_yasa_fasil_6_external_faults : externalFaults docIndex d_yasa_fasil_6 = [] := by decide
 theorem d_yasa_fasil_6_numbering : orderFaults d_yasa_fasil_6 = [] := by decide
 theorem d_yasa_fasil_6_repealed_refs : repealedRefs d_yasa_fasil_6 = [] := by decide
 

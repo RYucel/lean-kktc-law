@@ -718,12 +718,12 @@ def d_yasa_3_1972 : Instr :=
   { id := "yasa-3-1972",
     sections := Sec.s_yasa_3_1972,
     internalRefs := [],
-    externalRefs := [("body:8", "35/1976", 5052), ("body:12", "35/1976", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
 
 theorem d_yasa_3_1972_internal_faults : internalFaults d_yasa_3_1972 = [] := by decide
-theorem d_yasa_3_1972_external_faults : externalFaults docIndex d_yasa_3_1972 = [("body:8", "35/1976"), ("body:12", "35/1976")] := by decide
+theorem d_yasa_3_1972_external_faults : externalFaults docIndex d_yasa_3_1972 = [] := by decide
 theorem d_yasa_3_1972_numbering : orderFaults d_yasa_3_1972 = [] := by decide
 theorem d_yasa_3_1972_repealed_refs : repealedRefs d_yasa_3_1972 = [] := by decide
 theorem d_yasa_3_1972_cross_faults : crossFaults d_yasa_3_1972 = [] := by decide

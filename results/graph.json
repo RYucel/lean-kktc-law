@@ -13477,7 +13477,7 @@
    "title": "İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 12,
+   "out": 11,
    "broken_in": 0
   },
   {
@@ -14724,7 +14724,7 @@
    "id": "yasa-10-1990",
    "title": "Kıbrıs Türk Devlet Tiyatroları (Kuruluş, Görev ve Çalışma Esasları) Yasası",
    "type": "yasa",
-   "in": 2,
+   "in": 1,
    "out": 2,
    "broken_in": 0
   },
@@ -29965,7 +29965,7 @@
   {
    "source": "tuzuk-988-2024",
    "target": "yasa-10-1990",
-   "count": 2,
+   "count": 1,
    "broken": 0
   },
   {

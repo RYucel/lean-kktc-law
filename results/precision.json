@@ -20,10 +20,10 @@
   "precision": null
  },
  "external_no_doc": {
-  "faults": 49,
-  "judged": 47,
+  "faults": 33,
+  "judged": 32,
   "verdicts": {
-   "cikarici_hatasi": 17,
+   "cikarici_hatasi": 2,
    "kulliyat_eksik": 30
   },
   "precision_low": 0.0,

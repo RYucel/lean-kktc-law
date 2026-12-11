@@ -628,12 +628,12 @@ def d_yasa_22_1992 : Instr :=
   { id := "yasa-22-1992",
     sections := Sec.s_yasa_22_1992,
     internalRefs := [("body:2", "body:31", 32), ("body:2", "body:31", 32), ("body:9", "body:5", 4), ("body:9", "body:55", 55), ("body:12", "body:15", 14), ("body:12", "body:13", 12), ("body:13", "body:12", 11), ("body:14", "body:10", 9), ("body:14", "body:9", 8), ("body:19", "body:12", 11), ("body:25", "body:60", 60), ("body:26", "body:14", 13), ("body:27", "body:31", 32), ("body:29A", "body:27", 27), ("body:33", "body:35", 36), ("body:37", "body:31", 32), ("body:44", "body:45", 46), ("body:44", "body:46", 47), ("body:46", "body:43", 44), ("body:50", "body:12", 11), ("body:50", "body:17", 16), ("body:54", "body:55", 55), ("body:54", "body:55", 55), ("body:60", "body:5", 4), ("body:60", "body:6", 5), ("body:60", "body:9", 8), ("body:60", "body:9A", 76), ("body:60", "body:25", 25), ("body:72", "body:54", 54), ("body:72", "body:59", 59), ("body:72", "body:54", 54), ("body:72", "body:55", 55), ("body:72", "body:24", 24), ("body:72", "body:59", 59), ("body:72", "body:52", 52)],
-    externalRefs := [("body:39", "25/2000", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
 theorem d_yasa_22_1992_internal_faults : internalFaults d_yasa_22_1992 = [("body:60", "body:9A")] := by decide
-theorem d_yasa_22_1992_external_faults : externalFaults docIndex d_yasa_22_1992 = [("body:39", "25/2000")] := by decide
+theorem d_yasa_22_1992_external_faults : externalFaults docIndex d_yasa_22_1992 = [] := by decide
 theorem d_yasa_22_1992_numbering : orderFaults d_yasa_22_1992 = [] := by decide
 theorem d_yasa_22_1992_repealed_refs : repealedRefs d_yasa_22_1992 = [] := by decide
 

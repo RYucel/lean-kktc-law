@@ -1215,9 +1215,9 @@ def d_tuzuk_988_2024 : Instr :=
   { id := "tuzuk-988-2024",
     sections := Sec.s_tuzuk_988_2024,
     internalRefs := [],
-    externalRefs := [("ek", "yasa-10-1990", 3791), ("ek", "yasa-47-2010", 4561), ("ek", "yasa-19-1963", 3998)],
+    externalRefs := [("ek", "yasa-47-2010", 4561), ("ek", "yasa-19-1963", 3998)],
     parentRefs := [],
-    crossRefs := [("ek", "yasa-10-1990", Sec.s_yasa_10_1990, "body:11", 10), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:6", 5), ("ek", "yasa-19-1963", Sec.s_yasa_19_1963, "body:3", 2), ("body:2", "yasa-16-1976", Sec.s_yasa_16_1976, "body:4", 3), ("ek", "yasa-4-1988", Sec.s_yasa_4_1988, "body:13", 12), ("ek", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 18), ("ek", "yasa-4-1988", Sec.s_yasa_4_1988, "body:13", 12), ("ek", "yasa-10-1990", Sec.s_yasa_10_1990, "body:11", 10), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:6", 5), ("ek", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 18), ("ek", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:112", 111), ("ek", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:112", 111)] }
+    crossRefs := [("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:6", 5), ("ek", "yasa-19-1963", Sec.s_yasa_19_1963, "body:3", 2), ("body:2", "yasa-16-1976", Sec.s_yasa_16_1976, "body:4", 3), ("ek", "yasa-4-1988", Sec.s_yasa_4_1988, "body:13", 12), ("ek", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 18), ("ek", "yasa-4-1988", Sec.s_yasa_4_1988, "body:13", 12), ("ek", "yasa-10-1990", Sec.s_yasa_10_1990, "body:11", 10), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:6", 5), ("ek", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 18), ("ek", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:112", 111), ("ek", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:112", 111)] }
 
 theorem d_tuzuk_988_2024_internal_faults : internalFaults d_tuzuk_988_2024 = [] := by decide
 theorem d_tuzuk_988_2024_external_faults : externalFaults docIndex d_tuzuk_988_2024 = [] := by decide

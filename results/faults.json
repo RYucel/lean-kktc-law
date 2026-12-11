@@ -88,60 +88,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "2d9dcad54ce9",
-  "code": "external_no_doc",
-  "doc": "yasa-13-1971",
-  "title": "Sendikalar Yasası",
-  "type": "yasa",
-  "site": "body:63",
-  "target": "22/1974",
-  "article": "22/1974 sayılı yasa, Madde 3",
-  "snippet": "ve üyelere kesilebilecek cezalar ve gasbedilebilecek menfaatler. 3. (22/1974 sayılı Yasanın 3’üncü maddesi ile değiştirilmiş şekliyle)“Tüzü",
-  "theorem": "d_yasa_13_1971_external_faults",
-  "shard": "yasa-001",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=685",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "22/1974",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: ve üyelere kesilebilecek cezalar ve gasbedilebilecek menfaatler. 3. (22/1974 sayılı Yasanın 3’üncü maddesi ile değiştirilmiş şekliyle)“Tüzü"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "e5468e3ecaa3",
-  "code": "external_no_doc",
-  "doc": "yasa-13-1971",
-  "title": "Sendikalar Yasası",
-  "type": "yasa",
-  "site": "body:63",
-  "target": "22/1974",
-  "article": "22/1974 sayılı yasa, Madde 3",
-  "snippet": "ltihak etmesi veya bir federasyon veya konfederasyon kurulması; (iv) (22/1974 sayılı Yasanın 3’üncü maddesi ile değiştirilmiş şekliyle)Hazır",
-  "theorem": "d_yasa_13_1971_external_faults",
-  "shard": "yasa-001",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=685",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "22/1974",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: ltihak etmesi veya bir federasyon veya konfederasyon kurulması; (iv) (22/1974 sayılı Yasanın 3’üncü maddesi ile değiştirilmiş şekliyle)Hazır"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "4ddacf9ea587",
   "code": "internal_missing",
   "doc": "yasa-13-1976",
@@ -701,60 +647,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "eeee6120f963",
-  "code": "external_no_doc",
-  "doc": "yasa-2-1980",
-  "title": "Sivil Savunma Teşkilatı Personel Yasası",
-  "type": "yasa",
-  "site": "body:84",
-  "target": "30/1992",
-  "article": "30/1992 sayılı yasa, Madde 14",
-  "snippet": "a, bilgi ve belgeler ile mal bildirimleri bulunur. Sicil dosyası 85. 30/1992 sayılı Yasanın 14. maddesi ile kaldırıldı.",
-  "theorem": "d_yasa_2_1980_external_faults",
-  "shard": "yasa-003",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=697",
-  "text_method": "soffice",
-  "consolidated_through": "42/2023",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: a, bilgi ve belgeler ile mal bildirimleri bulunur. Sicil dosyası 85. 30/1992 sayılı Yasanın 14. maddesi ile kaldırıldı."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "5bfca99f35ff",
-  "code": "external_no_doc",
-  "doc": "yasa-2-1980",
-  "title": "Sivil Savunma Teşkilatı Personel Yasası",
-  "type": "yasa",
-  "site": "body:88",
-  "target": "30/1992",
-  "article": "30/1992 sayılı yasa, Madde 19",
-  "snippet": "0/2001; 43/2001] Sicil raporlarının Değerlendi-rilmesi ve ayırımı 91. 30/1992 sayılı Yasanın 19. maddesi ile kaldırıldı. ALTINCI BÖLÜM D",
-  "theorem": "d_yasa_2_1980_external_faults",
-  "shard": "yasa-003",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=697",
-  "text_method": "soffice",
-  "consolidated_through": "42/2023",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: 0/2001; 43/2001] Sicil raporlarının Değerlendi-rilmesi ve ayırımı 91. 30/1992 sayılı Yasanın 19. maddesi ile kaldırıldı. ALTINCI BÖLÜM D"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "e872aa9f9eea",
   "code": "internal_missing",
   "doc": "yasa-20-2022",
@@ -810,33 +702,6 @@
   "consolidated_through": "1/2026",
   "verdicts": [],
   "verdict": null
- },
- {
-  "id": "1b598f49cfba",
-  "code": "external_no_doc",
-  "doc": "yasa-22-1992",
-  "title": "İş Yasası",
-  "type": "yasa",
-  "site": "body:39",
-  "target": "25/2000",
-  "article": "25/2000 sayılı yasa, Madde 29",
-  "snippet": "etirilme sırasında araçlarda geçen zaman iş süresinden sayılmaz. (3) (25/2000 sayılı Yasanın 29’uncu maddesi ile kaldırılmıştır)",
-  "theorem": "d_yasa_22_1992_external_faults",
-  "shard": "yasa-004",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=304",
-  "text_method": null,
-  "consolidated_through": "1/2026",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: etirilme sırasında araçlarda geçen zaman iş süresinden sayılmaz. (3) (25/2000 sayılı Yasanın 29’uncu maddesi ile kaldırılmıştır)"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "b1911c23eaf0",
@@ -902,60 +767,6 @@
   "consolidated_through": "55/2017",
   "verdicts": [],
   "verdict": null
- },
- {
-  "id": "a00a8a591e48",
-  "code": "external_no_doc",
-  "doc": "yasa-3-1972",
-  "title": "Sivil Savunma Kuralı",
-  "type": "yasa",
-  "site": "body:8",
-  "target": "35/1976",
-  "article": "35/1976 sayılı yasa, Madde 7",
-  "snippet": "kledilmesi; (f) Muhabere ve Ulaştırma (nakliye)’nin uygulanması; (g) (35/1976 sayılı Yasanın 7’nci maddesi ile kaldırılmıştır)",
-  "theorem": "d_yasa_3_1972_external_faults",
-  "shard": "yasa-006",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=696",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "33/1995",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: kledilmesi; (f) Muhabere ve Ulaştırma (nakliye)’nin uygulanması; (g) (35/1976 sayılı Yasanın 7’nci maddesi ile kaldırılmıştır) Sığınak yap"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "9bb6dea4af6f",
-  "code": "external_no_doc",
-  "doc": "yasa-3-1972",
-  "title": "Sivil Savunma Kuralı",
-  "type": "yasa",
-  "site": "body:12",
-  "target": "35/1976",
-  "article": "35/1976 sayılı yasa, Madde 11",
-  "snippet": "ma, giyecek ve teçhizatı iade etmekle mükelleftirler. (13’üncü madde, 35/1976 sayılı Yasanın 11’inci maddesi ile kaldırılmış ve müteakip madd",
-  "theorem": "d_yasa_3_1972_external_faults",
-  "shard": "yasa-006",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=696",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "33/1995",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: a, giyecek ve teçhizatı iade etmekle mükelleftirler. (13’üncü madde, 35/1976 sayılı Yasanın 11’inci maddesi ile kaldırılmış ve müteakip madd"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "f89c49f60608",
@@ -1103,141 +914,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "026f38fd81f7",
-  "code": "external_no_doc",
-  "doc": "yasa-41-1977",
-  "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
-  "type": "yasa",
-  "site": "body:53",
-  "target": "27/1982",
-  "article": "27/1982 sayılı yasa, Madde 26",
-  "snippet": "hususları saptayarak bir raporla Komisyona bildirir. (54’üncü madde, 27/1982 sayılı Yasanın 26’ncı maddesi ile kaldırılmış ve 55’inci ve 56",
-  "theorem": "d_yasa_41_1977_external_faults",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=298",
-  "text_method": null,
-  "consolidated_through": "47/2025",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: hususları saptayarak bir raporla Komisyona bildirir. (54’üncü madde, 27/1982 sayılı Yasanın 26’ncı maddesi ile kaldırılmış ve 55’inci ve 56"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "5515ecc88bdc",
-  "code": "external_no_doc",
-  "doc": "yasa-41-1977",
-  "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
-  "type": "yasa",
-  "site": "body:96",
-  "target": "12/1989",
-  "article": "12/1989 sayılı yasa, Madde 28",
-  "snippet": "ğer başvurusunda belirtmiş olması gerekir. [15.23/1985; 14.52/1995] (12/1989 sayılı Yasanın28’inci maddesi ile eklenen 6’ncı Madde, 24/1991",
-  "theorem": "d_yasa_41_1977_external_faults",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=298",
-  "text_method": null,
-  "consolidated_through": "47/2025",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: ğer başvurusunda belirtmiş olması gerekir. [15.23/1985; 14.52/1995] (12/1989 sayılı Yasanın28’inci maddesi ile eklenen 6’ncı Madde, 24/1991"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "5af7eb2ce49a",
-  "code": "external_no_doc",
-  "doc": "yasa-41-1977",
-  "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
-  "type": "yasa",
-  "site": "body:96",
-  "target": "24/1991",
-  "article": "24/1991 sayılı yasa, Madde 19",
-  "snippet": "995] (12/1989 sayılı Yasanın28’inci maddesi ile eklenen 6’ncı Madde, 24/1991 sayılı Yasanın 19’uncu maddesi ile 18.3.91 tarihinde yürürlükte",
-  "theorem": "d_yasa_41_1977_external_faults",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=298",
-  "text_method": null,
-  "consolidated_through": "47/2025",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: 995] (12/1989 sayılı Yasanın28’inci maddesi ile eklenen 6’ncı Madde, 24/1991 sayılı Yasanın 19’uncu maddesi ile 18.3.91 tarihinde yürürlükte"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "891e4eb02ce2",
-  "code": "external_no_doc",
-  "doc": "yasa-41-1977",
-  "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
-  "type": "yasa",
-  "site": "body:98",
-  "target": "23/1985",
-  "article": "23/1985 sayılı yasa, Madde 2",
-  "snippet": "şağıda gösterilmektedir Karar Sayısı Karar Özeti AM.14/85 D.7/87 1. 23/1985 sayılı Yasanın 2’nci maddesi ile değiştirilmiş şekliyle Yasan",
-  "theorem": "d_yasa_41_1977_external_faults",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=298",
-  "text_method": null,
-  "consolidated_through": "47/2025",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: şağıda gösterilmektedir Karar Sayısı Karar Özeti AM.14/85 D.7/87 1. 23/1985 sayılı Yasanın 2’nci maddesi ile değiştirilmiş şekliyle Yasan"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "605277eb42b0",
-  "code": "external_no_doc",
-  "doc": "yasa-41-1977",
-  "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
-  "type": "yasa",
-  "site": "body:98",
-  "target": "23/1985",
-  "article": "23/1985 sayılı yasa, Madde 4",
-  "snippet": "1’inci maddesinin 2’nci fıkrası kurallarına aykırı olup iptaline;. 2. 23/1985 sayılı Yasanın 4’üncü maddesi ile değiştirilmiş şekliyle Yasan",
-  "theorem": "d_yasa_41_1977_external_faults",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=298",
-  "text_method": null,
-  "consolidated_through": "47/2025",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: 1’inci maddesinin 2’nci fıkrası kurallarına aykırı olup iptaline;. 2. 23/1985 sayılı Yasanın 4’üncü maddesi ile değiştirilmiş şekliyle Yasan"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "d74b76d6bb68",
   "code": "internal_missing",
   "doc": "yasa-41-2011",
@@ -1253,25 +929,6 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=823",
   "text_method": "soffice",
   "consolidated_through": "16/2016",
-  "verdicts": [],
-  "verdict": null
- },
- {
-  "id": "6a0831b9b4ad",
-  "code": "external_no_doc",
-  "doc": "yasa-45-1963",
-  "title": "Deniz Ticaret (Gemilerin Kaydı,Satış ve İpotekler) Yasası",
-  "type": "yasa",
-  "site": "body:84",
-  "target": "57/1988",
-  "article": "57/1988 sayılı yasa, Madde 2",
-  "snippet": "diği farzolunan arzanî hatlardan ölçülür. ÜÇÜNCÜ CETVEL (Madde 82) (57/1988 sayılı Yasanın 2’nci maddesi ile değiştirilmiş şekliyle) (1)",
-  "theorem": "d_yasa_45_1963_external_faults",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=134",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "57/1988",
   "verdicts": [],
   "verdict": null
  },
@@ -1335,60 +992,6 @@
    }
   ],
   "verdict": "belirsiz"
- },
- {
-  "id": "ea349a934991",
-  "code": "external_no_doc",
-  "doc": "yasa-5-1976",
-  "title": "Seçim Ve Halkoylaması Yasası",
-  "type": "yasa",
-  "site": "body:124",
-  "target": "12/1994",
-  "article": "12/1994 sayılı yasa, Madde 45",
-  "snippet": "işlemini yakından izleyebilecekleri bir yer ayrılır. (125’inci madde 12/1994 sayılı Yasanın 45’inci maddesi ile yürürlükten kaldırılmıştır).",
-  "theorem": "d_yasa_5_1976_external_faults",
-  "shard": "yasa-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=681",
-  "text_method": null,
-  "consolidated_through": "55/2026",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: işlemini yakından izleyebilecekleri bir yer ayrılır. (125’inci madde 12/1994 sayılı Yasanın 45’inci maddesi ile yürürlükten kaldırılmıştır)."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "58a99e93842f",
-  "code": "external_no_doc",
-  "doc": "yasa-5-1976",
-  "title": "Seçim Ve Halkoylaması Yasası",
-  "type": "yasa",
-  "site": "body:136",
-  "target": "78/1991",
-  "article": "78/1991 sayılı yasa, Madde 8",
-  "snippet": "ni bir hafta süre ile Yüksek Seçim Kurulu dairesinin kapısına asar. (78/1991 sayılı Yasa ile eklenen 136A maddesi, 59/1993 sayılı Yasanın 8’inci maddesi ile kaldırılmıştır) Milletvekill",
-  "theorem": "d_yasa_5_1976_external_faults",
-  "shard": "yasa-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=681",
-  "text_method": null,
-  "consolidated_through": "55/2026",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: sek Seçim Kurulu dairesinin kapısına asar. (78/1991 sayılı Yasa ile eklenen 136A maddesi, 59/1993 sayılı Yasanın 8’inci maddesi ile kaldırıl"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "53fd2e19bb33",
@@ -2235,33 +1838,6 @@
   "consolidated_through": "37/2019",
   "verdicts": [],
   "verdict": null
- },
- {
-  "id": "1469cdaa7bda",
-  "code": "external_no_doc",
-  "doc": "yasa-fasil-6",
-  "title": "Hukuk Muhakemeleri Usulü Yasası",
-  "type": "yasa",
-  "site": "body:11",
-  "target": "14/1960",
-  "article": "14/1960 sayılı yasa, Madde 73",
-  "snippet": "11. (14/1960 sayılı Yasanın 73’üncü maddesi ile kaldırılmıştır).",
-  "theorem": "d_yasa_fasil_6_external_faults",
-  "shard": "yasa-015",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=277",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "37/2019",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: 11. (14/1960 sayılı Yasanın 73’üncü maddesi ile kaldırılmıştır)."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "365328465238",
