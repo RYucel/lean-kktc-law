@@ -352,6 +352,7 @@ def run(args: argparse.Namespace) -> dict:
             first_pos[d.id].setdefault(sec.key, i)
     unchecked: list[dict] = []      # hedef bölünmemiş ya da kapsam dışı
     parent_unchecked: list[dict] = []  # dayanağı aranamayan tüzükler (metin okunamıyor)
+    out_of_scope: list[dict] = []   # kataloğda olmayan yasaya numaralı atıf
     unresolved: Counter = Counter()  # belgeye bağlanamayan yasa adları
 
     def add_cross(d: Doc, site: str, target: str, key: str, meta: dict) -> None:
@@ -411,7 +412,14 @@ def run(args: argparse.Namespace) -> dict:
                 target_id = numbers.get(r.target)
                 if target_id == d.id:
                     continue  # kendi numarasıyla kendine atıf
-                tgt = target_id or r.target
+                if not target_id:
+                    # Atıf yapılan yasa API kataloğunda yok (yürürlükten kalkmış ya da veri eksik):
+                    # metin hatası değil, kapsam dışı. Örneklemde 33 bulgunun 31'i 'kulliyat_eksik'.
+                    out_of_scope.append({"doc": d.id, "title": d.title, "site": r.site, "target": r.target,
+                                         "article": r.article,
+                                         "snippet": extract.snippet(p.site_texts.get(r.site, ""), r.start, r.end)})
+                    continue
+                tgt = target_id
                 d.external.append((r.site, tgt, index_pos.get(tgt, len(index))))
                 d.ref_meta.append({"lean": "external", "ref": r, "resolved": target_id})
                 if target_id:
@@ -476,6 +484,7 @@ def run(args: argparse.Namespace) -> dict:
         "amended_after": [{"doc": d.id, "title": d.title, "amendments": d.amended_after} for d in scope if d.amended_after],
         "ocr_text": [{"doc": d.id, "title": d.title} for d in scope if d.text_method == "ocr"],
         "parent_unchecked": parent_unchecked,
+        "external_out_of_scope": out_of_scope,
     }
     counts = report.counts(scope, faults, skipped, ignored, extras, len(index))
     counts["totals"]["cross_refs"] = sum(len(d.cross) for d in scope)
@@ -499,6 +508,7 @@ def run(args: argparse.Namespace) -> dict:
     citations, graph = report.citation_index(scope, by_id, faults)
     dump(results / "citations.json", citations)
     dump(results / "graph.json", graph)
+    dump(results / "out_of_scope.json", sorted(out_of_scope, key=lambda x: (x["target"], x["doc"], x["site"])))
     dump(results / "cross_unchecked.json", sorted(unchecked, key=lambda x: (x["target"], x["article"], x["doc"])))
     dump(results / "unresolved_names.json", [{"name": n, "count": k} for n, k in unresolved.most_common()])
     # etki analizi sayfası için: normalleştirilmiş yasa adı -> belge kimliği (sitedeki çözücü)

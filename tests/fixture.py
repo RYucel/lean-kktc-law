@@ -89,7 +89,6 @@ EXPECTED = sorted(
         ("internal_missing", "yasa-10-2000", "body:3", "body:4"),
         ("internal_beyond", "yasa-10-2000", "body:3", "body:99"),
         ("ref_to_repealed", "yasa-10-2000", "body:6", "body:5"),
-        ("external_no_doc", "yasa-10-2000", "body:7", "77/1999"),
         ("duplicate_section", "yasa-10-2000", "body:7", "body:7"),
         ("section_order", "yasa-10-2000", "body:6B", "body:6B"),
         ("parent_missing", "tuzuk-2-2011", "baslik", ""),

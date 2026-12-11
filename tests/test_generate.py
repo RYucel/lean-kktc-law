@@ -49,6 +49,12 @@ class TestFixture(unittest.TestCase):
                 digests.append(h.hexdigest())
         self.assertEqual(digests[0], digests[1])
 
+    def test_unknown_law_is_out_of_scope(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            run_fixture(Path(tmp))
+            oos = json.loads((Path(tmp) / "results" / "out_of_scope.json").read_text(encoding="utf-8"))
+            self.assertEqual([(x["doc"], x["site"], x["target"]) for x in oos], [("yasa-10-2000", "body:7", "77/1999")])
+
     def test_skips_metadata_and_duplicates(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             run_fixture(Path(tmp))
