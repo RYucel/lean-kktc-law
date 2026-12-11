@@ -19,6 +19,6 @@ COPY rules/ ./rules/
 RUN chmod +x start.sh && mkdir -p /tmp/jl4-store && chown l4 /tmp/jl4-store
 USER l4
 
-ENV JL4_PORT=8081 L4_DEPLOYMENT=kktc-izin L4_RULES=/app/rules PORT=8080
+ENV LANG=C.UTF-8 LC_ALL=C.UTF-8 JL4_PORT=8081 L4_DEPLOYMENT=kktc-izin L4_RULES=/app/rules PORT=8080
 EXPOSE 8080
 CMD ["./start.sh"]
