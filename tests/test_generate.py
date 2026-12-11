@@ -98,6 +98,17 @@ class TestExtract(unittest.TestCase):
         self.assertNotIn("30/2014", targets)
         self.assertIn("22/1992", targets)
 
+    def test_amendment_base_key(self) -> None:
+        self.assertEqual(generate.base_title_key("Oteller (Değişiklik) Tüzüğü"), generate.base_title_key("Oteller Tüzüğü"))
+        self.assertEqual(generate.base_title_key("İş (Değişiklik) Yasası 12/2020"), "iş yasa")
+        self.assertEqual(generate.base_title_key("Örnek Tüzük"), generate.base_title_key("Örnek (Değişiklik No.2) Tüzüğü"))
+
+    def test_ref_doc_kind(self) -> None:
+        self.assertEqual(generate.ref_doc_kind("Bu Tüzüğün 18'inci madde"), "tuzuk")
+        self.assertEqual(generate.ref_doc_kind("bu Yasanın 4'üncü madde"), "yasa")
+        self.assertEqual(generate.ref_doc_kind("bu Anayasanın 152. madde"), "anayasa")
+        self.assertEqual(generate.ref_doc_kind("bu Tebliğin 13'üncü madde"), "tuzuk")
+
     def test_refs(self) -> None:
         refs = extract.find_refs("body:1", "Bu Yasanın 15'inci maddesi ile 51/1995 sayılı Belediyeler Yasasının 95'inci maddesi.")
         self.assertEqual([(r.kind, r.target, r.number) for r in refs], [("internal", "body:15", 15), ("external", "51/1995", 95)])

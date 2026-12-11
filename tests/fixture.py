@@ -68,9 +68,13 @@ CHUNKS = {
     "tuzuk-1-2010": [
         ("article", "Madde 1", "Kısa İsim 1. Bu Tüzük Örnek Tüzük olarak isimlendirilir." + LONG),
         ("article", "Madde 2", "Bu Tüzüğün 1'inci maddesi ve 10/2000 sayılı Örnek Ana Yasanın 6'ncı maddesi." + LONG),
+        # tohum: tüzükte "bu Yasanın" dayanak yasasını gösterir (iç atıf değil): 1 var, 8 yok
+        ("article", "Madde 3", "Yetki 3. Bu Yasanın 1'inci maddesi ve bu Yasanın 8'inci maddesi uyarınca." + LONG),
     ],
     "tuzuk-2-2011": [("article", "Madde 1", "Kısa İsim 1. Dayanaksız." + LONG), ("article", "Madde 2", "Hüküm 2." + LONG)],
-    "tuzuk-3-2012": [("article", "Madde 1", "Kısa İsim 1. Değişiklik." + LONG), ("article", "Madde 2", "Esas Tüzüğün 3'üncü maddesi değiştirilir." + LONG)],
+    # tohum: değişiklik metninde "bu Tüzüğün N'inci maddesi" esas metni (Örnek Tüzük) gösterir: 1 var, 9 yok
+    "tuzuk-3-2012": [("article", "Madde 1", "Kısa İsim 1. Değişiklik." + LONG),
+                     ("article", "Madde 2", "Esas Tüzüğün 3'üncü maddesi değiştirilir: “(2) Bu Tüzüğün 1'inci maddesi ve bu Tüzüğün 9'uncu maddesi uyarınca.”" + LONG)],
     "anayasa-ornek": [
         ("article", "Madde 1", "Devlet 1. Bu Anayasanın 2'nci maddesi." + LONG),
         ("article", "Madde 2", "Egemenlik 2. Anayasa Mahkemesi kararıyla iptal edilmiştir."),
@@ -91,6 +95,8 @@ EXPECTED = sorted(
         ("ref_to_repealed", "anayasa-ornek", "body:1", "body:2"),
         ("cross_missing", "yasa-11-2001", "body:4", "yasa-10-2000#body:4"),
         ("cross_repealed", "yasa-11-2001", "body:4", "yasa-10-2000#body:5"),
+        ("cross_missing", "tuzuk-1-2010", "body:3", "yasa-10-2000#body:8"),
+        ("cross_missing", "tuzuk-3-2012", "body:2", "tuzuk-1-2010#body:9"),
     ]
 )
 

@@ -162,6 +162,52 @@ def is_amendment(title: str) -> bool:
     return "değişiklik" in t or "degisiklik" in t
 
 
+_PAREN = re.compile(r"\([^)]*\)")
+_BASE_DROP = re.compile(r"\b\d{1,3}\s*/\s*\d{4}\b|\bsayılı\b|\bdeğişiklik\w*|\bdegisiklik\w*|\bno\b\.?\s*\d*|\b\d+\b")
+
+
+def base_title_key(title: str) -> str:
+    """Değişiklik metniyle esas metnini başlıktan eşleştirmek için anahtar:
+    'Oteller (Değişiklik) Tüzüğü' ve 'Oteller Tüzüğü' -> 'oteller tüzüğü'.
+    Parantez içleri, numaralar, 'sayılı' ve 'değişiklik' atılır."""
+    t = re.sub(r"[’'`´]", "", extract.fold(title))
+    t = _BASE_DROP.sub(" ", _PAREN.sub(" ", t))
+    t = re.sub(r"[^\wçğıöşü]+", " ", t)
+    t = re.sub(r"\btüzüğü\b", "tüzük", re.sub(r"\byasası\b", "yasa", t))
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def amendment_bases(docs: list[Doc]) -> dict[str, str | None]:
+    """Değişiklik metni kimliği -> esas metin kimliği. Aynı türden tek bir aday
+    yoksa (esas külliyatta değil ya da aynı adla birden çok belge) None: bu durumda
+    atıf denetlenmez, 'denetlenemedi' listesine yazılır."""
+    cand: dict[str, list[Doc]] = defaultdict(list)
+    for d in docs:
+        if not d.duplicate_of and not is_amendment(d.title):
+            cand[base_title_key(d.title)].append(d)
+    out: dict[str, str | None] = {}
+    for d in docs:
+        if is_amendment(d.title):
+            cs = [c for c in cand.get(base_title_key(d.title), []) if c.type == d.type]
+            out[d.id] = cs[0].id if len(cs) == 1 else None
+    return out
+
+
+KKTC_ANAYASA = "anayasa-kktc-anayasasi"
+
+
+def ref_doc_kind(match: str) -> str:
+    """'bu Tüzüğün 18'inci maddesi' -> 'tuzuk'; 'bu Yasanın …' -> 'yasa'; 'bu Anayasanın …' -> 'anayasa'.
+    Yönetmelik, tebliğ ve kararname tüzük türünde sayılır (külliyatta 'tuzuk' türündeler)."""
+    m = re.search(r"[Bb]u\s+(\w+)", match)
+    w = extract.fold(m.group(1)) if m else ""
+    return "anayasa" if w.startswith("anayasa") else "yasa" if w.startswith("yasa") else "tuzuk"
+
+
+def own_kind(doc_type: str) -> str:
+    return doc_type if doc_type in ("anayasa", "yasa") else "tuzuk"
+
+
 def is_parent_expected(d: Doc) -> bool:
     """Yalnızca adı tüzük olan belgeler: 'tuzuk' türü duyuru, kurul kararı ve
     ilanları da içerir; onlardan dayanak yasası beklenmez."""
@@ -222,6 +268,11 @@ def run(args: argparse.Namespace) -> dict:
         if m:
             numbers.setdefault(f"Fasıl {int(m.group(1))}", d.id)
     resolver = names.Resolver(all_docs, numbers)
+    bases = amendment_bases(all_docs)
+    doc_type = {d.id: d.type for d in all_docs}
+
+    def by_type(doc_id: str) -> str:
+        return own_kind(doc_type.get(doc_id, ""))
 
     types = tuple(t for t in (args.types.split(",") if args.types else TYPES))
     only = set(args.only.split(",")) if args.only else None
@@ -282,6 +333,34 @@ def run(args: argparse.Namespace) -> dict:
         for r in p.refs:
             if (d.id, r.site, r.target) in ignore_keys:
                 ignored.append({"doc": d.id, "site": r.site, "target": r.target, "reason": ignore_keys[(d.id, r.site, r.target)]})
+                continue
+            said = ref_doc_kind(p.site_texts.get(r.site, "")[r.start:r.end]) if r.kind == "internal" else ""
+            if r.kind == "internal" and d.id in bases and said == own_kind(d.type):
+                # Değişiklik metninde "bu Tüzüğün 18'inci maddesi", esas metne eklenen
+                # fıkranın içinde geçer ve esas metnin maddesini gösterir.
+                meta = {"name": "esas metin", "pattern": "degisiklik_esas",
+                        "snippet": extract.snippet(p.site_texts.get(r.site, ""), r.start, r.end)}
+                if bases[d.id] and said == by_type(bases[d.id]):
+                    add_cross(d, r.site, bases[d.id], r.target, meta)
+                else:
+                    unchecked.append({"doc": d.id, "title": d.title, "type": d.type, "site": r.site,
+                                      "target": "", "article": r.target,
+                                      "reason": "değişiklik metni: esas metin belirlenemedi",
+                                      "name": meta["name"], "snippet": meta["snippet"]})
+                continue
+            if r.kind == "internal" and said != own_kind(d.type):
+                # "bu Anayasanın 152. maddesi" bir yasada (Anayasa değişikliği), "bu Yasanın 4'üncü
+                # maddesi" bir tüzükte (dayanak yasası): atıf belgenin kendisine değil.
+                target = KKTC_ANAYASA if said == "anayasa" else d.parent_law if said == "yasa" and d.type == "tuzuk" else None
+                meta = {"name": f"bu {said}", "pattern": "bu_X_baska_belge",
+                        "snippet": extract.snippet(p.site_texts.get(r.site, ""), r.start, r.end)}
+                if target:
+                    add_cross(d, r.site, target, r.target, meta)
+                else:
+                    unchecked.append({"doc": d.id, "title": d.title, "type": d.type, "site": r.site,
+                                      "target": "", "article": r.target,
+                                      "reason": f"'bu {said}' atfı belgenin kendisine değil; hedef belirlenemedi",
+                                      "name": meta["name"], "snippet": meta["snippet"]})
                 continue
             if r.kind == "internal":
                 d.internal.append((r.site, r.target, first.get(r.target, len(keys))))
