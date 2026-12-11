@@ -15102,7 +15102,7 @@
    "type": "yasa",
    "in": 24,
    "out": 8,
-   "broken_in": 2
+   "broken_in": 0
   },
   {
    "id": "yasa-15-1984",
@@ -15998,7 +15998,7 @@
    "type": "yasa",
    "in": 13,
    "out": 0,
-   "broken_in": 3
+   "broken_in": 0
   },
   {
    "id": "yasa-27-1983",
@@ -16910,7 +16910,7 @@
    "type": "yasa",
    "in": 22,
    "out": 1,
-   "broken_in": 3
+   "broken_in": 0
   },
   {
    "id": "yasa-40-2022",
@@ -17702,7 +17702,7 @@
    "type": "yasa",
    "in": 5,
    "out": 3,
-   "broken_in": 1
+   "broken_in": 0
   },
   {
    "id": "yasa-55-2007",
@@ -18398,7 +18398,7 @@
    "type": "yasa",
    "in": 10,
    "out": 2,
-   "broken_in": 1
+   "broken_in": 0
   },
   {
    "id": "yasa-88-2009",
@@ -21446,7 +21446,7 @@
    "source": "tuzuk-235-2024",
    "target": "yasa-40-2003",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-236-2006",
@@ -21476,7 +21476,7 @@
    "source": "tuzuk-239-2015",
    "target": "yasa-55-2002",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-239-2017",
@@ -24968,7 +24968,7 @@
    "source": "tuzuk-524-2008",
    "target": "yasa-15-1979",
    "count": 3,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-524-2018",
@@ -25766,7 +25766,7 @@
    "source": "tuzuk-585-2012",
    "target": "yasa-40-2003",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-586-2008",
@@ -25808,7 +25808,7 @@
    "source": "tuzuk-587-2012",
    "target": "yasa-40-2003",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-587-2013",
@@ -27206,7 +27206,7 @@
    "source": "tuzuk-705-2021",
    "target": "yasa-27-1977",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-706-2016",
@@ -29744,7 +29744,7 @@
    "source": "tuzuk-947",
    "target": "yasa-27-1977",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-947-2018",
@@ -30554,7 +30554,7 @@
    "source": "tuzuk-elektronik-teblige-iliskin-kurallar-tuzugu",
    "target": "yasa-27-1977",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-emlakcilarin-kayit-ve-islemleri-tuzugu",
@@ -31616,7 +31616,7 @@
    "source": "yasa-16-1987",
    "target": "yasa-83-2007",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-16-1987",

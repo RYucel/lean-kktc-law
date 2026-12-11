@@ -7,27 +7,27 @@
    "yasa": 1164
   },
   "documents_without_sections": 255,
-  "sections": 53291,
+  "sections": 53373,
   "sections_by_status": {
-   "mulga": 37,
-   "yururlukte": 53254
+   "mulga": 39,
+   "yururlukte": 53334
   },
   "internal_refs": 5265,
   "external_refs": 380,
   "parent_refs": 796,
-  "faults": 239,
+  "faults": 218,
   "index_size": 5052,
   "cross_refs": 3985,
-  "sections_recovered": 620,
+  "sections_recovered": 702,
   "cross_unchecked": 377,
   "unresolved_names": 1574
  },
  "faults_by_code": {
-  "cross_missing": 52,
+  "cross_missing": 42,
   "cross_repealed": 2,
   "external_no_doc": 33,
   "internal_beyond": 12,
-  "internal_missing": 78,
+  "internal_missing": 67,
   "internal_no_sections": 3,
   "parent_missing": 59
  },
@@ -35,9 +35,9 @@
   "atif_tarihinde_yoktu": 12,
   "ayni_yil": 2,
   "degisiklikle_kaldirildi": 2,
-  "hedef_atiftan_yeni": 2,
-  "sonradan_degisti": 22,
-  "tarihce_yok": 12
+  "hedef_atiftan_yeni": 1,
+  "sonradan_degisti": 14,
+  "tarihce_yok": 11
  },
  "skipped": {
   "metin_yok": 236,

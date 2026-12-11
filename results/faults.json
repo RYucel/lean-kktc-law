@@ -424,46 +424,12 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "6733a5790420",
+  "id": "334a049de57b",
   "code": "internal_missing",
   "doc": "yasa-16-1976",
   "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
   "type": "yasa",
-  "site": "body:62",
-  "target": "body:118A",
-  "article": "Madde 118A",
-  "snippet": "ak o yıl için geçerli olacak genel aylık prime esas kazanç ortalaması bu Yasanın 118A maddesindeki yönteme göre hesaplanır. Ya",
-  "theorem": "d_yasa_16_1976_internal_faults",
-  "shard": "yasa-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
-  "text_method": null,
-  "consolidated_through": "5/2025",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "API'den metin alınamadı."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî metin (pdftotext/soffice): «118 A. Genel aylık prime esas kazanç ortalaması, her yılın Aralık ayının ikinci yarısında»"
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "31bf4dbfad94",
-  "code": "internal_missing",
-  "doc": "yasa-16-1976",
-  "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "type": "yasa",
-  "site": "body:62",
+  "site": "body:62A",
   "target": "body:61A",
   "article": "Madde 61A",
   "snippet": "ğu basamak değeri ve/veya o tarihte aldığı ücret dikkate alınır. (2) Bu Yasanın 61A maddesinin (1)’inci fıkrasının göre yaşl",
@@ -473,31 +439,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   },
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "61A madde başı resmî metinde otomatik aramada bulunamadı; alıntı bağlamı da tam eşleşmedi."
-   }
-  ],
-  "verdict": "belirsiz"
+  "verdicts": [],
+  "verdict": null
  },
  {
-  "id": "419917e8d031",
+  "id": "14c4b9116ebe",
   "code": "internal_missing",
   "doc": "yasa-16-1976",
   "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
   "type": "yasa",
-  "site": "body:62",
+  "site": "body:62A",
   "target": "body:61A",
   "article": "Madde 61A",
   "snippet": "an sigortalının aylık bağlama oranı %70 (yüzde yetmiş)’tir. [29/2017] Bu Yasanın 61A maddesinin (1)’inci fıkrasına göre yaşlı",
@@ -509,40 +460,6 @@
   "consolidated_through": "5/2025",
   "verdicts": [],
   "verdict": null
- },
- {
-  "id": "6ae4accaf544",
-  "code": "internal_missing",
-  "doc": "yasa-16-1976",
-  "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "type": "yasa",
-  "site": "body:62",
-  "target": "body:62A",
-  "article": "Madde 62A",
-  "snippet": "uruş tarihine kadar olan sigorta primlerinin ödenmiş olması koşuluyla bu Yasanın 62A maddesi kuralları uyarınca yeniden hesap",
-  "theorem": "d_yasa_16_1976_internal_faults",
-  "shard": "yasa-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
-  "text_method": null,
-  "consolidated_through": "5/2025",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «62 A. (1) Yaşlılık aylığı bağlanması ile ilgili öngörülen koşulları yerine ge¬tirerek yaş»"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî metin: «VI Numaralı Cetvel 62 A. (1) Yaşlılık aylığı bağlanması ile…»; '62 A' bölünmemiş."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "340c5fcd4227",
@@ -802,48 +719,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "85832d9fd7ce",
-  "code": "cross_missing",
-  "doc": "yasa-16-1987",
-  "title": "Turizm Endüstri Teşvik Yasası",
-  "type": "yasa",
-  "site": "body:16",
-  "target": "yasa-83-2007#body:29A",
-  "article": "Gemilerle İlgili Harçlar ve Ücretler Yasası, Madde 29A",
-  "snippet": "2012 (K) Bu Yasanın 37A maddesi uyarınca alınacak idari para cezaları; 31/2012 (L) Gemilerle İlgili Harçlar ve Ücretler Yasasının 29A maddesi 83/2007 uyarınca alınacak harçla",
-  "theorem": "d_yasa_16_1987_cross_faults",
-  "shard": "yasa-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=810",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "31/2012",
-  "target_doc": "yasa-83-2007",
-  "target_title": "Gemilerle İlgili Harçlar ve Ücretler Yasası",
-  "target_sections": 36,
-  "cited_as": "gemilerle ilgili harçlar ve ücretler",
-  "target_position": "numara_boslugunda",
-  "cited_year": 1987,
-  "history_class": "hedef_atiftan_yeni",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Hedefin (83/2007) resmî metninde: «…Limanlara ilişkin Kurallar 32/2012 16/1987 67/1988 9/2008 29 A. (1) Turizm Endüstrisi…»; '29 A' bölünmemiş."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "2b0794239001",
   "code": "cross_missing",
   "doc": "yasa-17-2016",
@@ -986,74 +861,6 @@
   "verdict": "kulliyat_eksik"
  },
  {
-  "id": "da0618daf63d",
-  "code": "internal_missing",
-  "doc": "yasa-29-1993",
-  "title": "Din İşleri Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
-  "type": "yasa",
-  "site": "body:2",
-  "target": "body:8B",
-  "article": "Madde 8B",
-  "snippet": "izni dışındaki tam maaş alınarak yapılan hizmeti anlatır. “Komisyon” bu Yasanın 8B maddesi uyarınca oluşturulan Din İşleri",
-  "theorem": "d_yasa_29_1993_internal_faults",
-  "shard": "yasa-006",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=161",
-  "text_method": "soffice",
-  "consolidated_through": "55/2017",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «8 B. (1) Komisyon, Din İşleri Başkanının Başkanlığında; iki Din İşleri Başkan Yardımcısı,»"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî metin: «Din İşleri Komisyonunun, Oluşumu, Görev ve Yetkileri 55/2017 8 B. (1)…»; bölünmemiş."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "28f76f0bc880",
-  "code": "internal_missing",
-  "doc": "yasa-29-1993",
-  "title": "Din İşleri Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
-  "type": "yasa",
-  "site": "body:73",
-  "target": "body:8B",
-  "article": "Madde 8B",
-  "snippet": "çerçevesinde yapılır. [55/2017] Ancak Din Hizmetleri Yeterlik Sınavı, bu Yasanın 8B maddesi uyarınca oluşturulan Din İşleri",
-  "theorem": "d_yasa_29_1993_internal_faults",
-  "shard": "yasa-006",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=161",
-  "text_method": "soffice",
-  "consolidated_through": "55/2017",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «8 B. (1) Komisyon, Din İşleri Başkanının Başkanlığında; iki Din İşleri Başkan Yardımcısı,»"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî metin: «55/2017 8 B. (1) Komisyon…»; bölünmemiş."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "f89c49f60608",
   "code": "internal_missing",
   "doc": "yasa-30-2026",
@@ -1071,40 +878,6 @@
   "consolidated_through": null,
   "verdicts": [],
   "verdict": null
- },
- {
-  "id": "42dce996ff7f",
-  "code": "internal_missing",
-  "doc": "yasa-31-2009",
-  "title": "31/2009 SAYILI ŞANS OYUNLARI YASASI",
-  "type": "yasa",
-  "site": "body:2",
-  "target": "body:24A",
-  "article": "Madde 24A",
-  "snippet": "Oyunu Salonu İşletmecilik Ruhsatını anlatır. 2(3).26/2025 “Turnuva”, bu Yasanın 24A maddesi kuralları çerçevesinde sadece öd",
-  "theorem": "d_yasa_31_2009_internal_faults",
-  "shard": "yasa-007",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/31-2009-SANS%20OYUNLARI%20YASASI.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "26/2025",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ; Şans Oyunu Salonu Ruhsatını veya Şans Oyunu Salonu İşletmecilik Ruhsatını anlatır. 2(3).26/2025 “Turnuva”, bu Yasanın 24A maddesi kurallar"
-   },
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
-   }
-  ],
-  "verdict": "belirsiz"
  },
  {
   "id": "2c4b046573eb",
@@ -1217,12 +990,12 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "6b463dd65c67",
+  "id": "5c152ec22f54",
   "code": "external_no_doc",
   "doc": "yasa-41-1977",
   "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
   "type": "yasa",
-  "site": "body:42",
+  "site": "body:42A",
   "target": "39/1998",
   "article": "39/1998 sayılı yasa, Madde 3",
   "snippet": "gidebilmesi için İskan Encümeninin onay koşulu aranır. (5) (Bu fıkra, 39/1998 sayılı Yasanın 3(3) maddesi ile yürürlükten kaldırılmıştır.)",
@@ -1232,16 +1005,8 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=298",
   "text_method": null,
   "consolidated_through": "47/2025",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: gidebilmesi için İskan Encümeninin onay koşulu aranır. (5) (Bu fıkra, 39/1998 sayılı Yasanın 3(3) maddesi ile yürürlükten kaldırılmıştır.)"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "d74b76d6bb68",
@@ -1354,12 +1119,12 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "53fd2e19bb33",
+  "id": "3902db8007e7",
   "code": "external_no_doc",
   "doc": "yasa-5-1976",
   "title": "Seçim Ve Halkoylaması Yasası",
   "type": "yasa",
-  "site": "body:236",
+  "site": "body:236A",
   "target": "12/1981",
   "article": "12/1981 sayılı yasa, Madde 36",
   "snippet": ".17/1990] ONUNCU KISIM SON KURALLAR (Onuncu Kısım – Geçici Kurallar, 12/1981 sayılı Yasanın 36’ncı maddesi ile, bütünüyle kaldırılmış ve On",
@@ -1369,16 +1134,8 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=681",
   "text_method": null,
   "consolidated_through": "55/2026",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: değişiklik/kaldırma notu, yürürlükteki bir atıf değil. Bağlam: .17/1990] ONUNCU KISIM SON KURALLAR (Onuncu Kısım – Geçici Kurallar, 12/1981 sayılı Yasanın 36’ncı maddesi ile, bütünüyle kaldırılmış ve On"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "7a89ce8a89b3",
@@ -1596,74 +1353,6 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-11",
     "note": "Atıf resmî metinde var; 15. madde başı otomatik aramada bulunamadı."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
-  "id": "81af6315134e",
-  "code": "internal_missing",
-  "doc": "yasa-57-2014",
-  "title": "57/2014 SAYILI İNSAN HÜCRE, DOKU VE ORGAN NAKLİ İLE İLGİLİ KURALLARI DÜZENLEYEN YASA",
-  "type": "yasa",
-  "site": "body:29",
-  "target": "body:26A",
-  "article": "Madde 26A",
-  "snippet": "rmi) asgari ücret tutarında idari para cezası verilir. 7.49/2025 (İ) Bu Yasanın 26A maddesinin (1)'inci fıkrasının (B) bendi",
-  "theorem": "d_yasa_57_2014_internal_faults",
-  "shard": "yasa-011",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Insan%20Hucre%2C%20Doku%20ve%20Organ%20Nakli%20ile%20Ilgili%20Kurallar%20Duzenleyen%20Yasa.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "49/2025",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a uyarma cezası yanında ayrıca 20 (yirmi) asgari ücret tutarında idari para cezası verilir. 7.49/2025 (İ) Bu Yasanın 26A maddesinin (1)'inci"
-   },
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
-  "id": "67e4a87fe52a",
-  "code": "internal_missing",
-  "doc": "yasa-57-2014",
-  "title": "57/2014 SAYILI İNSAN HÜCRE, DOKU VE ORGAN NAKLİ İLE İLGİLİ KURALLARI DÜZENLEYEN YASA",
-  "type": "yasa",
-  "site": "body:31",
-  "target": "body:26A",
-  "article": "Madde 26A",
-  "snippet": "cezasına veya her iki cezaya birden çarptırılabilirler. 8.49/2025 (5) Bu Yasanın 26A maddesinin (1)'inci fıkrasının (A) bendi",
-  "theorem": "d_yasa_57_2014_internal_faults",
-  "shard": "yasa-011",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Insan%20Hucre%2C%20Doku%20ve%20Organ%20Nakli%20ile%20Ilgili%20Kurallar%20Duzenleyen%20Yasa.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "49/2025",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: cezasına veya 10 (on) yıla kadar hapis cezasına veya her iki cezaya birden çarptırılabilirler. 8.49/2025 (5) Bu Yasanın 26A maddesinin (1)'i"
-   },
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
    }
   ],
   "verdict": "belirsiz"
@@ -1887,7 +1576,7 @@
   "consolidated_through": "74/2026",
   "target_doc": "yasa-25-1985",
   "target_title": "Öğretmenler Yasası",
-  "target_sections": 106,
+  "target_sections": 107,
   "cited_as": "öğretmenler",
   "target_position": "numara_boslugunda",
   "cited_year": 2000,
@@ -1940,40 +1629,6 @@
     "model": "tools/triage.py@73681ac4ea",
     "date": "2026-12-11",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: meye devam edilir. https://mevzuat.gov.ct.tr/ Tel: 227 17 01 (3) Bu madde amaçları bakımından özel sektör, bu Yasanın 2’nci maddesinin kendi"
-   },
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
-  "id": "6022d50b4e96",
-  "code": "internal_missing",
-  "doc": "yasa-7-1974",
-  "title": "7/1974 SAYILI ŞEHİT AİLELERİ VE MALÜLLERE YARDIM YASASI",
-  "type": "yasa",
-  "site": "body:10",
-  "target": "body:3A",
-  "article": "Madde 3A",
-  "snippet": "rürlüğe girdiği tarihten önce, kimlik tesbiti yapılmış kişiler adına bu Yasanın 3A maddesi uyarınca yapılacak olan başvurul",
-  "theorem": "d_yasa_7_1974_internal_faults",
-  "shard": "yasa-012",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/7-1974%20SAYILI%20SEHIT%20%20AILELERI%20VE%20MALULLERE%20YARDIM%20YASASI.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "21/2023",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a Kuralı 1. Bu Değişiklik Yasasının yürürlüğe girdiği tarihten önce, kimlik tesbiti yapılmış kişiler adına bu Yasanın 3A maddesi uyarınca ya"
    },
    {
     "verdict": "belirsiz",
@@ -2401,65 +2056,12 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "e1bb939c5a48",
+  "id": "b195d9289b0d",
   "code": "internal_missing",
   "doc": "yasa-fasil-262",
   "title": "Poliçeler Yasası",
   "type": "yasa",
-  "site": "body:73",
-  "target": "body:74C",
-  "article": "Madde 74C",
-  "snippet": "ili banka nezdindeki hesapta karşılığı olup olmadığına bakılmaksızın, bu Yasanın 74C maddesinin (1)’inci fıkrasında belirtile",
-  "theorem": "d_yasa_fasil_262_internal_faults",
-  "shard": "yasa-014",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "32/2024",
-  "verdicts": [],
-  "verdict": null
- },
- {
-  "id": "5ea8d3dff9d5",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-262",
-  "title": "Poliçeler Yasası",
-  "type": "yasa",
-  "site": "body:74",
-  "target": "body:74B",
-  "article": "Madde 74B",
-  "snippet": "nler çek hesabı açma ve çek kullanma hakkını kaybeder ve bu kişilere, bu Yasanın 74B maddesi kuralları uygulanır. 21/2013 (5",
-  "theorem": "d_yasa_fasil_262_internal_faults",
-  "shard": "yasa-014",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "32/2024",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Çek hesabı 74 B. (1) Banka, çek yasağına giren çek hesabı sahibi gerçek kişiler ve tüzel»"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî metin: «74 B. (1) Banka, çek yasağına giren…»; bölünmemiş."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "510c12ff0301",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-262",
-  "title": "Poliçeler Yasası",
-  "type": "yasa",
-  "site": "body:74",
+  "site": "body:74C",
   "target": "body:73B",
   "article": "Madde 73B",
   "snippet": "rağı için 500.-TL (Beş Yüz Türk Lirası)’na veya Bankası ve Bankaların bu Yasanın 73B maddesinin (3)’üncü fıkra kuralları uyar",
@@ -2469,23 +2071,8 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "32/2024",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Çek 73 B. (1) Çek karneleri bankalarca basılır veya bastırılır. Karnelerinin Basılması 2»"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî metin: «Çek Karnelerinin Basılması 73 B. (1) Çek karneleri bankalarca basılır…»; bölünmemiş."
-   }
-  ],
-  "verdict": "bolme_hatasi"
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "3caf10001d64",
@@ -2517,40 +2104,6 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-11",
     "note": "Resmî metnin madde dizininde: «73 A. Çeklerin Banka Tarafından Ödenmesi»; bölünmemiş."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "9fc225d5b5e3",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-262",
-  "title": "Poliçeler Yasası",
-  "type": "yasa",
-  "site": "body:75",
-  "target": "body:74B",
-  "article": "Madde 74B",
-  "snippet": "hapislik cezasına veya her iki cezaya birden çarptırılabilirler. (3) Bu Yasanın 74B maddesinin (2)’nci fıkrasında belirtilen",
-  "theorem": "d_yasa_fasil_262_internal_faults",
-  "shard": "yasa-014",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "32/2024",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Çek hesabı 74 B. (1) Banka, çek yasağına giren çek hesabı sahibi gerçek kişiler ve tüzel»"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî metin: «…Sorumlulukları 74 B. (1) Banka, çek yasağına giren…»; bölünmemiş."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3257,7 +2810,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-16-1976",
   "target_title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "target_sections": 157,
+  "target_sections": 159,
   "cited_as": "kıbrıs türk sosyal sigortalar",
   "target_position": "numara_boslugunda",
   "cited_year": 2006,
@@ -3437,7 +2990,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-16-1976",
   "target_title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "target_sections": 157,
+  "target_sections": 159,
   "cited_as": "kıbrıs türk sosyal sigortalar",
   "target_position": "numara_boslugunda",
   "cited_year": 2015,
@@ -3715,93 +3268,6 @@
   "verdict": "kulliyat_eksik"
  },
  {
-  "id": "3c265970c13a",
-  "code": "cross_missing",
-  "doc": "tuzuk-235-2024",
-  "title": "Reklam Denetleme Kurulu Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-40-2003#body:23A",
-  "article": "Tüketicileri Koruma Yasası, Madde 23A",
-  "snippet": "03 ve 55/2010 Sayılı Yasalar) Madde 23 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tüketicileri Koruma Yasası 'nın 23A maddesinin (7)'nci fıkrasının kendisine",
-  "theorem": "d_tuzuk_235_2024_cross_faults",
-  "shard": "tuzuk-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6992",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "target_doc": "yasa-40-2003",
-  "target_title": "Tüketicileri Koruma Yasası",
-  "target_sections": 34,
-  "cited_as": "tüketicileri koruma",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2024,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "59/2026"
-  ],
-  "near_acts": [],
-  "evidence": "yalniz_tarih",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Hedefin resmî metninde: «Reklam Denetleme Kuruluna İlişkin Kurallar 55/2010 23 A. (1) Ticari reklam…»; '23 A' bölünmemiş."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "c807e4fffc27",
-  "code": "cross_missing",
-  "doc": "tuzuk-239-2015",
-  "title": "Polis Örgütü Yurt Dışı Görevlendirme Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-55-2002#body:8A",
-  "article": "Yurt Dışında Görev Yapan Personelin Kadroları Ve Dış Görev Ö, Madde 8A",
-  "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yurt Dışında Görev Yapan Personelin Kadroları ve Dış Görev Ödenekleri Yasası’nın 8A maddesinin kendisine verdiği yetkiye day",
-  "theorem": "d_tuzuk_239_2015_cross_faults",
-  "shard": "tuzuk-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5445",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-55-2002",
-  "target_title": "Yurt Dışında Görev Yapan Personelin Kadroları Ve Dış Görev Ödenekleri Yasası",
-  "target_sections": 22,
-  "cited_as": "yurt dışında görev yapan personelin kadroları ve dış görev ödenekleri",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2015,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "18/2024"
-  ],
-  "near_acts": [
-   "18/2024"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC'ta \"8A\" bulunamadı; 18/2024 adayı RG arşivinden okunmalı."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
   "id": "37bf6e44ed98",
   "code": "external_no_doc",
   "doc": "tuzuk-243-2009",
@@ -3988,7 +3454,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-16-1976",
   "target_title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "target_sections": 157,
+  "target_sections": 159,
   "cited_as": "kıbrıs türk sosyal sigortalar",
   "target_position": "numara_boslugunda",
   "cited_year": 2007,
@@ -4032,7 +3498,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-16-1976",
   "target_title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "target_sections": 157,
+  "target_sections": 159,
   "cited_as": "kıbrıs türk sosyal sigortalar",
   "target_position": "numara_boslugunda",
   "cited_year": 2005,
@@ -4175,7 +3641,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-13-1976",
   "target_title": "Kıbrıs Türk Tabipleri Birliği Yasası",
-  "target_sections": 48,
+  "target_sections": 49,
   "cited_as": "kıbrıs türk tabipleri birliği",
   "target_position": "numara_boslugunda",
   "cited_year": 2018,
@@ -4217,7 +3683,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-13-1976",
   "target_title": "Kıbrıs Türk Tabipleri Birliği Yasası",
-  "target_sections": 48,
+  "target_sections": 49,
   "cited_as": "kıbrıs türk tabipleri birliği",
   "target_position": "numara_boslugunda",
   "cited_year": 2018,
@@ -4259,7 +3725,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-13-1976",
   "target_title": "Kıbrıs Türk Tabipleri Birliği Yasası",
-  "target_sections": 48,
+  "target_sections": 49,
   "cited_as": "kıbrıs türk tabipleri birliği",
   "target_position": "numara_boslugunda",
   "cited_year": 2018,
@@ -4587,7 +4053,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-2-1980",
   "target_title": "Sivil Savunma Teşkilatı Personel Yasası",
-  "target_sections": 115,
+  "target_sections": 116,
   "cited_as": "sivil savunma teşkilatı personel",
   "target_position": "numara_boslugunda",
   "cited_year": 2024,
@@ -5120,7 +4586,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-16-1976",
   "target_title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "target_sections": 157,
+  "target_sections": 159,
   "cited_as": "kıbrıs türk sosyal sigortalar",
   "target_position": "numara_boslugunda",
   "cited_year": 2015,
@@ -5232,7 +4698,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-16-1976",
   "target_title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "target_sections": 157,
+  "target_sections": 159,
   "cited_as": "kıbrıs türk sosyal sigortalar",
   "target_position": "numara_boslugunda",
   "cited_year": 2013,
@@ -5372,98 +4838,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "bcad68b06a4d",
-  "code": "cross_missing",
-  "doc": "tuzuk-524-2008",
-  "title": "Yüksek Değerlendirme Kurulu Çalışma Esasları, Tuğgeneralliğe Terfi ve Uzatma İşlemleri Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:2",
-  "target": "yasa-15-1979#body:48A",
-  "article": "Güvenlik Kamu Görevlileri Yasası, Madde 48A",
-  "snippet": "\", Sicil notu ortalaması ile değerlendirme notunun toplamını anlatır. \"Yüksek Değerlendirme Kurulu\", Güvenlik Kamu Görevlileri Yasasının 48A maddesindeki kurulu anlatır. (1213) 121",
-  "theorem": "d_tuzuk_524_2008_cross_faults",
-  "shard": "tuzuk-024",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4976",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-15-1979",
-  "target_title": "Güvenlik Kamu Görevlileri Yasası",
-  "target_sections": 77,
-  "cited_as": "güvenlik kamu görevlileri",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2008,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "32/2016",
-   "76/2009",
-   "83/2009",
-   "47/2010",
-   "59/2010",
-   "30/2012"
-  ],
-  "near_acts": [
-   "32/2016"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC'ta \"48A\" bulunamadı; kaldırılmış ya da hiç olmamış olabilir. Değişiklik yasaları (32/2016 aday) RG arşivinden okunmalı."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
-  "id": "650712c401b8",
-  "code": "cross_missing",
-  "doc": "tuzuk-524-2008",
-  "title": "Yüksek Değerlendirme Kurulu Çalışma Esasları, Tuğgeneralliğe Terfi ve Uzatma İşlemleri Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:3",
-  "target": "yasa-15-1979#body:48A",
-  "article": "Güvenlik Kamu Görevlileri Yasası, Madde 48A",
-  "snippet": "Amaç 3. Bu Tüzüğün amacı, Güvenlik Kamu Görevlileri Yasası'nın 48A maddesi ile teşkili öngörülen Yüksek Değ",
-  "theorem": "d_tuzuk_524_2008_cross_faults",
-  "shard": "tuzuk-024",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4976",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-15-1979",
-  "target_title": "Güvenlik Kamu Görevlileri Yasası",
-  "target_sections": 77,
-  "cited_as": "güvenlik kamu görevlileri",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2008,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "32/2016",
-   "76/2009",
-   "83/2009",
-   "47/2010",
-   "59/2010",
-   "30/2012"
-  ],
-  "near_acts": [
-   "32/2016"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC'ta \"48A\" bulunamadı; kaldırılmış ya da hiç olmamış olabilir. Değişiklik yasaları (32/2016 aday) RG arşivinden okunmalı."
-   }
-  ],
-  "verdict": "belirsiz"
  },
  {
   "id": "86e1776d5e29",
@@ -5726,90 +5100,6 @@
   "consolidated_through": null,
   "verdicts": [],
   "verdict": null
- },
- {
-  "id": "79dee3132c9c",
-  "code": "cross_missing",
-  "doc": "tuzuk-585-2012",
-  "title": "Devre Tatil Sözleşmelerine İlişkin Tüzük",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-40-2003#body:16B",
-  "article": "Tüketicileri Koruma Yasası, Madde 16B",
-  "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 B Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 B maddesi’nin kendisine verdiği yetkiye da",
-  "theorem": "d_tuzuk_585_2012_cross_faults",
-  "shard": "tuzuk-027",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4071",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-40-2003",
-  "target_title": "Tüketicileri Koruma Yasası",
-  "target_sections": 34,
-  "cited_as": "tüketicileri koruma",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2012,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "59/2026",
-   "13/2017"
-  ],
-  "near_acts": [
-   "59/2026"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC: başlık olarak bulunamadı ama ceza cetvelinde \"16B Maddesi\" geçiyor; madde var olabilir. Elle bakılmalı."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
-  "id": "87c68adb491c",
-  "code": "cross_missing",
-  "doc": "tuzuk-587-2012",
-  "title": "Paket Tur Sözleşmelerine İlişkin Usul ve Esaslar Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-40-2003#body:16A",
-  "article": "Tüketicileri Koruma Yasası, Madde 16A",
-  "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 A maddesinin kendisine verdiği yetkiye day",
-  "theorem": "d_tuzuk_587_2012_cross_faults",
-  "shard": "tuzuk-027",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4073",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-40-2003",
-  "target_title": "Tüketicileri Koruma Yasası",
-  "target_sections": 34,
-  "cited_as": "tüketicileri koruma",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2012,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "59/2026",
-   "13/2017"
-  ],
-  "near_acts": [
-   "59/2026"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC: başlık olarak bulunamadı ama ceza cetvelinde \"16A Maddesi\" geçiyor; madde var olabilir, metin biçimi farklı. Elle bakılmalı."
-   }
-  ],
-  "verdict": "belirsiz"
  },
  {
   "id": "a0204787a033",
@@ -6420,45 +5710,6 @@
   "verdict": "kulliyat_eksik"
  },
  {
-  "id": "3c412fcb32b4",
-  "code": "cross_missing",
-  "doc": "tuzuk-705-2021",
-  "title": "Elektronik Tebliğe İlişkin Kurallar Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-27-1977#body:51A",
-  "article": "27/1977 SAYILI VERGİ USUL YASASI, Madde 51A",
-  "snippet": "4/2015 ve 50/2017 Sayılı Yasalar) Madde 51A A ltınd a Yapılan Tüzük Kuzey K ıbrı s Türk Cumhuriyeti Bakanlar Kurulu , Vergi Usul Yasası'nın 51A maddesinin (2) ' nci fıkra s ının kendis",
-  "theorem": "d_tuzuk_705_2021_cross_faults",
-  "shard": "tuzuk-032",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6605",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "target_doc": "yasa-27-1977",
-  "target_title": "27/1977 SAYILI VERGİ USUL YASASI",
-  "target_sections": 301,
-  "cited_as": "vergi usul",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2021,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "24/2025"
-  ],
-  "near_acts": [],
-  "evidence": "yalniz_tarih",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî PDF'te 51A bulunamadı; 24/2025 adayı okunmalı."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
   "id": "ecd5083b86d7",
   "code": "parent_missing",
   "doc": "tuzuk-707-1954",
@@ -7059,7 +6310,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-7-1979",
   "target_title": "7/1979 SAYILI KAMU GÖREVLİLERİ YASASI",
-  "target_sections": 140,
+  "target_sections": 141,
   "cited_as": "kamu görevlileri",
   "target_position": "son_maddeden_sonra",
   "cited_year": 2019,
@@ -7325,7 +6576,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-fasil-114",
   "target_title": "BÖLÜM 114 KOOPERATİF ŞİRKETLER YASASI",
-  "target_sections": 59,
+  "target_sections": 61,
   "cited_as": "kooperatif şirketler",
   "target_position": "numara_boslugunda",
   "cited_year": 2018,
@@ -7345,45 +6596,6 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-11",
     "note": "Atıf resmî metinde var (Tesseract): «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca». Hedef Fasıl 114'ün resmî PDF'i indirilemedi (mevzuat.gov.ct.tr sertifika zinciri); 40A'nın varlığı denetlenemedi."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
-  "id": "ec494a7d1d5d",
-  "code": "cross_missing",
-  "doc": "tuzuk-947",
-  "title": "İşyeri ve Konut Kiralama İşlemlerine İlişkin Yapılacak Tahsilat ve Ödemelerin Bankalar Aracılığıyla Yapılması Zorunluluğuna İlişkin Tüzük",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-27-1977#body:172A",
-  "article": "27/1977 SAYILI VERGİ USUL YASASI, Madde 172A",
-  "snippet": "ve 50/2017 sayılı Yasalar ) Madde 172 A (1)(b) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Vergi Usul Yasası’nın 172 A maddesinin (1)’inci fıkrasının (b) bendi",
-  "theorem": "d_tuzuk_947_cross_faults",
-  "shard": "tuzuk-041",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7137",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-27-1977",
-  "target_title": "27/1977 SAYILI VERGİ USUL YASASI",
-  "target_sections": 301,
-  "cited_as": "vergi usul",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2024,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "24/2025"
-  ],
-  "near_acts": [],
-  "evidence": "yalniz_tarih",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî PDF'te 172A bulunamadı; 24/2025 adayı okunmalı."
    }
   ],
   "verdict": "belirsiz"
@@ -7536,48 +6748,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "431fd20023e5",
-  "code": "cross_missing",
-  "doc": "tuzuk-elektronik-teblige-iliskin-kurallar-tuzugu",
-  "title": "ELEKTRONİK TEBLİĞE İLİŞKİN KURALLAR TÜZÜĞÜ",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-27-1977#body:51A",
-  "article": "27/1977 SAYILI VERGİ USUL YASASI, Madde 51A",
-  "snippet": "24/2015 ve 50/2017 sayılı Yasalar) Madde 51 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Vergi Usul Yasası'nın 51A maddesinin (2)’inci fıkrasının kendisine",
-  "theorem": "d_tuzuk_elektronik_teblige_iliskin_kurallar_tuzugu_cross_faults",
-  "shard": "tuzuk-044",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/ELEKTRONIK%20TEBLIGE%20ILISKIN%20KURALLAR%20TUZUGU.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "target_doc": "yasa-27-1977",
-  "target_title": "27/1977 SAYILI VERGİ USUL YASASI",
-  "target_sections": 301,
-  "cited_as": "vergi usul",
-  "target_position": "numara_boslugunda",
-  "cited_year": null,
-  "history_class": "tarihce_yok",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf yapan belgenin resmî PDF'i indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
-   }
-  ],
-  "verdict": "belirsiz"
  },
  {
   "id": "5e917deb6534",

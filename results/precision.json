@@ -1,15 +1,15 @@
 {
  "cross_missing": {
-  "faults": 52,
-  "judged": 51,
+  "faults": 42,
+  "judged": 41,
   "verdicts": {
-   "belirsiz": 20,
-   "bolme_hatasi": 26,
+   "belirsiz": 12,
+   "bolme_hatasi": 24,
    "cikarici_hatasi": 3,
    "gercek_hata": 2
   },
-  "precision_low": 0.039,
-  "precision_high": 0.431,
+  "precision_low": 0.049,
+  "precision_high": 0.341,
   "precision": null
  },
  "cross_repealed": {
@@ -24,9 +24,8 @@
  },
  "external_no_doc": {
   "faults": 33,
-  "judged": 33,
+  "judged": 31,
   "verdicts": {
-   "cikarici_hatasi": 2,
    "kulliyat_eksik": 31
   },
   "precision_low": 0.0,
@@ -46,15 +45,15 @@
   "precision": null
  },
  "internal_missing": {
-  "faults": 78,
-  "judged": 58,
+  "faults": 67,
+  "judged": 46,
   "verdicts": {
-   "belirsiz": 24,
-   "bolme_hatasi": 33,
+   "belirsiz": 19,
+   "bolme_hatasi": 26,
    "gercek_hata": 1
   },
-  "precision_low": 0.017,
-  "precision_high": 0.431,
+  "precision_low": 0.022,
+  "precision_high": 0.435,
   "precision": null
  },
  "internal_no_sections": {

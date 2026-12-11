@@ -5,8 +5,8 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `47c875d38c78e06b…`, API derlemesi 2026-12-11T05:04:39Z
-- Generator: `8537ba675a`, 61 shard
-- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53291, iç atıf: 5265, dış atıf: 380, dayanak atfı: 796
+- Generator: `c964a452c6`, 61 shard
+- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53373, iç atıf: 5265, dış atıf: 380, dayanak atfı: 796
 - Maddelere bölünemeyen belge: 255; atlanan: metin_yok 236, mukerrer_belge 92
 
 ## Bulgular
@@ -16,11 +16,11 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 52 | 51 | %4–43 |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 42 | 41 | %5–34 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 2 | 2 | %0–100 |
-| `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 33 | 33 | %0 |
+| `external_no_doc` | Dış atıf: “N/YYYY sayılı … Yasası” külliyatta bulunamadı | 33 | 31 | %0 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 12 | 12 | %8–42 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 78 | 58 | %2–43 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 67 | 46 | %2–44 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
 | `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 59 | 54 | %0–11 |
 
@@ -35,37 +35,34 @@ koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
 | `atif_tarihinde_yoktu` | Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu | 12 |
 | `ayni_yil` | Değişiklik atıfla aynı yılda; sıra bilinemiyor | 2 |
 | `degisiklikle_kaldirildi` | Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı | 2 |
-| `hedef_atiftan_yeni` | Atıf yapan metin hedef yasadan eski; atıf yerine geçilen eski yasaya yazılmış | 2 |
-| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 22 |
-| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 12 |
+| `hedef_atiftan_yeni` | Atıf yapan metin hedef yasadan eski; atıf yerine geçilen eski yasaya yazılmış | 1 |
+| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 14 |
+| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 11 |
 
 Komşu madde notuna göre en olası bağ koparan değişiklikler:
 
-- 32/2016 (Güvenlik Kamu Görevlileri Yasası): 2 atıf
-- 59/2026 (Tüketicileri Koruma Yasası): 2 atıf
 - 57/2017 (Motorlu Araçlarla Yolcu Ve Eşya Taşınması (Denetim) Yasası): 1 atıf
 - 23/2002 (Emeklilik Yasası): 1 atıf
 - 32/2001 (Öğretmenler Yasası): 1 atıf
-- 18/2024 (Yurt Dışında Görev Yapan Personelin Kadroları Ve Dış Görev Ö): 1 atıf
 - 64/2026 (Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası): 1 atıf
 
 ## En çok bulgu olan belgeler
 
-- `yasa-16-1976` Kıbrıs Türk Sosyal Sigortalar Yasası: 12
+- `yasa-16-1976` Kıbrıs Türk Sosyal Sigortalar Yasası: 10
 - `yasa-60-1994` Eski Eserler Yasası: 6
-- `yasa-fasil-262` Poliçeler Yasası: 5
 - `tuzuk-132-2008` Coğrafi İşaretler ve Geleneksel Özellikli Ürün Adlarının Korunması Tüzüğü: 5
 - `yasa-13-1976` Kıbrıs Türk Tabipleri Birliği Yasası: 3
 - `tuzuk-290-2016` Bankaların Sermaye Yeterliliği Standart Oranı ile Kaldıraç Standart Oranının Ölçülmesine, Değerlendirilmesine ve Diğer Yükümlülüklerine İlişkin Usul ve Esaslar Hakkında Tebliğ: 3
 - `tuzuk-619-2013` Koyun ve Keçi Cinsi Hayvanlarda Brusellozun Kontrol ve Eradikasyon Önlemlerine İlişkin Tüzük: 3
 - `yasa-11-1978` Taşınmaz Mal (Devir ve İpotek) Yasası: 2
 - `yasa-15-1962` Zorla Mal İktisabı Yasası: 2
-- `yasa-16-1987` Turizm Endüstri Teşvik Yasası: 2
 - `yasa-20-2022` 20/2022 SAYILI ORGANİZE SANAYİ BÖLGELERİ YASASI: 2
-- `yasa-29-1993` Din İşleri Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası: 2
 - `yasa-50-2000` Motorlu Araçlarla Yolcu Ve Eşya Taşınması (Denetim) Yasası: 2
-- `yasa-57-2014` 57/2014 SAYILI İNSAN HÜCRE, DOKU VE ORGAN NAKLİ İLE İLGİLİ KURALLARI DÜZENLEYEN YASA: 2
 - `yasa-9-1976` Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa: 2
+- `yasa-fasil-141` Mermer İmalâtı (Düzenleme) Yasası: 2
+- `yasa-fasil-224` Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası: 2
+- `yasa-fasil-262` Poliçeler Yasası: 2
+- `tuzuk-200-2022` Hayvansal Gıda İşletmelerinin Özel Hijyen Kuralları Tüzüğü: 2
 
 ## Lean dışı bulgular
 

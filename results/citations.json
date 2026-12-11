@@ -4395,7 +4395,7 @@
  "tuzuk-besin-maddeleri-tuzugu": {
   "title": "BESİN MADDELERİ TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 582,
+  "sections": 583,
   "articles": {
    "body:3": [
     {
@@ -4449,7 +4449,7 @@
  "tuzuk-cezaevi-tuzugu": {
   "title": "CEZAEVİ TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 152,
+  "sections": 153,
   "articles": {
    "body:83": [
     {
@@ -4604,7 +4604,7 @@
  "yasa-1-1998": {
   "title": "1/1998 SAYILI AİLE (EVLENME VE BOŞANMA) YASASI",
   "type": "yasa",
-  "sections": 48,
+  "sections": 49,
   "articles": {
    "body:13": [
     {
@@ -5569,7 +5569,7 @@
  "yasa-11-1981": {
   "title": "Kuzey Kıbrıs Türk Cumhuriyeti Cumhurbaşkanlığı Dairesi Kuruluş, Görev Ve Çalışma Esasları Yasası",
   "type": "yasa",
-  "sections": 19,
+  "sections": 20,
   "articles": {
    "body:10": [
     {
@@ -6212,7 +6212,7 @@
  "yasa-13-1976": {
   "title": "Kıbrıs Türk Tabipleri Birliği Yasası",
   "type": "yasa",
-  "sections": 48,
+  "sections": 49,
   "articles": {
    "body:3": [
     {
@@ -6542,7 +6542,7 @@
  "yasa-15-1979": {
   "title": "Güvenlik Kamu Görevlileri Yasası",
   "type": "yasa",
-  "sections": 77,
+  "sections": 84,
   "articles": {
    "body:26": [
     {
@@ -6612,42 +6612,16 @@
      "title": "Yüksek Değerlendirme Kurulu Çalışma Esasları, Tuğgeneralliğe Terfi ve Uzatma İşlemleri Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
-     "snippet": "\", Sicil notu ortalaması ile değerlendirme notunun toplamını anlatır. \"Yüksek Değerlendirme Kurulu\", Güvenlik Kamu Görevlileri Yasasının 48A maddesindeki kurulu anlatır. (1213) 121",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "32/2016",
-      "76/2009",
-      "83/2009",
-      "47/2010",
-      "59/2010",
-      "30/2012"
-     ],
-     "near_acts": [
-      "32/2016"
-     ],
-     "cited_year": 2008
+     "status": "ok",
+     "snippet": "\", Sicil notu ortalaması ile değerlendirme notunun toplamını anlatır. \"Yüksek Değerlendirme Kurulu\", Güvenlik Kamu Görevlileri Yasasının 48A maddesindeki kurulu anlatır. (1213) 121"
     },
     {
      "doc": "tuzuk-524-2008",
      "title": "Yüksek Değerlendirme Kurulu Çalışma Esasları, Tuğgeneralliğe Terfi ve Uzatma İşlemleri Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
-     "snippet": "Amaç 3. Bu Tüzüğün amacı, Güvenlik Kamu Görevlileri Yasası'nın 48A maddesi ile teşkili öngörülen Yüksek Değ",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "32/2016",
-      "76/2009",
-      "83/2009",
-      "47/2010",
-      "59/2010",
-      "30/2012"
-     ],
-     "near_acts": [
-      "32/2016"
-     ],
-     "cited_year": 2008
+     "status": "ok",
+     "snippet": "Amaç 3. Bu Tüzüğün amacı, Güvenlik Kamu Görevlileri Yasası'nın 48A maddesi ile teşkili öngörülen Yüksek Değ"
     }
    ],
    "body:76": [
@@ -7229,7 +7203,7 @@
  "yasa-16-1976": {
   "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
   "type": "yasa",
-  "sections": 157,
+  "sections": 159,
   "articles": {
    "body:4": [
     {
@@ -7436,7 +7410,7 @@
  "yasa-16-1980": {
   "title": "16/1980 SAYILI MÜCAHİTLERİN TAZMİNİ İLE GAZİLERİN HAK VE MENFAATLERİNİN BELİRLENMESİ YASASI",
   "type": "yasa",
-  "sections": 30,
+  "sections": 31,
   "articles": {
    "body:25A": [
     {
@@ -8648,7 +8622,7 @@
      "doc": "yasa-60-2010",
      "title": "60/2010 SAYILI SİGORTA HİZMETLERİ (DÜZENLEME VE DENETİM) YASASI",
      "type": "yasa",
-     "site": "body:78",
+     "site": "body:78A",
      "status": "ok",
      "snippet": "yetkisini başka bir sigorta şirketine kiralayabilir veya devredebilir. Akdedilen sözleşmeler, Pul Yasasının 4’üncü maddesine bağlı BİRİNCİ CETVEL’de belirt"
     }
@@ -9409,7 +9383,7 @@
  "yasa-2-1980": {
   "title": "Sivil Savunma Teşkilatı Personel Yasası",
   "type": "yasa",
-  "sections": 115,
+  "sections": 116,
   "articles": {
    "body:24": [
     {
@@ -11977,7 +11951,7 @@
  "yasa-24-2012": {
   "title": "Özelleştirme Yasası",
   "type": "yasa",
-  "sections": 62,
+  "sections": 63,
   "articles": {
    "body:11": [
     {
@@ -12014,7 +11988,7 @@
  "yasa-25-1985": {
   "title": "Öğretmenler Yasası",
   "type": "yasa",
-  "sections": 106,
+  "sections": 107,
   "articles": {
    "body:9": [
     {
@@ -13058,7 +13032,7 @@
  "yasa-27-1977": {
   "title": "27/1977 SAYILI VERGİ USUL YASASI",
   "type": "yasa",
-  "sections": 301,
+  "sections": 308,
   "articles": {
    "body:8": [
     {
@@ -13086,22 +13060,16 @@
      "title": "Elektronik Tebliğe İlişkin Kurallar Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "4/2015 ve 50/2017 Sayılı Yasalar) Madde 51A A ltınd a Yapılan Tüzük Kuzey K ıbrı s Türk Cumhuriyeti Bakanlar Kurulu , Vergi Usul Yasası'nın 51A maddesinin (2) ' nci fıkra s ının kendis",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "24/2025"
-     ],
-     "cited_year": 2021
+     "status": "ok",
+     "snippet": "4/2015 ve 50/2017 Sayılı Yasalar) Madde 51A A ltınd a Yapılan Tüzük Kuzey K ıbrı s Türk Cumhuriyeti Bakanlar Kurulu , Vergi Usul Yasası'nın 51A maddesinin (2) ' nci fıkra s ının kendis"
     },
     {
      "doc": "tuzuk-elektronik-teblige-iliskin-kurallar-tuzugu",
      "title": "ELEKTRONİK TEBLİĞE İLİŞKİN KURALLAR TÜZÜĞÜ",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "24/2015 ve 50/2017 sayılı Yasalar) Madde 51 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Vergi Usul Yasası'nın 51A maddesinin (2)’inci fıkrasının kendisine",
-     "history_class": "tarihce_yok"
+     "status": "ok",
+     "snippet": "24/2015 ve 50/2017 sayılı Yasalar) Madde 51 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Vergi Usul Yasası'nın 51A maddesinin (2)’inci fıkrasının kendisine"
     }
    ],
    "body:116": [
@@ -13172,13 +13140,8 @@
      "title": "İşyeri ve Konut Kiralama İşlemlerine İlişkin Yapılacak Tahsilat ve Ödemelerin Bankalar Aracılığıyla Yapılması Zorunluluğuna İlişkin Tüzük",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "ve 50/2017 sayılı Yasalar ) Madde 172 A (1)(b) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Vergi Usul Yasası’nın 172 A maddesinin (1)’inci fıkrasının (b) bendi",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "24/2025"
-     ],
-     "cited_year": 2024
+     "status": "ok",
+     "snippet": "ve 50/2017 sayılı Yasalar ) Madde 172 A (1)(b) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Vergi Usul Yasası’nın 172 A maddesinin (1)’inci fıkrasının (b) bendi"
     }
    ],
    "body:183": [
@@ -13919,7 +13882,7 @@
  "yasa-31-2009": {
   "title": "31/2009 SAYILI ŞANS OYUNLARI YASASI",
   "type": "yasa",
-  "sections": 43,
+  "sections": 44,
   "articles": {
    "body:10": [
     {
@@ -16029,7 +15992,7 @@
  "yasa-34-2007": {
   "title": "Yataklı Tedavi Kurumları Dairesi (Kuruluş Görev ve Çalışma Esasları Yasası",
   "type": "yasa",
-  "sections": 27,
+  "sections": 28,
   "articles": {
    "body:20": [
     {
@@ -17403,7 +17366,7 @@
  "yasa-39-1988": {
   "title": "Su İşleri Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 14,
+  "sections": 15,
   "articles": {
    "body:14": [
     {
@@ -18037,7 +18000,7 @@
  "yasa-40-2003": {
   "title": "Tüketicileri Koruma Yasası",
   "type": "yasa",
-  "sections": 34,
+  "sections": 39,
   "articles": {
    "body:5": [
     {
@@ -18127,17 +18090,8 @@
      "title": "Paket Tur Sözleşmelerine İlişkin Usul ve Esaslar Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 A maddesinin kendisine verdiği yetkiye day",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "59/2026",
-      "13/2017"
-     ],
-     "near_acts": [
-      "59/2026"
-     ],
-     "cited_year": 2012
+     "status": "ok",
+     "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 A maddesinin kendisine verdiği yetkiye day"
     }
    ],
    "body:16B": [
@@ -18146,17 +18100,8 @@
      "title": "Devre Tatil Sözleşmelerine İlişkin Tüzük",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 B Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 B maddesi’nin kendisine verdiği yetkiye da",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "59/2026",
-      "13/2017"
-     ],
-     "near_acts": [
-      "59/2026"
-     ],
-     "cited_year": 2012
+     "status": "ok",
+     "snippet": "3 ve 55/2010 Sayılı Yasalar) Madde 16 B Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 16 B maddesi’nin kendisine verdiği yetkiye da"
     }
    ],
    "body:19": [
@@ -18255,13 +18200,8 @@
      "title": "Reklam Denetleme Kurulu Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "03 ve 55/2010 Sayılı Yasalar) Madde 23 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tüketicileri Koruma Yasası 'nın 23A maddesinin (7)'nci fıkrasının kendisine",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "59/2026"
-     ],
-     "cited_year": 2024
+     "status": "ok",
+     "snippet": "03 ve 55/2010 Sayılı Yasalar) Madde 23 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tüketicileri Koruma Yasası 'nın 23A maddesinin (7)'nci fıkrasının kendisine"
     }
    ]
   }
@@ -18306,7 +18246,7 @@
  "yasa-41-1977": {
   "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
   "type": "yasa",
-  "sections": 100,
+  "sections": 106,
   "articles": {
    "body:39A": [
     {
@@ -20502,9 +20442,9 @@
      "doc": "yasa-fasil-341",
      "title": "Devlet Su İşleri Yasası",
      "type": "yasa",
-     "site": "body:26",
+     "site": "body:25",
      "status": "ok",
-     "snippet": "26. Maddesi 48/77 sayılı Kamu Alacaklarının Tahsili Usulü Yasanın 55. Maddesine dayanılarak o Yasa uygun olara"
+     "snippet": "öngörülen %/10 gecikme zammı da eklenerek tahsil edilir. *Yasanın 26. Maddesi 48/77 sayılı Kamu Alacaklarının Tahsili Usulü Yasanın 55. Maddesine dayanılarak o Yasa uygun olara"
     },
     {
      "doc": "yasa-fasil-342",
@@ -20606,7 +20546,7 @@
  "yasa-5-1976": {
   "title": "Seçim Ve Halkoylaması Yasası",
   "type": "yasa",
-  "sections": 237,
+  "sections": 241,
   "articles": {
    "body:9": [
     {
@@ -22327,7 +22267,7 @@
  "yasa-55-2002": {
   "title": "Yurt Dışında Görev Yapan Personelin Kadroları Ve Dış Görev Ödenekleri Yasası",
   "type": "yasa",
-  "sections": 22,
+  "sections": 23,
   "articles": {
    "body:5": [
     {
@@ -22345,16 +22285,8 @@
      "title": "Polis Örgütü Yurt Dışı Görevlendirme Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yurt Dışında Görev Yapan Personelin Kadroları ve Dış Görev Ödenekleri Yasası’nın 8A maddesinin kendisine verdiği yetkiye day",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "18/2024"
-     ],
-     "near_acts": [
-      "18/2024"
-     ],
-     "cited_year": 2015
+     "status": "ok",
+     "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yurt Dışında Görev Yapan Personelin Kadroları ve Dış Görev Ödenekleri Yasası’nın 8A maddesinin kendisine verdiği yetkiye day"
     }
    ],
    "body:14": [
@@ -22538,7 +22470,7 @@
  "yasa-57-1977": {
   "title": "Bakanlıkların Kuruluş İlkeleri Yasası",
   "type": "yasa",
-  "sections": 29,
+  "sections": 31,
   "articles": {
    "body:4": [
     {
@@ -22765,7 +22697,7 @@
  "yasa-57-2014": {
   "title": "57/2014 SAYILI İNSAN HÜCRE, DOKU VE ORGAN NAKLİ İLE İLGİLİ KURALLARI DÜZENLEYEN YASA",
   "type": "yasa",
-  "sections": 35,
+  "sections": 36,
   "articles": {
    "body:32": [
     {
@@ -22856,7 +22788,7 @@
  "yasa-59-1989": {
   "title": "Orman Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 18,
+  "sections": 19,
   "articles": {
    "body:9": [
     {
@@ -22977,7 +22909,7 @@
  "yasa-6-2009": {
   "title": "Kamu Sağlık Çalışanları Yasası",
   "type": "yasa",
-  "sections": 130,
+  "sections": 131,
   "articles": {
    "body:23": [
     {
@@ -23909,7 +23841,7 @@
  "yasa-60-2010": {
   "title": "60/2010 SAYILI SİGORTA HİZMETLERİ (DÜZENLEME VE DENETİM) YASASI",
   "type": "yasa",
-  "sections": 81,
+  "sections": 83,
   "articles": {
    "body:13": [
     {
@@ -24217,7 +24149,7 @@
  "yasa-63-2006": {
   "title": "63/2006 SAYILI YABANCILARIN ÇALIŞMA İZİNLERİ YASASI",
   "type": "yasa",
-  "sections": 27,
+  "sections": 28,
   "articles": {
    "body:7": [
     {
@@ -25922,7 +25854,7 @@
  "yasa-7-1979": {
   "title": "7/1979 SAYILI KAMU GÖREVLİLERİ YASASI",
   "type": "yasa",
-  "sections": 140,
+  "sections": 141,
   "articles": {
    "body:3": [
     {
@@ -26003,9 +25935,9 @@
      "doc": "yasa-11-1981",
      "title": "Kuzey Kıbrıs Türk Cumhuriyeti Cumhurbaşkanlığı Dairesi Kuruluş, Görev Ve Çalışma Esasları Yasası",
      "type": "yasa",
-     "site": "body:10",
+     "site": "body:10A",
      "status": "ok",
-     "snippet": "l Danışman istihdam edilebilir. Sözleşmeli Personelin İstihdamı 10 A. Cumhurbaşkanı, Kamu Görevlileri Yasasının 6'ıncı maddesi kuralları çerçevesinde ve her yı"
+     "snippet": "10 A. Cumhurbaşkanı, Kamu Görevlileri Yasasının 6'ıncı maddesi kuralları çerçevesinde ve her yı"
     },
     {
      "doc": "yasa-11-1990",
@@ -29176,7 +29108,7 @@
  "yasa-7-2008": {
   "title": "Hayvanların ve İşletmelerin Tanımlanması ve Kaydı Yasası",
   "type": "yasa",
-  "sections": 16,
+  "sections": 17,
   "articles": {
    "body:5": [
     {
@@ -29472,7 +29404,7 @@
  "yasa-73-2007": {
   "title": "Sosyal Güvenlik Yasası",
   "type": "yasa",
-  "sections": 160,
+  "sections": 162,
   "articles": {
    "body:5": [
     {
@@ -30116,7 +30048,7 @@
  "yasa-83-2007": {
   "title": "Gemilerle İlgili Harçlar ve Ücretler Yasası",
   "type": "yasa",
-  "sections": 36,
+  "sections": 37,
   "articles": {
    "body:9": [
     {
@@ -30192,10 +30124,8 @@
      "title": "Turizm Endüstri Teşvik Yasası",
      "type": "yasa",
      "site": "body:16",
-     "status": "kirik",
-     "snippet": "2012 (K) Bu Yasanın 37A maddesi uyarınca alınacak idari para cezaları; 31/2012 (L) Gemilerle İlgili Harçlar ve Ücretler Yasasının 29A maddesi 83/2007 uyarınca alınacak harçla",
-     "history_class": "hedef_atiftan_yeni",
-     "cited_year": 1987
+     "status": "ok",
+     "snippet": "2012 (K) Bu Yasanın 37A maddesi uyarınca alınacak idari para cezaları; 31/2012 (L) Gemilerle İlgili Harçlar ve Ücretler Yasasının 29A maddesi 83/2007 uyarınca alınacak harçla"
     }
    ],
    "body:32": [
@@ -31044,7 +30974,7 @@
  "yasa-fasil-114": {
   "title": "BÖLÜM 114 KOOPERATİF ŞİRKETLER YASASI",
   "type": "yasa",
-  "sections": 59,
+  "sections": 61,
   "articles": {
    "body:3": [
     {
@@ -31321,7 +31251,7 @@
  "yasa-fasil-144": {
   "title": "FASIL 144 ALKOLLÜ İÇKİLER SATIŞ YASASI",
   "type": "yasa",
-  "sections": 26,
+  "sections": 27,
   "articles": {
    "body:26": [
     {
@@ -31411,7 +31341,7 @@
  "yasa-fasil-154": {
   "title": "BÖLÜM 154 CEZA YASASI",
   "type": "yasa",
-  "sections": 379,
+  "sections": 390,
   "articles": {
    "body:4": [
     {
@@ -35658,7 +35588,7 @@
  "yasa-fasil-96": {
   "title": "Yollar ve Binalar Düzenleme Yasası",
   "type": "yasa",
-  "sections": 27,
+  "sections": 28,
   "articles": {
    "body:2": [
     {
