@@ -2830,215 +2830,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "f4999f19bdb8",
-  "code": "parent_missing",
-  "doc": "tuzuk-1036-2023",
-  "title": "Serbest Liman ve Bölge İşletme İzni Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Serbest Liman ve Bölge İşletme İzni Tüzüğü",
-  "theorem": "d_tuzuk_1036_2023_parent_faults",
-  "shard": "tuzuk-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6942",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 1036 3354 Sayı : 1037"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «SERBEST LİMAN VE BÖLGE YASASI (26/1983, …) 5'inci, 19'uncu ve 36'ncı Madde Altında»; 26/1983 külliyatta var (yasa-26-1983), eşleştirilememiş."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
-  "id": "aa8aa471e2f9",
-  "code": "parent_missing",
-  "doc": "tuzuk-1084-2024",
-  "title": "Ateşli Silahlar Ruhsat ve Harçların Belirlenmesi Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Ateşli Silahlar Ruhsat ve Harçların Belirlenmesi Tüzüğü",
-  "theorem": "d_tuzuk_1084_2024_parent_faults",
-  "shard": "tuzuk-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7160",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 1084"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "ec68c90f5a08",
-  "code": "parent_missing",
-  "doc": "tuzuk-1085-2024",
-  "title": "Kamu Görevlileri Sınav Harçları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Kamu Görevlileri Sınav Harçları Tüzüğü",
-  "theorem": "d_tuzuk_1085_2024_parent_faults",
-  "shard": "tuzuk-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7161",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 269 Sayfa : 1395 KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE 28 Aralık 2024, Cumartesi KKTC Devlet Basımevinde bas"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Belge tüzük değil: resmî dosyanın başı Resmî Gazete kapak bildirisi («BİLDİRİ Resmi Gazete'nin bu sayısı aşağıdaki Ek'leri ihtiva etmektedir»); tüzük metni ayrıştırılamamış."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "ff2c8b7b5db0",
-  "code": "parent_missing",
-  "doc": "tuzuk-1107-2024",
-  "title": "Tarım Dairesi, İthalat ve İhracat Denetimleri, Ön İzin ve Bitki Pasaportu Verilmesi Bitki Sağlık Sertifikası Düzenlenmesi Kayıt İşlemleri ve Bitki Sağlığı Denetimleri Karşılığında Alınacak Ücretler ve Harçlar (değ) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Tarım Dairesi, İthalat ve İhracat Denetimleri, Ön İzin ve Bitki Pasaportu Verilmesi Bitki Sağlık Sertifikası Düzenlenmesi Kayıt İşlemleri ve Bitki Sağlığı Denet",
-  "theorem": "d_tuzuk_1107_2024_parent_faults",
-  "shard": "tuzuk-003",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7181",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
- },
- {
-  "id": "846fe927e538",
-  "code": "parent_missing",
-  "doc": "tuzuk-1111-2024",
-  "title": "2025 Taşınmaz Mal Vergisi Vergi Miktarları ve Vergi Oranları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "2025 Taşınmaz Mal Vergisi Vergi Miktarları ve Vergi Oranları Tüzüğü",
-  "theorem": "d_tuzuk_1111_2024_parent_faults",
-  "shard": "tuzuk-003",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7186",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "API'den metin alınamadı."
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî taranmış PDF, Tesseract OCR: «TAŞINMAZ MAL VERGİSİ YASASI (50/1995 …) Bakanlar Kurulu, Taşınmaz Mal Vergisi Yasası'nın … maddesinin (2)'nci fıkrasının» — PDF taranmış, API'de metin yok."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "6036a3402dd6",
-  "code": "parent_missing",
-  "doc": "tuzuk-1114-2024",
-  "title": "Yurttaşlık Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Yurttaşlık Tüzüğü",
-  "theorem": "d_tuzuk_1114_2024_parent_faults",
-  "shard": "tuzuk-003",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7189",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 1114"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "bce1d14fdbcc",
-  "code": "parent_missing",
-  "doc": "tuzuk-1120-2024",
-  "title": "Tasdik Memurları Tarafından Kullanıma Hazır Hale Getirilecek Belgeler Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Tasdik Memurları Tarafından Kullanıma Hazır Hale Getirilecek Belgeler Tüzüğü",
-  "theorem": "d_tuzuk_1120_2024_parent_faults",
-  "shard": "tuzuk-003",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7192",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 1120"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «TASDİK MEMURLARI YASASI (54/2024 Sayılı Yasa) Madde 18 Altında Yapılan Tüzük»; 54/2024 külliyatta var (yasa-54-2024), eşleştirilememiş."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
   "id": "8df9d3c495bc",
   "code": "cross_missing",
   "doc": "tuzuk-114-2019",
@@ -3768,40 +3559,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "eea5563ba53b",
-  "code": "parent_missing",
-  "doc": "tuzuk-207-2026",
-  "title": "Motorlu Araçlar Mal Zararlarına İlişkin Yükümlülükler Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Motorlu Araçlar Mal Zararlarına İlişkin Yükümlülükler Tüzüğü",
-  "theorem": "d_tuzuk_207_2026_parent_faults",
-  "shard": "tuzuk-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7461",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 207 Yürürlükten Kaldırma R.G.65 27.03.2025 EKIII A.E272 Yürürlüğe Giriş 6. 7. ÜÇÜNCÜ KISIM Son Kurallar Bu Tüzük "
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî taranmış PDF, Tesseract OCR: «MOTORLU ARAÇLAR (ÜÇÜNCÜ ŞAHIS SİGORTASI) YASASI … Madde 4 Altında Yapılan Tüzük» — ilk sayfalar taranmış, API metni yalnızca son sayfa."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
   "id": "518ca6d006dc",
   "code": "internal_missing",
   "doc": "tuzuk-212-2005",
@@ -3836,40 +3593,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "9d64d58c7175",
-  "code": "internal_beyond",
-  "doc": "tuzuk-218-2021",
-  "title": "İçme Suyu ve Sirai Suyun Kullanımı Dağıtımı ve Hak Sahipliği ile Ücret Tarifelerinin Saptanması ve Tahsiline İlişkin Kurallar (Değ)Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:4",
-  "target": "body:7",
-  "article": "Madde 7",
-  "snippet": "Yürürlüğe Giriş Uygulama | 4. Bu Tüzüğünün 7’inci maddesinin (4)’üncü fıkrasının (B) bendi",
-  "theorem": "d_tuzuk_218_2021_internal_faults",
-  "shard": "tuzuk-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6524",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Belediyeler 7. (1) Ana depolara, Belediyelerin kullanımlarındaki depolara ve/veya Tarafın»"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Değişiklik metni (başlıkta '(Değ)'): resmî metin «aşağıdaki yeni 7'nci madde konmak suretiyle değiştirilir; 7. (1) …»; 'Bu Tüzüğünün 7'inci maddesi' esas metnin yeni 7. maddesi."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
   "id": "0b7d1490a24f",
   "code": "parent_missing",
   "doc": "tuzuk-219-2021",
@@ -3902,25 +3625,6 @@
    }
   ],
   "verdict": "ocr_hatasi"
- },
- {
-  "id": "fa8b00676c0b",
-  "code": "parent_missing",
-  "doc": "tuzuk-225-2023",
-  "title": "2023 Yargıç Yetkileri ve Ağır Ceza Mahkemelerinin Tazminatla İlgili Yetkileri Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "2023 Yargıç Yetkileri ve Ağır Ceza Mahkemelerinin Tazminatla İlgili Yetkileri Tüzüğü",
-  "theorem": "d_tuzuk_225_2023_parent_faults",
-  "shard": "tuzuk-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6839",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
  },
  {
   "id": "e89468c9c08c",
@@ -4311,40 +4015,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "7c07caaa2d71",
-  "code": "parent_missing",
-  "doc": "tuzuk-304-2006",
-  "title": "Vakıflar İdaresi ve Bağlı İşletmelerinin Satınalma, İhale ve İnşaat Hizmetleri Temin Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Vakıflar İdaresi ve Bağlı İşletmelerinin Satınalma, İhale ve İnşaat Hizmetleri Temin Tüzüğü",
-  "theorem": "d_tuzuk_304_2006_parent_faults",
-  "shard": "tuzuk-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4309",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý: 304 VAKýFLAR ÖRGÜTÜ VE DIN iÞL :Ri DAiRESi (Kuruluþ, Görev ve Çalýþma Esa: ýlarý) YASASý (73/1991,51/1992,32/1993,"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «VAKIFLAR ÖRGÜTÜ VE DİN İŞLERİ DAİRESİ (…) YASASI (73/1991, …) Madde 23 Altında Tüzük»; 73/1991 külliyatta var (yasa-73-1991), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "afbea3e3add2",
   "code": "cross_missing",
   "doc": "tuzuk-316-2005",
@@ -4423,40 +4093,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "126d260f1ec0",
-  "code": "parent_missing",
-  "doc": "tuzuk-326-2006",
-  "title": "KKTC Yükseköğretim Kurumları Öğrenci Kayıt ve Kabul Koşulları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "KKTC Yükseköğretim Kurumları Öğrenci Kayıt ve Kabul Koşulları Tüzüğü",
-  "theorem": "d_tuzuk_326_2006_parent_faults",
-  "shard": "tuzuk-014",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4312",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK CUl'1HURÝYETÝ A RESMI GAZ]~TE Sayý 97 EK III 2 Haziran, 2006 TEBLÝÐ VE ÝLAN) ;,.ý\\R Sayý: 326 KUZEY KI"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «KUZEY KIBRIS TÜRK CUMHURİYETİ YÜKSEKÖĞRETİM YASASI 65/2005 sayılı Yasa 11(1)(E) ve 37'nci Madde altında Tüzük (metin bozuk kodlamalı ama okunuyor)»; 65/2005 külliyatta var (yasa-65-2005), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "e9a8a8148eb3",
   "code": "parent_missing",
   "doc": "tuzuk-326-2013",
@@ -4491,31 +4127,35 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "698eaea67cf0",
-  "code": "parent_missing",
-  "doc": "tuzuk-328-2024",
-  "title": "Kuzey Kıbrıs Türk Cumhuriyeti Devleti Güvenlik Kuvvetleri Komutanlığı Sağlık Yeteneği Tüzüğü",
+  "id": "c8d481f35208",
+  "code": "cross_missing",
+  "doc": "tuzuk-33-2009",
+  "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
   "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Kuzey Kıbrıs Türk Cumhuriyeti Devleti Güvenlik Kuvvetleri Komutanlığı Sağlık Yeteneği Tüzüğü",
-  "theorem": "d_tuzuk_328_2024_parent_faults",
+  "site": "body:3",
+  "target": "tuzuk-104-2008#body:20",
+  "article": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü, Madde 20",
+  "snippet": "anır. Bu fıkra uyarınca taksitlendirilen internet sağlayıcıları için ,bu Tüzüğün 20’nci maddesinin (5)’inci fıkra kuralları uygu",
+  "theorem": "d_tuzuk_33_2009_cross_faults",
   "shard": "tuzuk-014",
   "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7008",
-  "text_method": "pypdf",
+  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4086",
+  "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: GÜVENLøK KUVVETLERø KOMUTANLIöI SAöLIK YETENEöø TÜZÜöÜ øÇøNDEKøLER BÖLÜM KONU SA"
-   }
+  "target_doc": "tuzuk-104-2008",
+  "target_title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü",
+  "target_sections": 4,
+  "cited_as": "esas metin",
+  "target_position": "son_maddeden_sonra",
+  "cited_year": 2009,
+  "history_class": "ayni_yil",
+  "candidate_acts": [
+   "tuzuk-33-2009",
+   "tuzuk-178-2009"
   ],
-  "verdict": "ocr_hatasi"
+  "near_acts": [],
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "762eb5f1931c",
@@ -4747,40 +4387,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "3eb586300360",
-  "code": "parent_missing",
-  "doc": "tuzuk-381-2006",
-  "title": "2006 Yargıç Yetkileri ve Ağır Ceza Mahkemelerinin Tazminatla İlgili Yetki Miktarını Düzenleyen Tüzük",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "2006 Yargıç Yetkileri ve Ağır Ceza Mahkemelerinin Tazminatla İlgili Yetki Miktarını Düzenleyen Tüzük",
-  "theorem": "d_tuzuk_381_2006_parent_faults",
-  "shard": "tuzuk-017",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4318",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK cuý\\IHURÝYETÝ ~ RESMI GAZ:E:TE EK III TEBLj:Ð VE tLANL/JlR 28 Haziran, 2006 MAJ!lXEKELER YASAS :1: 9/1"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «MAHKEMELER YASASI (9/1976, …) … Madde altında yapılan Tüzük … Anayasası'nın 154'üncü maddesi»; 9/1976 külliyatta var (yasa-9-1976), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "1a0f404a935b",
   "code": "internal_missing",
   "doc": "tuzuk-39-2002",
@@ -4925,40 +4531,6 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-11",
     "note": "Resmî başlıkta dayanak açık: «AVUKATLAR YASASI 14 A Maddesi Uyarınca Yapılan Tüzük … Fasıl 2 Avukatlar Yasası'nın 14 A maddesi»; Fasıl 2 külliyatta var (yasa-fasil-2), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "c060c8ff0431",
-  "code": "parent_missing",
-  "doc": "tuzuk-411-2006",
-  "title": "Telekomünikasyon Dairesi, Geniş Band Kablosuz Erişim Hizmetleri Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Telekomünikasyon Dairesi, Geniş Band Kablosuz Erişim Hizmetleri Tüzüğü",
-  "theorem": "d_tuzuk_411_2006_parent_faults",
-  "shard": "tuzuk-018",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4320",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý: 411 ; TELSi4 TELGRAF YASASý (Fasýý 307 ve 11/1970, 251 1\"974, 37/1976'\\le'S/1986 Sayýlý Yasalar) '\" , ---'~ \\--:-:"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «TELSİZ TELGRAF YASASI (Fasıl 307 ve …) Madde 6.(1) Altında Yapılan Tüzük»; Fasıl 307 külliyatta var (yasa-fasil-307), eşleştirilememiş."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5135,116 +4707,6 @@
   "verdict": "gercek_hata"
  },
  {
-  "id": "0d26c062f322",
-  "code": "parent_missing",
-  "doc": "tuzuk-432-2023",
-  "title": "Lefkoşa Türk Belediyesi Belediye Hizmet Resmi Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Lefkoşa Türk Belediyesi Belediye Hizmet Resmi Tüzüğü",
-  "theorem": "d_tuzuk_432_2023_parent_faults",
-  "shard": "tuzuk-019",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6869",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE EK III TEBLİĞ VE İLANLAR Sayı : 121 9 Haziran, 2023 (1193) Sayı : 432"
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî taranmış PDF, Tesseract OCR: «Belediyeler Yasası'nın 85'inci ve 133'üncü maddelerinin kendisine verdiği yetki» — PDF taranmış, API'de metin yok."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "ecbd150f9240",
-  "code": "cross_missing",
-  "doc": "tuzuk-433-2014",
-  "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul, Devam-Devamsızlık (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:3",
-  "target": "tuzuk-351-2021#body:20",
-  "article": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul Devam-Deva, Madde 20",
-  "snippet": "21’inci madde konmak suretiyle değiştirilir: “Tekrar Kayıt Madde 21. Bu Tüzüğün 20’nci maddesi uyarınca kaydı silinen öğrenci,",
-  "theorem": "d_tuzuk_433_2014_cross_faults",
-  "shard": "tuzuk-019",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5294",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "tuzuk-351-2021",
-  "target_title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul Devam-Devamsızlık (Değ) Tüzüğü",
-  "target_sections": 4,
-  "cited_as": "esas metin",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 2014,
-  "history_class": "tarihce_yok",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "2014 tarihli değişiklik tüzüğünün «Bu Tüzüğün 20'nci maddesi» atfı esas metne; ama esas metin 2021 tarihli tuzuk-351-2021'e bağlanmış. 2014 metni 2021 tüzüğünü değiştiremez: esas eşleştirmesi yanlış (generator: esas metin değişiklikten yeni olamaz)."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "f2ffe0b11b64",
-  "code": "parent_missing",
-  "doc": "tuzuk-433-2022",
-  "title": "D Sınıfı Akaryakıtın Nakliyesi İthali Depolanmasının Düzenlenmesi Muhafaza Edilmesi Satışı ve Gaz Tüplerinin Denetlenmesi (Değ) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "D Sınıfı Akaryakıtın Nakliyesi İthali Depolanmasının Düzenlenmesi Muhafaza Edilmesi Satışı ve Gaz Tüplerinin Denetlenmesi (Değ) Tüzüğü",
-  "theorem": "d_tuzuk_433_2022_parent_faults",
-  "shard": "tuzuk-019",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6689",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 433"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «AKARYAKIT (DEPOLAMA, NAKLİYE VE SATIŞ) YASASI (33/1977, …) Madde 9 … Altında Yapılan Tüzük»; 33/1977 külliyatta var (yasa-33-1977), eşleştirilememiş."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
   "id": "01b76fada2c4",
   "code": "external_no_doc",
   "doc": "tuzuk-435-2008",
@@ -5294,40 +4756,6 @@
     "model": "tools/triage.py@cc77e8965f",
     "date": "2026-12-10",
     "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 435 FİNANSAL KİRALAMA YASASI (45/2007) Madde 17(2) Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 45/2007 sayılı Finansal Kiralama Yasası’n"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "e0822ecef1db",
-  "code": "parent_missing",
-  "doc": "tuzuk-437-2006",
-  "title": "Kuzey Kıbrıs Türk Cumhuriyeti Hava Sporları Federasyonu Geçici Kuruluş Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Kuzey Kıbrıs Türk Cumhuriyeti Hava Sporları Federasyonu Geçici Kuruluş Tüzüğü",
-  "theorem": "d_tuzuk_437_2006_parent_faults",
-  "shard": "tuzuk-019",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4324",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: .1. Sayý: 437 BEDEN EÐÝTÝMÝ VE SPOR YASASý (67/1999 sayýlý Yasa) . Bakanlar KtD\"ulu,67/1999 sayýlý Beden Eaitimi ve Spor"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «BEDEN EĞİTİMİ VE SPOR YASASI (67/1999 sayılı Yasa)»; 67/1999 külliyatta var (yasa-67-1999), eşleştirilememiş."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5499,40 +4927,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "1c46d677367c",
-  "code": "parent_missing",
-  "doc": "tuzuk-461-2006",
-  "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Motorlu Taşıt Araçları Yaş Sınırlandırılması Tüzüğü",
-  "theorem": "d_tuzuk_461_2006_parent_faults",
-  "shard": "tuzuk-021",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4328",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý:461 DIÞ TÝcARET (DÜZENLEME VE DENETÝM) YASASý (12/1983,46/1990 ve 22/1996 SayýlýYasalar) 4(2) ve 8 Altýnda YapýlanT"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «DIŞ TİCARET (DÜZENLEME VE DENETİM) YASASI (12/1983, …) 4(2) ve 8 Altında Yapılan Tüzük»; 12/1983 külliyatta var (yasa-12-1983), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "fc79d90c5281",
   "code": "external_no_doc",
   "doc": "tuzuk-463-2026",
@@ -5609,40 +5003,6 @@
     "model": "tools/triage.py@cc77e8965f",
     "date": "2026-12-10",
     "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 469 MOTORLU ARACLAR VE YOL TRAFİK YASASI (12/1975,42/1975,40/1976,6/1977,24/1979,39/1982,50/1982,37/1985,40/1986,66/1987, 59/1988,64/1988,66/1988,59/1990,"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "05709894dd50",
-  "code": "parent_missing",
-  "doc": "tuzuk-470-2006",
-  "title": "Sivil Savunma Teşkilat Başkanlığı Lojman Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Sivil Savunma Teşkilat Başkanlığı Lojman Tüzüğü",
-  "theorem": "d_tuzuk_470_2006_parent_faults",
-  "shard": "tuzuk-021",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4330",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý:470 siviý SAVUNMA TEÞKiLATý PERSONEL YASASý (2/1980, 8/1982, 15/1982, 11/1984, 40/1984, 34/1986, 53/1987, 35/1988, "
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «SİVİL SAVUNMA TEŞKİLATI PERSONEL YASASI (2/1980, …) Madde 4 Altında Yapılan Tüzük»; 2/1980 külliyatta var (yasa-2-1980), eşleştirilememiş."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5787,33 +5147,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "742bc649e123",
-  "code": "parent_missing",
-  "doc": "tuzuk-487-2021",
-  "title": "Yenilenebilir Enerji (Uygulama ve Denetim) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Yenilenebilir Enerji (Uygulama ve Denetim) Tüzüğü",
-  "theorem": "d_tuzuk_487_2021_parent_faults",
-  "shard": "tuzuk-022",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6582",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 487"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
   "id": "604ddcb209c7",
   "code": "parent_missing",
   "doc": "tuzuk-487-2024",
@@ -5843,40 +5176,6 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-11",
     "note": "Resmî başlıkta dayanak açık: «AVUKATLAR YASASI (Fasıl 2, 42/1961, …) Baro Konseyi, Avukatlar Yasasının 24'üncü maddesi»; Fasıl 2 külliyatta var (yasa-fasil-2), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "c40a1edeed2a",
-  "code": "parent_missing",
-  "doc": "tuzuk-488-2006",
-  "title": "Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen Tüzük",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen Tüzük",
-  "theorem": "d_tuzuk_488_2006_parent_faults",
-  "shard": "tuzuk-022",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4331",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý: 138 EK III 18 Aðustos, 2006 TEBLÝÐ VE ÝLANLAR Sayý: 488 AKARYAKýT (DEPOLAMA, NAKLÝYE VE SATIÞ) YASASý (33/1977,56/"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî adı «Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü»; bir değişiklik tüzüğü ve başlıkta dayanak da açık: «AKARYAKIT (DEPOLAMA, NAKLİYE VE SATIŞ) YASASI (33/1977, …) Madde 9»."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5960,40 +5259,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "265936c87c17",
-  "code": "parent_missing",
-  "doc": "tuzuk-497-2006",
-  "title": "Lisanslı Harita Kadastro Mühendislik Büroları ve Şirketleri Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Lisanslı Harita Kadastro Mühendislik Büroları ve Şirketleri Tüzüğü",
-  "theorem": "d_tuzuk_497_2006_parent_faults",
-  "shard": "tuzuk-023",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4335",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý LÝsANSLI HARÝTA KADASTRO MÜHENDÝSLÝK BÜROLARý VE ÞÝRKETLERÝYASASý (5812006) (Madde 4 (2), II (3), 14ve 17) KKTC Bak"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «LİSANSLI HARİTA KADASTRO MÜHENDİSLİK BÜROLARI VE ŞİRKETLERİ YASASI (58/2006) (Madde 4 (2), 11 (3), 14 ve 17)»; 58/2006 külliyatta var (yasa-58-2006), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "448fbe7e3cd2",
   "code": "parent_missing",
   "doc": "tuzuk-504-2020",
@@ -6016,33 +5281,6 @@
     "model": "tools/triage.py@cc77e8965f",
     "date": "2026-12-10",
     "note": "Kural: tüzük metni okunamaz ya da boş. Baş: $5$ù7,50$\u000f\u0003*(/øù7ø50(\u00039(\u00037$6$5,0\u0003)$$/ø<(7/(5ø1ø1\u0003 \u0003'(67(./(10(6ø\u0003<$6$6,\u0003\u0003 \u0014\u0019\u0012\u0015\u0013\u0014"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "6dc165cda396",
-  "code": "parent_missing",
-  "doc": "tuzuk-505-2020",
-  "title": "Ar-Ge Kapsamındaki Teknogirişim Sermayesi Desteği Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Ar-Ge Kapsamındaki Teknogirişim Sermayesi Desteği Tüzüğü",
-  "theorem": "d_tuzuk_505_2020_parent_faults",
-  "shard": "tuzuk-023",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6411",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: .ÕVD\u0003øVLP\u0003 \u0014\u0011 %X\u0003 7]N\u000f\u0003 $U\u0010*H\u0003 .DSVDPÕQGDNL\u0003 7HNQRJLULúLP\u0003 6HUPD\\HVL\u0003 'HVWH÷L "
    }
   ],
   "verdict": "ocr_hatasi"
@@ -6382,108 +5620,6 @@
   "consolidated_through": null,
   "verdicts": [],
   "verdict": null
- },
- {
-  "id": "cf4379f249b4",
-  "code": "parent_missing",
-  "doc": "tuzuk-552-2006",
-  "title": "Basın Kartı Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Basın Kartı Tüzüğü",
-  "theorem": "d_tuzuk_552_2006_parent_faults",
-  "shard": "tuzuk-025",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4339",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý 552 ENFORMASYON DAIRESI (KURULUÞ, GÖREV VE ÇALIÞMA ESASLARI) YASASý (46/1988, 58/1991 Sayýlý Yasalar) (Madde 5) KKT"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «ENFORMASYON DAIRESI (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI (46/1988, 58/1991 Sayılı Yasalar) (Madde 5)»; 46/1988 külliyatta var (yasa-46-1988), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "5726536fbac8",
-  "code": "parent_missing",
-  "doc": "tuzuk-557-2006",
-  "title": "2006 Bakanlıklara Bağlı Daireler Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "2006 Bakanlıklara Bağlı Daireler Tüzüğü",
-  "theorem": "d_tuzuk_557_2006_parent_faults",
-  "shard": "tuzuk-026",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4340",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "API'den metin alınamadı."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «BAKANLIKLARIN KURULUŞ İLKELERİ YASASI (57/1977, …) 4 Altında Tüzük»; 57/1977 külliyatta var (yasa-57-1977), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "4b727c6b019b",
-  "code": "parent_missing",
-  "doc": "tuzuk-561-2006",
-  "title": "2006 Sağlık Kurumları Ücretler Tarifesi Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "2006 Sağlık Kurumları Ücretler Tarifesi Tüzüğü",
-  "theorem": "d_tuzuk_561_2006_parent_faults",
-  "shard": "tuzuk-026",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4342",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Esas Tüzüğün 2. Esas Tüzük 6'ncı maddesinin (2)'nci fıkrası 6'ncı kaldırılmak ve yerine aşağıdaki yeni (2)'nci fıkra Maddesinin konmak suretiyle değiştirilir. D"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî metin bir değişiklik tüzüğü: «Esas Tüzük 6'ncı maddesinin (2)'nci fıkrası kaldırılmak ve yerine … konmak suretiyle değiştirilir»; değişiklik metninden dayanak beklenmemeli."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "6f542d9076aa",
@@ -7039,40 +6175,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "297a6ffff479",
-  "code": "parent_missing",
-  "doc": "tuzuk-657-2022",
-  "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme ve Sınav Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme ve Sınav Tüzüğü",
-  "theorem": "d_tuzuk_657_2022_parent_faults",
-  "shard": "tuzuk-030",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6715",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: & $Z'(,\u0019OT) ,V%Z \u0019V*+VZ \u0005\"-(-$-X\u0007Z O) .Z. ZN\u0019$!X%\u0019Z +\u0019+$\u0019(!\u0006Z/\u0019+\u0019+!Z \u0005\u0013 \u0017\u0016\u0017\bZ\u0012 \u0017\u0017\u0012\u0007Z\u0010\u0014 \u0017\u0017\u0015\u0007Z\u0016 \u0010 \u0015ZK7Z \u0010 \u0010 \u0017Z+0LW>WZ/0G0>"
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî metin (pdftotext/soffice): metin font kodlaması nedeniyle okunamıyor (resmî PDF'te de)."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
   "id": "407b62839927",
   "code": "cross_missing",
   "doc": "tuzuk-663-2015",
@@ -7154,40 +6256,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "336867e05c79",
-  "code": "parent_missing",
-  "doc": "tuzuk-675-2021",
-  "title": "Üremeye Yardımcı Tedavi Merkezleri ve Üremeye Yardımcı Tedavi Yöntemleri (Değ) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Üremeye Yardımcı Tedavi Merkezleri ve Üremeye Yardımcı Tedavi Yöntemleri (Değ) Tüzüğü",
-  "theorem": "d_tuzuk_675_2021_parent_faults",
-  "shard": "tuzuk-030",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6601",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 675 İNSAN HÜÇRE , DOKU VE ORGAN NAKLİ İLE İLGİLİ KURALLARI DÜZENLEYEN YASA Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî metin (pdftotext/soffice): «İnsan Hücre, Doku ve Organ Nakli ile İlgili Kuralları Düzenleyen Yasa'nın 32'nci maddesi» — dayanak açık, ad eşleştirmesi başarısız."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "5751ae8658b9",
   "code": "parent_missing",
   "doc": "tuzuk-677-2024",
@@ -7217,87 +6285,6 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-10",
     "note": "Resmî metin (pdftotext/soffice): metin font kodlaması nedeniyle okunamıyor (resmî PDF'te de)."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "edfd1ef00abd",
-  "code": "parent_missing",
-  "doc": "tuzuk-679-2023",
-  "title": "Sınıflama Sisteminin Uygulanması Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Sınıflama Sisteminin Uygulanması Tüzüğü",
-  "theorem": "d_tuzuk_679_2023_parent_faults",
-  "shard": "tuzuk-031",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6898",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 679"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "cb6367bfed02",
-  "code": "parent_missing",
-  "doc": "tuzuk-681-2023",
-  "title": "Deprem ve Doğal Afet Değerlendirme ve İzleme Komisyonunun Çalışma Usul ve Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Deprem ve Doğal Afet Değerlendirme ve İzleme Komisyonunun Çalışma Usul ve Esasları Tüzüğü",
-  "theorem": "d_tuzuk_681_2023_parent_faults",
-  "shard": "tuzuk-031",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6900",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 681"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "329434a27720",
-  "code": "parent_missing",
-  "doc": "tuzuk-682-2023",
-  "title": "Ücret Tarifeleri Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Ücret Tarifeleri Tüzüğü",
-  "theorem": "d_tuzuk_682_2023_parent_faults",
-  "shard": "tuzuk-031",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6901",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 682"
    }
   ],
   "verdict": "ocr_hatasi"
@@ -7433,33 +6420,6 @@
   "verdict": "kulliyat_eksik"
  },
  {
-  "id": "1a4b9844b964",
-  "code": "parent_missing",
-  "doc": "tuzuk-705-2006",
-  "title": "2007 Av ve Yabani Kuşları Koruma Ruhsat ve Harçlarını Belirleyen Tüzük",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "2007 Av ve Yabani Kuşları Koruma Ruhsat ve Harçlarını Belirleyen Tüzük",
-  "theorem": "d_tuzuk_705_2006_parent_faults",
-  "shard": "tuzuk-032",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4361",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 705 AV VE YABANİ KUŞLARI KORUMA (DEĞİŞİKLİK) YASASI (Fasıl 65, 29/78, 31/85, 54/88, 23/92, 1/96, 3/2000) Madde 5(5) altında Yapılan Tüzük Kuzey Kıbrıs Tür"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "3c412fcb32b4",
   "code": "cross_missing",
   "doc": "tuzuk-705-2021",
@@ -7497,40 +6457,6 @@
    }
   ],
   "verdict": "belirsiz"
- },
- {
-  "id": "bf2ffc01ef2f",
-  "code": "parent_missing",
-  "doc": "tuzuk-706-2006",
-  "title": "2007 Ateşli Silahlar Ruhsat ve Harçlarının Yeniden Belirlenmesi Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "2007 Ateşli Silahlar Ruhsat ve Harçlarının Yeniden Belirlenmesi Tüzüğü",
-  "theorem": "d_tuzuk_706_2006_parent_faults",
-  "shard": "tuzuk-032",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4362",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 706 ATEŞLİ SİLAHLAR (DEĞİŞİKLİK) YASASI (Fası! 57,11/59,85/63,12/70,27/74,3/79,23/82,32/85,7/89,15/92, 2/96,2/00) Madde 4(4), 7(3)(A)(B), 9(4), 11(1), 15("
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «ATEŞLİ SİLAHLAR (DEĞİŞİKLİK) YASASI (Fasıl 57, 11/59, …) Madde 4(4) … Altında Tüzük»; Fasıl 57 külliyatta var (yasa-fasil-57), eşleştirilememiş."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "ecd5083b86d7",
@@ -7742,40 +6668,6 @@
   "verdict": "kulliyat_eksik"
  },
  {
-  "id": "bf3ae58ce64b",
-  "code": "parent_missing",
-  "doc": "tuzuk-740-2024",
-  "title": "Hukuk Muhakemeleri Usul Tüzüğü (Değişiiklik No.2) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Hukuk Muhakemeleri Usul Tüzüğü (Değişiiklik No.2) Tüzüğü",
-  "theorem": "d_tuzuk_740_2024_parent_faults",
-  "shard": "tuzuk-034",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7099",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 740 38 Cilt n Sayfa 323 R.G.Ek lil 27. 1.87 R.G. EkW 15. 1.88 A.E.26 R.G. Ek lll 27.1.89 A.E.48 R.G. EkUI 24.6.90"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî metin (pdftotext/soffice): «Anayasası'nın 154'üncü maddesi ile 1976 Mahkemeler Yasası'nın 81'inci maddesinin verdiği yetki» — dayanak açık; değişiklik tüzüğü, beklenti/eşleşme hatası."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "2ad0b3782fbf",
   "code": "external_no_doc",
   "doc": "tuzuk-744-2010",
@@ -7935,40 +6827,6 @@
     "model": "tools/triage.py@cc77e8965f",
     "date": "2026-12-10",
     "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 756 MOTORLU ARAÇLAR VE YOL TRAFİK YASASI Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yas"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "95d8fc4cadfc",
-  "code": "internal_beyond",
-  "doc": "tuzuk-756-2019",
-  "title": "Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:3",
-  "target": "body:7",
-  "article": "Madde 7",
-  "snippet": "cak olan gerçek veya tüzel kişi veya kooperatif şirket adına kayıtlı, bu Tüzüğün 7'nci maddesinde belirtilen niteliklere sahip",
-  "theorem": "d_tuzuk_756_2019_internal_faults",
-  "shard": "tuzuk-035",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6240",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: eğiştirilir. “(b) Şoför Okulu çalıştıracak olan gerçek veya tüzel kişi veya kooperatif şirket adına kayıtlı, bu Tüzüğün 7'nci maddesinde bel"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Değişiklik metni (başlıkta 'Değişiklik' yok): resmî metin «Esas Tüzük, 4'üncü maddesinin … değiştirilir. “(b) … bu Tüzüğün 7'nci maddesinde belirtilen niteliklere”» — atıf esas metne."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -8565,365 +7423,6 @@
   "verdict": "kulliyat_eksik"
  },
  {
-  "id": "70bb6a2a3415",
-  "code": "parent_missing",
-  "doc": "tuzuk-950-2022",
-  "title": "Metroloji (Ölçü ve Ölçü Aletleri Damgalama) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Metroloji (Ölçü ve Ölçü Aletleri Damgalama) Tüzüğü",
-  "theorem": "d_tuzuk_950_2022_parent_faults",
-  "shard": "tuzuk-041",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6766",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE EK III TEBLİĞ VE İLANLAR Sayı : 279 3"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "a2de5aa365e7",
-  "code": "parent_missing",
-  "doc": "tuzuk-951-2022",
-  "title": "Metroloji (Ölçü ve Ölçü Aletlerinin İthalat ve İhracatında Uygulanacak İşlemlere Dair) Tüzük",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Metroloji (Ölçü ve Ölçü Aletlerinin İthalat ve İhracatında Uygulanacak İşlemlere Dair) Tüzük",
-  "theorem": "d_tuzuk_951_2022_parent_faults",
-  "shard": "tuzuk-041",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6767",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: 0(752/2-ø\u0003 g/dh\u00039(\u0003g/dh\u0003$/(7/(5ø <$6$6, \u0016\u0017\u0012\u0015\u0013\u0014\u0017\u0003VD\\ÕOÕ\u0003<DVD 0DGGH\u0003\u0014\u0015 $OWÕQGD\u0003<DS"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "cf455bbb854a",
-  "code": "parent_missing",
-  "doc": "tuzuk-952-2022",
-  "title": "Metroloji (Ölçü ve Ölçü Aletlerinin İzlenebilirliği) Tüzük",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Metroloji (Ölçü ve Ölçü Aletlerinin İzlenebilirliği) Tüzük",
-  "theorem": "d_tuzuk_952_2022_parent_faults",
-  "shard": "tuzuk-041",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6768",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: 0(752/2-ø\u0003 g/dh\u00039(\u0003g/dh\u0003$/(7/(5ø <$6$6, \u0016\u0017\u0012\u0015\u0013\u0014\u0017\u0003VD\\ÕOÕ\u0003<DVD 0DGGH\u0003\u001b\u0003 \u0015 $OWÕQGD\u0003<"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "321fbd6df9e7",
-  "code": "parent_missing",
-  "doc": "tuzuk-953-2022",
-  "title": "Metroloji (Ölçü ve Ölçü Aletlerinin Piyasa Gözetimi ve Denetimi) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Metroloji (Ölçü ve Ölçü Aletlerinin Piyasa Gözetimi ve Denetimi) Tüzüğü",
-  "theorem": "d_tuzuk_953_2022_parent_faults",
-  "shard": "tuzuk-041",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6769",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: 0(752/2-ø\u0003 g/dh\u00039(\u0003g/dh\u0003$/(7/(5ø <$6$6, \u0016\u0017\u0012\u0015\u0013\u0014\u0017\u0003VD\\ÕOÕ\u0003<DVD 0DGGH\u0003 \u0016 YH\u0003\u0014 $OWÕQG"
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF'in metin katmanı bozuk font kodlamalı; başlık okunamıyor."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "ab18a4a15013",
-  "code": "parent_missing",
-  "doc": "tuzuk-954-2022",
-  "title": "Metroloji (Ölçü ve Ölçü Aletleri Tamir ve Ayar) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Metroloji (Ölçü ve Ölçü Aletleri Tamir ve Ayar) Tüzüğü",
-  "theorem": "d_tuzuk_954_2022_parent_faults",
-  "shard": "tuzuk-041",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6770",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: \u0017\u001b\u0012\u0014 \u001a\u001a\u0003 \u0003 \u0019 \u0003 %X\u0003 PDGGHQLQ\u0003 \u0016 \u0003 YH\u0003 \u0017 ¶QF\u0003 IÕNUDODUÕQGD\u0003 EHOLUWLOHQ\u0003 QXPXQH\u0003 "
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "8da6a4f14f2b",
-  "code": "parent_missing",
-  "doc": "tuzuk-955-2022",
-  "title": "Metroloji (Ölçü ve Ölçü Aletleri Muayene) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Metroloji (Ölçü ve Ölçü Aletleri Muayene) Tüzüğü",
-  "theorem": "d_tuzuk_955_2022_parent_faults",
-  "shard": "tuzuk-042",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6771",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: \u0015 ¶QFL\u0003 IÕNUDVÕQGD\u0003 EHOLUWLOHQ\u0003 GXUXPODU\u0003 LoLQ\u0003 LVH\u0003 VRUXúWXUPD\u0003 VRQXoODQÕQFD\\D\u0003"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "796f73a05772",
-  "code": "parent_missing",
-  "doc": "tuzuk-956-2022",
-  "title": "Metroloji (Ölçü ve Ölçü Aletleri Tip Onay Belgesi) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Metroloji (Ölçü ve Ölçü Aletleri Tip Onay Belgesi) Tüzüğü",
-  "theorem": "d_tuzuk_956_2022_parent_faults",
-  "shard": "tuzuk-042",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6772",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: 0(752/2-ø\u0003 g/dh\u00039(\u0003g/dh\u0003$/(7/(5ø <$6$6, \u0016\u0017\u0012\u0015\u0013\u0014\u0017\u0003VD\\ÕOÕ\u0003<DVD 0DGGH\u0003\u001a $OWÕQGD\u0003<DSÕ"
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF'in metin katmanı bozuk font kodlamalı («0(752/2-ø g/dh9(g…»); başlık okunamıyor."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "b0960e17651c",
-  "code": "parent_missing",
-  "doc": "tuzuk-957-2022",
-  "title": "Metroloji (Uygunluk Değerlendirme Kuruluşları) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Metroloji (Uygunluk Değerlendirme Kuruluşları) Tüzüğü",
-  "theorem": "d_tuzuk_957_2022_parent_faults",
-  "shard": "tuzuk-042",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6773",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: hdh1&h\u0003.,6,0\u0003 6RQ\u0003.XUDOODU\u0003 \u0003 7LFDUHWWH\u0003 .XOODQÕOPD\\DQ\u0003 gOo\u0003YH\u0003gOo\u0003 $OHWOHUL\u0003 "
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "5ee31607d09f",
-  "code": "parent_missing",
-  "doc": "tuzuk-964-2025",
-  "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü",
-  "theorem": "d_tuzuk_964_2025_parent_faults",
-  "shard": "tuzuk-042",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7360",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE EK III TEBLİĞ VE İLANLAR Sayı : 230 21 Kasım, 2025 (3719) Sayı : 964"
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî taranmış PDF, Tesseract OCR: «Fasıl 302 sayılı Telekomünikasyon Servisi Yasası'nın 43'üncü maddesinin verdiği yetki» — PDF taranmış, API'de metin yok."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "9d83807e82e0",
-  "code": "parent_missing",
-  "doc": "tuzuk-965-2025",
-  "title": "Şüpheli İşlem Kriterleri İle Şüpheli İşlem Bildirim Usul ve Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Şüpheli İşlem Kriterleri İle Şüpheli İşlem Bildirim Usul ve Esasları Tüzüğü",
-  "theorem": "d_tuzuk_965_2025_parent_faults",
-  "shard": "tuzuk-042",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7361",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 965 3758"
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
-  "id": "825060b9b0b5",
-  "code": "parent_missing",
-  "doc": "tuzuk-966-2025",
-  "title": "Sigorta Aktüerlerinin Çalışma Esaslarına İlişkin Tüzük",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Sigorta Aktüerlerinin Çalışma Esaslarına İlişkin Tüzük",
-  "theorem": "d_tuzuk_966_2025_parent_faults",
-  "shard": "tuzuk-042",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7362",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 966"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «SİGORTA HİZMETLERİ (DÜZENLEME VE DENETİM) YASASI (60/2010, …) Madde 60 Altında Yapılan Tüzük»; 60/2010 külliyatta var (yasa-60-2010), eşleştirilememiş."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
-  "id": "db374f5bc58b",
-  "code": "parent_missing",
-  "doc": "tuzuk-967-2025",
-  "title": "Sigorta Şirketleri ve Reasürans Şirketlerinin Kuruluş ve Çalışma Esaslarını Düzenleyen Tüzük",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Sigorta Şirketleri ve Reasürans Şirketlerinin Kuruluş ve Çalışma Esaslarını Düzenleyen Tüzük",
-  "theorem": "d_tuzuk_967_2025_parent_faults",
-  "shard": "tuzuk-042",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7363",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 967"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «SİGORTA HİZMETLERİ (DÜZENLEME VE DENETİM) YASASI (60/2010, …) Madde 13 Altında Yapılan Tüzük»; 60/2010 külliyatta var (yasa-60-2010), eşleştirilememiş."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
   "id": "0030b88ae44b",
   "code": "parent_missing",
   "doc": "tuzuk-adli-eczacilik-tuzugu",
@@ -9034,40 +7533,6 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-10",
     "note": "Resmî metin (pdftotext/soffice): «Anayasanın 95’inci maddesinin (2)’nci fıkrası ile 94’üncü maddesinin (1)’inci fıkrası gereğince» — İçtüzüğün dayanağı Anayasa; yasa beklentisi yanlış."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "834ca45dec38",
-  "code": "parent_missing",
-  "doc": "tuzuk-duzeltme",
-  "title": "2007 Ateşli Silahlar Ruhsat ve Harçlarının Yeniden Belirlenmesi Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "2007 Ateşli Silahlar Ruhsat ve Harçlarının Yeniden Belirlenmesi Tüzüğü",
-  "theorem": "d_tuzuk_duzeltme_parent_faults",
-  "shard": "tuzuk-044",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4363",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: ![logo: Republic of Northern Cyprus] KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE Sayı : 209 EK III 15 Aralık, 2006 TEBLİĞ"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Belge tüzük değil, Resmî Gazete düzeltme ilanı: «DÜZELTME … A.E 706 ile yayımlanan 2007 Ateşli Silahlar … Tüzüğü'nün … 3'üncü maddesi»; dayanak yasası beklenmemeli."
    }
   ],
   "verdict": "cikarici_hatasi"

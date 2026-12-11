@@ -404,9 +404,9 @@
    "id": "tuzuk-104-2008",
    "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 1,
    "out": 1,
-   "broken_in": 0
+   "broken_in": 1
   },
   {
    "id": "tuzuk-1040-2020",
@@ -830,6 +830,14 @@
    "type": "tuzuk",
    "in": 0,
    "out": 2,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-117-2009",
+   "title": "Akaryakıt İstasyonlarının Niteliklerini Düzenleme Tüzüğü",
+   "type": "tuzuk",
+   "in": 1,
+   "out": 0,
    "broken_in": 0
   },
   {
@@ -3849,6 +3857,14 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-296-2012",
+   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-296-2016",
    "title": "Organ Naklinin İşleyişine İlişkin Usul ve Esasları Düzenleyen (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -4025,6 +4041,14 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-308-2013",
+   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-309-2009",
    "title": "Serbest Liman ve Bölge Resmi Tarife Ücretleri (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -4051,6 +4075,14 @@
   {
    "id": "tuzuk-312-2020",
    "title": "Sosyal Yardımlar (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-313-2008",
+   "title": "2008 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -4289,6 +4321,14 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-329-2005",
+   "title": "2005 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta ( Değişiklik ) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-329-2016",
    "title": "Numara Taşınabilirliği Tüzüğü",
    "type": "tuzuk",
@@ -4309,7 +4349,7 @@
    "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -4703,14 +4743,6 @@
    "in": 0,
    "out": 1,
    "broken_in": 0
-  },
-  {
-   "id": "tuzuk-351-2021",
-   "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul Devam-Devamsızlık (Değ) Tüzüğü",
-   "type": "tuzuk",
-   "in": 1,
-   "out": 0,
-   "broken_in": 1
   },
   {
    "id": "tuzuk-351-2024",
@@ -5337,6 +5369,14 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-403-2008",
+   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 2,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-403-2015",
    "title": "Güzel Sanatlarla İlgili Derneklere Yardım (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -5733,7 +5773,7 @@
    "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul, Devam-Devamsızlık (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 3,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -5958,6 +5998,14 @@
    "type": "tuzuk",
    "in": 0,
    "out": 2,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-447-2011",
+   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
    "broken_in": 0
   },
   {
@@ -6379,6 +6427,14 @@
   {
    "id": "tuzuk-474-2025",
    "title": "Yerel İşgücü istihdamının Desteklenmesi (Değişiklik No.2) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-475-2005",
+   "title": "2005 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -7579,6 +7635,14 @@
   {
    "id": "tuzuk-55-2015",
    "title": "Telsiz Telgraf (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-550-2007",
+   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -9673,6 +9737,14 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-695-2015",
+   "title": "Akaryakıt İstasyonlarının Niteliklerini Düzenleme (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-696-2012",
    "title": "Akaryakıt Satışı ve İştigali (Denetim Düzenleme) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -9803,6 +9875,14 @@
   {
    "id": "tuzuk-701-2012",
    "title": "İlan, Reklam ve Levha (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-702-2009",
+   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -11147,6 +11227,14 @@
   {
    "id": "tuzuk-785-2010",
    "title": "Götürü Usülde Vergilendirme Esas ve Kıstasları (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-785-2014",
+   "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -12969,6 +13057,14 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-943-2018",
+   "title": "2000 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-943-2026",
    "title": "İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -14028,7 +14124,7 @@
    "id": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
    "title": "GENEL TARIM SİGORTASI FONU BİTKİSEL ÜRETİM ZORUNLU SİGORTA TÜZÜĞÜ",
    "type": "tuzuk",
-   "in": 0,
+   "in": 12,
    "out": 3,
    "broken_in": 0
   },
@@ -22079,6 +22175,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-296-2012",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-296-2016",
    "target": "yasa-57-2014",
    "count": 1,
@@ -22217,6 +22319,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-308-2013",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-309-2009",
    "target": "yasa-26-1983",
    "count": 1,
@@ -22243,6 +22351,12 @@
   {
    "source": "tuzuk-312-2020",
    "target": "yasa-72-1989",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-313-2008",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
    "count": 1,
    "broken": 0
   },
@@ -22439,6 +22553,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-329-2005",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-329-2016",
    "target": "yasa-6-2012",
    "count": 1,
@@ -22449,6 +22569,12 @@
    "target": "yasa-25-1985",
    "count": 1,
    "broken": 0
+  },
+  {
+   "source": "tuzuk-33-2009",
+   "target": "tuzuk-104-2008",
+   "count": 1,
+   "broken": 1
   },
   {
    "source": "tuzuk-33-2009",
@@ -23279,6 +23405,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-403-2008",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
+   "count": 2,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-403-2015",
    "target": "yasa-19-1986",
    "count": 1,
@@ -23586,12 +23718,6 @@
   },
   {
    "source": "tuzuk-433-2014",
-   "target": "tuzuk-351-2021",
-   "count": 1,
-   "broken": 1
-  },
-  {
-   "source": "tuzuk-433-2014",
    "target": "yasa-50-1989",
    "count": 1,
    "broken": 0
@@ -23779,6 +23905,12 @@
   {
    "source": "tuzuk-446-2018",
    "target": "yasa-37-2012",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-447-2011",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
    "count": 1,
    "broken": 0
   },
@@ -24139,6 +24271,12 @@
   {
    "source": "tuzuk-474-2025",
    "target": "yasa-34-1993",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-475-2005",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
    "count": 1,
    "broken": 0
   },
@@ -25207,6 +25345,12 @@
   {
    "source": "tuzuk-55-2015",
    "target": "yasa-11-1970",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-550-2007",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
    "count": 1,
    "broken": 0
   },
@@ -26903,6 +27047,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-695-2015",
+   "target": "tuzuk-117-2009",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-696-2012",
    "target": "yasa-33-1977",
    "count": 1,
@@ -27001,6 +27151,12 @@
   {
    "source": "tuzuk-701-2012",
    "target": "yasa-fasil-50",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-702-2009",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
    "count": 1,
    "broken": 0
   },
@@ -28063,6 +28219,12 @@
   {
    "source": "tuzuk-785-2010",
    "target": "yasa-24-1982",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-785-2014",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
    "count": 1,
    "broken": 0
   },
@@ -29527,6 +29689,12 @@
   {
    "source": "tuzuk-943-2007",
    "target": "yasa-13-1971",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-943-2018",
+   "target": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
    "count": 1,
    "broken": 0
   },

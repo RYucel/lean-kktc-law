@@ -60,12 +60,11 @@ def d_tuzuk_4_2017 : Instr :=
     sections := Sec.s_tuzuk_4_2017,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-fasil-54", 5017)],
+    parentRefs := [],
     crossRefs := [("baslangic", "yasa-fasil-54", Sec.s_yasa_fasil_54, "body:13", 12)] }
 
 theorem d_tuzuk_4_2017_internal_faults : internalFaults d_tuzuk_4_2017 = [] := by decide
 theorem d_tuzuk_4_2017_external_faults : externalFaults docIndex d_tuzuk_4_2017 = [] := by decide
-theorem d_tuzuk_4_2017_parent_faults : parentFaults docIndex d_tuzuk_4_2017 = [] := by decide
 theorem d_tuzuk_4_2017_numbering : orderFaults d_tuzuk_4_2017 = [] := by decide
 theorem d_tuzuk_4_2017_repealed_refs : repealedRefs d_tuzuk_4_2017 = [] := by decide
 theorem d_tuzuk_4_2017_cross_faults : crossFaults d_tuzuk_4_2017 = [] := by decide
@@ -263,12 +262,14 @@ def d_tuzuk_403_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:11", "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t", Sec.s_tuzuk_genel_tarim_sigortasi_fonu_bitkisel_uretim_zorunlu_sigorta_t, "body:3", 2), ("body:12", "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t", Sec.s_tuzuk_genel_tarim_sigortasi_fonu_bitkisel_uretim_zorunlu_sigorta_t, "body:7", 6)] }
 
 theorem d_tuzuk_403_2008_internal_faults : internalFaults d_tuzuk_403_2008 = [] := by decide
 theorem d_tuzuk_403_2008_external_faults : externalFaults docIndex d_tuzuk_403_2008 = [] := by decide
 theorem d_tuzuk_403_2008_numbering : orderFaults d_tuzuk_403_2008 = [] := by decide
 theorem d_tuzuk_403_2008_repealed_refs : repealedRefs d_tuzuk_403_2008 = [] := by decide
+theorem d_tuzuk_403_2008_cross_faults : crossFaults d_tuzuk_403_2008 = [] := by decide
+theorem d_tuzuk_403_2008_cross_repealed : crossRepealed d_tuzuk_403_2008 = [] := by decide
 
 /-- Güzel Sanatlarla İlgili Derneklere Yardım (Değişiklik) Tüzüğü -/
 def d_tuzuk_403_2015 : Instr :=
@@ -776,12 +777,11 @@ def d_tuzuk_411_2006 : Instr :=
     sections := Sec.s_tuzuk_411_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_411_2006_internal_faults : internalFaults d_tuzuk_411_2006 = [] := by decide
 theorem d_tuzuk_411_2006_external_faults : externalFaults docIndex d_tuzuk_411_2006 = [] := by decide
-theorem d_tuzuk_411_2006_parent_faults : parentFaults docIndex d_tuzuk_411_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_411_2006_numbering : orderFaults d_tuzuk_411_2006 = [] := by decide
 theorem d_tuzuk_411_2006_repealed_refs : repealedRefs d_tuzuk_411_2006 = [] := by decide
 

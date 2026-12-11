@@ -96,12 +96,14 @@ def d_tuzuk_785_2014 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:3", "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t", Sec.s_tuzuk_genel_tarim_sigortasi_fonu_bitkisel_uretim_zorunlu_sigorta_t, "body:7", 6)] }
 
 theorem d_tuzuk_785_2014_internal_faults : internalFaults d_tuzuk_785_2014 = [] := by decide
 theorem d_tuzuk_785_2014_external_faults : externalFaults docIndex d_tuzuk_785_2014 = [] := by decide
 theorem d_tuzuk_785_2014_numbering : orderFaults d_tuzuk_785_2014 = [] := by decide
 theorem d_tuzuk_785_2014_repealed_refs : repealedRefs d_tuzuk_785_2014 = [] := by decide
+theorem d_tuzuk_785_2014_cross_faults : crossFaults d_tuzuk_785_2014 = [] := by decide
+theorem d_tuzuk_785_2014_cross_repealed : crossRepealed d_tuzuk_785_2014 = [] := by decide
 
 /-- Kuzey Kıbrıs Türk Cumhuriyeti Kickboks ve Muaythai Federasyonu Tüzüğü -/
 def d_tuzuk_785_2021 : Instr :=

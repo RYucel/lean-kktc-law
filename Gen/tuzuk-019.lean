@@ -614,12 +614,11 @@ def d_tuzuk_432_2023 : Instr :=
     sections := Sec.s_tuzuk_432_2023,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_432_2023_internal_faults : internalFaults d_tuzuk_432_2023 = [] := by decide
 theorem d_tuzuk_432_2023_external_faults : externalFaults docIndex d_tuzuk_432_2023 = [] := by decide
-theorem d_tuzuk_432_2023_parent_faults : parentFaults docIndex d_tuzuk_432_2023 = [("baslik", "")] := by decide
 theorem d_tuzuk_432_2023_numbering : orderFaults d_tuzuk_432_2023 = [] := by decide
 theorem d_tuzuk_432_2023_repealed_refs : repealedRefs d_tuzuk_432_2023 = [] := by decide
 
@@ -661,13 +660,13 @@ def d_tuzuk_433_2014 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "tuzuk-351-2021", Sec.s_tuzuk_351_2021, "body:20", 4), ("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
+    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
 
 theorem d_tuzuk_433_2014_internal_faults : internalFaults d_tuzuk_433_2014 = [] := by decide
 theorem d_tuzuk_433_2014_external_faults : externalFaults docIndex d_tuzuk_433_2014 = [] := by decide
 theorem d_tuzuk_433_2014_numbering : orderFaults d_tuzuk_433_2014 = [] := by decide
 theorem d_tuzuk_433_2014_repealed_refs : repealedRefs d_tuzuk_433_2014 = [] := by decide
-theorem d_tuzuk_433_2014_cross_faults : crossFaults d_tuzuk_433_2014 = [("body:3", "tuzuk-351-2021", "body:20")] := by decide
+theorem d_tuzuk_433_2014_cross_faults : crossFaults d_tuzuk_433_2014 = [] := by decide
 theorem d_tuzuk_433_2014_cross_repealed : crossRepealed d_tuzuk_433_2014 = [] := by decide
 
 /-- D Sınıfı Akaryakıtın Nakliyesi İthali Depolanmasının Düzenlenmesi Muhafaza Edilmesi Satışı ve Gaz Tüplerinin Denetlenmesi (Değ) Tüzüğü -/
@@ -676,12 +675,11 @@ def d_tuzuk_433_2022 : Instr :=
     sections := Sec.s_tuzuk_433_2022,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_433_2022_internal_faults : internalFaults d_tuzuk_433_2022 = [] := by decide
 theorem d_tuzuk_433_2022_external_faults : externalFaults docIndex d_tuzuk_433_2022 = [] := by decide
-theorem d_tuzuk_433_2022_parent_faults : parentFaults docIndex d_tuzuk_433_2022 = [("baslik", "")] := by decide
 theorem d_tuzuk_433_2022_numbering : orderFaults d_tuzuk_433_2022 = [] := by decide
 theorem d_tuzuk_433_2022_repealed_refs : repealedRefs d_tuzuk_433_2022 = [] := by decide
 
@@ -737,12 +735,11 @@ def d_tuzuk_434_2022 : Instr :=
     sections := Sec.s_tuzuk_434_2022,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-8-2009", 4794)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_434_2022_internal_faults : internalFaults d_tuzuk_434_2022 = [] := by decide
 theorem d_tuzuk_434_2022_external_faults : externalFaults docIndex d_tuzuk_434_2022 = [] := by decide
-theorem d_tuzuk_434_2022_parent_faults : parentFaults docIndex d_tuzuk_434_2022 = [] := by decide
 theorem d_tuzuk_434_2022_numbering : orderFaults d_tuzuk_434_2022 = [] := by decide
 theorem d_tuzuk_434_2022_repealed_refs : repealedRefs d_tuzuk_434_2022 = [] := by decide
 
@@ -871,12 +868,11 @@ def d_tuzuk_437_2006 : Instr :=
     sections := Sec.s_tuzuk_437_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_437_2006_internal_faults : internalFaults d_tuzuk_437_2006 = [] := by decide
 theorem d_tuzuk_437_2006_external_faults : externalFaults docIndex d_tuzuk_437_2006 = [] := by decide
-theorem d_tuzuk_437_2006_parent_faults : parentFaults docIndex d_tuzuk_437_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_437_2006_numbering : orderFaults d_tuzuk_437_2006 = [] := by decide
 theorem d_tuzuk_437_2006_repealed_refs : repealedRefs d_tuzuk_437_2006 = [] := by decide
 

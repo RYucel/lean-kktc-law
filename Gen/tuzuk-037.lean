@@ -428,12 +428,11 @@ def d_tuzuk_825_2023 : Instr :=
     sections := Sec.s_tuzuk_825_2023,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-34-1993", 4372)],
+    parentRefs := [],
     crossRefs := [("baslangic", "yasa-34-1993", Sec.s_yasa_34_1993, "body:8", 7)] }
 
 theorem d_tuzuk_825_2023_internal_faults : internalFaults d_tuzuk_825_2023 = [] := by decide
 theorem d_tuzuk_825_2023_external_faults : externalFaults docIndex d_tuzuk_825_2023 = [] := by decide
-theorem d_tuzuk_825_2023_parent_faults : parentFaults docIndex d_tuzuk_825_2023 = [] := by decide
 theorem d_tuzuk_825_2023_numbering : orderFaults d_tuzuk_825_2023 = [] := by decide
 theorem d_tuzuk_825_2023_repealed_refs : repealedRefs d_tuzuk_825_2023 = [] := by decide
 theorem d_tuzuk_825_2023_cross_faults : crossFaults d_tuzuk_825_2023 = [] := by decide
@@ -569,12 +568,11 @@ def d_tuzuk_83_2021 : Instr :=
     sections := Sec.s_tuzuk_83_2021,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-11-2013", 3816)],
+    parentRefs := [],
     crossRefs := [("baslangic", "yasa-11-2013", Sec.s_yasa_11_2013, "body:4", 3)] }
 
 theorem d_tuzuk_83_2021_internal_faults : internalFaults d_tuzuk_83_2021 = [] := by decide
 theorem d_tuzuk_83_2021_external_faults : externalFaults docIndex d_tuzuk_83_2021 = [] := by decide
-theorem d_tuzuk_83_2021_parent_faults : parentFaults docIndex d_tuzuk_83_2021 = [] := by decide
 theorem d_tuzuk_83_2021_numbering : orderFaults d_tuzuk_83_2021 = [] := by decide
 theorem d_tuzuk_83_2021_repealed_refs : repealedRefs d_tuzuk_83_2021 = [] := by decide
 theorem d_tuzuk_83_2021_cross_faults : crossFaults d_tuzuk_83_2021 = [] := by decide
@@ -908,12 +906,11 @@ def d_tuzuk_84_2021 : Instr :=
     sections := Sec.s_tuzuk_84_2021,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-19-1986", 4003)],
+    parentRefs := [],
     crossRefs := [("metin", "yasa-19-1986", Sec.s_yasa_19_1986, "body:15", 14)] }
 
 theorem d_tuzuk_84_2021_internal_faults : internalFaults d_tuzuk_84_2021 = [] := by decide
 theorem d_tuzuk_84_2021_external_faults : externalFaults docIndex d_tuzuk_84_2021 = [] := by decide
-theorem d_tuzuk_84_2021_parent_faults : parentFaults docIndex d_tuzuk_84_2021 = [] := by decide
 theorem d_tuzuk_84_2021_numbering : orderFaults d_tuzuk_84_2021 = [] := by decide
 theorem d_tuzuk_84_2021_repealed_refs : repealedRefs d_tuzuk_84_2021 = [] := by decide
 theorem d_tuzuk_84_2021_cross_faults : crossFaults d_tuzuk_84_2021 = [] := by decide

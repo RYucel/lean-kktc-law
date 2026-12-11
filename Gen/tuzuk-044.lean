@@ -128,12 +128,11 @@ def d_tuzuk_duzeltme : Instr :=
     sections := Sec.s_tuzuk_duzeltme,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_duzeltme_internal_faults : internalFaults d_tuzuk_duzeltme = [] := by decide
 theorem d_tuzuk_duzeltme_external_faults : externalFaults docIndex d_tuzuk_duzeltme = [] := by decide
-theorem d_tuzuk_duzeltme_parent_faults : parentFaults docIndex d_tuzuk_duzeltme = [("baslik", "")] := by decide
 theorem d_tuzuk_duzeltme_numbering : orderFaults d_tuzuk_duzeltme = [] := by decide
 theorem d_tuzuk_duzeltme_repealed_refs : repealedRefs d_tuzuk_duzeltme = [] := by decide
 

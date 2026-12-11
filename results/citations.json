@@ -4036,6 +4036,46 @@
    ]
   }
  },
+ "tuzuk-104-2008": {
+  "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama Tüzüğü",
+  "type": "tuzuk",
+  "sections": 4,
+  "articles": {
+   "body:20": [
+    {
+     "doc": "tuzuk-33-2009",
+     "title": "Telekominikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "kirik",
+     "snippet": "anır. Bu fıkra uyarınca taksitlendirilen internet sağlayıcıları için ,bu Tüzüğün 20’nci maddesinin (5)’inci fıkra kuralları uygu",
+     "history_class": "ayni_yil",
+     "candidate_acts": [
+      "tuzuk-33-2009",
+      "tuzuk-178-2009"
+     ],
+     "cited_year": 2009
+    }
+   ]
+  }
+ },
+ "tuzuk-117-2009": {
+  "title": "Akaryakıt İstasyonlarının Niteliklerini Düzenleme Tüzüğü",
+  "type": "tuzuk",
+  "sections": 11,
+  "articles": {
+   "body:5": [
+    {
+     "doc": "tuzuk-695-2015",
+     "title": "Akaryakıt İstasyonlarının Niteliklerini Düzenleme (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:8",
+     "status": "ok",
+     "snippet": "rının minimum parsel büyüklüğü, yola minimum cephe ve kavşak mesafesi bu Tüzüğün 5'inci maddesinde saptanmış olan miktarların %5"
+    }
+   ]
+  }
+ },
  "tuzuk-154-2012": {
   "title": "Kamu Taşımacılığında Kullanılan Motorlu Araçların Sağ Tarafında Bulunan Kapıların Manuel Tehlike Çıkış Kapısı Olarak Kullanımı Tüzüğü",
   "type": "tuzuk",
@@ -4091,25 +4131,6 @@
      "site": "body:4",
      "status": "ok",
      "snippet": "aklı şamandıra ile avcılık faaliyetinde bulunulmalıdır. (1695) Ancak bu Tüzüğün 6'ncı maddesinin (S)'inci fıkrası uyarınca on"
-    }
-   ]
-  }
- },
- "tuzuk-351-2021": {
-  "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul Devam-Devamsızlık (Değ) Tüzüğü",
-  "type": "tuzuk",
-  "sections": 4,
-  "articles": {
-   "body:20": [
-    {
-     "doc": "tuzuk-433-2014",
-     "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul, Devam-Devamsızlık (Değişiklik) Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:3",
-     "status": "kirik",
-     "snippet": "21’inci madde konmak suretiyle değiştirilir: “Tekrar Kayıt Madde 21. Bu Tüzüğün 20’nci maddesi uyarınca kaydı silinen öğrenci,",
-     "history_class": "tarihce_yok",
-     "cited_year": 2014
     }
    ]
   }
@@ -4448,6 +4469,117 @@
      "site": "body:28",
      "status": "ok",
      "snippet": "üşebilirler. Yargılama süreci sonuçlanmış hükümlülerle görüşmeler ise bu Tüzüğün 119’uncu madde kurallarına göre gerçekleştirilir."
+    }
+   ]
+  }
+ },
+ "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t": {
+  "title": "GENEL TARIM SİGORTASI FONU BİTKİSEL ÜRETİM ZORUNLU SİGORTA TÜZÜĞÜ",
+  "type": "tuzuk",
+  "sections": 25,
+  "articles": {
+   "body:3": [
+    {
+     "doc": "tuzuk-403-2008",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:11",
+     "status": "ok",
+     "snippet": "11. Bu Tüzüğün 3’ üncü maddesinin (5)’ inci fıkrasındaki başvur"
+    }
+   ],
+   "body:7": [
+    {
+     "doc": "tuzuk-403-2008",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:12",
+     "status": "ok",
+     "snippet": "12. (1) Bu Tüzüğün 7’inci maddesinin (6),(7) ve (8)’inci fıkraları"
+    },
+    {
+     "doc": "tuzuk-475-2005",
+     "title": "2005 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "n yayınlandığı tarihten önce askıya alınan köyler için Askı köylerine bu Tüzüğün 7'nci maddesinin (8)'nci fıkrasının sadece Yap"
+    },
+    {
+     "doc": "tuzuk-785-2014",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "i 26’nci madde eklenmek suretiyle değiştirilir. Ek İtiraz Süresi 26. Bu Tüzüğün 7’inci Maddesinin (8)’inci fıkrası itiraz tarih"
+    }
+   ],
+   "body:10": [
+    {
+     "doc": "tuzuk-296-2012",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "19. 2012 yılı için yapılacak 2011-2012 dönemi tahıl ürünü alımlarında bu Tüzüğün 10’uncu maddesinin (2)’nci fıkrasının (a) bendi"
+    },
+    {
+     "doc": "tuzuk-308-2013",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "20. 2013 yılı için yapılacak 2012-2013 dönemi tahıl ürünü alımlarında bu Tüzüğün 10’uncu maddesinin (2)’nci fıkrasının (a) bendi"
+    },
+    {
+     "doc": "tuzuk-329-2005",
+     "title": "2005 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta ( Değişiklik ) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "sinti | 1. 2005 yılı için yapılacak 2004-2005 tahıl ürünü alımlarında bu Tüzüğün 10'uncu maddesinin (2)'nci fıkrasının (a) bendi"
+    },
+    {
+     "doc": "tuzuk-447-2011",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "18. 2011 yılı için yapılacak 2010-2011 dönemi tahıl ürünü alımlarında bu Tüzüğün 10’uncu maddesinin (2)’nci fıkrasının (a) bendi"
+    },
+    {
+     "doc": "tuzuk-550-2007",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "(1) 2007 yılı için yapılacak 2006-2007 dönemi tahıl ürünü alımlarında bu Tüzüğün 10'uncu maddesinin (2)'inci fıkrasının (a) bendi"
+    },
+    {
+     "doc": "tuzuk-702-2009",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "(1) 2009 yılı için yapılacak 2008-2009 dönemi tahıl ürünü alımlarında bu Tüzüğün 10'uncu maddesinin (2)'inci fıkrasının 2009 Yılı"
+    }
+   ],
+   "body:11": [
+    {
+     "doc": "tuzuk-313-2008",
+     "title": "2008 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "stalık Tritikale ve Favetta’nın Kuraklık Sigortası Kapsamına Alınması Bu Tüzüğün 11’inci maddesinin (1)’inci fıkrasının (a) bendi"
+    },
+    {
+     "doc": "tuzuk-943-2018",
+     "title": "2000 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "den küçük tahıl ve baklagil alanlarındaki zararlar;” Geçici Madde 1. Bu Tüzüğün 11’inci maddesinin (3)’üncü fikrasının (d), (f),"
     }
    ]
   }

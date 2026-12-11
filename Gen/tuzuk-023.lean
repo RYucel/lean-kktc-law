@@ -79,12 +79,11 @@ def d_tuzuk_497_2006 : Instr :=
     sections := Sec.s_tuzuk_497_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_497_2006_internal_faults : internalFaults d_tuzuk_497_2006 = [] := by decide
 theorem d_tuzuk_497_2006_external_faults : externalFaults docIndex d_tuzuk_497_2006 = [] := by decide
-theorem d_tuzuk_497_2006_parent_faults : parentFaults docIndex d_tuzuk_497_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_497_2006_numbering : orderFaults d_tuzuk_497_2006 = [] := by decide
 theorem d_tuzuk_497_2006_repealed_refs : repealedRefs d_tuzuk_497_2006 = [] := by decide
 
@@ -583,12 +582,11 @@ def d_tuzuk_505_2020 : Instr :=
     sections := Sec.s_tuzuk_505_2020,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_505_2020_internal_faults : internalFaults d_tuzuk_505_2020 = [] := by decide
 theorem d_tuzuk_505_2020_external_faults : externalFaults docIndex d_tuzuk_505_2020 = [] := by decide
-theorem d_tuzuk_505_2020_parent_faults : parentFaults docIndex d_tuzuk_505_2020 = [("baslik", "")] := by decide
 theorem d_tuzuk_505_2020_numbering : orderFaults d_tuzuk_505_2020 = [] := by decide
 theorem d_tuzuk_505_2020_repealed_refs : repealedRefs d_tuzuk_505_2020 = [] := by decide
 
@@ -704,12 +702,11 @@ def d_tuzuk_509_2024 : Instr :=
     sections := Sec.s_tuzuk_509_2024,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-34-1993", 4372)],
+    parentRefs := [],
     crossRefs := [("baslangic", "yasa-34-1993", Sec.s_yasa_34_1993, "body:8", 7)] }
 
 theorem d_tuzuk_509_2024_internal_faults : internalFaults d_tuzuk_509_2024 = [] := by decide
 theorem d_tuzuk_509_2024_external_faults : externalFaults docIndex d_tuzuk_509_2024 = [] := by decide
-theorem d_tuzuk_509_2024_parent_faults : parentFaults docIndex d_tuzuk_509_2024 = [] := by decide
 theorem d_tuzuk_509_2024_numbering : orderFaults d_tuzuk_509_2024 = [] := by decide
 theorem d_tuzuk_509_2024_repealed_refs : repealedRefs d_tuzuk_509_2024 = [] := by decide
 theorem d_tuzuk_509_2024_cross_faults : crossFaults d_tuzuk_509_2024 = [] := by decide

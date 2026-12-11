@@ -360,12 +360,11 @@ def d_tuzuk_124_2020 : Instr :=
     sections := Sec.s_tuzuk_124_2020,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-21-1974", 4058)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_124_2020_internal_faults : internalFaults d_tuzuk_124_2020 = [] := by decide
 theorem d_tuzuk_124_2020_external_faults : externalFaults docIndex d_tuzuk_124_2020 = [] := by decide
-theorem d_tuzuk_124_2020_parent_faults : parentFaults docIndex d_tuzuk_124_2020 = [] := by decide
 theorem d_tuzuk_124_2020_numbering : orderFaults d_tuzuk_124_2020 = [] := by decide
 theorem d_tuzuk_124_2020_repealed_refs : repealedRefs d_tuzuk_124_2020 = [] := by decide
 

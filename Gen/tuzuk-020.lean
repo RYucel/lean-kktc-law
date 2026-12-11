@@ -393,12 +393,14 @@ def d_tuzuk_447_2011 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t", Sec.s_tuzuk_genel_tarim_sigortasi_fonu_bitkisel_uretim_zorunlu_sigorta_t, "body:10", 9)] }
 
 theorem d_tuzuk_447_2011_internal_faults : internalFaults d_tuzuk_447_2011 = [] := by decide
 theorem d_tuzuk_447_2011_external_faults : externalFaults docIndex d_tuzuk_447_2011 = [] := by decide
 theorem d_tuzuk_447_2011_numbering : orderFaults d_tuzuk_447_2011 = [] := by decide
 theorem d_tuzuk_447_2011_repealed_refs : repealedRefs d_tuzuk_447_2011 = [] := by decide
+theorem d_tuzuk_447_2011_cross_faults : crossFaults d_tuzuk_447_2011 = [] := by decide
+theorem d_tuzuk_447_2011_cross_repealed : crossRepealed d_tuzuk_447_2011 = [] := by decide
 
 /-- İthalatı ve İhracatı (Düzenleme ve Denetim) (Değişiklik) Tüzüğü -/
 def d_tuzuk_447_2013 : Instr :=

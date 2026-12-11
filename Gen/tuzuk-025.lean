@@ -854,12 +854,14 @@ def d_tuzuk_550_2007 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:4", "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t", Sec.s_tuzuk_genel_tarim_sigortasi_fonu_bitkisel_uretim_zorunlu_sigorta_t, "body:10", 9)] }
 
 theorem d_tuzuk_550_2007_internal_faults : internalFaults d_tuzuk_550_2007 = [] := by decide
 theorem d_tuzuk_550_2007_external_faults : externalFaults docIndex d_tuzuk_550_2007 = [] := by decide
 theorem d_tuzuk_550_2007_numbering : orderFaults d_tuzuk_550_2007 = [] := by decide
 theorem d_tuzuk_550_2007_repealed_refs : repealedRefs d_tuzuk_550_2007 = [] := by decide
+theorem d_tuzuk_550_2007_cross_faults : crossFaults d_tuzuk_550_2007 = [] := by decide
+theorem d_tuzuk_550_2007_cross_repealed : crossRepealed d_tuzuk_550_2007 = [] := by decide
 
 /-- Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü -/
 def d_tuzuk_550_2011 : Instr :=
@@ -1001,12 +1003,11 @@ def d_tuzuk_552_2006 : Instr :=
     sections := Sec.s_tuzuk_552_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_552_2006_internal_faults : internalFaults d_tuzuk_552_2006 = [] := by decide
 theorem d_tuzuk_552_2006_external_faults : externalFaults docIndex d_tuzuk_552_2006 = [] := by decide
-theorem d_tuzuk_552_2006_parent_faults : parentFaults docIndex d_tuzuk_552_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_552_2006_numbering : orderFaults d_tuzuk_552_2006 = [] := by decide
 theorem d_tuzuk_552_2006_repealed_refs : repealedRefs d_tuzuk_552_2006 = [] := by decide
 

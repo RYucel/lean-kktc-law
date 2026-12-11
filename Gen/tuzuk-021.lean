@@ -165,12 +165,11 @@ def d_tuzuk_461_2006 : Instr :=
     sections := Sec.s_tuzuk_461_2006,
     internalRefs := [("body:2", "body:4", 3), ("body:6", "body:3", 2)],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_461_2006_internal_faults : internalFaults d_tuzuk_461_2006 = [] := by decide
 theorem d_tuzuk_461_2006_external_faults : externalFaults docIndex d_tuzuk_461_2006 = [] := by decide
-theorem d_tuzuk_461_2006_parent_faults : parentFaults docIndex d_tuzuk_461_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_461_2006_numbering : orderFaults d_tuzuk_461_2006 = [] := by decide
 theorem d_tuzuk_461_2006_repealed_refs : repealedRefs d_tuzuk_461_2006 = [] := by decide
 
@@ -753,12 +752,11 @@ def d_tuzuk_470_2006 : Instr :=
     sections := Sec.s_tuzuk_470_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_470_2006_internal_faults : internalFaults d_tuzuk_470_2006 = [] := by decide
 theorem d_tuzuk_470_2006_external_faults : externalFaults docIndex d_tuzuk_470_2006 = [] := by decide
-theorem d_tuzuk_470_2006_parent_faults : parentFaults docIndex d_tuzuk_470_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_470_2006_numbering : orderFaults d_tuzuk_470_2006 = [] := by decide
 theorem d_tuzuk_470_2006_repealed_refs : repealedRefs d_tuzuk_470_2006 = [] := by decide
 
@@ -1032,12 +1030,14 @@ def d_tuzuk_475_2005 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:3", "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t", Sec.s_tuzuk_genel_tarim_sigortasi_fonu_bitkisel_uretim_zorunlu_sigorta_t, "body:7", 6)] }
 
 theorem d_tuzuk_475_2005_internal_faults : internalFaults d_tuzuk_475_2005 = [] := by decide
 theorem d_tuzuk_475_2005_external_faults : externalFaults docIndex d_tuzuk_475_2005 = [] := by decide
 theorem d_tuzuk_475_2005_numbering : orderFaults d_tuzuk_475_2005 = [] := by decide
 theorem d_tuzuk_475_2005_repealed_refs : repealedRefs d_tuzuk_475_2005 = [] := by decide
+theorem d_tuzuk_475_2005_cross_faults : crossFaults d_tuzuk_475_2005 = [] := by decide
+theorem d_tuzuk_475_2005_cross_repealed : crossRepealed d_tuzuk_475_2005 = [] := by decide
 
 /-- Fazla Mesai Ücretleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_475_2009 : Instr :=

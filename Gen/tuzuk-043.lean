@@ -342,12 +342,11 @@ def d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu : Instr :=
     sections := Sec.s_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-fasil-144", 4871)],
+    parentRefs := [],
     crossRefs := [("baslangic", "yasa-fasil-144", Sec.s_yasa_fasil_144, "body:26", 25)] }
 
 theorem d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu_internal_faults : internalFaults d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu = [] := by decide
 theorem d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu = [] := by decide
-theorem d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu = [] := by decide
 theorem d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu_numbering : orderFaults d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu = [] := by decide
 theorem d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu_repealed_refs : repealedRefs d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu = [] := by decide
 theorem d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu_cross_faults : crossFaults d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu = [] := by decide

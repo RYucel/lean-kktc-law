@@ -617,12 +617,14 @@ def d_tuzuk_296_2012 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t", Sec.s_tuzuk_genel_tarim_sigortasi_fonu_bitkisel_uretim_zorunlu_sigorta_t, "body:10", 9)] }
 
 theorem d_tuzuk_296_2012_internal_faults : internalFaults d_tuzuk_296_2012 = [] := by decide
 theorem d_tuzuk_296_2012_external_faults : externalFaults docIndex d_tuzuk_296_2012 = [] := by decide
 theorem d_tuzuk_296_2012_numbering : orderFaults d_tuzuk_296_2012 = [] := by decide
 theorem d_tuzuk_296_2012_repealed_refs : repealedRefs d_tuzuk_296_2012 = [] := by decide
+theorem d_tuzuk_296_2012_cross_faults : crossFaults d_tuzuk_296_2012 = [] := by decide
+theorem d_tuzuk_296_2012_cross_repealed : crossRepealed d_tuzuk_296_2012 = [] := by decide
 
 /-- Organ Naklinin İşleyişine İlişkin Usul ve Esasları Düzenleyen (Değişiklik) Tüzüğü -/
 def d_tuzuk_296_2016 : Instr :=
@@ -662,12 +664,11 @@ def d_tuzuk_296_2019 : Instr :=
     sections := Sec.s_tuzuk_296_2019,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-20-2016", 4040)],
+    parentRefs := [],
     crossRefs := [("baslangic", "yasa-20-2016", Sec.s_yasa_20_2016, "body:86", 85)] }
 
 theorem d_tuzuk_296_2019_internal_faults : internalFaults d_tuzuk_296_2019 = [] := by decide
 theorem d_tuzuk_296_2019_external_faults : externalFaults docIndex d_tuzuk_296_2019 = [] := by decide
-theorem d_tuzuk_296_2019_parent_faults : parentFaults docIndex d_tuzuk_296_2019 = [] := by decide
 theorem d_tuzuk_296_2019_numbering : orderFaults d_tuzuk_296_2019 = [] := by decide
 theorem d_tuzuk_296_2019_repealed_refs : repealedRefs d_tuzuk_296_2019 = [] := by decide
 theorem d_tuzuk_296_2019_cross_faults : crossFaults d_tuzuk_296_2019 = [] := by decide
@@ -1130,12 +1131,11 @@ def d_tuzuk_304_2006 : Instr :=
     sections := Sec.s_tuzuk_304_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_304_2006_internal_faults : internalFaults d_tuzuk_304_2006 = [] := by decide
 theorem d_tuzuk_304_2006_external_faults : externalFaults docIndex d_tuzuk_304_2006 = [] := by decide
-theorem d_tuzuk_304_2006_parent_faults : parentFaults docIndex d_tuzuk_304_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_304_2006_numbering : orderFaults d_tuzuk_304_2006 = [] := by decide
 theorem d_tuzuk_304_2006_repealed_refs : repealedRefs d_tuzuk_304_2006 = [] := by decide
 

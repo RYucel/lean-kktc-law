@@ -84,14 +84,13 @@ theorem d_tuzuk_756_2010_repealed_refs : repealedRefs d_tuzuk_756_2010 = [] := b
 def d_tuzuk_756_2019 : Instr :=
   { id := "tuzuk-756-2019",
     sections := Sec.s_tuzuk_756_2019,
-    internalRefs := [("body:3", "body:7", 5)],
+    internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-21-1974", 4058)],
+    parentRefs := [],
     crossRefs := [] }
 
-theorem d_tuzuk_756_2019_internal_faults : internalFaults d_tuzuk_756_2019 = [("body:3", "body:7")] := by decide
+theorem d_tuzuk_756_2019_internal_faults : internalFaults d_tuzuk_756_2019 = [] := by decide
 theorem d_tuzuk_756_2019_external_faults : externalFaults docIndex d_tuzuk_756_2019 = [] := by decide
-theorem d_tuzuk_756_2019_parent_faults : parentFaults docIndex d_tuzuk_756_2019 = [] := by decide
 theorem d_tuzuk_756_2019_numbering : orderFaults d_tuzuk_756_2019 = [] := by decide
 theorem d_tuzuk_756_2019_repealed_refs : repealedRefs d_tuzuk_756_2019 = [] := by decide
 
