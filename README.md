@@ -52,6 +52,13 @@ yıl düzeyindedir; maddelerin gün gün sürümleri elimizde yok.
 L4 maddenin ne söylediğini hesaplar. Kodlama sırasında m.106(2)'de tam iki yıllık hizmetin
 düzenlenmediği görüldü; ayrıntı [`l4/README.md`](l4/README.md)'de.
 
+Kurallar Google Cloud Run'da salt okunur bir API ve MCP sunucusu olarak çalışıyor
+([`deploy/`](deploy/)):
+
+- REST: `https://kktc-l4-784155968304.europe-west1.run.app/deployments/kktc-izin/functions/<işlev>/evaluation`
+- OpenAPI: `https://kktc-l4-784155968304.europe-west1.run.app/deployments/kktc-izin/openapi.json`
+- MCP: `https://kktc-l4-784155968304.europe-west1.run.app/deployments/kktc-izin/.mcp`
+
 ## Nasıl çalışır (hepsi GitHub Actions'ta)
 
 ```
