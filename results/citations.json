@@ -3510,7 +3510,7 @@
      "doc": "yasa-fasil-189",
      "title": "Terekelerin İdaresi Yasası",
      "type": "yasa",
-     "site": "body:55",
+     "site": "body:57",
      "status": "ok",
      "snippet": "e Tüzükleri aşağıdaki amaçlar için Mahkeme Tüzükleri yapabilir : * * Anayasanın 154. maddesi ışığında değişiklik önerisi yapı"
     },
@@ -4159,7 +4159,7 @@
  "tuzuk-551-1994": {
   "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar Tüzüğü",
   "type": "tuzuk",
-  "sections": 28,
+  "sections": 29,
   "articles": {
    "body:3": [
     {
@@ -4234,7 +4234,7 @@
  "tuzuk-774-2023": {
   "title": "İş Sağlığı ve Güvenliği Hizmeti Veren Kişilerin Sertifikalandırılması ve Kuruluşların Yetkilendirilmesi Tüzüğü",
   "type": "tuzuk",
-  "sections": 23,
+  "sections": 25,
   "articles": {
    "body:8": [
     {
@@ -4374,7 +4374,7 @@
  "tuzuk-besin-maddeleri-tuzugu": {
   "title": "BESİN MADDELERİ TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 548,
+  "sections": 582,
   "articles": {
    "body:3": [
     {
@@ -4428,7 +4428,7 @@
  "tuzuk-cezaevi-tuzugu": {
   "title": "CEZAEVİ TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 151,
+  "sections": 152,
   "articles": {
    "body:83": [
     {
@@ -4455,7 +4455,7 @@
  "yasa-1-1977": {
   "title": "Kıbrıs Türk Süt Endüstrisi Kurumu Yasası",
   "type": "yasa",
-  "sections": 57,
+  "sections": 59,
   "articles": {
    "body:13": [
     {
@@ -4536,7 +4536,7 @@
  "yasa-1-2020": {
   "title": "Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası",
   "type": "yasa",
-  "sections": 97,
+  "sections": 98,
   "articles": {
    "body:7": [
     {
@@ -5927,7 +5927,7 @@
  "yasa-13-1971": {
   "title": "Sendikalar Yasası",
   "type": "yasa",
-  "sections": 63,
+  "sections": 64,
   "articles": {
    "body:57": [
     {
@@ -6088,7 +6088,7 @@
  "yasa-13-1976": {
   "title": "Kıbrıs Türk Tabipleri Birliği Yasası",
   "type": "yasa",
-  "sections": 47,
+  "sections": 48,
   "articles": {
    "body:3": [
     {
@@ -6211,9 +6211,9 @@
      "doc": "tuzuk-540-2017",
      "title": "Sağlık Kurumları Ücretler Tarifesi Tüzüğü Md.14(4) Tahtında Kararname",
      "type": "tuzuk",
-     "site": "body:3",
+     "site": "body:4",
      "status": "ok",
-     "snippet": "acak Ücretler ve Giderler 4. Ayakta muayene dışında kalan her türlü tıbbi tedavi işlemleri hususunda Kıbrıs Türk Tabipleri Birliği Yasası'nın 24'üncü maddesinin (12)'nci fıkrası ve 37'nci ma"
+     "snippet": "4. Ayakta muayene dışında kalan her türlü tıbbi tedavi işlemleri hususunda Kıbrıs Türk Tabipleri Birliği Yasası'nın 24'üncü maddesinin (12)'nci fıkrası ve 37'nci ma"
     },
     {
      "doc": "tuzuk-800-2005",
@@ -6341,7 +6341,7 @@
  "yasa-13-1979": {
   "title": "Disiplin Mahkemeleri Kuruluşu Disiplin Kabahat ve Cezaları ve Yargılama Usulü Yasası",
   "type": "yasa",
-  "sections": 81,
+  "sections": 83,
   "articles": {
    "body:64": [
     {
@@ -6418,7 +6418,7 @@
  "yasa-15-1979": {
   "title": "Güvenlik Kamu Görevlileri Yasası",
   "type": "yasa",
-  "sections": 76,
+  "sections": 77,
   "articles": {
    "body:26": [
     {
@@ -7105,7 +7105,7 @@
  "yasa-16-1976": {
   "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
   "type": "yasa",
-  "sections": 156,
+  "sections": 157,
   "articles": {
    "body:4": [
     {
@@ -7658,9 +7658,9 @@
      "doc": "tuzuk-327-2014",
      "title": "Doğu Akdeniz Üniversitesi Turizm Fakültesi, Turizm ve Otelcilik Yüksekokulu Tüzüğü",
      "type": "tuzuk",
-     "site": "body:16",
+     "site": "body:17",
      "status": "ok",
-     "snippet": "ı uygulanır. 17. Yüksekokul programlarının açılması ve kapatılması, Kuzey Kıbrıs Eğitim Vakfı ve Doğu Akdeniz Üniversitesi Kuruluş Yasası’nın 24’üncü maddesine uygun olarak gerçekleştirilir."
+     "snippet": "17. Yüksekokul programlarının açılması ve kapatılması, Kuzey Kıbrıs Eğitim Vakfı ve Doğu Akdeniz Üniversitesi Kuruluş Yasası’nın 24’üncü maddesine uygun olarak gerçekleştirilir."
     },
     {
      "doc": "tuzuk-327-2014",
@@ -7891,7 +7891,7 @@
      "doc": "tuzuk-580-2015",
      "title": "Hava Kirliliğinin Kontrolü Tüzüğü",
      "type": "tuzuk",
-     "site": "body:9",
+     "site": "body:11",
      "status": "ok",
      "snippet": "geri kazanım ve nihai bertaraf tesisleri: (A) Tehlikeli atıkların yakılarak bertaraf edildiği nihai bertaraf tesislerinde, Çevre Yasası’nın 9(7) maddesinde belirtilen kural ve sınır değ"
     },
@@ -8507,7 +8507,7 @@
  "yasa-19-1963": {
   "title": "Pul Yasası",
   "type": "yasa",
-  "sections": 60,
+  "sections": 62,
   "articles": {
    "body:3": [
     {
@@ -8776,7 +8776,7 @@
      "doc": "tuzuk-939-2007",
      "title": "Pul Vergileri (Değişiklik) Emirnamesi",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:4",
      "status": "ok",
      "snippet": "r ve böyle bir kişi, Komisere tarafından belirtilen vergiye ek olarak Bu Yasanın 20'nci maddesi uyarınca ödenmesi gereken ceza i"
     },
@@ -8948,7 +8948,7 @@
      "doc": "tuzuk-939-2007",
      "title": "Pul Vergileri (Değişiklik) Emirnamesi",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:4",
      "status": "ok",
      "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32'nci maddesi uyarınca Komisere havale edilmiş"
     },
@@ -10115,7 +10115,7 @@
  "yasa-21-1974": {
   "title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
   "type": "yasa",
-  "sections": 28,
+  "sections": 29,
   "articles": {
    "body:4A": [
     {
@@ -10268,7 +10268,7 @@
      "doc": "tuzuk-427-2020",
      "title": "Konut Alımı İçin Gerçekleştirilecek Kredi İşlemlerinde Banka Ve Sigorta İşlemleri Vergisi Oranları Emirnamesi",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:2",
      "status": "ok",
      "snippet": "fıkrasının (A) bendinde öngörülen Sigorta işlemleri dışında kalan ve bu Yasanın 4'üncü maddesinde belirtilen işlemlerden; Gerçe"
     }
@@ -10286,9 +10286,9 @@
      "doc": "tuzuk-427-2020",
      "title": "Konut Alımı İçin Gerçekleştirilecek Kredi İşlemlerinde Banka Ve Sigorta İşlemleri Vergisi Oranları Emirnamesi",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:2",
      "status": "ok",
-     "snippet": "mlerinde Banka ve Sigorta İşlemleri Vergisi Oranlarının İndirilmesi 2. Banka ve Sigorta İşlemleri Vergisi Yasasının 12'nci maddesinin (1)'inci fıkrasının (A) bendi"
+     "snippet": "2. Banka ve Sigorta İşlemleri Vergisi Yasasının 12'nci maddesinin (1)'inci fıkrasının (A) bendi"
     },
     {
      "doc": "tuzuk-427-2020",
@@ -11559,7 +11559,7 @@
      "doc": "tuzuk-goturu-usulde-vergilendirme-esas-ve-kistaslari-tuzugu",
      "title": "GÖTÜRÜ USULDE VERGİLENDİRME ESAS VE KISTASLARI TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "body:7",
      "status": "ok",
      "snippet": "45/1995 (d) Ek gelirin taşınır ve taşınmaz mal sermaye iratlarından oluşması halinde bu gelirin vergilendirilmesinde Gelir Vergisi Yasası’nın 31’inci maddesinin (6)’ncı fıkrası ile 32’nci ma"
     },
@@ -11890,7 +11890,7 @@
  "yasa-25-1985": {
   "title": "Öğretmenler Yasası",
   "type": "yasa",
-  "sections": 104,
+  "sections": 106,
   "articles": {
    "body:9": [
     {
@@ -12882,7 +12882,7 @@
  "yasa-26-1993": {
   "title": "Plajların Kullanım ve Denetim Yasası",
   "type": "yasa",
-  "sections": 13,
+  "sections": 15,
   "articles": {
    "body:5": [
     {
@@ -15018,7 +15018,7 @@
  "yasa-33-1998": {
   "title": "Mülki Yönetim Ve Bölümleri Yasası",
   "type": "yasa",
-  "sections": 19,
+  "sections": 20,
   "articles": {
    "body:3": [
     {
@@ -15059,7 +15059,7 @@
  "yasa-34-1983": {
   "title": "Güvenlik Kuvvetleri Mahkemesi İle Güvenlik Kuvvetleri Yargıtayının Kuruluşu Ve Yargılama Usulü Yasası",
   "type": "yasa",
-  "sections": 50,
+  "sections": 52,
   "articles": {
    "body:2": [
     {
@@ -15905,7 +15905,7 @@
  "yasa-34-2007": {
   "title": "Yataklı Tedavi Kurumları Dairesi (Kuruluş Görev ve Çalışma Esasları Yasası",
   "type": "yasa",
-  "sections": 26,
+  "sections": 27,
   "articles": {
    "body:20": [
     {
@@ -16592,7 +16592,7 @@
  "yasa-37-1983": {
   "title": "Gümrük Ve İstihsal Yasası",
   "type": "yasa",
-  "sections": 191,
+  "sections": 195,
   "articles": {
    "body:4": [
     {
@@ -17229,7 +17229,7 @@
  "yasa-38-2007": {
   "title": "38/2007 SAYILI EMLAKÇILARIN KAYIT VE İŞLEMLERİ YASASI",
   "type": "yasa",
-  "sections": 29,
+  "sections": 30,
   "articles": {
    "body:4": [
     {
@@ -17574,7 +17574,7 @@
      "doc": "tuzuk-60-2017",
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:2",
      "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
@@ -17582,7 +17582,7 @@
      "doc": "tuzuk-60-2017",
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:3",
      "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
@@ -17590,7 +17590,7 @@
      "doc": "tuzuk-67-2016",
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:2",
      "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
@@ -17598,7 +17598,7 @@
      "doc": "tuzuk-67-2016",
      "title": "Vefat Edenlerin Vergilendirilmesi İle İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:3",
      "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
@@ -17614,7 +17614,7 @@
      "doc": "tuzuk-699-2011",
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:2",
      "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
@@ -17622,7 +17622,7 @@
      "doc": "tuzuk-699-2011",
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:3",
      "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
@@ -17646,7 +17646,7 @@
      "doc": "tuzuk-759-2010",
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:2",
      "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 2. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (1)’inci fıkrası gereğince ıs"
     },
@@ -17654,7 +17654,7 @@
      "doc": "tuzuk-759-2010",
      "title": "Vefat Edenlerin Vergilendirilmesi ile İlgili Sertifika Harçları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:3",
      "status": "ok",
      "snippet": "de konmak suretiyle değiştirilir. 3. Vefat Edenlerin Beyan Edilmeyen Gelirleri İle Vefat İle Devreden Mallarının Vergilendirilmesi Yasası’nın 12’nci maddesinin (2)’nci fıkrası gereğince ısd"
     },
@@ -18145,7 +18145,7 @@
  "yasa-41-1976": {
   "title": "Kurumlar Vergisi Yasası",
   "type": "yasa",
-  "sections": 45,
+  "sections": 46,
   "articles": {
    "body:2": [
     {
@@ -18182,7 +18182,7 @@
  "yasa-41-1977": {
   "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
   "type": "yasa",
-  "sections": 98,
+  "sections": 100,
   "articles": {
    "body:39A": [
     {
@@ -18751,7 +18751,7 @@
  "yasa-42-2009": {
   "title": "Kredi Garanti Fonu Yasası",
   "type": "yasa",
-  "sections": 20,
+  "sections": 22,
   "articles": {
    "body:9": [
     {
@@ -19198,7 +19198,7 @@
  "yasa-45-1992": {
   "title": "Kuzey Kırbıs Türk Cumhuriyeti Kalkınma Bankası Yasası",
   "type": "yasa",
-  "sections": 39,
+  "sections": 40,
   "articles": {
    "body:34": [
     {
@@ -20378,9 +20378,9 @@
      "doc": "yasa-fasil-341",
      "title": "Devlet Su İşleri Yasası",
      "type": "yasa",
-     "site": "body:25",
+     "site": "body:26",
      "status": "ok",
-     "snippet": "öngörülen %/10 gecikme zammı da eklenerek tahsil edilir. *Yasanın 26. Maddesi 48/77 sayılı Kamu Alacaklarının Tahsili Usulü Yasanın 55. Maddesine dayanılarak o Yasa uygun olara"
+     "snippet": "26. Maddesi 48/77 sayılı Kamu Alacaklarının Tahsili Usulü Yasanın 55. Maddesine dayanılarak o Yasa uygun olara"
     },
     {
      "doc": "yasa-fasil-342",
@@ -20482,7 +20482,7 @@
  "yasa-5-1976": {
   "title": "Seçim Ve Halkoylaması Yasası",
   "type": "yasa",
-  "sections": 235,
+  "sections": 237,
   "articles": {
    "body:9": [
     {
@@ -20613,7 +20613,7 @@
  "yasa-50-1983": {
   "title": "Bayrak Radyo – Televizyon Kurumu Yasası",
   "type": "yasa",
-  "sections": 99,
+  "sections": 100,
   "articles": {
    "body:86": [
     {
@@ -21102,7 +21102,7 @@
  "yasa-51-1984": {
   "title": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası",
   "type": "yasa",
-  "sections": 149,
+  "sections": 150,
   "articles": {
    "body:2": [
     {
@@ -21724,7 +21724,7 @@
  "yasa-53-1977": {
   "title": "53/1977 SAYILI ÜST KADEME YÖNETİCİLİĞİ YAPAN KAMU GÖREVLİLERİNİN ATANMASI HAKKINDA YASA",
   "type": "yasa",
-  "sections": 93,
+  "sections": 100,
   "articles": {
    "body:6": [
     {
@@ -22003,17 +22003,17 @@
      "doc": "tuzuk-551",
      "title": "2025 Başkent Lefkoşa İmar Planı Değişikliği (4)",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "body:7",
      "status": "ok",
-     "snippet": "54 Sayı 152 R.G Ek 111 04.06.2012 A.E 323 Sayı 103 Kazanılmış 7 .(1) İmar Yasanın 16'ncı maddesinde belirtilen ve gelişme olarak"
+     "snippet": "7 .(1) İmar Yasanın 16'ncı maddesinde belirtilen ve gelişme olarak"
     },
     {
      "doc": "tuzuk-744-2024",
      "title": "Girne Koruma Çevre Planı Değişikliği",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "body:7",
      "status": "ok",
-     "snippet": "ğ i şik l iklerin gösterildiği yeni tapu haritaları esas alın ı r. 7 .(1) imar Yasanın 16'ncı maddesinde belirtilen ve gelişme olarak"
+     "snippet": "7 .(1) imar Yasanın 16'ncı maddesinde belirtilen ve gelişme olarak"
     }
    ],
    "body:17": [
@@ -22107,7 +22107,7 @@
      "doc": "tuzuk-551",
      "title": "2025 Başkent Lefkoşa İmar Planı Değişikliği (4)",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "body:7",
      "status": "ok",
      "snippet": "ral ve koşulları geçerli olur. İnşaata başlanmış ve 1 yıl içerisinde tamamlanmamış ise Planlama Makamına başvurulması halinde İmar Yasası'nın 24'üncü madde kuralları uyarınca bu süre uzatıla"
     },
@@ -22115,7 +22115,7 @@
      "doc": "tuzuk-551",
      "title": "2025 Başkent Lefkoşa İmar Planı Değişikliği (4)",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "body:7",
      "status": "ok",
      "snippet": "len süre içerisinde başlayan ancak süre tamamlandığı halde bitmeyen bir gelişme için, Planlama Makamına başvurulması halinde imar Yasası'nın 24'üncü madde kuralları uyarınca bu süre uzatıla"
     },
@@ -22123,7 +22123,7 @@
      "doc": "tuzuk-744-2024",
      "title": "Girne Koruma Çevre Planı Değişikliği",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "body:7",
      "status": "ok",
      "snippet": "en süre içerisinde başlayan ancak süre tamam landığı halde bitmeyen bir gelişme için, Planlama Makamına başvurulması halinde imar Yasası ' nın 24'üncü madde kuralları uyarınca bu süre uzat ı"
     },
@@ -22131,7 +22131,7 @@
      "doc": "tuzuk-744-2024",
      "title": "Girne Koruma Çevre Planı Değişikliği",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "body:7",
      "status": "ok",
      "snippet": "en süre içerisinde başlayan ancak süre tamamlandığı halde bitmeyen bir geli şme için, Planlama Makamına başvurulması halinde İmar Yasası ' nın 24'üncü madde kuralları uyarınca bu süre uzatıla"
     },
@@ -22828,7 +22828,7 @@
  "yasa-6-1976": {
   "title": "Kıbrıs Türk Liman İşçileri Şirketi Yasası",
   "type": "yasa",
-  "sections": 31,
+  "sections": 32,
   "articles": {
    "body:28": [
     {
@@ -24534,7 +24534,7 @@
      "doc": "yasa-fasil-105",
      "title": "Yabancılar ve Muhaceret Yasası",
      "type": "yasa",
-     "site": "body:32",
+     "site": "body:33",
      "status": "ok",
      "snippet": "si halinde, bu müracaat, başka herhangi bir yasada aksine kural bulunup bulunmadığına bakılmaksızın, Yabancıların Çalışma İzinleri Yasasının 23’üncü maddesi uyarınca yapılan Yabancıların Ça"
     }
@@ -25798,7 +25798,7 @@
  "yasa-7-1979": {
   "title": "7/1979 SAYILI KAMU GÖREVLİLERİ YASASI",
   "type": "yasa",
-  "sections": 138,
+  "sections": 140,
   "articles": {
    "body:3": [
     {
@@ -26127,9 +26127,9 @@
      "doc": "yasa-79-1991",
      "title": "Planlama Ve İnşaat Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:8",
+     "site": "body:9",
      "status": "ok",
-     "snippet": "kamlarla işbirliğini sağlamaktan sorumludur. Sözleşmeli personel . 9. Dairede, gerekli gördüğü hallerde Kamu Görevlileri Yasasının 6'ncı maddesi kuralları çerçevesinde ve her yı"
+     "snippet": "9. Dairede, gerekli gördüğü hallerde Kamu Görevlileri Yasasının 6'ncı maddesi kuralları çerçevesinde ve her yı"
     },
     {
      "doc": "yasa-9-1976",
@@ -26239,9 +26239,9 @@
      "doc": "tuzuk-570-1998",
      "title": "Kamuda Çalışan Özürlülerin Hak ve Ödevleri Tüzüğü",
      "type": "tuzuk",
-     "site": "body:24",
+     "site": "body:25",
      "status": "ok",
-     "snippet": "rak kademe ilerlemesi yapılır. çalışma ödeneği hakkı | 25. Kamuda çalışan özürlülerin, ek çalışma ödeneği hakkı, Kamu Görevlileri Yasası'nın 27'nci maddesi kuralları çerçevesinde yürütülür"
+     "snippet": "25. Kamuda çalışan özürlülerin, ek çalışma ödeneği hakkı, Kamu Görevlileri Yasası'nın 27'nci maddesi kuralları çerçevesinde yürütülür"
     },
     {
      "doc": "tuzuk-77-2008",
@@ -29279,7 +29279,7 @@
  "yasa-73-1991": {
   "title": "Vakıflar Örgütü ve Din İşleri Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 151,
+  "sections": 152,
   "articles": {
    "body:5": [
     {
@@ -30275,7 +30275,7 @@
  "yasa-9-1976": {
   "title": "Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa",
   "type": "yasa",
-  "sections": 86,
+  "sections": 88,
   "articles": {
    "body:85": [
     {
@@ -30364,7 +30364,7 @@
  "yasa-fasil-105": {
   "title": "Yabancılar ve Muhaceret Yasası",
   "type": "yasa",
-  "sections": 33,
+  "sections": 35,
   "articles": {
    "body:6": [
     {
@@ -30777,7 +30777,7 @@
  "yasa-fasil-113": {
   "title": "Şirketler Yasası",
   "type": "yasa",
-  "sections": 381,
+  "sections": 387,
   "articles": {
    "body:15": [
     {
@@ -31045,7 +31045,7 @@
  "yasa-fasil-116": {
   "title": "Kollektif ve Komandit Şirketler ve Ticari Ünvanlar Yasası",
   "type": "yasa",
-  "sections": 66,
+  "sections": 67,
   "articles": {
    "body:25": [
     {
@@ -31107,7 +31107,7 @@
  "yasa-fasil-131": {
   "title": "Narenciyeciliğe (Yardım) Yasası",
   "type": "yasa",
-  "sections": 21,
+  "sections": 22,
   "articles": {
    "body:10": [
     {
@@ -31270,7 +31270,7 @@
  "yasa-fasil-153": {
   "title": "Ölüm Sorgu Yargıçları Yasası",
   "type": "yasa",
-  "sections": 35,
+  "sections": 37,
   "articles": {
    "body:4": [
     {
@@ -31287,7 +31287,7 @@
  "yasa-fasil-154": {
   "title": "BÖLÜM 154 CEZA YASASI",
   "type": "yasa",
-  "sections": 377,
+  "sections": 379,
   "articles": {
    "body:4": [
     {
@@ -31410,7 +31410,7 @@
  "yasa-fasil-155": {
   "title": "Ceza Muhakemeleri Usulü Yasası",
   "type": "yasa",
-  "sections": 172,
+  "sections": 174,
   "articles": {
    "body:46": [
     {
@@ -31646,7 +31646,7 @@
  "yasa-fasil-157": {
   "title": "Suç İşleyen Çocuklar Yasası",
   "type": "yasa",
-  "sections": 25,
+  "sections": 26,
   "articles": {
    "body:14": [
     {
@@ -31851,7 +31851,7 @@
  "yasa-fasil-189": {
   "title": "Terekelerin İdaresi Yasası",
   "type": "yasa",
-  "sections": 50,
+  "sections": 56,
   "articles": {
    "body:2": [
     {
@@ -31886,7 +31886,7 @@
  "yasa-fasil-195": {
   "title": "Vasiyetnameler ve Veraset Yasası",
   "type": "yasa",
-  "sections": 52,
+  "sections": 54,
   "articles": {
    "body:47": [
     {
@@ -32192,7 +32192,7 @@
  "yasa-fasil-218": {
   "title": "Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasası",
   "type": "yasa",
-  "sections": 9,
+  "sections": 11,
   "articles": {
    "body:2": [
     {
@@ -32724,7 +32724,7 @@
  "yasa-fasil-224": {
   "title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
   "type": "yasa",
-  "sections": 80,
+  "sections": 84,
   "articles": {
    "body:2": [
     {
@@ -33328,7 +33328,7 @@
  "yasa-fasil-259": {
   "title": "Kamu Sağlığı (Köyler) Yasası",
   "type": "yasa",
-  "sections": 17,
+  "sections": 18,
   "articles": {
    "body:9": [
     {
@@ -33500,7 +33500,7 @@
  "yasa-fasil-266": {
   "title": "Patentalar Yasası",
   "type": "yasa",
-  "sections": 20,
+  "sections": 21,
   "articles": {
    "body:19": [
     {
@@ -33525,7 +33525,7 @@
  "yasa-fasil-270": {
   "title": "Maden ve Taş Ocakları (Düzenleme) Yasası",
   "type": "yasa",
-  "sections": 44,
+  "sections": 46,
   "articles": {
    "body:36": [
     {
@@ -33824,7 +33824,7 @@
  "yasa-fasil-282": {
   "title": "Mahkum Malları Yasası",
   "type": "yasa",
-  "sections": 21,
+  "sections": 22,
   "articles": {
    "body:39": [
     {
@@ -33976,7 +33976,7 @@
  "yasa-fasil-294": {
   "title": "Liman Düzenleme Yasası",
   "type": "yasa",
-  "sections": 25,
+  "sections": 26,
   "articles": {
    "body:23": [
     {
@@ -34061,7 +34061,7 @@
  "yasa-fasil-302": {
   "title": "Telekomünikasyon Servisi Yasası",
   "type": "yasa",
-  "sections": 43,
+  "sections": 44,
   "articles": {
    "body:43": [
     {
@@ -34278,7 +34278,7 @@
  "yasa-fasil-303": {
   "title": "Posta Dairesi Yasası",
   "type": "yasa",
-  "sections": 45,
+  "sections": 46,
   "articles": {
    "body:20": [
     {
@@ -34295,7 +34295,7 @@
  "yasa-fasil-305": {
   "title": "Telgraf Yasası",
   "type": "yasa",
-  "sections": 19,
+  "sections": 21,
   "articles": {
    "body:2": [
     {
@@ -34415,7 +34415,7 @@
  "yasa-fasil-333": {
   "title": "Motorlu Araçlar (Üçüncü Şahıs Sigortası) Yasası",
   "type": "yasa",
-  "sections": 17,
+  "sections": 18,
   "articles": {
    "body:4": [
     {
@@ -34498,7 +34498,7 @@
  "yasa-fasil-342": {
   "title": "Sulama Bölgeleri (Köyler) Yasası",
   "type": "yasa",
-  "sections": 42,
+  "sections": 43,
   "articles": {
    "body:17": [
     {
@@ -34612,7 +34612,7 @@
  "yasa-fasil-50": {
   "title": "Reklamların Teşhiri (Denetim) Yasası",
   "type": "yasa",
-  "sections": 13,
+  "sections": 14,
   "articles": {
    "body:6": [
     {
@@ -35019,7 +35019,7 @@
  "yasa-fasil-6": {
   "title": "Hukuk Muhakemeleri Usulü Yasası",
   "type": "yasa",
-  "sections": 106,
+  "sections": 107,
   "articles": {
    "body:5": [
     {
@@ -35086,7 +35086,7 @@
      "doc": "tuzuk-740-2024",
      "title": "Hukuk Muhakemeleri Usul Tüzüğü (Değişiiklik No.2) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:24",
+     "site": "body:25",
      "status": "ok",
      "snippet": "irtilen ihbarın tarafına teb.liğinden itibaren ı 5 gün içerisinde mahkemeye başvurabileceğini ve Fasıl 6, Hukuk Muhakemeleri Usulü Yasası'nın 21. maddesi kurallarmdaıı yararlanabileceğin"
     },
@@ -35239,7 +35239,7 @@
  "yasa-fasil-74": {
   "title": "Piyangolar Yasası",
   "type": "yasa",
-  "sections": 18,
+  "sections": 19,
   "articles": {
    "body:5": [
     {
@@ -35264,7 +35264,7 @@
  "yasa-fasil-85": {
   "title": "Sakinlerin Kaydı Yasası",
   "type": "yasa",
-  "sections": 19,
+  "sections": 20,
   "articles": {
    "body:3": [
     {
@@ -35534,7 +35534,7 @@
  "yasa-fasil-96": {
   "title": "Yollar ve Binalar Düzenleme Yasası",
   "type": "yasa",
-  "sections": 26,
+  "sections": 27,
   "articles": {
    "body:2": [
     {
@@ -35767,7 +35767,7 @@
  "yasa-fasil1": {
   "title": "Yorum Yasası",
   "type": "yasa",
-  "sections": 36,
+  "sections": 37,
   "articles": {
    "body:11": [
     {

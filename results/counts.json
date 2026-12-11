@@ -7,17 +7,18 @@
    "yasa": 1164
   },
   "documents_without_sections": 255,
-  "sections": 52671,
+  "sections": 53291,
   "sections_by_status": {
    "mulga": 37,
-   "yururlukte": 52634
+   "yururlukte": 53254
   },
   "internal_refs": 5271,
   "external_refs": 397,
   "parent_refs": 869,
-  "faults": 323,
+  "faults": 304,
   "index_size": 5052,
   "cross_refs": 3973,
+  "sections_recovered": 620,
   "cross_unchecked": 384,
   "unresolved_names": 1574
  },
@@ -26,7 +27,7 @@
   "cross_repealed": 2,
   "external_no_doc": 49,
   "internal_beyond": 14,
-  "internal_missing": 97,
+  "internal_missing": 78,
   "internal_no_sections": 3,
   "parent_missing": 106
  },

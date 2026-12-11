@@ -150,7 +150,7 @@ def d_tuzuk_sinav_harclari_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4758)],
-    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 63)] }
+    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64)] }
 
 theorem d_tuzuk_sinav_harclari_tuzugu_internal_faults : internalFaults d_tuzuk_sinav_harclari_tuzugu = [] := by decide
 theorem d_tuzuk_sinav_harclari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_sinav_harclari_tuzugu = [] := by decide
@@ -320,7 +320,7 @@ def d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-63-1993", 4722)],
-    crossRefs := [("body:7", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 26), ("baslangic", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 7)] }
+    crossRefs := [("body:7", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 27), ("baslangic", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 7)] }
 
 theorem d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es_internal_faults : internalFaults d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es = [] := by decide
 theorem d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es_external_faults : externalFaults docIndex d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es = [] := by decide
@@ -388,7 +388,7 @@ def d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4758)],
-    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:131", 130)] }
+    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:131", 132)] }
 
 theorem d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu = [] := by decide
@@ -467,7 +467,7 @@ def d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e : Instr
     internalRefs := [("body:14", "body:15", 14)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4758)],
-    crossRefs := [("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 105)] }
+    crossRefs := [("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 106)] }
 
 theorem d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e_internal_faults : internalFaults d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e = [] := by decide
 theorem d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e_external_faults : externalFaults docIndex d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e = [] := by decide

@@ -43,15 +43,15 @@
   "precision": null
  },
  "internal_missing": {
-  "faults": 97,
-  "judged": 11,
+  "faults": 78,
+  "judged": 8,
   "verdicts": {
-   "belirsiz": 2,
-   "bolme_hatasi": 8,
+   "belirsiz": 1,
+   "bolme_hatasi": 6,
    "gercek_hata": 1
   },
-  "precision_low": 0.091,
-  "precision_high": 0.273,
+  "precision_low": 0.125,
+  "precision_high": 0.25,
   "precision": null
  },
  "internal_no_sections": {

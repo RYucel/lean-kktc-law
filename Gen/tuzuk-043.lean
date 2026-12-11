@@ -211,7 +211,7 @@ def d_tuzuk_997_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:19", 17)] }
+    crossRefs := [("baslangic", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:19", 18)] }
 
 theorem d_tuzuk_997_2019_internal_faults : internalFaults d_tuzuk_997_2019 = [] := by decide
 theorem d_tuzuk_997_2019_external_faults : externalFaults docIndex d_tuzuk_997_2019 = [] := by decide
@@ -769,7 +769,7 @@ def d_tuzuk_bandrol_tarife_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-50-1983", 4588)],
-    crossRefs := [("baslangic", "yasa-50-1983", Sec.s_yasa_50_1983, "body:86", 84)] }
+    crossRefs := [("baslangic", "yasa-50-1983", Sec.s_yasa_50_1983, "body:86", 85)] }
 
 theorem d_tuzuk_bandrol_tarife_tuzugu_internal_faults : internalFaults d_tuzuk_bandrol_tarife_tuzugu = [] := by decide
 theorem d_tuzuk_bandrol_tarife_tuzugu_external_faults : externalFaults docIndex d_tuzuk_bandrol_tarife_tuzugu = [] := by decide
@@ -830,12 +830,12 @@ theorem d_tuzuk_besin_katki_maddeleri_tuzugu_repealed_refs : repealedRefs d_tuzu
 def d_tuzuk_besin_maddeleri_tuzugu : Instr :=
   { id := "tuzuk-besin-maddeleri-tuzugu",
     sections := Sec.s_tuzuk_besin_maddeleri_tuzugu,
-    internalRefs := [("body:24", "body:25", 548), ("body:79", "body:44", 548), ("body:121", "body:116", 101), ("body:121", "body:114", 99), ("body:389", "body:388", 350), ("body:395", "body:384", 346), ("body:607", "body:101", 87)],
+    internalRefs := [("body:24", "body:25", 24), ("body:79", "body:44", 42), ("body:121", "body:116", 114), ("body:121", "body:114", 112), ("body:389", "body:388", 373), ("body:395", "body:384", 369), ("body:607", "body:101", 99)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-261", 4937)],
     crossRefs := [("body:395", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:4", 3), ("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }
 
-theorem d_tuzuk_besin_maddeleri_tuzugu_internal_faults : internalFaults d_tuzuk_besin_maddeleri_tuzugu = [("body:24", "body:25"), ("body:79", "body:44")] := by decide
+theorem d_tuzuk_besin_maddeleri_tuzugu_internal_faults : internalFaults d_tuzuk_besin_maddeleri_tuzugu = [] := by decide
 theorem d_tuzuk_besin_maddeleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_besin_maddeleri_tuzugu = [] := by decide
 theorem d_tuzuk_besin_maddeleri_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_besin_maddeleri_tuzugu = [] := by decide
 theorem d_tuzuk_besin_maddeleri_tuzugu_numbering : orderFaults d_tuzuk_besin_maddeleri_tuzugu = [] := by decide
@@ -879,7 +879,7 @@ theorem d_tuzuk_beyannamelerin_elektronik_ortamda_sunulmasi_zorunlulugu_tuzu_cro
 def d_tuzuk_bilgi_edinme_degerlendirme_kurulu_nun_gorev_ve_calismasina_i : Instr :=
   { id := "tuzuk-bilgi-edinme-degerlendirme-kurulu-nun-gorev-ve-calismasina-i",
     sections := Sec.s_tuzuk_bilgi_edinme_degerlendirme_kurulu_nun_gorev_ve_calismasina_i,
-    internalRefs := [("body:14", "body:13", 11)],
+    internalRefs := [("body:14", "body:13", 12)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-2006", 3838)],
     crossRefs := [("baslangic", "yasa-12-2006", Sec.s_yasa_12_2006, "body:15", 14)] }
