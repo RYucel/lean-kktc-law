@@ -71,7 +71,8 @@ CHUNKS = {
         # tohum: tüzükte "bu Yasanın" dayanak yasasını gösterir (iç atıf değil): 1 var, 8 yok
         ("article", "Madde 3", "Yetki 3. Bu Yasanın 1'inci maddesi ve bu Yasanın 8'inci maddesi uyarınca." + LONG),
     ],
-    "tuzuk-2-2011": [("article", "Madde 1", "Kısa İsim 1. Dayanaksız." + LONG), ("article", "Madde 2", "Hüküm 2." + LONG)],
+    "tuzuk-2-2011": [("preamble", "Başlangıç", "Bakanlar Kurulu aşağıdaki Tüzüğü yapar." + LONG),
+                     ("article", "Madde 1", "Kısa İsim 1. Dayanaksız." + LONG), ("article", "Madde 2", "Hüküm 2." + LONG)],
     # tohum: değişiklik metninde "bu Tüzüğün N'inci maddesi" esas metni (Örnek Tüzük) gösterir: 1 var, 9 yok
     "tuzuk-3-2012": [("article", "Madde 1", "Kısa İsim 1. Değişiklik." + LONG),
                      ("article", "Madde 2", "Esas Tüzüğün 3'üncü maddesi değiştirilir: “(2) Bu Tüzüğün 1'inci maddesi ve bu Tüzüğün 9'uncu maddesi uyarınca.”" + LONG)],

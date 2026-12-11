@@ -103,6 +103,17 @@ class TestExtract(unittest.TestCase):
         self.assertEqual(generate.base_title_key("İş (Değişiklik) Yasası 12/2020"), "iş yasa")
         self.assertEqual(generate.base_title_key("Örnek Tüzük"), generate.base_title_key("Örnek (Değişiklik No.2) Tüzüğü"))
 
+    def test_is_amendment(self) -> None:
+        for t in ["Oteller (Değişiklik) Tüzüğü", "Hukuk Muhakemeleri Usul (Değişiiklik No.2) Tüzüğü",
+                  "Ortaokullar Kayıt-Kabul (Değ) Tüzüğü", "Anayasa Değişikliğine İlişkin Yasa"]:
+            self.assertTrue(generate.is_amendment(t), t)
+        self.assertFalse(generate.is_amendment("Değerli Madenler Tüzüğü"))
+
+    def test_text_unreadable(self) -> None:
+        self.assertTrue(generate.text_unreadable("Sayı : 966"))
+        self.assertTrue(generate.text_unreadable("0(752/2-ø g/dh9(g/dh$/(7/(5ø <$6$6, VD\\ÕOÕ<DVD " * 30))
+        self.assertFalse(generate.text_unreadable("Bakanlar Kurulu aşağıdaki Tüzüğü yapar. " * 20))
+
     def test_ref_doc_kind(self) -> None:
         self.assertEqual(generate.ref_doc_kind("Bu Tüzüğün 18'inci madde"), "tuzuk")
         self.assertEqual(generate.ref_doc_kind("bu Yasanın 4'üncü madde"), "yasa")

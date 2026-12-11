@@ -157,9 +157,19 @@ def law_number_map(docs: list[Doc], aliases: dict[str, str]) -> dict[str, str]:
     return out
 
 
+_AMEND_TITLE = re.compile(r"değiş\w*li[kğ]|degis\w*li[kg]|\(\s*de[gğ]\.?\s*\)")
+# Başlığında işaret olmayan değişiklik metni: "Esas Tüzük, 4'üncü maddesinin … değiştirilir"
+_AMEND_TEXT = re.compile(r"\bEsas[ \t]+(?:Tüzü|Yasa|Nizamname|Emirname|Yönetmeli|Tebli|Kararname)\w*[^.]{0,200}?değiştiril", re.I)
+
+
 def is_amendment(title: str) -> bool:
-    t = extract.fold(title)
-    return "değişiklik" in t or "degisiklik" in t
+    """'(Değişiklik)', yazım hatalı 'Değişiiklik' ve kısaltma '(Değ)' başlıkları."""
+    return bool(_AMEND_TITLE.search(extract.fold(title)))
+
+
+def doc_head(d: Doc, n: int = 4000) -> str:
+    texts = list(d.parsed.site_texts.values()) if d.parsed else []
+    return "\n".join(texts)[:n]
 
 
 _PAREN = re.compile(r"\([^)]*\)")
@@ -188,7 +198,9 @@ def amendment_bases(docs: list[Doc]) -> dict[str, str | None]:
     out: dict[str, str | None] = {}
     for d in docs:
         if is_amendment(d.title):
-            cs = [c for c in cand.get(base_title_key(d.title), []) if c.type == d.type]
+            # esas metin değişiklikten yeni olamaz (2014 değişikliği 2021 tüzüğünü değiştiremez)
+            cs = [c for c in cand.get(base_title_key(d.title), []) if c.type == d.type
+                  and (c.year is None or d.year is None or c.year <= d.year)]
             out[d.id] = cs[0].id if len(cs) == 1 else None
     return out
 
@@ -208,10 +220,36 @@ def own_kind(doc_type: str) -> str:
     return doc_type if doc_type in ("anayasa", "yasa") else "tuzuk"
 
 
-def is_parent_expected(d: Doc) -> bool:
-    """Yalnızca adı tüzük olan belgeler: 'tuzuk' türü duyuru, kurul kararı ve
-    ilanları da içerir; onlardan dayanak yasası beklenmez."""
-    return d.type == "tuzuk" and "tüzü" in extract.fold(d.title) and not is_amendment(d.title)
+_NOTICE = re.compile(r"\b(?:DÜZELTME|BİLDİRİ|Bildiri)\b")
+_MOJI = set("øÕ¶÷ùúÿþý")
+
+
+def text_unreadable(t: str) -> bool:
+    """Metin yok, çok kısa ya da font kodlaması bozuk (OCR/PDF)."""
+    t = t.strip()
+    if len(t) < 400:
+        return True
+    head = t[:1500]
+    return sum(1 for ch in head if ch in _MOJI) / len(head) > 0.03
+
+
+def parent_status(d: Doc, amendment: bool = False) -> str:
+    """'beklenir' | 'beklenmez' | 'denetlenemez'.
+
+    Dayanak yalnızca adı tüzük olan belgelerden beklenir. 'tuzuk' türü düzeltme ilanı,
+    bildiri ve kurul kararlarını da içerir: başında DÜZELTME/BİLDİRİ yazan ve yapılış
+    fiili ('… Tüzüğü yapar/onaylar') taşımayan belgeden ve değişiklik metinlerinden
+    beklenmez. Metni okunamayan belgede dayanak aranamaz: hata değil, 'denetlenemez'."""
+    if d.type != "tuzuk" or "tüzü" not in extract.fold(d.title) or amendment or is_amendment(d.title):
+        return "beklenmez"
+    if d.parsed is None:
+        return "beklenir"
+    head = doc_head(d)
+    if text_unreadable(head):
+        return "denetlenemez"
+    if _NOTICE.search(head[:600]) and not re.search(r"\b(?:yapar|onaylar)\b", head):
+        return "beklenmez"
+    return "beklenir"
 
 
 # ---------------------------------------------------------------- hesap (Lean'in yaptığının aynısı)
@@ -305,11 +343,15 @@ def run(args: argparse.Namespace) -> dict:
                 sec.status, sec.status_source = fix, "fixes"
         d.parsed = p
     by_id = {d.id: d for d in scope}
+    for d in scope:  # başlığında işaret olmayan değişiklik metinleri: esas metin belirsiz
+        if d.id not in bases and _AMEND_TEXT.search(doc_head(d)):
+            bases[d.id] = None
     first_pos = {d.id: {} for d in scope}
     for d in scope:
         for i, sec in enumerate(d.parsed.sections):
             first_pos[d.id].setdefault(sec.key, i)
     unchecked: list[dict] = []      # hedef bölünmemiş ya da kapsam dışı
+    parent_unchecked: list[dict] = []  # dayanağı aranamayan tüzükler (metin okunamıyor)
     unresolved: Counter = Counter()  # belgeye bağlanamayan yasa adları
 
     def add_cross(d: Doc, site: str, target: str, key: str, meta: dict) -> None:
@@ -385,7 +427,10 @@ def run(args: argparse.Namespace) -> dict:
                         unresolved[nr.name] += 1
                     continue
                 add_cross(d, site, nr.target_doc, nr.article, {"name": nr.name, "pattern": nr.pattern, "snippet": snip})
-        if is_parent_expected(d):
+        ps = parent_status(d, amendment=d.id in bases)
+        if ps == "denetlenemez" and not d.parent_law:
+            parent_unchecked.append({"doc": d.id, "title": d.title, "reason": "metin yok, çok kısa ya da bozuk"})
+        elif ps == "beklenir" or (ps == "denetlenemez" and d.parent_law):
             tgt = d.parent_law or ""
             d.parent.append(("baslik", tgt, index_pos.get(tgt, len(index))))
 
@@ -430,6 +475,7 @@ def run(args: argparse.Namespace) -> dict:
         "duplicate_instrument": [{"doc": d.id, "kept": d.duplicate_of, "title": d.title} for d in all_docs if d.duplicate_of and d.type in types],
         "amended_after": [{"doc": d.id, "title": d.title, "amendments": d.amended_after} for d in scope if d.amended_after],
         "ocr_text": [{"doc": d.id, "title": d.title} for d in scope if d.text_method == "ocr"],
+        "parent_unchecked": parent_unchecked,
     }
     counts = report.counts(scope, faults, skipped, ignored, extras, len(index))
     counts["totals"]["cross_refs"] = sum(len(d.cross) for d in scope)
