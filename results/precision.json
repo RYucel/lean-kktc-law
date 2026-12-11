@@ -10,7 +10,12 @@
   },
   "precision_low": 0.049,
   "precision_high": 0.341,
-  "precision": null
+  "precision": null,
+  "cross_model": {
+   "both": 0,
+   "agree": 0,
+   "agreement": null
+  }
  },
  "cross_repealed": {
   "faults": 2,
@@ -20,7 +25,12 @@
   },
   "precision_low": 0.0,
   "precision_high": 1.0,
-  "precision": null
+  "precision": null,
+  "cross_model": {
+   "both": 0,
+   "agree": 0,
+   "agreement": null
+  }
  },
  "internal_beyond": {
   "faults": 12,
@@ -32,7 +42,12 @@
   },
   "precision_low": 0.083,
   "precision_high": 0.417,
-  "precision": null
+  "precision": null,
+  "cross_model": {
+   "both": 0,
+   "agree": 0,
+   "agreement": null
+  }
  },
  "internal_missing": {
   "faults": 67,
@@ -44,7 +59,12 @@
   },
   "precision_low": 0.022,
   "precision_high": 0.435,
-  "precision": null
+  "precision": null,
+  "cross_model": {
+   "both": 0,
+   "agree": 0,
+   "agreement": null
+  }
  },
  "internal_no_sections": {
   "faults": 3,
@@ -55,7 +75,12 @@
   },
   "precision_low": 0.0,
   "precision_high": 0.0,
-  "precision": 0.0
+  "precision": 0.0,
+  "cross_model": {
+   "both": 0,
+   "agree": 0,
+   "agreement": null
+  }
  },
  "parent_missing": {
   "faults": 59,
@@ -69,6 +94,11 @@
   },
   "precision_low": 0.0,
   "precision_high": 0.111,
-  "precision": null
+  "precision": null,
+  "cross_model": {
+   "both": 0,
+   "agree": 0,
+   "agreement": null
+  }
  }
 }
