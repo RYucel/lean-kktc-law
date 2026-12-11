@@ -737,12 +737,12 @@ def d_tuzuk_369_2007 : Instr :=
   { id := "tuzuk-369-2007",
     sections := Sec.s_tuzuk_369_2007,
     internalRefs := [],
-    externalRefs := [("baslangic", "21/1997", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_369_2007_internal_faults : internalFaults d_tuzuk_369_2007 = [] := by decide
-theorem d_tuzuk_369_2007_external_faults : externalFaults docIndex d_tuzuk_369_2007 = [("baslangic", "21/1997")] := by decide
+theorem d_tuzuk_369_2007_external_faults : externalFaults docIndex d_tuzuk_369_2007 = [] := by decide
 theorem d_tuzuk_369_2007_numbering : orderFaults d_tuzuk_369_2007 = [] := by decide
 theorem d_tuzuk_369_2007_repealed_refs : repealedRefs d_tuzuk_369_2007 = [] := by decide
 

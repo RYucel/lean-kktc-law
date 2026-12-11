@@ -605,12 +605,12 @@ def d_tuzuk_744_2010 : Instr :=
   { id := "tuzuk-744-2010",
     sections := Sec.s_tuzuk_744_2010,
     internalRefs := [],
-    externalRefs := [("baslangic", "19/1983", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:31", 30)] }
 
 theorem d_tuzuk_744_2010_internal_faults : internalFaults d_tuzuk_744_2010 = [] := by decide
-theorem d_tuzuk_744_2010_external_faults : externalFaults docIndex d_tuzuk_744_2010 = [("baslangic", "19/1983")] := by decide
+theorem d_tuzuk_744_2010_external_faults : externalFaults docIndex d_tuzuk_744_2010 = [] := by decide
 theorem d_tuzuk_744_2010_numbering : orderFaults d_tuzuk_744_2010 = [] := by decide
 theorem d_tuzuk_744_2010_repealed_refs : repealedRefs d_tuzuk_744_2010 = [] := by decide
 theorem d_tuzuk_744_2010_cross_faults : crossFaults d_tuzuk_744_2010 = [] := by decide

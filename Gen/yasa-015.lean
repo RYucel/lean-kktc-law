@@ -400,12 +400,12 @@ def d_yasa_fasil_76 : Instr :=
   { id := "yasa-fasil-76",
     sections := Sec.s_yasa_fasil_76,
     internalRefs := [],
-    externalRefs := [("body:4", "16/1972", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
 theorem d_yasa_fasil_76_internal_faults : internalFaults d_yasa_fasil_76 = [] := by decide
-theorem d_yasa_fasil_76_external_faults : externalFaults docIndex d_yasa_fasil_76 = [("body:4", "16/1972")] := by decide
+theorem d_yasa_fasil_76_external_faults : externalFaults docIndex d_yasa_fasil_76 = [] := by decide
 theorem d_yasa_fasil_76_numbering : orderFaults d_yasa_fasil_76 = [] := by decide
 theorem d_yasa_fasil_76_repealed_refs : repealedRefs d_yasa_fasil_76 = [] := by decide
 

@@ -1219,12 +1219,12 @@ def d_tuzuk_735_2005 : Instr :=
   { id := "tuzuk-735-2005",
     sections := Sec.s_tuzuk_735_2005,
     internalRefs := [],
-    externalRefs := [("baslangic", "13/1952", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_735_2005_internal_faults : internalFaults d_tuzuk_735_2005 = [] := by decide
-theorem d_tuzuk_735_2005_external_faults : externalFaults docIndex d_tuzuk_735_2005 = [("baslangic", "13/1952")] := by decide
+theorem d_tuzuk_735_2005_external_faults : externalFaults docIndex d_tuzuk_735_2005 = [] := by decide
 theorem d_tuzuk_735_2005_numbering : orderFaults d_tuzuk_735_2005 = [] := by decide
 theorem d_tuzuk_735_2005_repealed_refs : repealedRefs d_tuzuk_735_2005 = [] := by decide
 

@@ -249,12 +249,12 @@ def d_tuzuk_228_2013 : Instr :=
   { id := "tuzuk-228-2013",
     sections := Sec.s_tuzuk_228_2013,
     internalRefs := [],
-    externalRefs := [("body:41", "8/1978", 5052), ("body:43", "8/1978", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:8", "yasa-67-1999", Sec.s_yasa_67_1999, "body:19", 18)] }
 
 theorem d_tuzuk_228_2013_internal_faults : internalFaults d_tuzuk_228_2013 = [] := by decide
-theorem d_tuzuk_228_2013_external_faults : externalFaults docIndex d_tuzuk_228_2013 = [("body:41", "8/1978"), ("body:43", "8/1978")] := by decide
+theorem d_tuzuk_228_2013_external_faults : externalFaults docIndex d_tuzuk_228_2013 = [] := by decide
 theorem d_tuzuk_228_2013_numbering : orderFaults d_tuzuk_228_2013 = [] := by decide
 theorem d_tuzuk_228_2013_repealed_refs : repealedRefs d_tuzuk_228_2013 = [] := by decide
 theorem d_tuzuk_228_2013_cross_faults : crossFaults d_tuzuk_228_2013 = [] := by decide

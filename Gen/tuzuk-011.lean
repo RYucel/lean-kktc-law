@@ -14,12 +14,12 @@ def d_tuzuk_243_2009 : Instr :=
   { id := "tuzuk-243-2009",
     sections := Sec.s_tuzuk_243_2009,
     internalRefs := [],
-    externalRefs := [("baslangic", "6/2006", 5052)],
+    externalRefs := [],
     parentRefs := [("baslik", "yasa-6-2009", 4688)],
     crossRefs := [] }
 
 theorem d_tuzuk_243_2009_internal_faults : internalFaults d_tuzuk_243_2009 = [] := by decide
-theorem d_tuzuk_243_2009_external_faults : externalFaults docIndex d_tuzuk_243_2009 = [("baslangic", "6/2006")] := by decide
+theorem d_tuzuk_243_2009_external_faults : externalFaults docIndex d_tuzuk_243_2009 = [] := by decide
 theorem d_tuzuk_243_2009_parent_faults : parentFaults docIndex d_tuzuk_243_2009 = [] := by decide
 theorem d_tuzuk_243_2009_numbering : orderFaults d_tuzuk_243_2009 = [] := by decide
 theorem d_tuzuk_243_2009_repealed_refs : repealedRefs d_tuzuk_243_2009 = [] := by decide
@@ -103,12 +103,12 @@ def d_tuzuk_245_2016 : Instr :=
   { id := "tuzuk-245-2016",
     sections := Sec.s_tuzuk_245_2016,
     internalRefs := [],
-    externalRefs := [("baslangic", "21/1997", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_245_2016_internal_faults : internalFaults d_tuzuk_245_2016 = [] := by decide
-theorem d_tuzuk_245_2016_external_faults : externalFaults docIndex d_tuzuk_245_2016 = [("baslangic", "21/1997")] := by decide
+theorem d_tuzuk_245_2016_external_faults : externalFaults docIndex d_tuzuk_245_2016 = [] := by decide
 theorem d_tuzuk_245_2016_numbering : orderFaults d_tuzuk_245_2016 = [] := by decide
 theorem d_tuzuk_245_2016_repealed_refs : repealedRefs d_tuzuk_245_2016 = [] := by decide
 

@@ -423,12 +423,12 @@ def d_tuzuk_703_2012 : Instr :=
   { id := "tuzuk-703-2012",
     sections := Sec.s_tuzuk_703_2012,
     internalRefs := [],
-    externalRefs := [("baslangic", "19/1983", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:31", 30)] }
 
 theorem d_tuzuk_703_2012_internal_faults : internalFaults d_tuzuk_703_2012 = [] := by decide
-theorem d_tuzuk_703_2012_external_faults : externalFaults docIndex d_tuzuk_703_2012 = [("baslangic", "19/1983")] := by decide
+theorem d_tuzuk_703_2012_external_faults : externalFaults docIndex d_tuzuk_703_2012 = [] := by decide
 theorem d_tuzuk_703_2012_numbering : orderFaults d_tuzuk_703_2012 = [] := by decide
 theorem d_tuzuk_703_2012_repealed_refs : repealedRefs d_tuzuk_703_2012 = [] := by decide
 theorem d_tuzuk_703_2012_cross_faults : crossFaults d_tuzuk_703_2012 = [] := by decide

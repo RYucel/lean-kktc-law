@@ -928,12 +928,12 @@ def d_tuzuk_bolge_koruma_birlikleri_tuzugu : Instr :=
   { id := "tuzuk-bolge-koruma-birlikleri-tuzugu",
     sections := Sec.s_tuzuk_bolge_koruma_birlikleri_tuzugu,
     internalRefs := [("body:5", "body:4", 3), ("body:8", "body:7", 6)],
-    externalRefs := [("baslangic", "31/1982", 5052)],
+    externalRefs := [],
     parentRefs := [("baslik", "yasa-34-1981", 4370)],
     crossRefs := [] }
 
 theorem d_tuzuk_bolge_koruma_birlikleri_tuzugu_internal_faults : internalFaults d_tuzuk_bolge_koruma_birlikleri_tuzugu = [] := by decide
-theorem d_tuzuk_bolge_koruma_birlikleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_bolge_koruma_birlikleri_tuzugu = [("baslangic", "31/1982")] := by decide
+theorem d_tuzuk_bolge_koruma_birlikleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_bolge_koruma_birlikleri_tuzugu = [] := by decide
 theorem d_tuzuk_bolge_koruma_birlikleri_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_bolge_koruma_birlikleri_tuzugu = [] := by decide
 theorem d_tuzuk_bolge_koruma_birlikleri_tuzugu_numbering : orderFaults d_tuzuk_bolge_koruma_birlikleri_tuzugu = [] := by decide
 theorem d_tuzuk_bolge_koruma_birlikleri_tuzugu_repealed_refs : repealedRefs d_tuzuk_bolge_koruma_birlikleri_tuzugu = [] := by decide

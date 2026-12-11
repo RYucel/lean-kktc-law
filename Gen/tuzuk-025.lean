@@ -300,12 +300,12 @@ def d_tuzuk_543_2015 : Instr :=
   { id := "tuzuk-543-2015",
     sections := Sec.s_tuzuk_543_2015,
     internalRefs := [],
-    externalRefs := [("baslangic", "21/1997", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
 theorem d_tuzuk_543_2015_internal_faults : internalFaults d_tuzuk_543_2015 = [] := by decide
-theorem d_tuzuk_543_2015_external_faults : externalFaults docIndex d_tuzuk_543_2015 = [("baslangic", "21/1997")] := by decide
+theorem d_tuzuk_543_2015_external_faults : externalFaults docIndex d_tuzuk_543_2015 = [] := by decide
 theorem d_tuzuk_543_2015_numbering : orderFaults d_tuzuk_543_2015 = [] := by decide
 theorem d_tuzuk_543_2015_repealed_refs : repealedRefs d_tuzuk_543_2015 = [] := by decide
 

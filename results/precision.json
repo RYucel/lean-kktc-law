@@ -22,16 +22,6 @@
   "precision_high": 1.0,
   "precision": null
  },
- "external_no_doc": {
-  "faults": 33,
-  "judged": 31,
-  "verdicts": {
-   "kulliyat_eksik": 31
-  },
-  "precision_low": 0.0,
-  "precision_high": 0.0,
-  "precision": 0.0
- },
  "internal_beyond": {
   "faults": 12,
   "judged": 12,

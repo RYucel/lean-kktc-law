@@ -320,12 +320,12 @@ def d_tuzuk_463_2026 : Instr :=
   { id := "tuzuk-463-2026",
     sections := Sec.s_tuzuk_463_2026,
     internalRefs := [],
-    externalRefs := [("body:3", "15/2024", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:3", "yasa-44-1996", Sec.s_yasa_44_1996, "body:4", 3), ("body:3", "yasa-44-1996", Sec.s_yasa_44_1996, "body:4", 3), ("body:3", "yasa-44-1996", Sec.s_yasa_44_1996, "body:4", 3)] }
 
 theorem d_tuzuk_463_2026_internal_faults : internalFaults d_tuzuk_463_2026 = [] := by decide
-theorem d_tuzuk_463_2026_external_faults : externalFaults docIndex d_tuzuk_463_2026 = [("body:3", "15/2024")] := by decide
+theorem d_tuzuk_463_2026_external_faults : externalFaults docIndex d_tuzuk_463_2026 = [] := by decide
 theorem d_tuzuk_463_2026_numbering : orderFaults d_tuzuk_463_2026 = [] := by decide
 theorem d_tuzuk_463_2026_repealed_refs : repealedRefs d_tuzuk_463_2026 = [] := by decide
 theorem d_tuzuk_463_2026_cross_faults : crossFaults d_tuzuk_463_2026 = [] := by decide
@@ -397,12 +397,12 @@ def d_tuzuk_464_2026 : Instr :=
   { id := "tuzuk-464-2026",
     sections := Sec.s_tuzuk_464_2026,
     internalRefs := [],
-    externalRefs := [("baslangic", "15/2024", 5052)],
+    externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:2", "yasa-44-1996", Sec.s_yasa_44_1996, "body:4", 3), ("baslangic", "yasa-44-1996", Sec.s_yasa_44_1996, "body:4", 3), ("baslangic", "yasa-44-1996", Sec.s_yasa_44_1996, "body:4", 3)] }
 
 theorem d_tuzuk_464_2026_internal_faults : internalFaults d_tuzuk_464_2026 = [] := by decide
-theorem d_tuzuk_464_2026_external_faults : externalFaults docIndex d_tuzuk_464_2026 = [("baslangic", "15/2024")] := by decide
+theorem d_tuzuk_464_2026_external_faults : externalFaults docIndex d_tuzuk_464_2026 = [] := by decide
 theorem d_tuzuk_464_2026_numbering : orderFaults d_tuzuk_464_2026 = [] := by decide
 theorem d_tuzuk_464_2026_repealed_refs : repealedRefs d_tuzuk_464_2026 = [] := by decide
 theorem d_tuzuk_464_2026_cross_faults : crossFaults d_tuzuk_464_2026 = [] := by decide

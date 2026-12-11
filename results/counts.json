@@ -13,9 +13,9 @@
    "yururlukte": 53334
   },
   "internal_refs": 5265,
-  "external_refs": 380,
+  "external_refs": 347,
   "parent_refs": 796,
-  "faults": 218,
+  "faults": 185,
   "index_size": 5052,
   "cross_refs": 3985,
   "sections_recovered": 702,
@@ -25,7 +25,6 @@
  "faults_by_code": {
   "cross_missing": 42,
   "cross_repealed": 2,
-  "external_no_doc": 33,
   "internal_beyond": 12,
   "internal_missing": 67,
   "internal_no_sections": 3,
@@ -48,6 +47,7 @@
   "duplicate_instrument": 92,
   "amended_after": 185,
   "ocr_text": 2733,
-  "parent_unchecked": 39
+  "parent_unchecked": 39,
+  "external_out_of_scope": 33
  }
 }

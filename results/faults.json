@@ -834,33 +834,6 @@
   "verdict": null
  },
  {
-  "id": "b1911c23eaf0",
-  "code": "external_no_doc",
-  "doc": "yasa-26-1977",
-  "title": "Emeklilik Yasası",
-  "type": "yasa",
-  "site": "baslangic",
-  "target": "61/2005",
-  "article": "61/2005 sayılı yasa, Madde 1",
-  "snippet": "rçlarına Uygulanacak Oran İle İlgili Kurallar 25/2013 Geçici Madde 2. 61/2005 Sayılı Yasanın Geçici 1’inci Maddesinden Yararlanama-yanlarla İlgili",
-  "theorem": "d_yasa_26_1977_external_faults",
-  "shard": "yasa-005",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=186",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "63/2026",
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 61/2005 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: rçlarına Uygulanacak Oran İle İlgili Kurallar 25/2013 Geçici Madde 2. 61/2005 Sayılı Yasanın Geçici 1’inci Maddesinden Yararlanama-yanlarla "
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "f89c49f60608",
   "code": "internal_missing",
   "doc": "yasa-30-2026",
@@ -990,25 +963,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "5c152ec22f54",
-  "code": "external_no_doc",
-  "doc": "yasa-41-1977",
-  "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
-  "type": "yasa",
-  "site": "body:42A",
-  "target": "39/1998",
-  "article": "39/1998 sayılı yasa, Madde 3",
-  "snippet": "gidebilmesi için İskan Encümeninin onay koşulu aranır. (5) (Bu fıkra, 39/1998 sayılı Yasanın 3(3) maddesi ile yürürlükten kaldırılmıştır.)",
-  "theorem": "d_yasa_41_1977_external_faults",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=298",
-  "text_method": null,
-  "consolidated_through": "47/2025",
-  "verdicts": [],
-  "verdict": null
- },
- {
   "id": "d74b76d6bb68",
   "code": "internal_missing",
   "doc": "yasa-41-2011",
@@ -1117,59 +1071,6 @@
    }
   ],
   "verdict": "belirsiz"
- },
- {
-  "id": "3902db8007e7",
-  "code": "external_no_doc",
-  "doc": "yasa-5-1976",
-  "title": "Seçim Ve Halkoylaması Yasası",
-  "type": "yasa",
-  "site": "body:236A",
-  "target": "12/1981",
-  "article": "12/1981 sayılı yasa, Madde 36",
-  "snippet": ".17/1990] ONUNCU KISIM SON KURALLAR (Onuncu Kısım – Geçici Kurallar, 12/1981 sayılı Yasanın 36’ncı maddesi ile, bütünüyle kaldırılmış ve On",
-  "theorem": "d_yasa_5_1976_external_faults",
-  "shard": "yasa-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=681",
-  "text_method": null,
-  "consolidated_through": "55/2026",
-  "verdicts": [],
-  "verdict": null
- },
- {
-  "id": "7a89ce8a89b3",
-  "code": "external_no_doc",
-  "doc": "yasa-50-1983",
-  "title": "Bayrak Radyo – Televizyon Kurumu Yasası",
-  "type": "yasa",
-  "site": "body:101",
-  "target": "35/1993",
-  "article": "35/1993 sayılı yasa, Madde 1",
-  "snippet": "yo Televizyon Kurumu tarafından yapılacak sınavlarda başarılı olmak. 35/1993 Sayılı Yasanın Geçici 1’inci maddesine bağlı BEŞİNCİ CETVEL İNTİBAK",
-  "theorem": "d_yasa_50_1983_external_faults",
-  "shard": "yasa-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=81",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "51/2026",
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: 35/1993 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: yo Televizyon Kurumu tarafından yapılacak sınavlarda başarılı olmak. 35/1993 Sayılı Yasanın Geçici 1’inci maddesine bağlı BEŞİNCİ CETVEL İNT"
-   },
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî metin: «35/1993 Sayılı Yasanın Geçici 1'inci maddesine bağlı BEŞİNCİ CETVEL»; 35/1993 değişiklik yasası API kataloğunda yok."
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "b11da00068fe",
@@ -2141,33 +2042,6 @@
    }
   ],
   "verdict": "bolme_hatasi"
- },
- {
-  "id": "365328465238",
-  "code": "external_no_doc",
-  "doc": "yasa-fasil-76",
-  "title": "Zeytinler ve Başka Ürünler (Koruma ) Yasası",
-  "type": "yasa",
-  "site": "body:4",
-  "target": "16/1972",
-  "article": "16/1972 sayılı yasa, Madde 9",
-  "snippet": "m konmuş olduğundan Çeviri yapılırken de yerine “Kaymakam” konmuştur.(16/1972 sayılı Yasanın 9’uncu maddesi) Zeytin Harup, Hububat veya Baş",
-  "theorem": "d_yasa_fasil_76_external_faults",
-  "shard": "yasa-015",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=963",
-  "text_method": "soffice",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 16/1972 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: m konmuş olduğundan Çeviri yapılırken de yerine “Kaymakam” konmuştur.(16/1972 sayılı Yasanın 9’uncu maddesi) Zeytin Harup, Hububat veya Baş"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "0d66b0ef5c9b",
@@ -3214,114 +3088,6 @@
   "verdict": "anlasmazlik"
  },
  {
-  "id": "1145778b9f75",
-  "code": "external_no_doc",
-  "doc": "tuzuk-228-2013",
-  "title": "Kuzey Kıbrıs Futbol Tenisi Federasyonu (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:41",
-  "target": "8/1978",
-  "article": "8/1978 sayılı yasa, Madde 3",
-  "snippet": "E KALMA: (1) Bu Tüzükte öngörülen Yönetmelikler yayınlanıncaya kadar, 8/1978 sayılı Beden Eğitimi ve Spor Yasası’nın 3(1) maddesi uyarınca yayınlanan değiştirilmi",
-  "theorem": "d_tuzuk_228_2013_external_faults",
-  "shard": "tuzuk-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5091",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 8/1978 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: KALMA: (1) Bu Tüzükte öngörülen Yönetmelikler yayınlanıncaya kadar, 8/1978 sayılı Beden Eğitimi ve Spor Yasası’nın 3(1) maddesi uyarınca yay"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "2731c2655a2b",
-  "code": "external_no_doc",
-  "doc": "tuzuk-228-2013",
-  "title": "Kuzey Kıbrıs Futbol Tenisi Federasyonu (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:43",
-  "target": "8/1978",
-  "article": "8/1978 sayılı yasa, Madde 3",
-  "snippet": "43. YÜRÜRLÜKTEN KALDIRMA 8/1978 Sayılı Beden Eğitimi ve Spor Yasası’nın 3(1) maddesi altında yayınlanan “Kuzey Kıbrıs",
-  "theorem": "d_tuzuk_228_2013_external_faults",
-  "shard": "tuzuk-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5091",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 8/1978 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: 43. YÜRÜRLÜKTEN KALDIRMA 8/1978 Sayılı Beden Eğitimi ve Spor Yasası’nın 3(1) maddesi altında yayınlanan “Kuzey Kıbrıs"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "37bf6e44ed98",
-  "code": "external_no_doc",
-  "doc": "tuzuk-243-2009",
-  "title": "Hastahane Yönetim Kurulları'nın Çalışma Usul ve Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "6/2006",
-  "article": "6/2006 sayılı yasa, Madde 125",
-  "snippet": "Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 6/2006 sayılı Kamu Sağlık Çalışanları Yasası’nın 125(4)maddesinin verdiği yetkiyi kullanarak aş",
-  "theorem": "d_tuzuk_243_2009_external_faults",
-  "shard": "tuzuk-011",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4743",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 6/2006 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: nda Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 6/2006 sayılı Kamu Sağlık Çalışanları Yasası’nın 125(4)maddesinin verdiği y"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "253ada050d23",
-  "code": "external_no_doc",
-  "doc": "tuzuk-245-2016",
-  "title": "Çevresel Etki Değerlendirmesi (ÇED) (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "21/1997",
-  "article": "21/1997 sayılı yasa, Madde 13",
-  "snippet": "Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, 21/1997 sayılı Çevre Yasası’nın 13’üncü maddesinin (6)’ncı fıkrasının kendisine",
-  "theorem": "d_tuzuk_245_2016_external_faults",
-  "shard": "tuzuk-011",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5824",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 21/1997 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, 21/1997 sayılı Çevre Yasası’nın 13’üncü maddesinin (6)’ncı fıkrasının "
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "c1601d7a06a0",
   "code": "parent_missing",
   "doc": "tuzuk-260-2024",
@@ -3354,87 +3120,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "e3c21eb49405",
-  "code": "external_no_doc",
-  "doc": "tuzuk-290-2016",
-  "title": "Bankaların Sermaye Yeterliliği Standart Oranı ile Kaldıraç Standart Oranının Ölçülmesine, Değerlendirilmesine ve Diğer Yükümlülüklerine İlişkin Usul ve Esaslar Hakkında Tebliğ",
-  "type": "tuzuk",
-  "site": "body:3",
-  "target": "39/2001",
-  "article": "39/2001 sayılı yasa, Madde 33",
-  "snippet": "Amaç, Kapsam 3. Tebliğin amacı, 39/2001 sayılı Bankalar Yasasının 33'üncü maddesi uyarınca bankaların, sermaye yet",
-  "theorem": "d_tuzuk_290_2016_external_faults",
-  "shard": "tuzuk-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5835",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 39/2001 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: Amaç, Kapsam 3. Tebliğin amacı, 39/2001 sayılı Bankalar Yasasının 33'üncü maddesi uyarınca bankaların, sermaye yet"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "2f1df54610ac",
-  "code": "external_no_doc",
-  "doc": "tuzuk-290-2016",
-  "title": "Bankaların Sermaye Yeterliliği Standart Oranı ile Kaldıraç Standart Oranının Ölçülmesine, Değerlendirilmesine ve Diğer Yükümlülüklerine İlişkin Usul ve Esaslar Hakkında Tebliğ",
-  "type": "tuzuk",
-  "site": "body:27",
-  "target": "39/2001",
-  "article": "39/2001 sayılı yasa, Madde 33",
-  "snippet": "rlükten Kaldırma | 27. Bu Tebliğ yürürlüğe girdiği tarihten itibaren, 39/2001 Sayılı Bankalar Yasanın 33’üncü maddesi altında çıkarılan ve 9 Ağustos 2",
-  "theorem": "d_tuzuk_290_2016_external_faults",
-  "shard": "tuzuk-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5835",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 39/2001 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: rlükten Kaldırma | 27. Bu Tebliğ yürürlüğe girdiği tarihten itibaren, 39/2001 Sayılı Bankalar Yasanın 33’üncü maddesi altında çıkarılan ve 9"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "4368cd91ac1b",
-  "code": "external_no_doc",
-  "doc": "tuzuk-290-2016",
-  "title": "Bankaların Sermaye Yeterliliği Standart Oranı ile Kaldıraç Standart Oranının Ölçülmesine, Değerlendirilmesine ve Diğer Yükümlülüklerine İlişkin Usul ve Esaslar Hakkında Tebliğ",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "39/2001",
-  "article": "39/2001 sayılı yasa, Madde 33",
-  "snippet": "Madde 33 Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 39/2001 Sayılı Bankalar Yasası'nın 33'üncü maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_290_2016_external_faults",
-  "shard": "tuzuk-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5835",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 39/2001 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: Madde 33 Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 39/2001 Sayılı Bankalar Yasası'nın 33'üncü maddesinin kendisine verdiğ"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "2bc2987b2fcc",
@@ -3792,33 +3477,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "80d973d37093",
-  "code": "external_no_doc",
-  "doc": "tuzuk-369-2007",
-  "title": "2007 Hava Kalitesinin Kontrolü ve Korunması (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "21/1997",
-  "article": "21/1997 sayılı yasa, Madde 15",
-  "snippet": "ci Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 21/1997 Sayılı Çevre Yasası’nın 15’inci maddesi uyarınca aşağıdaki Tüzüğü onayla",
-  "theorem": "d_tuzuk_369_2007_external_faults",
-  "shard": "tuzuk-016",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4431",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 21/1997 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: ci Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 21/1997 Sayılı Çevre Yasası’nın 15’inci maddesi uyarınca aşağıdaki Tüz"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "2a11331b3512",
   "code": "parent_missing",
   "doc": "tuzuk-375-2022",
@@ -3885,60 +3543,6 @@
    }
   ],
   "verdict": "bolme_hatasi"
- },
- {
-  "id": "3aab11d9e60f",
-  "code": "external_no_doc",
-  "doc": "tuzuk-39-2002",
-  "title": "Bankaların kredileri diğer alacaklarının nitelikleri ve karşılıklar tebliği",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "39/2001",
-  "article": "39/2001 sayılı yasa, Madde 23",
-  "snippet": "de 23(6) Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 39/2001 Sayılı Bankalar Yasasının 23(6) Maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_39_2002_external_faults",
-  "shard": "tuzuk-017",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6648",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 39/2001 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: de 23(6) Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 39/2001 Sayılı Bankalar Yasasının 23(6) Maddesinin kendisine verdiği y"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "7d6eaafbf890",
-  "code": "external_no_doc",
-  "doc": "tuzuk-395-2019",
-  "title": "İç Sistemlerden Sorumlu Üyelerin Nitelikleri, Görev Yetki ve Sorumlulukları Tebliği",
-  "type": "tuzuk",
-  "site": "body:9",
-  "target": "39/2001",
-  "article": "39/2001 sayılı yasa, Madde 15",
-  "snippet": "lükten Kaldırma | 9. Bu Tebliğin yürürlüğe girdiği tarihten itibaren, 39/2001 sayılı Bankalar Yasasının 15’inci maddesinin (3)’üncü fıkrası altında çıka",
-  "theorem": "d_tuzuk_395_2019_external_faults",
-  "shard": "tuzuk-017",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6208",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 39/2001 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: lükten Kaldırma | 9. Bu Tebliğin yürürlüğe girdiği tarihten itibaren, 39/2001 sayılı Bankalar Yasasının 15’inci maddesinin (3)’üncü fıkrası "
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "10d89942f2ef",
@@ -4081,60 +3685,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "85fb6fb1797e",
-  "code": "external_no_doc",
-  "doc": "tuzuk-416-2018",
-  "title": "Üstlenilen Risklere İlişkin Tebliğ",
-  "type": "tuzuk",
-  "site": "body:21",
-  "target": "39/2001",
-  "article": "39/2001 sayılı yasa, Madde 15",
-  "snippet": "ükten Kaldırma | 21. Bu Tebliğin yürürlüğe girdiği tarihten itibaren, 39/2001 sayılı Bankalar Yasasının 15’inci maddesinin (2)’inci fıkrası altında çıka",
-  "theorem": "d_tuzuk_416_2018_external_faults",
-  "shard": "tuzuk-018",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6140",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 39/2001 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: ükten Kaldırma | 21. Bu Tebliğin yürürlüğe girdiği tarihten itibaren, 39/2001 sayılı Bankalar Yasasının 15’inci maddesinin (2)’inci fıkrası "
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "409321018c42",
-  "code": "external_no_doc",
-  "doc": "tuzuk-419-2016",
-  "title": "Bankalarda İç Denetim, Risk Yönetimi, İç Kontrol ve Yönetim sistemleri (Değişiklik) Tebliği",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "39/2001",
-  "article": "39/2001 sayılı yasa, Madde 15",
-  "snippet": "Fıkrası Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 39/2001 Sayılı Bankalar Yasası’nın 15’inci maddesinin (3)’üncü fıkrasının kendisine",
-  "theorem": "d_tuzuk_419_2016_external_faults",
-  "shard": "tuzuk-018",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5849",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 39/2001 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: Fıkrası Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 39/2001 Sayılı Bankalar Yasası’nın 15’inci maddesinin (3)’üncü fıkrasın"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "beda40f3f2e8",
   "code": "cross_missing",
   "doc": "tuzuk-425-2014",
@@ -4173,33 +3723,6 @@
   "verdict": "gercek_hata"
  },
  {
-  "id": "01b76fada2c4",
-  "code": "external_no_doc",
-  "doc": "tuzuk-435-2008",
-  "title": "Finansal Kiralama Şirketlerinin Faaliyetlerinin Denetlenmesi Usül ve Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "45/2007",
-  "article": "45/2007 sayılı yasa, Madde 17",
-  "snippet": "e 17(2) Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 45/2007 sayılı Finansal Kiralama Yasası’nın 17(2) maddesi tahtında aşağıdaki Tüzüğü yapar:",
-  "theorem": "d_tuzuk_435_2008_external_faults",
-  "shard": "tuzuk-019",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4960",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 45/2007 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: e 17(2) Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 45/2007 sayılı Finansal Kiralama Yasası’nın 17(2) maddesi tahtında aşa"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "696c689eb028",
   "code": "parent_missing",
   "doc": "tuzuk-435-2008",
@@ -4225,33 +3748,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "127e3579d04a",
-  "code": "external_no_doc",
-  "doc": "tuzuk-442-2008",
-  "title": "Tasarruf Mevduatı Sigorta Fonu Yönetim Kurulu'nun Görevleri, Yetkileri, Çalışma Usül ve Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "40/2001",
-  "article": "40/2001 sayılı yasa, Madde 6",
-  "snippet": "3/2003 Sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 40/2001 Sayılı Tasarruf Mevduatı Sigorta Fonu Yasası'nın 6ıncı maddesinin kendisine vermiş olduğu yetki",
-  "theorem": "d_tuzuk_442_2008_external_faults",
-  "shard": "tuzuk-019",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4962",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 40/2001 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 40/2001 Sayılı Tasarruf Mevduatı Sigorta Fonu Yasası'nın 6ıncı maddesinin kendisine "
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "6848252f3713",
@@ -4322,33 +3818,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "b3b8452a01dc",
-  "code": "external_no_doc",
-  "doc": "tuzuk-457-2005",
-  "title": "Polis Genel Müdürlüğü Sivil Görevliler Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:18",
-  "target": "44/1982",
-  "article": "44/1982 sayılı yasa, Madde 27",
-  "snippet": "an 12/1982 fazla çalışmaya karşılık Sivil Hizmet Görevlilerine 7/1979 44/1982 sayılı Kamu Görevlileri Yasasının 27'nci maddesi 42/1983 kuralları çerçevesinde e",
-  "theorem": "d_tuzuk_457_2005_external_faults",
-  "shard": "tuzuk-020",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4162",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 44/1982 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: an 12/1982 fazla çalışmaya karşılık Sivil Hizmet Görevlilerine 7/1979 44/1982 sayılı Kamu Görevlileri Yasasının 27'nci maddesi 42/1983 kural"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "c8273a84e631",
   "code": "cross_missing",
   "doc": "tuzuk-457-2020",
@@ -4391,60 +3860,6 @@
    }
   ],
   "verdict": "belirsiz"
- },
- {
-  "id": "fc79d90c5281",
-  "code": "external_no_doc",
-  "doc": "tuzuk-463-2026",
-  "title": "Erenköy-Karpaz Belediyesi İçme Suyu ve Su Saati Bağlama Ücretleri (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:3",
-  "target": "15/2024",
-  "article": "15/2024 sayılı yasa, Madde 4",
-  "snippet": "tibaren yürürlüğe girer. GÜMRÜK VERGİLERİ TARİFE YASASI (44/1996 ve 15/2024 Sayılı Yasa) 4'üncü Maddesi Altında Yapılan Tüzük Kuzey Kıbr",
-  "theorem": "d_tuzuk_463_2026_external_faults",
-  "shard": "tuzuk-021",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7491",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 15/2024 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: tibaren yürürlüğe girer. GÜMRÜK VERGİLERİ TARİFE YASASI (44/1996 ve 15/2024 Sayılı Yasa) 4'üncü Maddesi Altında Yapılan Tüzük Kuzey Kıbr"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "8560816b1509",
-  "code": "external_no_doc",
-  "doc": "tuzuk-464-2026",
-  "title": "Gümrük Vergi Oranları (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "15/2024",
-  "article": "15/2024 sayılı yasa, Madde 4",
-  "snippet": "tibaren yürürlüğe girer. GÜMRÜK VERGİLERİ TARİFE YASASI (44/1996 ve 15/2024 Sayılı Yasa) 4'üncü Maddesi Altında Yapılan Tüzük Kuzey Kıbr",
-  "theorem": "d_tuzuk_464_2026_external_faults",
-  "shard": "tuzuk-021",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7492",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 15/2024 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: tibaren yürürlüğe girer. GÜMRÜK VERGİLERİ TARİFE YASASI (44/1996 ve 15/2024 Sayılı Yasa) 4'üncü Maddesi Altında Yapılan Tüzük Kuzey Kıbr"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "bf6a9030870b",
@@ -4916,33 +4331,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "292ebbf81065",
-  "code": "external_no_doc",
-  "doc": "tuzuk-543-2015",
-  "title": "Çevresel Etki Değerlendirmesi (ÇED) (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "21/1997",
-  "article": "21/1997 sayılı yasa, Madde 13",
-  "snippet": "Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, 21/1997 sayılı Çevre Yasası'nın 13'üncü maddesinin (6)'ncı fıkrasının kendisine",
-  "theorem": "d_tuzuk_543_2015_external_faults",
-  "shard": "tuzuk-025",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5508",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 21/1997 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, 21/1997 sayılı Çevre Yasası'nın 13'üncü maddesinin (6)'ncı fıkrasının "
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "4ca2790aa78d",
   "code": "parent_missing",
   "doc": "tuzuk-548-2026",
@@ -5127,33 +4515,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "2a6846d6f076",
-  "code": "external_no_doc",
-  "doc": "tuzuk-592-2009",
-  "title": "Diplomatik Misyon Üyelerinin Kaydı (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "19/1983",
-  "article": "19/1983 sayılı yasa, Madde 33",
-  "snippet": "Uyarınca Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1983 sayılı Dışişleri Dairesi Kuruluş, Görev ve Çalışma Esasları Yasası'nın 33'üncü maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_592_2009_external_faults",
-  "shard": "tuzuk-027",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4821",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 19/1983 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: Türk Cumhuriyeti Bakanlar Kurulu 19/1983 sayılı Dışişleri Dairesi Kuruluş, Görev ve Çalışma Esasları Yasası'nın 33'üncü maddesinin kendisine"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "2e8f38b69593",
@@ -5411,33 +4772,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "c0a277f6a680",
-  "code": "external_no_doc",
-  "doc": "tuzuk-632-2014",
-  "title": "Çevresel Etki Değerlendirmesi (ÇED) (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "21/1997",
-  "article": "21/1997 sayılı yasa, Madde 13",
-  "snippet": "ltında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, 21/1997 sayılı Çevre Yasası'nın 13'üncü maddesinin (6)'ncı fıkrasının kendisine",
-  "theorem": "d_tuzuk_632_2014_external_faults",
-  "shard": "tuzuk-029",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5326",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 21/1997 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: ltında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, 21/1997 sayılı Çevre Yasası'nın 13'üncü maddesinin (6)'ncı fıkrasının k"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "3292566bb854",
   "code": "parent_missing",
   "doc": "tuzuk-636-2009",
@@ -5580,33 +4914,6 @@
   "verdict": "ocr_hatasi"
  },
  {
-  "id": "66be514f059f",
-  "code": "external_no_doc",
-  "doc": "tuzuk-684-2011",
-  "title": "Konsolosluk Harçları (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "19/1983",
-  "article": "19/1983 sayılı yasa, Madde 31",
-  "snippet": "dde 31 Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1983 sayılı Dışişleri Dairesi, Kuruluş, Görev ve Çalışma Esasları Yasası'nın 31'inci maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_684_2011_external_faults",
-  "shard": "tuzuk-031",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=3771",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 19/1983 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: rk Cumhuriyeti Bakanlar Kurulu, 19/1983 sayılı Dışişleri Dairesi, Kuruluş, Görev ve Çalışma Esasları Yasası'nın 31'inci maddesinin kendisine"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "6aa61fef3770",
   "code": "cross_missing",
   "doc": "tuzuk-691-2011",
@@ -5681,33 +4988,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "12969303c891",
-  "code": "external_no_doc",
-  "doc": "tuzuk-703-2012",
-  "title": "Konsolosluk Harçları (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "19/1983",
-  "article": "19/1983 sayılı yasa, Madde 31",
-  "snippet": "dde 31 Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1983 sayılı Dışişleri Dairesi, Kuruluş, Görev ve Çalışma Esasları Yasası’nın 31’inci maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_703_2012_external_faults",
-  "shard": "tuzuk-032",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4610",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 19/1983 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: rk Cumhuriyeti Bakanlar Kurulu, 19/1983 sayılı Dışişleri Dairesi, Kuruluş, Görev ve Çalışma Esasları Yasası’nın 31’inci maddesinin kendisine"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "ecd5083b86d7",
@@ -5892,60 +5172,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "f131c89a6e5d",
-  "code": "external_no_doc",
-  "doc": "tuzuk-735-2005",
-  "title": "Yabancılar ve Muhaceret (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "13/1952",
-  "article": "13/1952 sayılı yasa, Madde 20",
-  "snippet": "e 20(1) Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 13/1952 sayılı Yabancılar ve Muhaceret Yasası'nın 20'nci maddesinin (1)'inci fikrasının verdiği y",
-  "theorem": "d_tuzuk_735_2005_external_faults",
-  "shard": "tuzuk-033",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4222",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 13/1952 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: ) Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 13/1952 sayılı Yabancılar ve Muhaceret Yasası'nın 20'nci maddesinin (1)'inci "
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
-  "id": "2ad0b3782fbf",
-  "code": "external_no_doc",
-  "doc": "tuzuk-744-2010",
-  "title": "Konsolosluk Harçları (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "19/1983",
-  "article": "19/1983 sayılı yasa, Madde 31",
-  "snippet": "dde 31 Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1983 sayılı Dışişleri Dairesi, Kuruluş, Görev ve Çalışma Esasları Yasası'nın 31'inci maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_744_2010_external_faults",
-  "shard": "tuzuk-034",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=3919",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 19/1983 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: rk Cumhuriyeti Bakanlar Kurulu, 19/1983 sayılı Dışişleri Dairesi, Kuruluş, Görev ve Çalışma Esasları Yasası'nın 31'inci maddesinin kendisine"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "a77ed696502d",
   "code": "cross_missing",
   "doc": "tuzuk-751-2010",
@@ -6127,33 +5353,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "584002881110",
-  "code": "external_no_doc",
-  "doc": "tuzuk-851-2009",
-  "title": "Konsolosluk Harçları (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "19/1983",
-  "article": "19/1983 sayılı yasa, Madde 31",
-  "snippet": "dde 31 Tahtında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1983 sayılı Dışişleri Dairesi, Kuruluş, Görev ve Çalışma Esasları Yasası'nın 31'inci maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_851_2009_external_faults",
-  "shard": "tuzuk-038",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4865",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 19/1983 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: rk Cumhuriyeti Bakanlar Kurulu, 19/1983 sayılı Dışişleri Dairesi, Kuruluş, Görev ve Çalışma Esasları Yasası'nın 31'inci maddesinin kendisine"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "c1611f6f8cfd",
@@ -6376,33 +5575,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "8dbcc47be1fb",
-  "code": "external_no_doc",
-  "doc": "tuzuk-918-2007",
-  "title": "Finansal Kiralama Şirketlerinin Faaliyetlerinin Denetim Usul ve Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "45/2007",
-  "article": "45/2007 sayılı yasa, Madde 17",
-  "snippet": "e 17(2) altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 45/2007 sayılı \"Finansal Kiralama Yasası\"nın 17(2) maddesi altında Maliye İşleriyle Görevli",
-  "theorem": "d_tuzuk_918_2007_external_faults",
-  "shard": "tuzuk-040",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4499",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 45/2007 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: e 17(2) altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 45/2007 sayılı \"Finansal Kiralama Yasası\"nın 17(2) maddesi altında Mali"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
- },
- {
   "id": "4c1b6f3cd764",
   "code": "parent_missing",
   "doc": "tuzuk-918-2007",
@@ -6435,33 +5607,6 @@
    }
   ],
   "verdict": "anlasmazlik"
- },
- {
-  "id": "c8014ff371ef",
-  "code": "external_no_doc",
-  "doc": "tuzuk-919-2007",
-  "title": "Faktoring Şirketlerinin Faaliyetlerinin Denetim Usul ve Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "52/2007",
-  "article": "52/2007 sayılı yasa, Madde 16",
-  "snippet": "e 16(2) altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 52/2007 sayılı Faktoring Yasası’nın 16(2) maddesi altında Maliye İşleriyle Görevli",
-  "theorem": "d_tuzuk_919_2007_external_faults",
-  "shard": "tuzuk-040",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4500",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 52/2007 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: e 16(2) altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 52/2007 sayılı Faktoring Yasası’nın 16(2) maddesi altında Maliye İşleri"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "a04ae23d7ee2",
@@ -6687,33 +5832,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "63e5784f2b65",
-  "code": "external_no_doc",
-  "doc": "tuzuk-bolge-koruma-birlikleri-tuzugu",
-  "title": "BÖLGE KORUMA BİRLİKLERİ TÜZÜĞÜ",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "31/1982",
-  "article": "31/1982 sayılı yasa, Madde 14",
-  "snippet": "de uyarınca yapılan Tüzük Kıbrıs Türk Federe Devleti Bakanlar Kurulu 31/1982 Sayılı Yasa ile tadil edilen 34/1981 sayılı Bölge Koruma Birlikleri Yasası’nın 14’ncü Maddesinin kendisine verdiği yetkiyi kul",
-  "theorem": "d_tuzuk_bolge_koruma_birlikleri_tuzugu_external_faults",
-  "shard": "tuzuk-043",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Bolge%20Koruma%20Birlikleri%20Tuzugu.pdf",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "kulliyat_eksik",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: 31/1982 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: e Devleti Bakanlar Kurulu 31/1982 Sayılı Yasa ile tadil edilen 34/1981 sayılı Bölge Koruma Birlikleri Yasası’nın 14’ncü Maddesinin kendisine"
-   }
-  ],
-  "verdict": "kulliyat_eksik"
  },
  {
   "id": "3f9066a0f310",

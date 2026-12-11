@@ -1061,12 +1061,12 @@ def d_tuzuk_457_2005 : Instr :=
   { id := "tuzuk-457-2005",
     sections := Sec.s_tuzuk_457_2005,
     internalRefs := [],
-    externalRefs := [("body:18", "44/1982", 5052)],
+    externalRefs := [],
     parentRefs := [("baslik", "yasa-51-1984", 4598)],
     crossRefs := [("body:2", "yasa-51-1984", Sec.s_yasa_51_1984, "body:12", 11), ("baslangic", "yasa-51-1984", Sec.s_yasa_51_1984, "body:16", 15)] }
 
 theorem d_tuzuk_457_2005_internal_faults : internalFaults d_tuzuk_457_2005 = [] := by decide
-theorem d_tuzuk_457_2005_external_faults : externalFaults docIndex d_tuzuk_457_2005 = [("body:18", "44/1982")] := by decide
+theorem d_tuzuk_457_2005_external_faults : externalFaults docIndex d_tuzuk_457_2005 = [] := by decide
 theorem d_tuzuk_457_2005_parent_faults : parentFaults docIndex d_tuzuk_457_2005 = [] := by decide
 theorem d_tuzuk_457_2005_numbering : orderFaults d_tuzuk_457_2005 = [] := by decide
 theorem d_tuzuk_457_2005_repealed_refs : repealedRefs d_tuzuk_457_2005 = [] := by decide
