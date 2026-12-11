@@ -241,7 +241,7 @@ def d_tuzuk_acil_durum_plani_uygulama_ve_esaslari_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-58-2023", 4667)],
-    crossRefs := [("baslangic", "yasa-58-2023", Sec.s_yasa_58_2023, "body:13", 11)] }
+    crossRefs := [("baslangic", "yasa-58-2023", Sec.s_yasa_58_2023, "body:13", 12)] }
 
 theorem d_tuzuk_acil_durum_plani_uygulama_ve_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_acil_durum_plani_uygulama_ve_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_acil_durum_plani_uygulama_ve_esaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_acil_durum_plani_uygulama_ve_esaslari_tuzugu = [] := by decide
@@ -343,7 +343,7 @@ def d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-144", 4871)],
-    crossRefs := [("baslangic", "yasa-fasil-144", Sec.s_yasa_fasil_144, "body:26", 24)] }
+    crossRefs := [("baslangic", "yasa-fasil-144", Sec.s_yasa_fasil_144, "body:26", 25)] }
 
 theorem d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu_internal_faults : internalFaults d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu = [] := by decide
 theorem d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_alkollu_ickiler_satis_ruhsat_ucretleri_tuzugu = [] := by decide
@@ -769,7 +769,7 @@ def d_tuzuk_bandrol_tarife_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-50-1983", 4588)],
-    crossRefs := [("baslangic", "yasa-50-1983", Sec.s_yasa_50_1983, "body:86", 83)] }
+    crossRefs := [("baslangic", "yasa-50-1983", Sec.s_yasa_50_1983, "body:86", 84)] }
 
 theorem d_tuzuk_bandrol_tarife_tuzugu_internal_faults : internalFaults d_tuzuk_bandrol_tarife_tuzugu = [] := by decide
 theorem d_tuzuk_bandrol_tarife_tuzugu_external_faults : externalFaults docIndex d_tuzuk_bandrol_tarife_tuzugu = [] := by decide
@@ -830,7 +830,7 @@ theorem d_tuzuk_besin_katki_maddeleri_tuzugu_repealed_refs : repealedRefs d_tuzu
 def d_tuzuk_besin_maddeleri_tuzugu : Instr :=
   { id := "tuzuk-besin-maddeleri-tuzugu",
     sections := Sec.s_tuzuk_besin_maddeleri_tuzugu,
-    internalRefs := [("body:24", "body:25", 546), ("body:79", "body:44", 546), ("body:121", "body:116", 101), ("body:121", "body:114", 99), ("body:389", "body:388", 350), ("body:395", "body:384", 346), ("body:607", "body:101", 87)],
+    internalRefs := [("body:24", "body:25", 548), ("body:79", "body:44", 548), ("body:121", "body:116", 101), ("body:121", "body:114", 99), ("body:389", "body:388", 350), ("body:395", "body:384", 346), ("body:607", "body:101", 87)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-261", 4937)],
     crossRefs := [("body:395", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:4", 3), ("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }

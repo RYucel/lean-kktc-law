@@ -645,7 +645,7 @@ def d_tuzuk_32_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 17)] }
+    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 18)] }
 
 theorem d_tuzuk_32_2009_internal_faults : internalFaults d_tuzuk_32_2009 = [] := by decide
 theorem d_tuzuk_32_2009_external_faults : externalFaults docIndex d_tuzuk_32_2009 = [] := by decide
@@ -832,7 +832,7 @@ def d_tuzuk_325_2014 : Instr :=
     internalRefs := [("body:2", "body:13", 4)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 11), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
+    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
 
 theorem d_tuzuk_325_2014_internal_faults : internalFaults d_tuzuk_325_2014 = [("body:2", "body:13")] := by decide
 theorem d_tuzuk_325_2014_external_faults : externalFaults docIndex d_tuzuk_325_2014 = [] := by decide
@@ -1124,7 +1124,7 @@ def d_tuzuk_33_2026 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-270", Sec.s_yasa_fasil_270, "body:47", 40)] }
+    crossRefs := [("baslangic", "yasa-fasil-270", Sec.s_yasa_fasil_270, "body:47", 42)] }
 
 theorem d_tuzuk_33_2026_internal_faults : internalFaults d_tuzuk_33_2026 = [] := by decide
 theorem d_tuzuk_33_2026_external_faults : externalFaults docIndex d_tuzuk_33_2026 = [] := by decide
@@ -1169,7 +1169,7 @@ def d_tuzuk_330_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 11), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
+    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
 
 theorem d_tuzuk_330_2020_internal_faults : internalFaults d_tuzuk_330_2020 = [] := by decide
 theorem d_tuzuk_330_2020_external_faults : externalFaults docIndex d_tuzuk_330_2020 = [] := by decide
@@ -1215,7 +1215,7 @@ def d_tuzuk_331_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 11), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
+    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
 
 theorem d_tuzuk_331_2020_internal_faults : internalFaults d_tuzuk_331_2020 = [] := by decide
 theorem d_tuzuk_331_2020_external_faults : externalFaults docIndex d_tuzuk_331_2020 = [] := by decide

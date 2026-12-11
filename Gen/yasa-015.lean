@@ -16,7 +16,7 @@ def d_yasa_fasil_352 : Instr :=
     internalRefs := [("body:45", "body:64", 59)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:4", 3), ("body:40", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:183", 179), ("body:45", "yasa-fasil-157", Sec.s_yasa_fasil_157, "body:14", 12)] }
+    crossRefs := [("body:2", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:4", 3), ("body:40", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:183", 180), ("body:45", "yasa-fasil-157", Sec.s_yasa_fasil_157, "body:14", 12)] }
 
 theorem d_yasa_fasil_352_internal_faults : internalFaults d_yasa_fasil_352 = [] := by decide
 theorem d_yasa_fasil_352_external_faults : externalFaults docIndex d_yasa_fasil_352 = [] := by decide
@@ -241,7 +241,7 @@ theorem d_yasa_fasil_59_repealed_refs : repealedRefs d_yasa_fasil_59 = [] := by 
 def d_yasa_fasil_6 : Instr :=
   { id := "yasa-fasil-6",
     sections := Sec.s_yasa_fasil_6,
-    internalRefs := [("body:14", "body:13", 12), ("body:21", "body:21", 22), ("body:21", "body:21", 22), ("body:44", "body:45", 105), ("body:56", "body:54", 56), ("body:65", "body:67", 69), ("body:75A", "body:91A", 105), ("body:75A", "body:75", 77), ("body:75A", "body:21", 22), ("body:91", "body:75", 77), ("body:102", "body:19", 20), ("body:102", "body:56", 58)],
+    internalRefs := [("body:14", "body:13", 12), ("body:21", "body:21", 22), ("body:21", "body:21", 22), ("body:44", "body:45", 106), ("body:56", "body:54", 56), ("body:65", "body:67", 69), ("body:75A", "body:91A", 106), ("body:75A", "body:75", 77), ("body:75A", "body:21", 22), ("body:91", "body:75", 77), ("body:102", "body:19", 20), ("body:102", "body:56", 58)],
     externalRefs := [("body:11", "14/1960", 5052)],
     parentRefs := [],
     crossRefs := [] }
@@ -314,7 +314,7 @@ def d_yasa_fasil_64 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:9", "yasa-fasil-60", Sec.s_yasa_fasil_60, "body:10", 8)] }
+    crossRefs := [("body:9", "yasa-fasil-60", Sec.s_yasa_fasil_60, "body:10", 9)] }
 
 theorem d_yasa_fasil_64_internal_faults : internalFaults d_yasa_fasil_64 = [] := by decide
 theorem d_yasa_fasil_64_external_faults : externalFaults docIndex d_yasa_fasil_64 = [] := by decide
@@ -427,7 +427,7 @@ theorem d_yasa_fasil_78_repealed_refs : repealedRefs d_yasa_fasil_78 = [] := by 
 def d_yasa_fasil_79 : Instr :=
   { id := "yasa-fasil-79",
     sections := Sec.s_yasa_fasil_79,
-    internalRefs := [("body:3", "body:4", 2), ("body:6", "body:3", 1), ("body:6", "body:5", 3), ("body:6", "body:3", 1), ("body:6", "body:3", 1), ("body:7", "body:3", 1), ("body:7", "body:5", 3), ("body:13", "body:14", 12), ("body:16", "body:13", 11), ("body:20", "body:19", 17), ("body:28", "body:24", 22)],
+    internalRefs := [("body:3", "body:4", 3), ("body:6", "body:3", 2), ("body:6", "body:5", 4), ("body:6", "body:3", 2), ("body:6", "body:3", 2), ("body:7", "body:3", 2), ("body:7", "body:5", 4), ("body:13", "body:14", 13), ("body:16", "body:13", 12), ("body:20", "body:19", 18), ("body:28", "body:24", 23)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -483,12 +483,12 @@ theorem d_yasa_fasil_83_repealed_refs : repealedRefs d_yasa_fasil_83 = [] := by 
 def d_yasa_fasil_85 : Instr :=
   { id := "yasa-fasil-85",
     sections := Sec.s_yasa_fasil_85,
-    internalRefs := [("body:1", "body:3", 1), ("body:3", "body:3", 1), ("body:3", "body:8", 4), ("body:3", "body:4", 16), ("body:3", "body:21", 16), ("body:6", "body:4", 16), ("body:8", "body:6", 2), ("body:20", "body:4", 16)],
+    internalRefs := [("body:1", "body:3", 1), ("body:3", "body:3", 1), ("body:3", "body:8", 6), ("body:3", "body:4", 2), ("body:5", "body:21", 19), ("body:6", "body:4", 2), ("body:8", "body:6", 4), ("body:20", "body:4", 2)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:20", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:2", 1)] }
 
-theorem d_yasa_fasil_85_internal_faults : internalFaults d_yasa_fasil_85 = [("body:3", "body:4"), ("body:3", "body:21"), ("body:6", "body:4"), ("body:20", "body:4")] := by decide
+theorem d_yasa_fasil_85_internal_faults : internalFaults d_yasa_fasil_85 = [("body:5", "body:21")] := by decide
 theorem d_yasa_fasil_85_external_faults : externalFaults docIndex d_yasa_fasil_85 = [] := by decide
 theorem d_yasa_fasil_85_numbering : orderFaults d_yasa_fasil_85 = [] := by decide
 theorem d_yasa_fasil_85_repealed_refs : repealedRefs d_yasa_fasil_85 = [] := by decide

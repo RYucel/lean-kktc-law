@@ -1,6 +1,6 @@
 {
  "cross_missing": {
-  "faults": 70,
+  "faults": 50,
   "judged": 22,
   "verdicts": {
    "belirsiz": 9,
@@ -32,28 +32,28 @@
  },
  "internal_beyond": {
   "faults": 248,
-  "judged": 49,
+  "judged": 48,
   "verdicts": {
    "belirsiz": 1,
-   "bolme_hatasi": 4,
+   "bolme_hatasi": 3,
    "cikarici_hatasi": 43,
    "gercek_hata": 1
   },
-  "precision_low": 0.02,
-  "precision_high": 0.041,
+  "precision_low": 0.021,
+  "precision_high": 0.042,
   "precision": null
  },
  "internal_missing": {
-  "faults": 192,
-  "judged": 25,
+  "faults": 128,
+  "judged": 17,
   "verdicts": {
    "belirsiz": 3,
-   "bolme_hatasi": 16,
+   "bolme_hatasi": 8,
    "cikarici_hatasi": 5,
    "gercek_hata": 1
   },
-  "precision_low": 0.04,
-  "precision_high": 0.16,
+  "precision_low": 0.059,
+  "precision_high": 0.235,
   "precision": null
  },
  "internal_no_sections": {

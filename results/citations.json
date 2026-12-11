@@ -4092,7 +4092,7 @@
  "yasa-1-2020": {
   "title": "Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasası",
   "type": "yasa",
-  "sections": 95,
+  "sections": 97,
   "articles": {
    "body:7": [
     {
@@ -4136,10 +4136,8 @@
      "title": "38/2023 SAYILI ZEYTİN VE ZEYTİN ÜRÜNLERİ YASASI",
      "type": "yasa",
      "site": "body:14",
-     "status": "kirik",
-     "snippet": "im, işleme, dağıtım), HACCP ilkelerini esas olarak düzenlenen Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasasının 14’üncü maddesinde düzenlenen tehlike analizi ve",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2023
+     "status": "ok",
+     "snippet": "im, işleme, dağıtım), HACCP ilkelerini esas olarak düzenlenen Tüketicilerin Korunmasına İlişkin Gıdaların Resmi Kontrolü ve Hijyen Yasasının 14’üncü maddesinde düzenlenen tehlike analizi ve"
     }
    ],
    "body:42": [
@@ -4986,7 +4984,7 @@
  "yasa-11-1978": {
   "title": "Taşınmaz Mal (Devir ve İpotek) Yasası",
   "type": "yasa",
-  "sections": 50,
+  "sections": 52,
   "articles": {
    "body:10": [
     {
@@ -5646,7 +5644,7 @@
  "yasa-13-1976": {
   "title": "Kıbrıs Türk Tabipleri Birliği Yasası",
   "type": "yasa",
-  "sections": 46,
+  "sections": 47,
   "articles": {
    "body:3": [
     {
@@ -5976,7 +5974,7 @@
  "yasa-15-1979": {
   "title": "Güvenlik Kamu Görevlileri Yasası",
   "type": "yasa",
-  "sections": 75,
+  "sections": 76,
   "articles": {
    "body:26": [
     {
@@ -6895,7 +6893,7 @@
  "yasa-16-1987": {
   "title": "Turizm Endüstri Teşvik Yasası",
   "type": "yasa",
-  "sections": 43,
+  "sections": 45,
   "articles": {
    "body:2": [
     {
@@ -8055,7 +8053,7 @@
  "yasa-19-1963": {
   "title": "Pul Yasası",
   "type": "yasa",
-  "sections": 57,
+  "sections": 60,
   "articles": {
    "body:3": [
     {
@@ -8344,7 +8342,7 @@
  "yasa-19-1986": {
   "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 16,
+  "sections": 18,
   "articles": {
    "body:11": [
     {
@@ -8352,40 +8350,32 @@
      "title": "Telif Hakkı (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "4 sayılı i Yasalar) ' Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11 'inci maddesinin (1 )'nci fıkrası uyarınca aşa",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2006
+     "status": "ok",
+     "snippet": "4 sayılı i Yasalar) ' Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11 'inci maddesinin (1 )'nci fıkrası uyarınca aşa"
     },
     {
      "doc": "tuzuk-590-2006",
      "title": "Telif Hakkı (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "lı i Yasalar) ' Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11 'inci maddesinin (1 )'nci fıkrası uyarınca aşa",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2006
+     "status": "ok",
+     "snippet": "lı i Yasalar) ' Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11 'inci maddesinin (1 )'nci fıkrası uyarınca aşa"
     },
     {
      "doc": "tuzuk-659-2005",
      "title": "Telif Hakkı (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "3/1994 sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11'inci maddesinin 1'inci fıkrası uyarınca aşağı",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2005
+     "status": "ok",
+     "snippet": "3/1994 sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11'inci maddesinin 1'inci fıkrası uyarınca aşağı"
     },
     {
      "doc": "tuzuk-659-2005",
      "title": "Telif Hakkı (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11'inci maddesinin 1'inci fıkrası uyarınca aşağı",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2005
+     "status": "ok",
+     "snippet": "sayılı Yasalar) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 19/1986 sayılı Kültür Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 11'inci maddesinin 1'inci fıkrası uyarınca aşağı"
     }
    ],
    "body:15": [
@@ -8476,7 +8466,7 @@
  "yasa-2-1975": {
   "title": "Doğum ve Ölümleri Kayıt Kanunu",
   "type": "yasa",
-  "sections": 48,
+  "sections": 49,
   "articles": {
    "body:45": [
     {
@@ -8493,7 +8483,7 @@
  "yasa-2-1980": {
   "title": "Sivil Savunma Teşkilatı Personel Yasası",
   "type": "yasa",
-  "sections": 113,
+  "sections": 115,
   "articles": {
    "body:24": [
     {
@@ -9301,7 +9291,7 @@
  "yasa-21-1974": {
   "title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
   "type": "yasa",
-  "sections": 27,
+  "sections": 28,
   "articles": {
    "body:4A": [
     {
@@ -9505,7 +9495,7 @@
  "yasa-21-2005": {
   "title": "Kıbrıs Türk Mühendis ve Mimar Odaları Birliği Yasası",
   "type": "yasa",
-  "sections": 46,
+  "sections": 47,
   "articles": {
    "body:3": [
     {
@@ -10636,7 +10626,7 @@
  "yasa-24-1982": {
   "title": "Gelir Vergisi Yasası",
   "type": "yasa",
-  "sections": 65,
+  "sections": 66,
   "articles": {
    "body:4": [
     {
@@ -11703,7 +11693,7 @@
      "doc": "yasa-15-1979",
      "title": "Güvenlik Kamu Görevlileri Yasası",
      "type": "yasa",
-     "site": "body:22",
+     "site": "body:23",
      "status": "ok",
      "snippet": "ş tabiplerine aşağıda öngörülen yasal mevzuat çerçevesinde; [30/2012] (A) Emeklilik Yasasının 16’ncı maddesi kuralları kapsamında yıpranma pa"
     },
@@ -12058,7 +12048,7 @@
  "yasa-26-1993": {
   "title": "Plajların Kullanım ve Denetim Yasası",
   "type": "yasa",
-  "sections": 12,
+  "sections": 13,
   "articles": {
    "body:5": [
     {
@@ -12066,20 +12056,16 @@
      "title": "Plaj Hizmetlerinin Kullanım Ücretlerine İlişkin Emirname",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
-     "snippet": "Amaç ve Kapsam 3. Bu Emirname; Plajların Kullanım ve Denetim Yasası’nın 5’inci maddesinde düzenlenen Plajlarda verilen",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2020
+     "status": "ok",
+     "snippet": "Amaç ve Kapsam 3. Bu Emirname; Plajların Kullanım ve Denetim Yasası’nın 5’inci maddesinde düzenlenen Plajlarda verilen"
     },
     {
      "doc": "tuzuk-523-2020",
      "title": "Plaj Hizmetlerinin Kullanım Ücretlerine İlişkin Emirname",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "Sayı : 523 PLAJLARIN KULLANIM VE DENETİMİ YASASI Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Plajların Kullanım ve Denetim Yasası’nın 5 (3) maddesinin kendisine verdiği yetkiyi kul",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2020
+     "status": "ok",
+     "snippet": "Sayı : 523 PLAJLARIN KULLANIM VE DENETİMİ YASASI Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Plajların Kullanım ve Denetim Yasası’nın 5 (3) maddesinin kendisine verdiği yetkiyi kul"
     }
    ]
   }
@@ -12252,7 +12238,7 @@
  "yasa-27-2000": {
   "title": "Su Ürünleri Yasası",
   "type": "yasa",
-  "sections": 38,
+  "sections": 39,
   "articles": {
    "body:6": [
     {
@@ -12412,10 +12398,8 @@
      "title": "Balıkçılık İzinleri ve Balıkçılık Kaynaklarının Sürdürülebilir Kullanımı Tüzüğü",
      "type": "tuzuk",
      "site": "body:5",
-     "status": "kirik",
-     "snippet": "endi hak ve menfaatlerine yönelik mesleki bir faaliyette bulunamazlar. 27/2000 (6) Hiç kimse, Su Ürünleri Yasası’nın 25’inci maddesi uyarınca 52/2020 getirilen istis",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2023
+     "status": "ok",
+     "snippet": "endi hak ve menfaatlerine yönelik mesleki bir faaliyette bulunamazlar. 27/2000 (6) Hiç kimse, Su Ürünleri Yasası’nın 25’inci maddesi uyarınca 52/2020 getirilen istis"
     }
    ],
    "body:32": [
@@ -12768,7 +12752,7 @@
  "yasa-28-1988": {
   "title": "28/1988 SAYILI ÇIRAKLIK VE MESLEK EĞİTİMİ YASASI",
   "type": "yasa",
-  "sections": 44,
+  "sections": 45,
   "articles": {
    "body:5": [
     {
@@ -12918,7 +12902,7 @@
  "yasa-29-1983": {
   "title": "Askeri Suç Ve Cezalar Yasası",
   "type": "yasa",
-  "sections": 97,
+  "sections": 98,
   "articles": {
    "body:8": [
     {
@@ -15774,7 +15758,7 @@
  "yasa-37-1983": {
   "title": "Gümrük Ve İstihsal Yasası",
   "type": "yasa",
-  "sections": 180,
+  "sections": 191,
   "articles": {
    "body:4": [
     {
@@ -16975,7 +16959,7 @@
  "yasa-4-1988": {
   "title": "Gençlik Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 15,
+  "sections": 16,
   "articles": {
    "body:13": [
     {
@@ -17327,7 +17311,7 @@
  "yasa-41-1976": {
   "title": "Kurumlar Vergisi Yasası",
   "type": "yasa",
-  "sections": 44,
+  "sections": 45,
   "articles": {
    "body:2": [
     {
@@ -18372,7 +18356,7 @@
  "yasa-45-1992": {
   "title": "Kuzey Kırbıs Türk Cumhuriyeti Kalkınma Bankası Yasası",
   "type": "yasa",
-  "sections": 38,
+  "sections": 39,
   "articles": {
    "body:34": [
     {
@@ -18525,7 +18509,7 @@
  "yasa-46-1963": {
   "title": "Deniz Ticaret (Kaptan ve Gemiciler) Kanunu",
   "type": "yasa",
-  "sections": 87,
+  "sections": 88,
   "articles": {
    "body:2": [
     {
@@ -19511,7 +19495,7 @@
  "yasa-48-1977": {
   "title": "Kamu Alacaklarının Tahsili Usulü Yasası",
   "type": "yasa",
-  "sections": 60,
+  "sections": 61,
   "articles": {
    "body:44": [
     {
@@ -19656,7 +19640,7 @@
  "yasa-5-1976": {
   "title": "Seçim Ve Halkoylaması Yasası",
   "type": "yasa",
-  "sections": 232,
+  "sections": 235,
   "articles": {
    "body:9": [
     {
@@ -19734,7 +19718,7 @@
  "yasa-5-2017": {
   "title": "Veteriner Hizmetleri Yasası",
   "type": "yasa",
-  "sections": 72,
+  "sections": 77,
   "articles": {
    "body:15": [
     {
@@ -19787,7 +19771,7 @@
  "yasa-50-1983": {
   "title": "Bayrak Radyo – Televizyon Kurumu Yasası",
   "type": "yasa",
-  "sections": 98,
+  "sections": 99,
   "articles": {
    "body:86": [
     {
@@ -19812,7 +19796,7 @@
  "yasa-50-1989": {
   "title": "Genel Ortaöğretim Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 15,
+  "sections": 16,
   "articles": {
    "body:13": [
     {
@@ -20276,7 +20260,7 @@
  "yasa-51-1984": {
   "title": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası",
   "type": "yasa",
-  "sections": 146,
+  "sections": 149,
   "articles": {
    "body:2": [
     {
@@ -21004,7 +20988,7 @@
  "yasa-55-1989": {
   "title": "İmar Yasası",
   "type": "yasa",
-  "sections": 41,
+  "sections": 42,
   "articles": {
    "body:2": [
     {
@@ -21889,7 +21873,7 @@
  "yasa-58-2023": {
   "title": "58/2023 SAYILI SİVİL HAVACILIK GÜVENLİK YASASI",
   "type": "yasa",
-  "sections": 92,
+  "sections": 93,
   "articles": {
    "body:13": [
     {
@@ -22002,7 +21986,7 @@
  "yasa-6-1976": {
   "title": "Kıbrıs Türk Liman İşçileri Şirketi Yasası",
   "type": "yasa",
-  "sections": 30,
+  "sections": 31,
   "articles": {
    "body:28": [
     {
@@ -22027,7 +22011,7 @@
  "yasa-6-2009": {
   "title": "Kamu Sağlık Çalışanları Yasası",
   "type": "yasa",
-  "sections": 128,
+  "sections": 130,
   "articles": {
    "body:23": [
     {
@@ -22178,7 +22162,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": ").A.E.301/2026 (ı) Kamu Görevlileri Yasası’nın 58’inci maddesinin (4)’üncü fıkrasının (B) bendi ile Kamu Sağlık 6/2009 Çalışanları Yasası’nın 59’uncu maddesinin 75/2009 (2)’nci fıkrasının (B"
     },
@@ -22220,7 +22204,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "024 (H) Yeterlik Sınavları, Kamu Görevlileri Yasasının 63’üncü maddesinin (2)’nci fıkrasının (A) bendi ile Kamu Sağlık Çalışanları Yasasının 66’ncı maddesinin (1)’inci fıkrasının (A) bendi"
     },
@@ -22228,7 +22212,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "mu Sağlık Çalışanları Yasası’nın 67’nci maddesinin (3)’üncü fıkrasında yapılması öngörülen Yeterlik Sınavı Kamu Sağlık Çalışanları Yasası’nın 66’ıncı maddesinin (1)’inci fıkrasının (A) bendi"
     },
@@ -22366,7 +22350,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "kilde bu madde kuralları çerçevesinde yarışma sınavı şeklinde yapılır. (ii) Kamu Sağlık Çalışanları Yasası’nın 67’nci maddesinin (3)’üncü fıkrasında yapılması"
     },
@@ -22374,7 +22358,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "lışanları Yasası’nın 66’ıncı maddesinin (1)’inci fıkrasının (A) bendinde öngörülen yeterlik sınavı olmayıp Kamu Sağlık Çalışanları Yasası’nın 67’nci maddesinin (3)’üncü fıkrasında belirtile"
     },
@@ -23684,7 +23668,7 @@
      "doc": "yasa-fasil-105",
      "title": "Yabancılar ve Muhaceret Yasası",
      "type": "yasa",
-     "site": "body:31",
+     "site": "body:32",
      "status": "ok",
      "snippet": "Ülkeye girişte kendisine 60 (altmış) günlük vize verilir. Çalışma iznine başvurmak istemesi halinde Yabancıların Çalışma İzinleri Yasasının 23'üncü maddesi uyarınca yapılan Yabancıların Ça"
     },
@@ -23692,7 +23676,7 @@
      "doc": "yasa-fasil-105",
      "title": "Yabancılar ve Muhaceret Yasası",
      "type": "yasa",
-     "site": "body:31",
+     "site": "body:32",
      "status": "ok",
      "snippet": "ye girişte kendisine verilen yasal vize süresi içerisinde çalışma iznine başvurmak istemesi halinde, Yabancıların Çalışma İzinleri Yasasının 23’üncü maddesi uyarınca yapılan Yabancıların Ça"
     },
@@ -23700,7 +23684,7 @@
      "doc": "yasa-fasil-105",
      "title": "Yabancılar ve Muhaceret Yasası",
      "type": "yasa",
-     "site": "body:31",
+     "site": "body:32",
      "status": "ok",
      "snippet": "si halinde, bu müracaat, başka herhangi bir yasada aksine kural bulunup bulunmadığına bakılmaksızın, Yabancıların Çalışma İzinleri Yasasının 23’üncü maddesi uyarınca yapılan Yabancıların Ça"
     }
@@ -24129,7 +24113,7 @@
  "yasa-65-2005": {
   "title": "Yükseköğretim Yasası YÖDAK",
   "type": "yasa",
-  "sections": 47,
+  "sections": 48,
   "articles": {
    "body:12": [
     {
@@ -24146,7 +24130,7 @@
  "yasa-65-2007": {
   "title": "Belediye Personel Yasası",
   "type": "yasa",
-  "sections": 124,
+  "sections": 125,
   "articles": {
    "body:86": [
     {
@@ -24964,7 +24948,7 @@
  "yasa-7-1979": {
   "title": "7/1979 SAYILI KAMU GÖREVLİLERİ YASASI",
   "type": "yasa",
-  "sections": 137,
+  "sections": 138,
   "articles": {
    "body:3": [
     {
@@ -25667,7 +25651,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "lara, 100 puanı geçmeyecek şekilde en fazla 5 puan eklenir. 2(3).A.E.301/2026 (ı) Kamu Görevlileri Yasası’nın 58’inci maddesinin (4)’üncü fıkrasının (B) bendi"
     },
@@ -25737,7 +25721,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "adaylara sınav puanını gösteren başarı belgesi verilir. 3.(1)(B).A.E.545/2024 (H) Yeterlik Sınavları, Kamu Görevlileri Yasasının 63’üncü maddesinin (2)’nci fıkrasının (A) bendi"
     },
@@ -25745,7 +25729,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "z ise, (i) Kamu Görevlileri Yasası’nın 64’üncü maddesinin (3)’üncü fıkrasında yapılması öngörülen Yeterlik Sınavı Kamu Görevlileri Yasası’nın 63’üncü maddesinin (2)’nci fıkrasının (a) bendin"
     },
@@ -25995,7 +25979,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "(f) Yarışma Sınavına başvuran adayların sayısı münhal kadro sayısı kadar veya münhal kadro sayısından az ise, (i) Kamu Görevlileri Yasası’nın 64’üncü maddesinin (3)’üncü fıkrasında yapılması"
     },
@@ -26003,7 +25987,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "Kamu Görevlileri Yasası’nın 63’üncü maddesinin (2)’nci fıkrasının (a) bendinde öngörülen yeterlik sınavı olmayıp, Kamu Görevlileri Yasası’nın 64’üncü maddesinin (3)’üncü fıkrasında belirtile"
     },
@@ -26125,7 +26109,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "linde eşit puandaki adaylar aynı sırayı paylaşır. (ii) Münhal kadronun gerektirdiği öğrenim koşuluna haiz olmayıp Kamu Görevlileri Yasası’nın 75’inci maddesinin (2)’nci fıkrası uyarınca sına"
     },
@@ -27818,20 +27802,16 @@
      "title": "Kamuda Çalışan Özürlülerin Hak ve Ödevleri Tüzüğü",
      "type": "tuzuk",
      "site": "body:57",
-     "status": "kirik",
-     "snippet": "Hamilelik doğum ve emzirme izni | 57. Kamuda çalışan özürlülerin, hamilelik, doğum ve emzirme izinleri Kamu Görevlileri Yasası'nın 108'nci maddesine göre düzenlenir.",
-     "history_class": "metinde_gomulu",
-     "cited_year": 1998
+     "status": "ok",
+     "snippet": "Hamilelik doğum ve emzirme izni | 57. Kamuda çalışan özürlülerin, hamilelik, doğum ve emzirme izinleri Kamu Görevlileri Yasası'nın 108'nci maddesine göre düzenlenir."
     },
     {
      "doc": "yasa-15-1979",
      "title": "Güvenlik Kamu Görevlileri Yasası",
      "type": "yasa",
      "site": "body:68",
-     "status": "kirik",
-     "snippet": "Hamilelik doğum ve emzirme izni 68. Hamile güvenlik kamu görevlisi askeri memurlar, Kamu Görevlileri Yasasının 108.maddesi kurallarından aynen yararlanırla",
-     "history_class": "metinde_gomulu",
-     "cited_year": 1979
+     "status": "ok",
+     "snippet": "Hamilelik doğum ve emzirme izni 68. Hamile güvenlik kamu görevlisi askeri memurlar, Kamu Görevlileri Yasasının 108.maddesi kurallarından aynen yararlanırla"
     }
    ],
    "body:109": [
@@ -27875,7 +27855,7 @@
      "doc": "tuzuk-2023-kamu-gorevlileri-ve-kamu-saglik-calisanlari-sinav-tuzug",
      "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:6",
      "status": "ok",
      "snippet": "ile 84 puan arasında alanlara” ilgili yıl için 3 puan verilir. Ancak; -Kamu Görevlileri Yasası’nın 112’nci maddesinin (2)’nci fıkrası tahtında tam"
     },
@@ -28222,7 +28202,7 @@
  "yasa-7-2008": {
   "title": "Hayvanların ve İşletmelerin Tanımlanması ve Kaydı Yasası",
   "type": "yasa",
-  "sections": 15,
+  "sections": 16,
   "articles": {
    "body:5": [
     {
@@ -28264,10 +28244,8 @@
      "title": "Koyun ve Keçi Cinsi Hayvanların Tanımlanması ve Kaydı Tüzüğü",
      "type": "tuzuk",
      "site": "body:15",
-     "status": "kirik",
-     "snippet": "ketici örgütleri dahil, ilgili tüm tarafların bilgilere erişimini sağlamak adına Hayvanların ve İşletmelerin Tanımlanması ve Kaydı Yasası'nın 6'ncı maddesinin (6)'ncı fıkrasında düzenlenen",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2015
+     "status": "ok",
+     "snippet": "ketici örgütleri dahil, ilgili tüm tarafların bilgilere erişimini sağlamak adına Hayvanların ve İşletmelerin Tanımlanması ve Kaydı Yasası'nın 6'ncı maddesinin (6)'ncı fıkrasında düzenlenen"
     }
    ],
    "body:8": [
@@ -28451,7 +28429,7 @@
  "yasa-73-1991": {
   "title": "Vakıflar Örgütü ve Din İşleri Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 150,
+  "sections": 151,
   "articles": {
    "body:5": [
     {
@@ -28537,7 +28515,7 @@
      "doc": "yasa-15-1979",
      "title": "Güvenlik Kamu Görevlileri Yasası",
      "type": "yasa",
-     "site": "body:22",
+     "site": "body:23",
      "status": "ok",
      "snippet": "sının 16’ncı maddesi kuralları kapsamında yıpranma payı verilir, veya (B) Sosyal Güvenlik Yasasının 65’inci maddesi kuralları kapsamında fiilen çalı"
     }
@@ -28547,7 +28525,7 @@
      "doc": "yasa-60-2026",
      "title": "Sağlık Hizmetleri Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:8",
+     "site": "body:9",
      "status": "ok",
      "snippet": "riyeti vatandaşı Uzmanlık Öğrencisi (Asistan Hekim veya Asistan Diş Hekimi)’ne bağlı bulundukları kurum tarafından Sosyal Güvenlik Yasasının 82’nci maddesinin (3)’üncü fıkrası uyarınca bel"
     }
@@ -29124,7 +29102,7 @@
  "yasa-83-2007": {
   "title": "Gemilerle İlgili Harçlar ve Ücretler Yasası",
   "type": "yasa",
-  "sections": 35,
+  "sections": 36,
   "articles": {
    "body:9": [
     {
@@ -29407,7 +29385,7 @@
  "yasa-9-1976": {
   "title": "Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa",
   "type": "yasa",
-  "sections": 85,
+  "sections": 86,
   "articles": {
    "body:85": [
     {
@@ -29496,7 +29474,7 @@
  "yasa-fasil-105": {
   "title": "Yabancılar ve Muhaceret Yasası",
   "type": "yasa",
-  "sections": 29,
+  "sections": 33,
   "articles": {
    "body:6": [
     {
@@ -29909,7 +29887,7 @@
  "yasa-fasil-113": {
   "title": "Şirketler Yasası",
   "type": "yasa",
-  "sections": 377,
+  "sections": 381,
   "articles": {
    "body:15": [
     {
@@ -30239,7 +30217,7 @@
  "yasa-fasil-131": {
   "title": "Narenciyeciliğe (Yardım) Yasası",
   "type": "yasa",
-  "sections": 19,
+  "sections": 21,
   "articles": {
    "body:10": [
     {
@@ -30329,7 +30307,7 @@
  "yasa-fasil-144": {
   "title": "FASIL 144 ALKOLLÜ İÇKİLER SATIŞ YASASI",
   "type": "yasa",
-  "sections": 25,
+  "sections": 26,
   "articles": {
    "body:26": [
     {
@@ -30419,7 +30397,7 @@
  "yasa-fasil-154": {
   "title": "BÖLÜM 154 CEZA YASASI",
   "type": "yasa",
-  "sections": 375,
+  "sections": 377,
   "articles": {
    "body:4": [
     {
@@ -30512,7 +30490,7 @@
      "doc": "yasa-fasil-32",
      "title": "Toplantı ve Gösteri Yürüyüşleri Yasası",
      "type": "yasa",
-     "site": "body:5",
+     "site": "body:7",
      "status": "ok",
      "snippet": "herhangi bir dağılma emrine uymayı ihmal veya reddederse, Bölüm 154. Bu gibi bir toplantı veya gösteri yürüyüşü, Ceza Yasanın 70. Maddesi anlamında yasa dışı bir toplantı"
     }
@@ -30795,7 +30773,7 @@
  "yasa-fasil-170": {
   "title": "Elektrik Yasası",
   "type": "yasa",
-  "sections": 69,
+  "sections": 70,
   "articles": {
    "body:4": [
     {
@@ -31018,7 +30996,7 @@
  "yasa-fasil-195": {
   "title": "Vasiyetnameler ve Veraset Yasası",
   "type": "yasa",
-  "sections": 51,
+  "sections": 52,
   "articles": {
    "body:47": [
     {
@@ -31324,7 +31302,7 @@
  "yasa-fasil-218": {
   "title": "Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasası",
   "type": "yasa",
-  "sections": 8,
+  "sections": 9,
   "articles": {
    "body:2": [
     {
@@ -31332,40 +31310,32 @@
      "title": "Turizm Endüstri Teşvik Yasası",
      "type": "yasa",
      "site": "body:10",
-     "status": "kirik",
-     "snippet": "ira ile meydana gelen ayni hak sona erer. 2.67/1988 (13) Bu Yasa amaçları bakımından, Tüzel kişiler (Taşınmaz Mal Kayıt) Bölüm 218 Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, söz",
-     "history_class": "metinde_gomulu",
-     "cited_year": 1987
+     "status": "ok",
+     "snippet": "ira ile meydana gelen ayni hak sona erer. 2.67/1988 (13) Bu Yasa amaçları bakımından, Tüzel kişiler (Taşınmaz Mal Kayıt) Bölüm 218 Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, söz"
     },
     {
      "doc": "yasa-17-1986",
      "title": "Kuzey Kıbrıs Türk Cumhuriyeti Milli Eğitim Yasası",
      "type": "yasa",
      "site": "body:62A",
-     "status": "kirik",
-     "snippet": "ve bu kullanım ile meydana gelen ayni hak sona erer. Bölüm 218 (7) Bu Yasa amaçları bakımından Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, sözü",
-     "history_class": "metinde_gomulu",
-     "cited_year": 1986
+     "status": "ok",
+     "snippet": "ve bu kullanım ile meydana gelen ayni hak sona erer. Bölüm 218 (7) Bu Yasa amaçları bakımından Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, sözü"
     },
     {
      "doc": "yasa-53-1989",
      "title": "53/1989 SAYILI HALİ ARAZİLER (İCARLAMA VE YÖNETİM) YASASI",
      "type": "yasa",
      "site": "body:11A",
-     "status": "kirik",
-     "snippet": "maddesi kuralları uyarınca yapılır. Fasıl 218 (7) Bu madde amaçları bakımından, “Taşınmaz Mal”, Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2’nci maddesinde kendisine verilen anlamı taşı",
-     "history_class": "metinde_gomulu",
-     "cited_year": 1989
+     "status": "ok",
+     "snippet": "maddesi kuralları uyarınca yapılır. Fasıl 218 (7) Bu madde amaçları bakımından, “Taşınmaz Mal”, Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2’nci maddesinde kendisine verilen anlamı taşı"
     },
     {
      "doc": "yasa-63-1993",
      "title": "Taşınmaz Hazine Malları (Kiralama Ve Değerlendirme) Yasası",
      "type": "yasa",
      "site": "body:13",
-     "status": "kirik",
-     "snippet": "ya yeni kira ile meydana gelen aynî hak sona erer. Fasıl 218 (12) Bu Yasa amaçları bakımından, Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, söz",
-     "history_class": "metinde_gomulu",
-     "cited_year": 1993
+     "status": "ok",
+     "snippet": "ya yeni kira ile meydana gelen aynî hak sona erer. Fasıl 218 (12) Bu Yasa amaçları bakımından, Tüzel Kişiler (Taşınmaz Mal Kayıt) Yasasının 2'nci maddesindeki \"Taşınmaz Mal\" deyimi, söz"
     }
    ]
   }
@@ -32017,7 +31987,7 @@
  "yasa-fasil-252": {
   "title": "FASIL 252 AKIL HASTALARI YASASI",
   "type": "yasa",
-  "sections": 30,
+  "sections": 31,
   "articles": {
    "body:6": [
     {
@@ -32314,7 +32284,7 @@
  "yasa-fasil-259": {
   "title": "Kamu Sağlığı (Köyler) Yasası",
   "type": "yasa",
-  "sections": 16,
+  "sections": 17,
   "articles": {
    "body:9": [
     {
@@ -32511,7 +32481,7 @@
  "yasa-fasil-270": {
   "title": "Maden ve Taş Ocakları (Düzenleme) Yasası",
   "type": "yasa",
-  "sections": 42,
+  "sections": 44,
   "articles": {
    "body:36": [
     {
@@ -32690,7 +32660,7 @@
  "yasa-fasil-274": {
   "title": "Evlât Edinme Yasası",
   "type": "yasa",
-  "sections": 28,
+  "sections": 30,
   "articles": {
    "body:2": [
     {
@@ -32783,7 +32753,7 @@
  "yasa-fasil-277": {
   "title": "Küçükler ve Mahcurlar Vesayet Yasası",
   "type": "yasa",
-  "sections": 23,
+  "sections": 24,
   "articles": {
    "body:6": [
     {
@@ -33401,7 +33371,7 @@
  "yasa-fasil-333": {
   "title": "Motorlu Araçlar (Üçüncü Şahıs Sigortası) Yasası",
   "type": "yasa",
-  "sections": 16,
+  "sections": 17,
   "articles": {
    "body:4": [
     {
@@ -33484,7 +33454,7 @@
  "yasa-fasil-342": {
   "title": "Sulama Bölgeleri (Köyler) Yasası",
   "type": "yasa",
-  "sections": 39,
+  "sections": 42,
   "articles": {
    "body:17": [
     {
@@ -33492,10 +33462,8 @@
      "title": "Düzova Köyü Kanlıdere İskaiye Sulama Bölgesi Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "Yapılan Tüzük Bakanlar Kurulu, Lefkoşa İlçesi Düzova Köyü Kanlıdere İskaiye Sulama Bölgesi Komisyonu’nun Sulama Bölgeleri (Köyler) Yasası’nın 17’inci maddesinin kendisine verdiği yetkiye day",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2015
+     "status": "ok",
+     "snippet": "Yapılan Tüzük Bakanlar Kurulu, Lefkoşa İlçesi Düzova Köyü Kanlıdere İskaiye Sulama Bölgesi Komisyonu’nun Sulama Bölgeleri (Köyler) Yasası’nın 17’inci maddesinin kendisine verdiği yetkiye day"
     }
    ]
   }
@@ -34007,7 +33975,7 @@
  "yasa-fasil-6": {
   "title": "Hukuk Muhakemeleri Usulü Yasası",
   "type": "yasa",
-  "sections": 105,
+  "sections": 106,
   "articles": {
    "body:5": [
     {
@@ -34192,7 +34160,7 @@
  "yasa-fasil-60": {
   "title": "Orman Yasası",
   "type": "yasa",
-  "sections": 21,
+  "sections": 22,
   "articles": {
    "body:10": [
     {
@@ -34227,7 +34195,7 @@
  "yasa-fasil-74": {
   "title": "Piyangolar Yasası",
   "type": "yasa",
-  "sections": 17,
+  "sections": 18,
   "articles": {
    "body:5": [
     {
@@ -34252,7 +34220,7 @@
  "yasa-fasil-85": {
   "title": "Sakinlerin Kaydı Yasası",
   "type": "yasa",
-  "sections": 16,
+  "sections": 19,
   "articles": {
    "body:3": [
     {
@@ -34294,40 +34262,32 @@
      "title": "Geçici İthaller (İcar ve Kira Yoluyle İthal Olunan Mallar) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:4",
-     "status": "kirik",
-     "snippet": "dı Yasası 'nın 3 'üncü maddesi uyarınca Kayıt Memuru olarak atanırlar. (2) Kayıt Memurları, bu Emirname ile Sakinlerin Kaydı Yasası'nın 4'üncü maddesi çerçevesinde Mekansal Adres Kayı",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2025
+     "status": "ok",
+     "snippet": "dı Yasası 'nın 3 'üncü maddesi uyarınca Kayıt Memuru olarak atanırlar. (2) Kayıt Memurları, bu Emirname ile Sakinlerin Kaydı Yasası'nın 4'üncü maddesi çerçevesinde Mekansal Adres Kayı"
     },
     {
      "doc": "tuzuk-544-2025",
      "title": "Geçici İthaller (İcar ve Kira Yoluyle İthal Olunan Mallar) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:4",
-     "status": "kirik",
-     "snippet": "MAKS PROJESİ'nin\" yürütülmesinde ve tespit edilen nüfus bilgilerinin bu projeye kaydedilmesinde görev ifa ederek, Sakinlerin Kaydı Yasası 'nın 4'üncü maddesindeki bilgileri elde ederek sicil",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2025
+     "status": "ok",
+     "snippet": "MAKS PROJESİ'nin\" yürütülmesinde ve tespit edilen nüfus bilgilerinin bu projeye kaydedilmesinde görev ifa ederek, Sakinlerin Kaydı Yasası 'nın 4'üncü maddesindeki bilgileri elde ederek sicil"
     },
     {
      "doc": "tuzuk-545-2025",
      "title": "Kayıt Memuru Atama Emirnamesi",
      "type": "tuzuk",
      "site": "body:4",
-     "status": "kirik",
-     "snippet": "dı Yasası 'nın 3 'üncü maddesi uyarınca Kayıt Memuru olarak atanırlar. (2) Kayıt Memurları, bu Emirname ile Sakinlerin Kaydı Yasası'nın 4'üncü maddesi çerçevesinde Mekansal Adres Kayı",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2025
+     "status": "ok",
+     "snippet": "dı Yasası 'nın 3 'üncü maddesi uyarınca Kayıt Memuru olarak atanırlar. (2) Kayıt Memurları, bu Emirname ile Sakinlerin Kaydı Yasası'nın 4'üncü maddesi çerçevesinde Mekansal Adres Kayı"
     },
     {
      "doc": "tuzuk-545-2025",
      "title": "Kayıt Memuru Atama Emirnamesi",
      "type": "tuzuk",
      "site": "body:4",
-     "status": "kirik",
-     "snippet": "MAKS PROJESİ'nin\" yürütülmesinde ve tespit edilen nüfus bilgilerinin bu projeye kaydedilmesinde görev ifa ederek, Sakinlerin Kaydı Yasası 'nın 4'üncü maddesindeki bilgileri elde ederek sicil",
-     "history_class": "metinde_gomulu",
-     "cited_year": 2025
+     "status": "ok",
+     "snippet": "MAKS PROJESİ'nin\" yürütülmesinde ve tespit edilen nüfus bilgilerinin bu projeye kaydedilmesinde görev ifa ederek, Sakinlerin Kaydı Yasası 'nın 4'üncü maddesindeki bilgileri elde ederek sicil"
     }
    ],
    "body:20": [
@@ -34763,7 +34723,7 @@
  "yasa-fasil1": {
   "title": "Yorum Yasası",
   "type": "yasa",
-  "sections": 35,
+  "sections": 36,
   "articles": {
    "body:11": [
     {

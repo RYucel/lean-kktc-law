@@ -149,7 +149,7 @@ def d_tuzuk_1098_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 17)] }
+    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 18)] }
 
 theorem d_tuzuk_1098_2018_internal_faults : internalFaults d_tuzuk_1098_2018 = [] := by decide
 theorem d_tuzuk_1098_2018_external_faults : externalFaults docIndex d_tuzuk_1098_2018 = [] := by decide
@@ -239,7 +239,7 @@ def d_tuzuk_11_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-24-1982", Sec.s_yasa_24_1982, "body:49", 47)] }
+    crossRefs := [("baslangic", "yasa-24-1982", Sec.s_yasa_24_1982, "body:49", 48)] }
 
 theorem d_tuzuk_11_2020_internal_faults : internalFaults d_tuzuk_11_2020 = [] := by decide
 theorem d_tuzuk_11_2020_external_faults : externalFaults docIndex d_tuzuk_11_2020 = [] := by decide
@@ -731,7 +731,7 @@ def d_tuzuk_1124_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:4", "yasa-7-1979", Sec.s_yasa_7_1979, "body:67", 67), ("body:4", "yasa-6-2009", Sec.s_yasa_6_2009, "body:70", 68), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 63), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 64)] }
+    crossRefs := [("body:4", "yasa-7-1979", Sec.s_yasa_7_1979, "body:67", 67), ("body:4", "yasa-6-2009", Sec.s_yasa_6_2009, "body:70", 69), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 63), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 65)] }
 
 theorem d_tuzuk_1124_2024_internal_faults : internalFaults d_tuzuk_1124_2024 = [] := by decide
 theorem d_tuzuk_1124_2024_external_faults : externalFaults docIndex d_tuzuk_1124_2024 = [] := by decide
@@ -913,7 +913,7 @@ def d_tuzuk_114_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "yasa-18-2012", Sec.s_yasa_18_2012, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-18-2012", Sec.s_yasa_18_2012, "body:11", 10), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:2", 1), ("body:3", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:4", "yasa-60-1994", Sec.s_yasa_60_1994, "body:8", 44), ("body:6", "yasa-55-1989", Sec.s_yasa_55_1989, "body:19", 17)] }
+    crossRefs := [("body:3", "yasa-18-2012", Sec.s_yasa_18_2012, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-18-2012", Sec.s_yasa_18_2012, "body:11", 10), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:2", 1), ("body:3", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:4", "yasa-60-1994", Sec.s_yasa_60_1994, "body:8", 44), ("body:6", "yasa-55-1989", Sec.s_yasa_55_1989, "body:19", 18)] }
 
 theorem d_tuzuk_114_2019_internal_faults : internalFaults d_tuzuk_114_2019 = [] := by decide
 theorem d_tuzuk_114_2019_external_faults : externalFaults docIndex d_tuzuk_114_2019 = [] := by decide
@@ -1187,7 +1187,7 @@ def d_tuzuk_118_2005 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:58", 54)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:58", 57)] }
 
 theorem d_tuzuk_118_2005_internal_faults : internalFaults d_tuzuk_118_2005 = [] := by decide
 theorem d_tuzuk_118_2005_external_faults : externalFaults docIndex d_tuzuk_118_2005 = [] := by decide

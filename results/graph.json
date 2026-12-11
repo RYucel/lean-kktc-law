@@ -14622,7 +14622,7 @@
    "type": "yasa",
    "in": 70,
    "out": 0,
-   "broken_in": 1
+   "broken_in": 0
   },
   {
    "id": "yasa-1-2022",
@@ -15294,7 +15294,7 @@
    "type": "yasa",
    "in": 12,
    "out": 17,
-   "broken_in": 4
+   "broken_in": 0
   },
   {
    "id": "yasa-19-1988",
@@ -15814,7 +15814,7 @@
    "type": "yasa",
    "in": 2,
    "out": 0,
-   "broken_in": 2
+   "broken_in": 0
   },
   {
    "id": "yasa-26-2000",
@@ -15854,7 +15854,7 @@
    "type": "yasa",
    "in": 32,
    "out": 1,
-   "broken_in": 2
+   "broken_in": 1
   },
   {
    "id": "yasa-27-2003",
@@ -18054,7 +18054,7 @@
    "type": "yasa",
    "in": 389,
    "out": 1,
-   "broken_in": 3
+   "broken_in": 1
   },
   {
    "id": "yasa-7-1980",
@@ -18094,7 +18094,7 @@
    "type": "yasa",
    "in": 7,
    "out": 1,
-   "broken_in": 1
+   "broken_in": 0
   },
   {
    "id": "yasa-7-2010",
@@ -18518,7 +18518,7 @@
    "type": "yasa",
    "in": 4,
    "out": 0,
-   "broken_in": 4
+   "broken_in": 0
   },
   {
    "id": "yasa-fasil-219",
@@ -18742,7 +18742,7 @@
    "type": "yasa",
    "in": 1,
    "out": 4,
-   "broken_in": 1
+   "broken_in": 0
   },
   {
    "id": "yasa-fasil-350",
@@ -18846,7 +18846,7 @@
    "type": "yasa",
    "in": 30,
    "out": 1,
-   "broken_in": 4
+   "broken_in": 0
   },
   {
    "id": "yasa-fasil-9",
@@ -22540,7 +22540,7 @@
    "source": "tuzuk-342-2023",
    "target": "yasa-27-2000",
    "count": 4,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-342-2025",
@@ -23860,7 +23860,7 @@
    "source": "tuzuk-464-2015",
    "target": "yasa-fasil-342",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-464-2021",
@@ -24676,7 +24676,7 @@
    "source": "tuzuk-523-2020",
    "target": "yasa-26-1993",
    "count": 2,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-523-2021",
@@ -24964,7 +24964,7 @@
    "source": "tuzuk-544-2025",
    "target": "yasa-fasil-85",
    "count": 4,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-545-2024",
@@ -24994,7 +24994,7 @@
    "source": "tuzuk-545-2025",
    "target": "yasa-fasil-85",
    "count": 4,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-546-2024",
@@ -25270,7 +25270,7 @@
    "source": "tuzuk-570-1998",
    "target": "yasa-7-1979",
    "count": 14,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-570-2010",
@@ -25546,7 +25546,7 @@
    "source": "tuzuk-590-2006",
    "target": "yasa-19-1986",
    "count": 2,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-592-2008",
@@ -26230,7 +26230,7 @@
    "source": "tuzuk-659-2005",
    "target": "yasa-19-1986",
    "count": 2,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-659-2022",
@@ -26284,7 +26284,7 @@
    "source": "tuzuk-664-2015",
    "target": "yasa-7-2008",
    "count": 2,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-665-2012",
@@ -31090,7 +31090,7 @@
    "source": "yasa-15-1979",
    "target": "yasa-7-1979",
    "count": 2,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-15-1979",
@@ -31234,7 +31234,7 @@
    "source": "yasa-16-1987",
    "target": "yasa-fasil-218",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-16-1987",
@@ -31306,7 +31306,7 @@
    "source": "yasa-17-1986",
    "target": "yasa-fasil-218",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-17-1993",
@@ -32680,7 +32680,7 @@
    "source": "yasa-38-2023",
    "target": "yasa-1-2020",
    "count": 2,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-39-1962",
@@ -33478,7 +33478,7 @@
    "source": "yasa-53-1989",
    "target": "yasa-fasil-218",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-53-1989",
@@ -33844,7 +33844,7 @@
    "source": "yasa-63-1993",
    "target": "yasa-fasil-218",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-63-1993",
