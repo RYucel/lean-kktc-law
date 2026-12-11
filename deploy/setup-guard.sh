@@ -46,8 +46,16 @@ gcloud pubsub topics add-iam-policy-binding "$TOPIC" \
   --member serviceAccount:billing-budget-alert@system.gserviceaccount.com --role roles/pubsub.publisher >/dev/null
 gcloud iam service-accounts describe "$KS_SA" >/dev/null 2>&1 \
   || gcloud iam service-accounts create "$KS_NAME" --display-name "L4 bütçe kapatıcı" >/dev/null
-gcloud projects add-iam-policy-binding "$PROJECT" --member "serviceAccount:$KS_SA" \
-  --role roles/run.admin --condition=None >/dev/null
+# yeni hizmet hesabı IAM'e birkaç saniyede yayılır
+for i in 1 2 3 4 5 6; do
+  gcloud projects add-iam-policy-binding "$PROJECT" --member "serviceAccount:$KS_SA" \
+    --role roles/run.admin --condition=None >/dev/null 2>&1 && break
+  [ "$i" = 6 ] && { echo "run.admin verilemedi: $KS_SA"; exit 1; }
+  sleep 10
+done
+# servisi güncellemek, servisin çalıştığı hesap adına işlem yapmayı (actAs) da gerektirir
+gcloud iam service-accounts add-iam-policy-binding "$RUNTIME_SA" --member "serviceAccount:$KS_SA" \
+  --role roles/iam.serviceAccountUser --condition=None >/dev/null
 gcloud functions deploy "$KS_NAME" --gen2 --region "$REGION" --runtime python312 \
   --source killswitch --entry-point handle --trigger-topic "$TOPIC" \
   --service-account "$KS_SA" --max-instances 1 --memory 256Mi --quiet >/dev/null
