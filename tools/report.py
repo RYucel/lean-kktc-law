@@ -251,8 +251,33 @@ def precision(faults: list[dict]) -> dict:
             "precision_low": round(c["gercek_hata"] / n, 3) if n else None,
             "precision_high": round((c["gercek_hata"] + c["belirsiz"]) / n, 3) if n else None,
             "precision": round(c["gercek_hata"] / decided, 3) if decided and not c["belirsiz"] else None,
+            "cross_model": cross_model(fs),
         }
     return out
+
+
+def model_family(model: str | None) -> str | None:
+    """Kural tabanlı ön karar ('tools/triage.py@…') model sayılmaz."""
+    m = (model or "").lower()
+    for fam in ("claude", "deepseek", "gpt", "gemini", "qwen", "llama", "mistral"):
+        if m.startswith(fam) or f"/{fam}" in m:
+            return fam
+    return None
+
+
+def cross_model(fs: list[dict]) -> dict:
+    """PRD FR-6 adım 3: iki farklı model ailesinin karar verdiği (belirsiz dışı) bulgularda uyum."""
+    both = agree = 0
+    for f in fs:
+        fam: dict[str, set] = defaultdict(set)
+        for v in f.get("verdicts") or []:
+            name = model_family(v.get("model"))
+            if name and v.get("verdict") != "belirsiz":
+                fam[name].add(v["verdict"])
+        if len(fam) >= 2:
+            both += 1
+            agree += len(set.union(*fam.values())) == 1
+    return {"both": both, "agree": agree, "agreement": round(agree / both, 3) if both else None}
 
 
 # ---------------------------------------------------------------- sayılar ve özet

@@ -29,7 +29,10 @@ hatası mı olduğunu ölçmek için (PRD FR-6).
 | `belirsiz` | Kaynakla karar verilemiyor |
 
 3. Farklı model ailesinden ikinci bir ajan aynı kuyruğu **diğerinin kararlarını
-   görmeden** işler. İki karar uyuşmazsa bulgu `anlasmazlik` olarak görünür;
+   görmeden** işler. Kanıt için Actions › **evidence** (resmî dosyaları okur,
+   `evidence` dalına yazar), DeepSeek ile ikinci karar için Actions ›
+   **second-opinion** (`DEEPSEEK_API_KEY` secret'ı gerekir). İki model ailesinin
+   uyumu `results/precision.json` içinde her kategori için `cross_model`'dadır. İki karar uyuşmazsa bulgu `anlasmazlik` olarak görünür;
    alıntıyla çözülür, çözülemezse açık kalır.
 4. Push edildiğinde build iş akışı kesinlik tablosunu yeniden hesaplar.
 

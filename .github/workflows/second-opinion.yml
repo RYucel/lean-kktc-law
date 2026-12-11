@@ -1,0 +1,59 @@
+name: second-opinion
+
+# PRD FR-6 adım 3: farklı model ailesinden (DeepSeek) ikinci, bağımsız örneklem kararı.
+# Girdi: kuyruk + 'evidence' dalındaki resmî metin alıntıları. Diğer ajanların kararları
+# modele gönderilmez. Çıktı verifications/deepseek-<tarih>.jsonl olarak main'e yazılır;
+# build kesinlik tablosunu ve iki model arasındaki uyumu (precision.json: cross_model) yeniden hesaplar.
+# Gerekli: Settings > Secrets and variables > Actions > Secrets: DEEPSEEK_API_KEY
+
+on:
+  workflow_dispatch:
+    inputs:
+      queue:
+        description: "Kuyruk dosyası (boşsa verifications/queue altındaki en yenisi)"
+        default: ""
+      model:
+        description: "Model"
+        default: "deepseek-v4-pro"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: second-opinion
+  cancel-in-progress: false
+
+jobs:
+  second-opinion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kuyruk ve kanıt
+        id: q
+        run: |
+          Q="${{ inputs.queue }}"
+          [ -n "$Q" ] || Q="$(ls -1 verifications/queue/queue-*.jsonl | sort | tail -1)"
+          E="evidence/$(basename "$Q" .jsonl).evidence.jsonl"
+          git fetch -q origin evidence
+          mkdir -p evidence && git show "origin/evidence:$E" > "$E"
+          echo "queue=$Q" >> "$GITHUB_OUTPUT"
+          echo "evidence=$E" >> "$GITHUB_OUTPUT"
+      - name: DeepSeek kararı
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python tools/second_opinion.py "${{ steps.q.outputs.queue }}" "${{ steps.q.outputs.evidence }}" --model "${{ inputs.model }}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit ve build
+        run: |
+          git config user.name "kktc-lean-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add verifications/deepseek-*.jsonl
+          git diff --cached --quiet && exit 0
+          git commit -qm "Doğrulama: DeepSeek ikinci karar ($(basename '${{ steps.q.outputs.queue }}'))"
+          git pull --rebase -q origin main && git push -q origin HEAD:main
