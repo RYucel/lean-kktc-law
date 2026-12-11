@@ -122,6 +122,16 @@ class TestExtract(unittest.TestCase):
         rows[1] = ("article", "Madde 58", "58. " + pad + "Yasanın 59. maddesi ve 1.7.59. tarih " + pad)
         self.assertEqual([s.key for s in extract.build_sections(rows).sections], ["body:57", "body:58", "body:60"])
 
+    def test_amendment_notes_are_not_refs(self) -> None:
+        notes = ["(3) (25/2000 sayılı Yasanın 29’uncu maddesi ile kaldırılmıştır)",
+                 "(78/1991 sayılı Yasa ile eklenen 136A maddesi",
+                 "3. (22/1974 sayılı Yasanın 3’üncü maddesi ile değiştirilmiş şekliyle)",
+                 "24/1991 sayılı Yasanın 19’uncu maddesi ile 18.3.91 tarihinde yürürlükten"]
+        for t in notes:
+            self.assertEqual([r for r in extract.find_refs("x", t) if r.kind == "external"], [], t)
+        ok = extract.find_refs("x", "11/2001 sayılı İkinci Yasanın 3'üncü maddesi uyarınca")
+        self.assertEqual([r.target for r in ok], ["11/2001"])
+
     def test_refs(self) -> None:
         refs = extract.find_refs("body:1", "Bu Yasanın 15'inci maddesi ile 51/1995 sayılı Belediyeler Yasasının 95'inci maddesi.")
         self.assertEqual([(r.kind, r.target, r.number) for r in refs], [("internal", "body:15", 15), ("external", "51/1995", 95)])

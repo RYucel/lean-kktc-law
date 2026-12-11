@@ -30,6 +30,12 @@ _HEAD = re.compile(r"^\s*(?:[^\n]{0,80}?\b)?(?:MADDE|Madde)?\s*\d{1,3}\s*[A-Za-z
 # Değişiklik yasası listesi ya da çoğul "Yasalar": numara atfın hedefi değil
 _AMENDMENT_LIST = re.compile(r"sayılı\s+(?:[^\n]{0,40}?)?(?:Değişiklik|DEĞİŞİKLİK)|Yasalar|Yasaları\b|YASALAR", re.I)
 
+# Değişiklik notu: "(25/2000 sayılı Yasanın 29'uncu maddesi ile kaldırılmıştır)", "(22/1974 sayılı
+# Yasanın 3'üncü maddesi ile değiştirilmiş şekliyle)", "78/1991 sayılı Yasa ile eklenen 136A maddesi".
+# Maddenin tarihçesini anlatır; yürürlükteki bir hüküm atfı değildir, atıf listesine girmez.
+_NOTE_AFTER = re.compile(r"\w*[ \t]+ile[ \t]+[^;:()\n]{0,40}?(?:kaldırıl|değiştiril|eklen|iptal|yürürlükten)", re.I)
+_NOTE_INSIDE = re.compile(r"\bile[ \t]+(?:yürürlükten[ \t]+)?(?:kaldırıl|değiştiril|eklen)", re.I)
+
 SITE_PREAMBLE = "baslangic"
 SITE_ANNEX = "ek"
 SITE_TEXT = "metin"
@@ -208,6 +214,8 @@ def find_refs(site: str, text: str) -> list[Ref]:
             pos = m.end(2)
             continue
         pos = m.end()
+        if _NOTE_AFTER.match(text, m.end()) or _NOTE_INSIDE.search(m.group(0)):
+            continue  # değişiklik notu
         law = f"{int(m.group(1))}/{m.group(2)}"
         n, suf = int(m.group(3)), (m.group(4) or "")
         refs.append(Ref("external", site, law, n, f"Madde {n}{suf}", m.start(), m.end(), "N_YYYY_sayili_yasa"))
