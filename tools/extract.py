@@ -59,6 +59,7 @@ class Section:
     text: str         # parçaları birleştirilmiş madde metni
     status: str = "yururlukte"
     status_source: str = "metin"   # "metin" | "fixes"
+    recovered: bool = False        # API bölmemişti; sıra boşluğundan kurtarıldı (recover_gaps)
 
 
 @dataclass
@@ -116,6 +117,42 @@ def classify_status(text: str) -> str:
     return "yururlukte"
 
 
+# Sıra boşluğu kurtarma. Kenar başlığı numarayla aynı satıra düşünce ("Kuş Gribi ve 59. (1) …")
+# API bölücüsü maddeyi ayırmıyor ve madde öncekinin metninde gömülü kalıyor. 58'den 60'a
+# atlayan bir sırada 59, 58'in metninde "59. (1)" ya da "59. <Büyük harf>" olarak aranır.
+MAX_GAP = 5
+_UPPER = "A-ZÇĞİÖŞÜ"
+
+
+def _embedded(n: int) -> re.Pattern:
+    return re.compile(rf"(?<![\d/.,])\b{n}[ \t]*\.(?![\d])[ \t]*(?=\(1\)|\(A\)|[{_UPPER}])")
+
+
+def recover_gaps(entries: list[list]) -> list[list]:
+    """entries: [key, number, metin, recovered]. Ardışık iki eksiksiz numara arasında en çok
+    MAX_GAP madde eksikse eksikler öncekinin metninde sırayla aranır ve oradan ayrılır.
+    Yalnızca sırayı tamamlayan, sırayla bulunan numaralar ayrılır; biri bulunmazsa durulur."""
+    out: list[list] = []
+    for i, e in enumerate(entries):
+        out.append(e)
+        nxt = entries[i + 1] if i + 1 < len(entries) else None
+        if nxt is None or e[0] != f"body:{e[1]}" or nxt[0] != f"body:{nxt[1]}":
+            continue
+        gap = nxt[1] - e[1] - 1
+        if not 1 <= gap <= MAX_GAP:
+            continue
+        cur = out[-1]
+        for n in range(e[1] + 1, nxt[1]):
+            m = _embedded(n).search(cur[2], 40)
+            if not m:
+                break
+            new = [f"body:{n}", n, cur[2][m.start():], True]
+            cur[2] = cur[2][: m.start()].rstrip()
+            out.append(new)
+            cur = new
+    return out
+
+
 def build_sections(chunks: list[tuple[str, str | None, str]]) -> Parsed:
     """chunks: (kind, ref, text) sırasıyla. Parçalı maddeler birleştirilir."""
     out = Parsed()
@@ -135,10 +172,10 @@ def build_sections(chunks: list[tuple[str, str | None, str]]) -> Parsed:
             continue
         site = {"preamble": SITE_PREAMBLE, "annex": SITE_ANNEX}.get(kind, SITE_TEXT)
         other.setdefault(site, []).append(text)
-    for key, num, parts in entries:
-        body = "\n".join(parts)
+    for key, num, body, recovered in recover_gaps([[k, n, "\n".join(ps), False] for k, n, ps in entries]):
         suffix = key.split(":", 1)[1][len(str(num)):]
-        out.sections.append(Section(key=key, number=num, ord=section_ord(num, suffix), text=body, status=classify_status(body)))
+        out.sections.append(Section(key=key, number=num, ord=section_ord(num, suffix), text=body,
+                                    status=classify_status(body), recovered=recovered))
     return _with_refs(out, other)
 
 

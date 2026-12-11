@@ -433,6 +433,7 @@ def run(args: argparse.Namespace) -> dict:
     }
     counts = report.counts(scope, faults, skipped, ignored, extras, len(index))
     counts["totals"]["cross_refs"] = sum(len(d.cross) for d in scope)
+    counts["totals"]["sections_recovered"] = sum(sec.recovered for d in scope for sec in d.parsed.sections)
     counts["totals"]["cross_unchecked"] = len(unchecked)
     counts["totals"]["unresolved_names"] = sum(unresolved.values())
     source = {

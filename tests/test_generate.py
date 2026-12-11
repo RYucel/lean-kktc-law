@@ -109,6 +109,19 @@ class TestExtract(unittest.TestCase):
         self.assertEqual(generate.ref_doc_kind("bu Anayasanın 152. madde"), "anayasa")
         self.assertEqual(generate.ref_doc_kind("bu Tebliğin 13'üncü madde"), "tuzuk")
 
+    def test_recover_gaps(self) -> None:
+        pad = "Bu fıkra uzun bir metin taşır ve ayrıntıları düzenler. " * 2
+        rows = [("article", "Madde 57", "57. " + pad),
+                ("article", "Madde 58", "58. " + pad + "Kuş Gribi ve 59. (1) Kontamine " + pad),
+                ("article", "Madde 60", "60. " + pad + "bu Yasanın 59'uncu maddesi.")]
+        p = extract.build_sections(rows)
+        self.assertEqual([s.key for s in p.sections], ["body:57", "body:58", "body:59", "body:60"])
+        self.assertEqual([s.recovered for s in p.sections], [False, False, True, False])
+        self.assertTrue(p.sections[2].text.startswith("59. (1)"))
+        # küçük harfle süren "59. maddesi" ya da tarih "10.7.2009" madde başı değildir
+        rows[1] = ("article", "Madde 58", "58. " + pad + "Yasanın 59. maddesi ve 1.7.59. tarih " + pad)
+        self.assertEqual([s.key for s in extract.build_sections(rows).sections], ["body:57", "body:58", "body:60"])
+
     def test_refs(self) -> None:
         refs = extract.find_refs("body:1", "Bu Yasanın 15'inci maddesi ile 51/1995 sayılı Belediyeler Yasasının 95'inci maddesi.")
         self.assertEqual([(r.kind, r.target, r.number) for r in refs], [("internal", "body:15", 15), ("external", "51/1995", 95)])
