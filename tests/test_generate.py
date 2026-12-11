@@ -143,6 +143,15 @@ class TestExtract(unittest.TestCase):
         ok = extract.find_refs("x", "11/2001 sayılı İkinci Yasanın 3'üncü maddesi uyarınca")
         self.assertEqual([r.target for r in ok], ["11/2001"])
 
+    def test_recover_suffixes(self) -> None:
+        pad = "Bu fıkra uzun bir metin taşır ve ayrıntıları düzenler. " * 2
+        rows = [("article", "Madde 25", "25. " + pad + "Disiplin Suç ve Cezaları 41/2016 25 A. (1) Onur " + pad
+                 + "Ek 25 B. Uyarma " + pad + "R.G. 1 A.E. 652 ve bu Yasanın 25 C. Maddesi"),
+                ("article", "Madde 26", "26. " + pad)]
+        p = extract.build_sections(rows)
+        self.assertEqual([s.key for s in p.sections], ["body:25", "body:25A", "body:25B", "body:26"])
+        self.assertTrue(p.sections[1].text.startswith("25 A. (1)"))
+
     def test_refs(self) -> None:
         refs = extract.find_refs("body:1", "Bu Yasanın 15'inci maddesi ile 51/1995 sayılı Belediyeler Yasasının 95'inci maddesi.")
         self.assertEqual([(r.kind, r.target, r.number) for r in refs], [("internal", "body:15", 15), ("external", "51/1995", 95)])

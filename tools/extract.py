@@ -149,12 +149,59 @@ def recover_gaps(entries: list[list]) -> list[list]:
             continue
         cur = out[-1]
         for n in range(e[1] + 1, nxt[1]):
-            m = _embedded(n).search(cur[2], 40)
+            m = _search_heading(_embedded(n), cur[2])
             if not m:
                 break
             new = [f"body:{n}", n, cur[2][m.start():], True]
             cur[2] = cur[2][: m.start()].rstrip()
             out.append(new)
+            cur = new
+    return out
+
+
+def _embedded_suffix(n: int, letter: str) -> re.Pattern:
+    # "1 A.E. 652" (Resmî Gazete numarası) ve "11A. Maddesi" (atıf) madde başı değildir
+    return re.compile(rf"(?<![\d/.,])\b{n}[ \t]?{letter}[ \t]*\.(?![\d])(?![ \t]*[{_UPPER}]\.)(?![ \t]*[Mm]adde)"
+                      rf"[ \t]*(?=\(1\)|\(A\)|[{_UPPER}])")
+
+
+_GENITIVE_BEFORE = re.compile(r"(?:Yasa|Tüzü|Kanun|Yönetmeli|Tebli)\w*[ \t]*\n?[ \t]*$")
+
+
+def _search_heading(pat: re.Pattern, text: str, start: int = 40):
+    """pat'ın, önünde 'bu Yasanın' gibi bir iyelik bulunmayan ilk eşleşmesi."""
+    for m in pat.finditer(text, start):
+        if not _GENITIVE_BEFORE.search(text[max(0, m.start() - 30) : m.start()]):
+            return m
+    return None
+
+
+def recover_suffixes(entries: list[list]) -> list[list]:
+    """Harfli ek maddeler ("41/2016 25 B. Onur Kurulu …"): N numaralı son maddenin metninde,
+    var olan en büyük harften sonraki harf (yoksa A) aranır; bulunursa ayrılır ve bir
+    sonraki harfle sürdürülür. Harf atlanmaz; var olan bir kimlik yeniden üretilmez."""
+    keys = {e[0] for e in entries}
+    out: list[list] = []
+    for i, e in enumerate(entries):
+        out.append(e)
+        n = e[1]
+        if i + 1 < len(entries) and entries[i + 1][1] == n:
+            continue  # N'nin son parçası değil
+        cur = e
+        while True:
+            have = [k[len(f"body:{n}"):] for k in keys if k.startswith(f"body:{n}") and k[len(f"body:{n}"):].isalpha()]
+            idx = max((SUFFIX_ORDER.find(x.upper()[0]) for x in have), default=-1) + 1
+            if idx >= len(SUFFIX_ORDER):
+                break
+            letter = SUFFIX_ORDER[idx]
+            key = f"body:{n}{letter}"
+            m = _search_heading(_embedded_suffix(n, letter), cur[2])
+            if key in keys or not m:
+                break
+            new = [key, n, cur[2][m.start():], True]
+            cur[2] = cur[2][: m.start()].rstrip()
+            out.append(new)
+            keys.add(key)
             cur = new
     return out
 
@@ -178,7 +225,7 @@ def build_sections(chunks: list[tuple[str, str | None, str]]) -> Parsed:
             continue
         site = {"preamble": SITE_PREAMBLE, "annex": SITE_ANNEX}.get(kind, SITE_TEXT)
         other.setdefault(site, []).append(text)
-    for key, num, body, recovered in recover_gaps([[k, n, "\n".join(ps), False] for k, n, ps in entries]):
+    for key, num, body, recovered in recover_suffixes(recover_gaps([[k, n, "\n".join(ps), False] for k, n, ps in entries])):
         suffix = key.split(":", 1)[1][len(str(num)):]
         out.sections.append(Section(key=key, number=num, ord=section_ord(num, suffix), text=body,
                                     status=classify_status(body), recovered=recovered))
