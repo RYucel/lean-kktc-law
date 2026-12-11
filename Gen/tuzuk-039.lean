@@ -306,7 +306,7 @@ theorem d_tuzuk_875_2024_cross_repealed : crossRepealed d_tuzuk_875_2024 = [] :=
 def d_tuzuk_876_2021 : Instr :=
   { id := "tuzuk-876-2021",
     sections := Sec.s_tuzuk_876_2021,
-    internalRefs := [("body:2", "body:6", 5), ("body:6", "body:5", 4), ("body:8", "body:6", 5)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -488,12 +488,12 @@ theorem d_tuzuk_880_2008_repealed_refs : repealedRefs d_tuzuk_880_2008 = [] := b
 def d_tuzuk_883_2008 : Instr :=
   { id := "tuzuk-883-2008",
     sections := Sec.s_tuzuk_883_2008,
-    internalRefs := [("body:2", "body:6", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
-theorem d_tuzuk_883_2008_internal_faults : internalFaults d_tuzuk_883_2008 = [("body:2", "body:6")] := by decide
+theorem d_tuzuk_883_2008_internal_faults : internalFaults d_tuzuk_883_2008 = [] := by decide
 theorem d_tuzuk_883_2008_external_faults : externalFaults docIndex d_tuzuk_883_2008 = [] := by decide
 theorem d_tuzuk_883_2008_numbering : orderFaults d_tuzuk_883_2008 = [] := by decide
 theorem d_tuzuk_883_2008_repealed_refs : repealedRefs d_tuzuk_883_2008 = [] := by decide

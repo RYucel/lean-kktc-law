@@ -1000,10 +1000,10 @@ theorem d_tuzuk_mal_ve_hizmetlerin_etiket_tarife_ve_fiyat_listeleri_tuzugu_cross
 def d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin : Instr :=
   { id := "tuzuk-merkezi-av-komisyonu-butcesi-ve-butcenin-kullanimina-iliskin",
     sections := Sec.s_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin,
-    internalRefs := [("body:2", "body:7", 6)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-8-2009", 4794)],
-    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:28", 28)] }
+    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:7", 6), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:28", 28)] }
 
 theorem d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin_internal_faults : internalFaults d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin = [] := by decide
 theorem d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin_external_faults : externalFaults docIndex d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin = [] := by decide
@@ -1017,16 +1017,18 @@ theorem d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin_cro
 def d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu : Instr :=
   { id := "tuzuk-merkezi-av-komisyonu-usul-ve-calisma-esaslari-tuzugu",
     sections := Sec.s_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu,
-    internalRefs := [("body:2", "body:7", 7)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-8-2009", 4794)],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:7", 6)] }
 
-theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [("body:2", "body:7")] := by decide
+theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_numbering : orderFaults d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_repealed_refs : repealedRefs d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
+theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_cross_faults : crossFaults d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
+theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_cross_repealed : crossRepealed d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
 
 /-- MERKEZİ DEVLET YÖNETİMİ KAPSAMINDAKİ KAMU İDARELERİNİN HARCAMA BELGELERİ TÜZÜĞÜ -/
 def d_tuzuk_merkezi_devlet_yonetimi_kapsamindaki_kamu_idarelerinin_harca : Instr :=

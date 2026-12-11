@@ -841,12 +841,12 @@ theorem d_tuzuk_769_2018_cross_repealed : crossRepealed d_tuzuk_769_2018 = [] :=
 def d_tuzuk_77_2008 : Instr :=
   { id := "tuzuk-77-2008",
     sections := Sec.s_tuzuk_77_2008,
-    internalRefs := [("body:5", "body:10", 6)],
+    internalRefs := [],
     externalRefs := [("body:5", "yasa-7-1979", 4758)],
     parentRefs := [],
     crossRefs := [("body:5", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27)] }
 
-theorem d_tuzuk_77_2008_internal_faults : internalFaults d_tuzuk_77_2008 = [("body:5", "body:10")] := by decide
+theorem d_tuzuk_77_2008_internal_faults : internalFaults d_tuzuk_77_2008 = [] := by decide
 theorem d_tuzuk_77_2008_external_faults : externalFaults docIndex d_tuzuk_77_2008 = [] := by decide
 theorem d_tuzuk_77_2008_numbering : orderFaults d_tuzuk_77_2008 = [] := by decide
 theorem d_tuzuk_77_2008_repealed_refs : repealedRefs d_tuzuk_77_2008 = [] := by decide
@@ -1171,12 +1171,12 @@ theorem d_tuzuk_78_2014_repealed_refs : repealedRefs d_tuzuk_78_2014 = [] := by 
 def d_tuzuk_78_2023 : Instr :=
   { id := "tuzuk-78-2023",
     sections := Sec.s_tuzuk_78_2023,
-    internalRefs := [("ek", "body:4", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 60)] }
+    crossRefs := [("ek", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:4", 3), ("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 60)] }
 
-theorem d_tuzuk_78_2023_internal_faults : internalFaults d_tuzuk_78_2023 = [("ek", "body:4")] := by decide
+theorem d_tuzuk_78_2023_internal_faults : internalFaults d_tuzuk_78_2023 = [] := by decide
 theorem d_tuzuk_78_2023_external_faults : externalFaults docIndex d_tuzuk_78_2023 = [] := by decide
 theorem d_tuzuk_78_2023_numbering : orderFaults d_tuzuk_78_2023 = [] := by decide
 theorem d_tuzuk_78_2023_repealed_refs : repealedRefs d_tuzuk_78_2023 = [] := by decide

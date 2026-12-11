@@ -13,12 +13,12 @@ open KKTCLaw
 def d_yasa_47_2014 : Instr :=
   { id := "yasa-47-2014",
     sections := Sec.s_yasa_47_2014,
-    internalRefs := [("body:9", "body:152", 23), ("body:15", "body:68", 23)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
+    crossRefs := [("body:9", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:152", 151), ("body:15", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:68", 67), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
 
-theorem d_yasa_47_2014_internal_faults : internalFaults d_yasa_47_2014 = [("body:9", "body:152"), ("body:15", "body:68")] := by decide
+theorem d_yasa_47_2014_internal_faults : internalFaults d_yasa_47_2014 = [] := by decide
 theorem d_yasa_47_2014_external_faults : externalFaults docIndex d_yasa_47_2014 = [] := by decide
 theorem d_yasa_47_2014_numbering : orderFaults d_yasa_47_2014 = [] := by decide
 theorem d_yasa_47_2014_repealed_refs : repealedRefs d_yasa_47_2014 = [] := by decide

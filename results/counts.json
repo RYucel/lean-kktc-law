@@ -12,22 +12,22 @@
    "mulga": 37,
    "yururlukte": 52634
   },
-  "internal_refs": 5652,
+  "internal_refs": 5271,
   "external_refs": 397,
   "parent_refs": 869,
-  "faults": 587,
+  "faults": 323,
   "index_size": 5052,
-  "cross_refs": 3865,
-  "cross_unchecked": 111,
+  "cross_refs": 3973,
+  "cross_unchecked": 384,
   "unresolved_names": 1574
  },
  "faults_by_code": {
-  "cross_missing": 50,
+  "cross_missing": 52,
   "cross_repealed": 2,
   "external_no_doc": 49,
-  "internal_beyond": 248,
-  "internal_missing": 128,
-  "internal_no_sections": 4,
+  "internal_beyond": 14,
+  "internal_missing": 97,
+  "internal_no_sections": 3,
   "parent_missing": 106
  },
  "cross_missing_history": {
@@ -36,7 +36,7 @@
   "degisiklikle_kaldirildi": 2,
   "hedef_atiftan_yeni": 2,
   "sonradan_degisti": 22,
-  "tarihce_yok": 11
+  "tarihce_yok": 13
  },
  "skipped": {
   "metin_yok": 236,

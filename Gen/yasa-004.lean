@@ -995,12 +995,12 @@ theorem d_yasa_23_2003_cross_repealed : crossRepealed d_yasa_23_2003 = [] := by 
 def d_yasa_23_2010 : Instr :=
   { id := "yasa-23-2010",
     sections := Sec.s_yasa_23_2010,
-    internalRefs := [("body:2", "body:9", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:162", 161), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
+    crossRefs := [("body:2", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:9", 8), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:162", 161), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
 
-theorem d_yasa_23_2010_internal_faults : internalFaults d_yasa_23_2010 = [("body:2", "body:9")] := by decide
+theorem d_yasa_23_2010_internal_faults : internalFaults d_yasa_23_2010 = [] := by decide
 theorem d_yasa_23_2010_external_faults : externalFaults docIndex d_yasa_23_2010 = [] := by decide
 theorem d_yasa_23_2010_numbering : orderFaults d_yasa_23_2010 = [] := by decide
 theorem d_yasa_23_2010_repealed_refs : repealedRefs d_yasa_23_2010 = [] := by decide

@@ -105,6 +105,16 @@
      "snippet": "cezasına çarptırma yetkisi vermektedir. Cezai yargılama ve ceza verme yetkisi Anayasanın 6. maddesine göre bağımsız mahkemelerindir."
     }
    ],
+   "body:9": [
+    {
+     "doc": "yasa-23-2010",
+     "title": "Anayasa Değişikliğine İlişkin Yasa",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "ilir ve üye tamsayısının en az beşte üçünün oyu ile değiştirilebilir. Bu Anayasanın 9’uncu madde kuralları saklıdır. (2) Anayasa De"
+    }
+   ],
    "body:11": [
     {
      "doc": "yasa-32-2020",
@@ -679,6 +689,16 @@
      "site": "body:2",
      "status": "ok",
      "snippet": "anlatır. “Kuzey Kıbrıs Türk Cumhuriyeti Yurttaşı”, Kuzey Kıbrıs Türk Cumhuriyeti Anayasasının 67’inci maddesinde ve Yurttaşlık Yasasında yurtt"
+    }
+   ],
+   "body:68": [
+    {
+     "doc": "yasa-47-2014",
+     "title": "Anayasanın Değişikliğine İlişkin Yasa",
+     "type": "yasa",
+     "site": "body:15",
+     "status": "ok",
+     "snippet": "olarak yasa ile düzenlenir. (3) Yerel yönetim organlarının seçimleri bu Anayasanın 68. maddesindeki ilkelere uygun olarak dört"
     }
    ],
    "body:71": [
@@ -3107,6 +3127,14 @@
      "site": "body:11",
      "status": "ok",
      "snippet": "Geçici Emir 11. (1) Anayasanın 152’nci maddesi gereğince yapılan işlemlerde Ma"
+    },
+    {
+     "doc": "yasa-47-2014",
+     "title": "Anayasanın Değişikliğine İlişkin Yasa",
+     "type": "yasa",
+     "site": "body:9",
+     "status": "ok",
+     "snippet": "dilen bilginin verilmemesi veya eksik verilmesi hâlinde, ilgili kişi, bu Anayasanın 152. maddesinde düzenlenen yollardan yararlan"
     }
    ],
    "body:154": [
@@ -4004,6 +4032,422 @@
      "site": "body:27",
      "status": "ok",
      "snippet": "leti sermayesi veya Kıbrıs Türk Federe Devleti ile Kıbrıs Türk Federe Devleti Anayasa’nın 136’ncı maddesinde belirtilen Türk Yurttaşların"
+    }
+   ]
+  }
+ },
+ "tuzuk-154-2012": {
+  "title": "Kamu Taşımacılığında Kullanılan Motorlu Araçların Sağ Tarafında Bulunan Kapıların Manuel Tehlike Çıkış Kapısı Olarak Kullanımı Tüzüğü",
+  "type": "tuzuk",
+  "sections": 5,
+  "articles": {
+   "body:5": [
+    {
+     "doc": "tuzuk-349-2012",
+     "title": "Kamu Taşımacılığında Kullanılan Motorlu Araçların Sağ Tarafında Bulunan Kapıların Manuel Tehlike Çıkış Kapısı Olarak Kullanımı (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "faya mahsus olmak üzere ilk başvuru esnasında talep edilir. (10) (A) Bu Tüzüğün 5'inci maddesinde belirtilen niteliklerden herh"
+    },
+    {
+     "doc": "tuzuk-349-2012",
+     "title": "Kamu Taşımacılığında Kullanılan Motorlu Araçların Sağ Tarafında Bulunan Kapıların Manuel Tehlike Çıkış Kapısı Olarak Kullanımı (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "hten önce \"T\" (Taksi İşletme) veya (Otobüs İşletme) izni sahiplerinin bu Tüzüğün 5'inci maddesinin 3'üncü fıkrasının (B) bendi t"
+    }
+   ]
+  }
+ },
+ "tuzuk-329-2016": {
+  "title": "Numara Taşınabilirliği Tüzüğü",
+  "type": "tuzuk",
+  "sections": 32,
+  "articles": {
+   "body:8": [
+    {
+     "doc": "tuzuk-807-2024",
+     "title": "Numara Taşınabilirliği (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:10",
+     "status": "ok",
+     "snippet": "maması ve abonenin talebi olmaksızm numarasının taşındığı durumlarda; bu Tüzüğün 8'inci madde kurallarına bakılmaksızın abonenin"
+    }
+   ]
+  }
+ },
+ "tuzuk-342-2023": {
+  "title": "Balıkçılık İzinleri ve Balıkçılık Kaynaklarının Sürdürülebilir Kullanımı Tüzüğü",
+  "type": "tuzuk",
+  "sections": 54,
+  "articles": {
+   "body:6": [
+    {
+     "doc": "tuzuk-555-2024",
+     "title": "Balıkçılık İzinleri ve Balıkçılık Kaynaklarının Sürdürülebilir Kullanımı (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "aklı şamandıra ile avcılık faaliyetinde bulunulmalıdır. (1695) Ancak bu Tüzüğün 6'ncı maddesinin (S)'inci fıkrası uyarınca on"
+    }
+   ]
+  }
+ },
+ "tuzuk-351-2021": {
+  "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul Devam-Devamsızlık (Değ) Tüzüğü",
+  "type": "tuzuk",
+  "sections": 4,
+  "articles": {
+   "body:20": [
+    {
+     "doc": "tuzuk-433-2014",
+     "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul, Devam-Devamsızlık (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "kirik",
+     "snippet": "21’inci madde konmak suretiyle değiştirilir: “Tekrar Kayıt Madde 21. Bu Tüzüğün 20’nci maddesi uyarınca kaydı silinen öğrenci,",
+     "history_class": "tarihce_yok",
+     "cited_year": 2014
+    }
+   ]
+  }
+ },
+ "tuzuk-401-2013": {
+  "title": "Su Ürünleri Avcılığında Tuzakların Yasaklanması ve Belirli Avcılık Yasaklarına İlişkin Kurallar Tüzüğü",
+  "type": "tuzuk",
+  "sections": 11,
+  "articles": {
+   "body:7": [
+    {
+     "doc": "tuzuk-645-2013",
+     "title": "Su Ürünleri Avcılığında Tuzakların Yasaklanması ve Belirli Avcılık Yasaklarına İlişkin Kurallar (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "esi uyarınca mesleki balıkçılık izini alan gerçek veya tüzel kişiler, bu Tüzüğün 7’nci maddesi ile aşağıdaki (2)’nci, (3)’üncü,"
+    }
+   ]
+  }
+ },
+ "tuzuk-549-2011": {
+  "title": "Reklam Yayın İlkeleri, Usulleri ve Reklam Gelirleri Tüzüğü",
+  "type": "tuzuk",
+  "sections": 29,
+  "articles": {
+   "body:18": [
+    {
+     "doc": "tuzuk-164-2014",
+     "title": "Reklam Yayın İlkeleri, Usulleri ve Reklam Gelirleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:7",
+     "status": "ok",
+     "snippet": "z tanıtım yayınlarına ayrılmış televizyon ve radyo yayın hizmetlerine bu Tüzüğün 18'inci maddesinin (1)'inci fıkra kuralları uygu"
+    },
+    {
+     "doc": "tuzuk-164-2014",
+     "title": "Reklam Yayın İlkeleri, Usulleri ve Reklam Gelirleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:8",
+     "status": "ok",
+     "snippet": "aat diliminde de uygulanır. Bunun yanında her türlü ürün yerleştirme, bu Tüzüğün 18'inci maddesinin (1)'inci fıkrasının (C) bendi"
+    }
+   ]
+  }
+ },
+ "tuzuk-551-1994": {
+  "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar Tüzüğü",
+  "type": "tuzuk",
+  "sections": 28,
+  "articles": {
+   "body:3": [
+    {
+     "doc": "tuzuk-474-2014",
+     "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "verilmeye devam edilir. Bu alt bend amaçları bakımından özel sektör, bu Tüzüğün 3'üncü maddesinin kendisine verdiği anlamı yanı"
+    }
+   ]
+  }
+ },
+ "tuzuk-56-2012": {
+  "title": "Milli Mücadele Madalyaları Tüzüğü",
+  "type": "tuzuk",
+  "sections": 21,
+  "articles": {
+   "body:5": [
+    {
+     "doc": "tuzuk-549-2017",
+     "title": "Milli Mücadele Madalyaları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:7",
+     "status": "ok",
+     "snippet": "7. Güvenlik Kuvvetleri Komutanlığı tarafından bu Tüzüğün 5'inci maddesinin (1)'inci fıkrası uyarınca olu"
+    }
+   ]
+  }
+ },
+ "tuzuk-745-2009": {
+  "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav Tüzüğü",
+  "type": "tuzuk",
+  "sections": 18,
+  "articles": {
+   "body:13": [
+    {
+     "doc": "tuzuk-325-2014",
+     "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "talaması 5.00 ve üzeri olması halinde başarısız oldukları derslere ve bu Tüzüğün 13’üncü maddesinin (3)’üncü fıkrasının (c) bendi"
+    },
+    {
+     "doc": "tuzuk-457-2012",
+     "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "ş olmak. (2) Ek sınavların sonucunda bu öğrencilerin başarı durumları bu Tüzüğün 13'üncü maddesinin (3)'üncü fıkrasının (a), (b),"
+    },
+    {
+     "doc": "tuzuk-556-2010",
+     "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "olmak. (2) Ek sınavların sonucunda bu öğrencilerin başarı durumları bu Tüzüğün 13'üncü maddesinin (3)'üncü fıkrasının (a), (b),"
+    },
+    {
+     "doc": "tuzuk-631-2023",
+     "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "ir. (2) (A) Ek sınavların sonucunda bu öğrencilerin başarı durumları bu Tüzüğün 13’üncü maddesinin (2) nci fıkrasının (B) ve (C)"
+    }
+   ]
+  }
+ },
+ "tuzuk-774-2023": {
+  "title": "İş Sağlığı ve Güvenliği Hizmeti Veren Kişilerin Sertifikalandırılması ve Kuruluşların Yetkilendirilmesi Tüzüğü",
+  "type": "tuzuk",
+  "sections": 23,
+  "articles": {
+   "body:8": [
+    {
+     "doc": "tuzuk-575-2026",
+     "title": "İş Sağlığı ve Güvenliği Hizmeti Veren Kişilerin Sertifikalandırılması ve Kuruluşların Yetkilendirilmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "ka ve inşaat sertifikası almak için başvurabilir. Böyle bir kimsenin, bu Tüzüğün 8 'nci maddesi uyarınca gerekli eğitimleri alar"
+    }
+   ],
+   "body:13": [
+    {
+     "doc": "tuzuk-575-2026",
+     "title": "İş Sağlığı ve Güvenliği Hizmeti Veren Kişilerin Sertifikalandırılması ve Kuruluşların Yetkilendirilmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "ok",
+     "snippet": "ya İnşaat Sertifikalı İş Sağlığı ve Güvenliği Uzmanının sertifikası , bu Tüzüğün 13 'üncü maddesinin (l)'inci fıkranın (A), (B), ("
+    }
+   ],
+   "body:15": [
+    {
+     "doc": "tuzuk-575-2026",
+     "title": "İş Sağlığı ve Güvenliği Hizmeti Veren Kişilerin Sertifikalandırılması ve Kuruluşların Yetkilendirilmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:7",
+     "status": "ok",
+     "snippet": "Madde 1. Yetkili İş Sağlığı ve Güvenliği Hizmeti Veren Tüzük Kuruluş, Bu Tüzüğün 15'inci maddesinin Koşullarının (1 )'inci fıkras"
+    }
+   ]
+  }
+ },
+ "tuzuk-784-2008": {
+  "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları Tüzüğü",
+  "type": "tuzuk",
+  "sections": 28,
+  "articles": {
+   "body:12": [
+    {
+     "doc": "tuzuk-484-2022",
+     "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "klar veya bu Tüzük kapsamında yeni inşa edilecek balıkçı barınakları bu Tüzüğün 12’nci maddesinin koşul bendinde öngörülen kura"
+    },
+    {
+     "doc": "tuzuk-484-2022",
+     "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "klar veya bu Tüzük kapsamında yeni inşa edilecek balıkçı barınakları bu Tüzüğün 12’nci maddesinin koşul bendinde öngörülen kura"
+    },
+    {
+     "doc": "tuzuk-538-2021",
+     "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "nın Tüzük kapsamında yeni inşa edilecek balıkçı barınakları Statüleri bu Tüzüğün 12'nci maddesinin koşul bendinde öngörülen kura"
+    },
+    {
+     "doc": "tuzuk-640-2017",
+     "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik)Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "naklar veya bu Tüzük kapsamında yeni inşa edilecek balıkçı barnakları bu Tüzüğün 12'nci maddesinin koşul bendinde öngörülen kura"
+    }
+   ],
+   "body:13": [
+    {
+     "doc": "tuzuk-538-2021",
+     "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "klenmek suretiyle değiştirilir: Maddesinin Eklenmesi \"İdari 26A. (1) Bu Tüzüğü 13'üncü maddesinin (6)'ncı Yaptırımlar fıkrası k"
+    }
+   ],
+   "body:24": [
+    {
+     "doc": "tuzuk-19-2011",
+     "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "arınağa girişini veya barınaktan çıkışını engellemeye yetkilidir. (B) Bu Tüzüğün 24’üncü maddesi kapsamında barınak dışına veya k"
+    },
+    {
+     "doc": "tuzuk-538-2021",
+     "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "eya direktörü ve/veya temsilcisi ve/veya geminin kullanıcısı hakkında bu Tüzüğün 24'üncü maddesi uyarınca idari yaptırım uygulanı"
+    }
+   ]
+  }
+ },
+ "tuzuk-96-2010": {
+  "title": "Yerli İstihdamına Katkı Primlerinin Değerlendirilmesi, Yönetimi ve Kullanılması Tüzüğü",
+  "type": "tuzuk",
+  "sections": 17,
+  "articles": {
+   "body:5": [
+    {
+     "doc": "tuzuk-732-2010",
+     "title": "Yerli İstihdamına Katkı Primlerinin Değerlendirilmesi, Yönetimi ve Kullanılması (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "m Sistemi Fonu tarafından ödenmesini kapsamaktadır.\" Geçici Madde 1. Bu Tüzüğün 5'inci maddesinin (2)'nci ve (3) 'üncü fıkralar"
+    }
+   ]
+  }
+ },
+ "tuzuk-995-2018": {
+  "title": "Ambalaj ve Ambalaj Atıklarının Yönetimi Tüzüğü",
+  "type": "tuzuk",
+  "sections": 35,
+  "articles": {
+   "body:5": [
+    {
+     "doc": "tuzuk-383-2023",
+     "title": "Ambalaj ve Ambalaj Atıklarının Yönetimi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "değiştirilir: “(5) Plastik torba kullanımının azaltılması amacıyla, bu Tüzüğün 5’inci maddesinin 17’nci fıkrasında belirtilen"
+    }
+   ]
+  }
+ },
+ "tuzuk-besin-maddeleri-tuzugu": {
+  "title": "BESİN MADDELERİ TÜZÜĞÜ",
+  "type": "tuzuk",
+  "sections": 548,
+  "articles": {
+   "body:3": [
+    {
+     "doc": "tuzuk-392-2015",
+     "title": "Besin Maddeleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "(3) Propolis. Geçici Madde Bal ile İlgili Kuralların Uygulanması 1. Bu Tüzüğün 3’üncü maddesinde düzenlenen bal ile ilgili kur"
+    }
+   ],
+   "body:101": [
+    {
+     "doc": "tuzuk-217-2016",
+     "title": "Besin Maddeleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Eklenmesi \"Geçici Madde Yağı Azaltılmış Hellimler İle İlgili Kural 1. Bu Tüzüğün 101'inci maddesi uyarınca belirtilen hellimin kur"
+    }
+   ],
+   "body:388": [
+    {
+     "doc": "tuzuk-392-2015",
+     "title": "Besin Maddeleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "laşanlar maddesinde bileşen olarak kullanılamaz. Diğer Veteriner 389. Bu Tüzüğün 388’inci maddesinde belirtilenlere Tıbbi Ürünler"
+    }
+   ]
+  }
+ },
+ "tuzuk-buyuk-yakma-tesislerinden-kaynaklanan-hava-kirletici-emisyon": {
+  "title": "BÜYÜK YAKMA TESİSLERİNDEN KAYNAKLANAN HAVA KİRLETİCİ EMİSYONLARININ SINIRLANDIRILMASI TÜZÜĞÜ",
+  "type": "tuzuk",
+  "sections": 19,
+  "articles": {
+   "body:8": [
+    {
+     "doc": "tuzuk-526-2016",
+     "title": "Büyük Yakma Tesislerinden Kaynaklanan Hava Kirletici Emisyonlarının Sınırlandırılması (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "yayımlandığı tarihten başlayarak yürürlüğe girer. (1123) 1124 Ek-II Bu Tüzüğün 8’nci maddesinin (1)’nci fıkrası kurallarında"
+    }
+   ]
+  }
+ },
+ "tuzuk-cezaevi-tuzugu": {
+  "title": "CEZAEVİ TÜZÜĞÜ",
+  "type": "tuzuk",
+  "sections": 151,
+  "articles": {
+   "body:83": [
+    {
+     "doc": "tuzuk-290-2014",
+     "title": "Cezaevi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:33",
+     "status": "ok",
+     "snippet": "in Hakları | 97. (1) Avukatı İle Görüşme Hakkı: Tutuklu ve Hükümlüler bu Tüzüğün 83’üncü maddesinde belirtilen kurallar çerçevesi"
+    }
+   ],
+   "body:119": [
+    {
+     "doc": "tuzuk-290-2014",
+     "title": "Cezaevi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:28",
+     "status": "ok",
+     "snippet": "üşebilirler. Yargılama süreci sonuçlanmış hükümlülerle görüşmeler ise bu Tüzüğün 119’uncu madde kurallarına göre gerçekleştirilir."
     }
    ]
   }
@@ -6905,6 +7349,16 @@
      "snippet": "\" kavramına girer. \"Tarımsal\" kavramı da buna: göre tanımlanacaktır. \"Turizm Konaklama Tesisi\", Turizm Endüstrisi Teşvik Yasasının 2 'nci maddesinde belirtilen tanımı anlatır. \""
     }
    ],
+   "body:5": [
+    {
+     "doc": "tuzuk-606-2024",
+     "title": "Girne Antik Limanı Koruma ve Geliştirme Esasları Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:9",
+     "status": "ok",
+     "snippet": "akanlık sorumlu tutulamaz. BEŞİNCİ KISIM Geçici Maddeler Geçici 1. Bu Yasanın 5'inci maddesinin (7)'inci fıkrası uyarınca böl"
+    }
+   ],
    "body:8A": [
     {
      "doc": "tuzuk-606-2024",
@@ -8093,6 +8547,280 @@
      "snippet": ") Teminat mektubu, Pul Yasası uyarınca gereği gibi pullanmalı ve teminat mektubu üzerine yapıştırılan pullar, banka tarafından Pul Yasası 'nın 13 'üncü maddesi uyarınca iptal edilmelidir. [29/"
     }
    ],
+   "body:20": [
+    {
+     "doc": "tuzuk-1029-2020",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "la pullanmadığının saptanması ve enstrümanı ibraz eden kişinin, bunu, bu Yasanın 20'nci maddesi kuralları uyarınca gerektiği gib"
+    },
+    {
+     "doc": "tuzuk-1029-2020",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "onu, Gelir ve Vergi Dairesine aktarılır ve enstrümanı ibraz eden kişi bu Yasanın 20'nci maddesinde öngörülen cezayı ve buna ek o"
+    },
+    {
+     "doc": "tuzuk-1029-2020",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ır ve böyle bir kişi, Komiser tarafından belirtilen vergiye ek olarak bu Yasanın 20'nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-1029-2020",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20’nci maddesindeki kuralları uyarınca ödenmesi"
+    },
+    {
+     "doc": "tuzuk-1086-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "la pullanmadığının saptanması ve enstrümanı ibraz eden kişinin, bunu, bu Yasanın 20’nci maddesi kuralları uyarınca gerektiği gib"
+    },
+    {
+     "doc": "tuzuk-1086-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "onu, Gelir ve Vergi Dairesine aktarılır ve enstrümanı ibraz eden kişi bu Yasanın 20’nci maddesinde öngörülen cezayı ve buna ek o"
+    },
+    {
+     "doc": "tuzuk-1086-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ır ve böyle bir kişi, Komiser tarafından belirtilen vergiye ek olarak bu Yasanın 20’nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-1086-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20’nci maddesindeki kuralları uyarınca ödenmesi"
+    },
+    {
+     "doc": "tuzuk-189-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "la pullanmadığının saptanması ve enstrümanı ibraz eden kişinin, bunu, bu Yasanın 20’nci maddesi kuralları uyarınca gerektiği gib"
+    },
+    {
+     "doc": "tuzuk-189-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "onu, Gelir ve Vergi Dairesine aktarılır ve enstrümanı ibraz eden kişi bu Yasanın 20’nci maddesinde öngörülen cezayı ve buna ek o"
+    },
+    {
+     "doc": "tuzuk-189-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ır ve böyle bir kişi, Komiser tarafından belirtilen vergiye ek olarak bu Yasanın 20’nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-189-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20’nci maddesindeki kuralları uyarınca ödenmesi"
+    },
+    {
+     "doc": "tuzuk-50-2017",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "la pullanmadığının saptanması ve enstrümanı ibraz eden kişinin, bunu, bu Yasanın 20'nci maddesi kuralları uyarınca gerektiği gib"
+    },
+    {
+     "doc": "tuzuk-50-2017",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "onu, Gelir ve Vergi Dairesine aktarılar ve enstrümanı ibraz eden kişi bu Yasanın 20'nci maddesinde öngörülen cezayı ve buna ek o"
+    },
+    {
+     "doc": "tuzuk-50-2017",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ır ve böyle bir kişi, Komiser tarafından belirtilen vergiye ek olarak bu Yasanın 20'nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-50-2017",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20’nci maddesindeki kuralları uyarınca ödenmesi"
+    },
+    {
+     "doc": "tuzuk-57-2016",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "la pullanmadığının saptanması ve enstrümanı ibraz eden kişinin, bunu, bu Yasanın 20’nci maddesi kuralları uyarınca gerektiği gib"
+    },
+    {
+     "doc": "tuzuk-57-2016",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "onu, Gelir ve Vergi Dairesine aktarılır ve enstrümanı ibraz eden kişi bu Yasanın 20’nci maddesinde öngörülen cezayı ve buna ek o"
+    },
+    {
+     "doc": "tuzuk-57-2016",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ır ve böyle bir kişi, Komiser tarafından belirtilen vergiye ek olarak bu Yasanın 20’nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-57-2016",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20’nci maddesindeki kuralları uyarınca ödenmesi"
+    },
+    {
+     "doc": "tuzuk-66-2014",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "la pullanmadığının saptanması ve enstrümanı ibraz eden kişinin, bunu, bu Yasanın 20'nci maddesi kuralları uyarınca gerektiği gib"
+    },
+    {
+     "doc": "tuzuk-66-2014",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "onu, Gelir ve Vergi Dairesine aktarılır ve enstrümanı ibraz eden kişi bu Yasanın 20'nci maddesinde öngörülen cezayı ve buna ek o"
+    },
+    {
+     "doc": "tuzuk-66-2014",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ır ve böyle bir kişi, Komiser tarafından belirtilen vergiye ek olarak bu Yasanın 20'nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-66-2014",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20'nci maddesindeki kuralları uyarınca ödenmesi"
+    },
+    {
+     "doc": "tuzuk-75-2023",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "la pullanmadığının saptanması ve enstrümanı ibraz eden kişinin, bunu, bu Yasanın 20'nci maddesi kuralları uyarınca gerektiği gib"
+    },
+    {
+     "doc": "tuzuk-75-2023",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "onu, Gelir ve Vergi Dairesine aktarılır ve enstrümanı ibraz eden kişi bu Yasanın 20'nci maddesinde öngörülen cezayı ve buna ek o"
+    },
+    {
+     "doc": "tuzuk-75-2023",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ır ve böyle bir kişi, Komiser tarafından belirtilen vergiye ek olarak bu Yasanın 20'nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-75-2023",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20'nci maddesindeki kuralları uyarınca ödenmesi"
+    },
+    {
+     "doc": "tuzuk-939-2007",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:1",
+     "status": "ok",
+     "snippet": "r ve böyle bir kişi, Komisere tarafından belirtilen vergiye ek olarak Bu Yasanın 20'nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-939-2007",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20'nci maddesindeki kuralları uyarınca ödenmesi"
+    },
+    {
+     "doc": "tuzuk-984-2019",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "la pullanmadığının saptanması ve enstrümanı ibraz eden kişinin, bunu, bu Yasanın 20'nci maddesi kuralları uyarınca gerektiği gib"
+    },
+    {
+     "doc": "tuzuk-984-2019",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "onu, Gelir ve Vergi Dairesine aktarılır ve enstrümanı ibraz eden kişi bu Yasanın 20'nci maddesinde öngörülen cezayı ve buna ek o"
+    },
+    {
+     "doc": "tuzuk-984-2019",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ır ve böyle bir kişi, Komiser tarafından belirtilen vergiye ek olarak bu Yasanın 20'nci maddesi uyarınca ödenmesi gereken ceza i"
+    },
+    {
+     "doc": "tuzuk-984-2019",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "nden sonra yasal olarak pullanabilen bir enstrüman ödenmemiş verginin bu Yasanın 20'nci maddesindeki kuralları uyarınca ödenmesi"
+    }
+   ],
    "body:26": [
     {
      "doc": "tuzuk-1029-2020",
@@ -8157,6 +8885,80 @@
      "site": "ek",
      "status": "ok",
      "snippet": "inde ipotek kaydı yapılmış ve hakkıyla pullanmış (teminat olarak depozito edilmiş) bir teminatın mülkiyeti değişmemek kaydıyla Pul Yasasının 26'ıncı maddesi kapsamında yapılacak yeni ipotek"
+    }
+   ],
+   "body:32": [
+    {
+     "doc": "tuzuk-1029-2020",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32'nci maddesi uyarınca Komisere havale edilmiş"
+    },
+    {
+     "doc": "tuzuk-1086-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32’nci maddesi uyarınca Komisere havale edilmiş"
+    },
+    {
+     "doc": "tuzuk-189-2018",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32’nci maddesi uyarınca Komisere havale edilmiş"
+    },
+    {
+     "doc": "tuzuk-50-2017",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32'nci maddesi uyarınca Komisere havale edilmiş"
+    },
+    {
+     "doc": "tuzuk-57-2016",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32’nci maddesi uyarınca Komisere havale edilmiş"
+    },
+    {
+     "doc": "tuzuk-66-2014",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32'nci maddesi uyarınca Komisere havale edilmiş"
+    },
+    {
+     "doc": "tuzuk-75-2023",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32'nci maddesi uyarınca Komisere havale edilmiş"
+    },
+    {
+     "doc": "tuzuk-939-2007",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:1",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32'nci maddesi uyarınca Komisere havale edilmiş"
+    },
+    {
+     "doc": "tuzuk-984-2019",
+     "title": "Pul Vergileri (Değişiklik) Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "murunun konuyu Komisere havale etmesini isteyebilir. Bu durumda konu, bu Yasanın 32'nci maddesi uyarınca Komisere havale edilmiş"
     }
    ],
    "body:62A": [
@@ -8644,6 +9446,16 @@
      "site": "body:30",
      "status": "ok",
      "snippet": "e Yasak Fiil ve Davranışlar 30. (1) İhaleye katılamayacak olanlar ve ihalelerde yasak fiil ve davranışlarda bulunanlar, Kamu İhale Yasasının 13'üncü maddesi çerçevesinde belirtilmiştir ve h"
+    }
+   ],
+   "body:14": [
+    {
+     "doc": "tuzuk-725-2016",
+     "title": "Yapım İşleri İhalelerinde Uygulanacak Esaslar ve Usuller Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:39",
+     "status": "ok",
+     "snippet": "uriyetinde kurulmuş olmayan bir iktisadi işletmenin ihaleye katılımı, bu Yasanın 14'üncü maddesindeki koşullar uyarınca kabul edi"
     }
    ],
    "body:15": [
@@ -9250,6 +10062,18 @@
      "status": "ok",
      "snippet": "TARIM YASASI (20/2018 Sayılı Yasa) Madde 40 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Organik Tarım Yasasının 40’ıncı maddesinin (2)’nci fıkrasının kendisine"
     }
+   ],
+   "body:54": [
+    {
+     "doc": "tuzuk-358-2024",
+     "title": "Organik Üretimde Organik Tarımın Esasları ve Uygulanmasına İlişkin Tüzük",
+     "type": "tuzuk",
+     "site": "body:62",
+     "status": "kirik",
+     "snippet": "teşebbis grubunun tüm üyeleri, müteşebbis grubuna katılımları boyunca bu Yasanın 54'üncü maddenin (!)' inci fıkrasının (a), (b) v",
+     "history_class": "tarihce_yok",
+     "cited_year": 2024
+    }
    ]
   }
  },
@@ -9439,6 +10263,16 @@
   "type": "yasa",
   "sections": 25,
   "articles": {
+   "body:4": [
+    {
+     "doc": "tuzuk-427-2020",
+     "title": "Konut Alımı İçin Gerçekleştirilecek Kredi İşlemlerinde Banka Ve Sigorta İşlemleri Vergisi Oranları Emirnamesi",
+     "type": "tuzuk",
+     "site": "body:1",
+     "status": "ok",
+     "snippet": "fıkrasının (A) bendinde öngörülen Sigorta işlemleri dışında kalan ve bu Yasanın 4'üncü maddesinde belirtilen işlemlerden; Gerçe"
+    }
+   ],
    "body:12": [
     {
      "doc": "tuzuk-427-2020",
@@ -17806,6 +18640,14 @@
      "site": "body:76",
      "status": "ok",
      "snippet": "Cezalar | 76. Bu Tüzük kurallarına karşı suçlamalarla ilgili Hayvan Sağlığı Yasası’nın 26’ncı maddesinde belirtilen cezalar uygulanır."
+    },
+    {
+     "doc": "tuzuk-618-2013",
+     "title": "Büyükbaş Brusellozunun Kontrolü ve Eradikasyonu Kurallarına İlişkin Tüzük",
+     "type": "tuzuk",
+     "site": "body:28",
+     "status": "ok",
+     "snippet": "ama ve Tanısal Kriterler Veteriner Dairesi Referans Laboratuvarı | 1. Bu Yasanın 26'ncı maddenin (2)'nci fikrasının (B) bendine"
     }
    ]
   }
@@ -22946,6 +23788,14 @@
   "sections": 81,
   "articles": {
    "body:13": [
+    {
+     "doc": "tuzuk-142-2012",
+     "title": "Sigorta Bilgi Merkezi Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "st üste üç toplantısına izinsiz veya özürsüz katılmaması halinde; (C) Bu Yasanın 13'üncü maddesinin (2)'inci fıkrasının (A) bendi"
+    },
     {
      "doc": "tuzuk-439-2011",
      "title": "Sigorta Şirketleri ve Reasürans Şirketlerinin Kuruluş ve Çalışma Esaslarına İlişkin Tüzük",
@@ -28886,6 +29736,46 @@
    ],
    "body:7": [
     {
+     "doc": "tuzuk-555-2009",
+     "title": "Merkezi Av Komisyonu Usul ve Çalışma Esasları Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Av Ruhsatı almış Kuzey Kıbrıs Türk Cumhuriyeti vatandaşı kişileri ve bu Yasanın 7’nci maddesinin (2)’nci fıkrası uyarınca Av R"
+    },
+    {
+     "doc": "tuzuk-581-2009",
+     "title": "Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Av Ruhsatı almış Kuzey Kıbrıs Türk Cumhuriyeti vatandaşı kişileri ve bu Yasanın 7’nci maddesinin (2)’nci fıkrası uyarınca Av R"
+    },
+    {
+     "doc": "tuzuk-avci-egitim-komisyonu-atanma-ve-avci-egitim-tuzugu",
+     "title": "AVCI EĞİTİM KOMİSYONU ATANMA VE AVCI EĞİTİM TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Av Ruhsatı almış Kuzey Kıbrıs Türk Cumhuriyeti vatandaşı kişileri ve bu Yasanın 7’nci maddesinin (2)’nci fıkrası uyarınca Av R"
+    },
+    {
+     "doc": "tuzuk-merkezi-av-komisyonu-butcesi-ve-butcenin-kullanimina-iliskin",
+     "title": "MERKEZİ AV KOMİSYONU BÜTÇESİ VE BÜTÇENİN KULLANIMINA İLİŞKİN USUL VE ESASLAR TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Av Ruhsatı almış Kuzey Kıbrıs Türk Cumhuriyeti vatandaşı kişileri ve bu Yasanın 7’nci maddesinin (2)’nci fıkrası uyarınca Av R"
+    },
+    {
+     "doc": "tuzuk-merkezi-av-komisyonu-usul-ve-calisma-esaslari-tuzugu",
+     "title": "MERKEZİ AV KOMİSYONU USUL VE ÇALIŞMA ESASLARI TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Av Ruhsatı almış Kuzey Kıbrıs Türk Cumhuriyeti vatandaşı kişileri ve bu Yasanın 7’nci maddesinin (2)’nci fıkrası uyarınca Av R"
+    },
+    {
      "doc": "yasa-16-2010",
      "title": "31 Aralık 2009 Tarihinden önce ve 31 Aralık 2009 Tarihinde Sona Eren Av Ruhsatı Sahibi KKTC Yurttaşlarının 1 Ocak 2010 Tarihinden 5 Mart 2010 Tarihine Kadar Alacakları Av Ruhsatı Karşılığı Ödenmesi Gerekli Harç Miktarları Hk Yasa",
      "type": "yasa",
@@ -31673,6 +32563,160 @@
      "site": "body:1",
      "status": "ok",
      "snippet": "Kısa İsim 1. Bu Yasa, Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) Yasasının 3’üncü Maddesine Bağlı Ek Cetvelin Değiştirilme"
+    }
+   ],
+   "body:4": [
+    {
+     "doc": "tuzuk-1032-2020",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-1089-2018",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-192-2018",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik)Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-51-2015",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-54-2017",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-550-2011",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-61-2016",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik)Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-624-2012",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-694-2011",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-713-2012",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-754-2010",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-78-2023",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler)(Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-84-2014",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-860-2009",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-924-2008",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik Tüzüğü)",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-944-2007",
+     "title": "2008 Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-947-2026",
+     "title": "Tapu ve Kadastro Dairesi (Harç ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-955-2026",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
+    },
+    {
+     "doc": "tuzuk-987-2019",
+     "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "denen harç ile ödenmesi gereken harç arasında fark bulunması halinde, bu Yasanın 4'üncü maddesindeki kurallara göre işlem yapılı"
     }
    ]
   }

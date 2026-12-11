@@ -29,12 +29,12 @@ theorem d_tuzuk_423_2000_cross_repealed : crossRepealed d_tuzuk_423_2000 = [] :=
 def d_tuzuk_423_2021 : Instr :=
   { id := "tuzuk-423-2021",
     sections := Sec.s_tuzuk_423_2021,
-    internalRefs := [("body:2", "body:5", 4), ("body:2", "body:18", 4), ("body:2", "body:18", 4), ("body:2", "body:20", 4)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-34-1993", Sec.s_yasa_34_1993, "body:8", 7)] }
 
-theorem d_tuzuk_423_2021_internal_faults : internalFaults d_tuzuk_423_2021 = [("body:2", "body:5"), ("body:2", "body:18"), ("body:2", "body:18"), ("body:2", "body:20")] := by decide
+theorem d_tuzuk_423_2021_internal_faults : internalFaults d_tuzuk_423_2021 = [] := by decide
 theorem d_tuzuk_423_2021_external_faults : externalFaults docIndex d_tuzuk_423_2021 = [] := by decide
 theorem d_tuzuk_423_2021_numbering : orderFaults d_tuzuk_423_2021 = [] := by decide
 theorem d_tuzuk_423_2021_repealed_refs : repealedRefs d_tuzuk_423_2021 = [] := by decide
@@ -254,12 +254,12 @@ theorem d_tuzuk_427_2009_repealed_refs : repealedRefs d_tuzuk_427_2009 = [] := b
 def d_tuzuk_427_2020 : Instr :=
   { id := "tuzuk-427-2020",
     sections := Sec.s_tuzuk_427_2020,
-    internalRefs := [("body:1", "body:4", 2)],
+    internalRefs := [],
     externalRefs := [("baslangic", "yasa-21-1992", 4063)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11), ("body:1", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11), ("baslangic", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11)] }
+    crossRefs := [("body:1", "yasa-21-1992", Sec.s_yasa_21_1992, "body:4", 3), ("baslangic", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11), ("body:1", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11), ("baslangic", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11)] }
 
-theorem d_tuzuk_427_2020_internal_faults : internalFaults d_tuzuk_427_2020 = [("body:1", "body:4")] := by decide
+theorem d_tuzuk_427_2020_internal_faults : internalFaults d_tuzuk_427_2020 = [] := by decide
 theorem d_tuzuk_427_2020_external_faults : externalFaults docIndex d_tuzuk_427_2020 = [] := by decide
 theorem d_tuzuk_427_2020_numbering : orderFaults d_tuzuk_427_2020 = [] := by decide
 theorem d_tuzuk_427_2020_repealed_refs : repealedRefs d_tuzuk_427_2020 = [] := by decide
@@ -658,16 +658,16 @@ theorem d_tuzuk_433_2009_repealed_refs : repealedRefs d_tuzuk_433_2009 = [] := b
 def d_tuzuk_433_2014 : Instr :=
   { id := "tuzuk-433-2014",
     sections := Sec.s_tuzuk_433_2014,
-    internalRefs := [("body:3", "body:20", 5)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
+    crossRefs := [("body:3", "tuzuk-351-2021", Sec.s_tuzuk_351_2021, "body:20", 4), ("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
 
-theorem d_tuzuk_433_2014_internal_faults : internalFaults d_tuzuk_433_2014 = [("body:3", "body:20")] := by decide
+theorem d_tuzuk_433_2014_internal_faults : internalFaults d_tuzuk_433_2014 = [] := by decide
 theorem d_tuzuk_433_2014_external_faults : externalFaults docIndex d_tuzuk_433_2014 = [] := by decide
 theorem d_tuzuk_433_2014_numbering : orderFaults d_tuzuk_433_2014 = [] := by decide
 theorem d_tuzuk_433_2014_repealed_refs : repealedRefs d_tuzuk_433_2014 = [] := by decide
-theorem d_tuzuk_433_2014_cross_faults : crossFaults d_tuzuk_433_2014 = [] := by decide
+theorem d_tuzuk_433_2014_cross_faults : crossFaults d_tuzuk_433_2014 = [("body:3", "tuzuk-351-2021", "body:20")] := by decide
 theorem d_tuzuk_433_2014_cross_repealed : crossRepealed d_tuzuk_433_2014 = [] := by decide
 
 /-- D Sınıfı Akaryakıtın Nakliyesi İthali Depolanmasının Düzenlenmesi Muhafaza Edilmesi Satışı ve Gaz Tüplerinin Denetlenmesi (Değ) Tüzüğü -/
@@ -1127,7 +1127,7 @@ theorem d_tuzuk_440_2007_cross_repealed : crossRepealed d_tuzuk_440_2007 = [] :=
 def d_tuzuk_440_2009 : Instr :=
   { id := "tuzuk-440-2009",
     sections := Sec.s_tuzuk_440_2009,
-    internalRefs := [("body:2", "body:4", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }

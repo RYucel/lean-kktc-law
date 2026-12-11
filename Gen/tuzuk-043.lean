@@ -700,10 +700,10 @@ theorem d_tuzuk_atik_yakma_tuzugu_cross_repealed : crossRepealed d_tuzuk_atik_ya
 def d_tuzuk_avci_egitim_komisyonu_atanma_ve_avci_egitim_tuzugu : Instr :=
   { id := "tuzuk-avci-egitim-komisyonu-atanma-ve-avci-egitim-tuzugu",
     sections := Sec.s_tuzuk_avci_egitim_komisyonu_atanma_ve_avci_egitim_tuzugu,
-    internalRefs := [("body:2", "body:7", 6)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-8-2009", 4794)],
-    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:28", 28), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:29", 29)] }
+    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:7", 6), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:28", 28), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:29", 29)] }
 
 theorem d_tuzuk_avci_egitim_komisyonu_atanma_ve_avci_egitim_tuzugu_internal_faults : internalFaults d_tuzuk_avci_egitim_komisyonu_atanma_ve_avci_egitim_tuzugu = [] := by decide
 theorem d_tuzuk_avci_egitim_komisyonu_atanma_ve_avci_egitim_tuzugu_external_faults : externalFaults docIndex d_tuzuk_avci_egitim_komisyonu_atanma_ve_avci_egitim_tuzugu = [] := by decide

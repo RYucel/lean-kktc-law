@@ -12,7 +12,7 @@
    "id": "anayasa-kktc-anayasasi",
    "title": "KKTC ANAYASASI",
    "type": "anayasa",
-   "in": 475,
+   "in": 478,
    "out": 0,
    "broken_in": 1
   },
@@ -325,7 +325,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 7,
    "broken_in": 0
   },
   {
@@ -357,7 +357,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -605,7 +605,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 7,
    "broken_in": 0
   },
   {
@@ -637,7 +637,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -1261,7 +1261,7 @@
    "title": "Sigorta Bilgi Merkezi Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -1444,7 +1444,7 @@
    "id": "tuzuk-154-2012",
    "title": "Kamu Taşımacılığında Kullanılan Motorlu Araçların Sağ Tarafında Bulunan Kapıların Manuel Tehlike Çıkış Kapısı Olarak Kullanımı Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 2,
    "out": 1,
    "broken_in": 0
   },
@@ -1565,7 +1565,7 @@
    "title": "Reklam Yayın İlkeleri, Usulleri ve Reklam Gelirleri (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -1957,7 +1957,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 7,
    "broken_in": 0
   },
   {
@@ -1973,7 +1973,7 @@
    "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -2013,7 +2013,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik)Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -2685,7 +2685,7 @@
    "title": "Besin Maddeleri (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -3741,7 +3741,7 @@
    "title": "Cezaevi (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -4253,7 +4253,7 @@
    "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -4292,7 +4292,7 @@
    "id": "tuzuk-329-2016",
    "title": "Numara Taşınabilirliği Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "broken_in": 0
   },
@@ -4524,7 +4524,7 @@
    "id": "tuzuk-342-2023",
    "title": "Balıkçılık İzinleri ve Balıkçılık Kaynaklarının Sürdürülebilir Kullanımı Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 1,
    "out": 6,
    "broken_in": 0
   },
@@ -4661,7 +4661,7 @@
    "title": "Kamu Taşımacılığında Kullanılan Motorlu Araçların Sağ Tarafında Bulunan Kapıların Manuel Tehlike Çıkış Kapısı Olarak Kullanımı (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 4,
+   "out": 6,
    "broken_in": 0
   },
   {
@@ -4703,6 +4703,14 @@
    "in": 0,
    "out": 1,
    "broken_in": 0
+  },
+  {
+   "id": "tuzuk-351-2021",
+   "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul Devam-Devamsızlık (Değ) Tüzüğü",
+   "type": "tuzuk",
+   "in": 1,
+   "out": 0,
+   "broken_in": 1
   },
   {
    "id": "tuzuk-351-2024",
@@ -4747,6 +4755,14 @@
   {
    "id": "tuzuk-357-2024",
    "title": "İthalat ve İhracat Kuralları Sevkiyat Depolama ve Satış Üzerindeki Kontrollere İlişkin Usul ve Esasları Belirleyen Tüzük",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-358-2024",
+   "title": "Organik Üretimde Organik Tarımın Esasları ve Uygulanmasına İlişkin Tüzük",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -5013,7 +5029,7 @@
    "title": "Ambalaj ve Ambalaj Atıklarının Yönetimi (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -5205,7 +5221,7 @@
    "title": "Besin Maddeleri (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -5300,7 +5316,7 @@
    "id": "tuzuk-401-2013",
    "title": "Su Ürünleri Avcılığında Tuzakların Yasaklanması ve Belirli Avcılık Yasaklarına İlişkin Kurallar Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 1,
    "out": 3,
    "broken_in": 0
   },
@@ -5637,7 +5653,7 @@
    "title": "Konut Alımı İçin Gerçekleştirilecek Kredi İşlemlerinde Banka Ve Sigorta İşlemleri Vergisi Oranları Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 3,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -5717,7 +5733,7 @@
    "title": "Ortaokullar ile Ortaöğretim Kurumları Kayıt-Kabul, Devam-Devamsızlık (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -6069,7 +6085,7 @@
    "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -6345,6 +6361,14 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-474-2014",
+   "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-474-2024",
    "title": "İkamet İzni (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -6533,7 +6557,7 @@
    "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -6797,7 +6821,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 7,
    "broken_in": 0
   },
   {
@@ -6941,7 +6965,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -7205,7 +7229,7 @@
    "title": "Büyük Yakma Tesislerinden Kaynaklanan Hava Kirletici Emisyonlarının Sınırlandırılması (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -7357,7 +7381,7 @@
    "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 5,
    "broken_in": 0
   },
   {
@@ -7397,7 +7421,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -7532,7 +7556,7 @@
    "id": "tuzuk-549-2011",
    "title": "Reklam Yayın İlkeleri, Usulleri ve Reklam Gelirleri Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 2,
    "out": 2,
    "broken_in": 0
   },
@@ -7541,7 +7565,7 @@
    "title": "Milli Mücadele Madalyaları (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -7565,7 +7589,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -7582,6 +7606,14 @@
    "type": "tuzuk",
    "in": 0,
    "out": 5,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-551-1994",
+   "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar Tüzüğü",
+   "type": "tuzuk",
+   "in": 1,
+   "out": 0,
    "broken_in": 0
   },
   {
@@ -7609,8 +7641,24 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-555-2009",
+   "title": "Merkezi Av Komisyonu Usul ve Çalışma Esasları Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-555-2020",
    "title": "21/1974 Sayılı Motorlu Araçlar ve Yol Trafik (Değişiklik) Yasasının 6 ıncı Maddesi Tahtında Hız Sınırının Sınırlanması Hakkında Bildiri",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-555-2024",
+   "title": "Balıkçılık İzinleri ve Balıkçılık Kaynaklarının Sürdürülebilir Kullanımı (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -7629,7 +7677,7 @@
    "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -7644,7 +7692,7 @@
    "id": "tuzuk-56-2012",
    "title": "Milli Mücadele Madalyaları Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 1,
    "out": 4,
    "broken_in": 0
   },
@@ -7829,7 +7877,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 7,
    "broken_in": 0
   },
   {
@@ -7885,7 +7933,7 @@
    "title": "İş Sağlığı ve Güvenliği Hizmeti Veren Kişilerin Sertifikalandırılması ve Kuruluşların Yetkilendirilmesi (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 5,
    "broken_in": 0
   },
   {
@@ -7981,7 +8029,7 @@
    "title": "Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -8325,7 +8373,7 @@
    "title": "Girne Antik Limanı Koruma ve Geliştirme Esasları Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -8373,7 +8421,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik)Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -8509,7 +8557,7 @@
    "title": "Büyükbaş Brusellozunun Kontrolü ve Eradikasyonu Kurallarına İlişkin Tüzük",
    "type": "tuzuk",
    "in": 0,
-   "out": 5,
+   "out": 6,
    "broken_in": 0
   },
   {
@@ -8589,7 +8637,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -8685,7 +8733,7 @@
    "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -8781,7 +8829,7 @@
    "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik)Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -8813,7 +8861,7 @@
    "title": "Su Ürünleri Avcılığında Tuzakların Yasaklanması ve Belirli Avcılık Yasaklarına İlişkin Kurallar (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -9037,7 +9085,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 7,
    "broken_in": 0
   },
   {
@@ -9605,7 +9653,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -9973,7 +10021,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -10181,7 +10229,7 @@
    "title": "Yapım İşleri İhalelerinde Uygulanacak Esaslar ve Usuller Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 3,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -10309,7 +10357,7 @@
    "title": "Yerli İstihdamına Katkı Primlerinin Değerlendirilmesi, Yönetimi ve Kullanılması (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -10577,6 +10625,14 @@
    "broken_in": 0
   },
   {
+   "id": "tuzuk-745-2009",
+   "title": "Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav Tüzüğü",
+   "type": "tuzuk",
+   "in": 4,
+   "out": 0,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-745-2010",
    "title": "Maden ve Taş Ocakları (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -10645,7 +10701,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 7,
    "broken_in": 0
   },
   {
@@ -10717,7 +10773,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -11020,7 +11076,7 @@
    "id": "tuzuk-774-2023",
    "title": "İş Sağlığı ve Güvenliği Hizmeti Veren Kişilerin Sertifikalandırılması ve Kuruluşların Yetkilendirilmesi Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 3,
    "out": 4,
    "broken_in": 0
   },
@@ -11053,7 +11109,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler)(Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -11068,7 +11124,7 @@
    "id": "tuzuk-784-2008",
    "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 7,
    "out": 1,
    "broken_in": 0
   },
@@ -11357,7 +11413,7 @@
    "title": "Numara Taşınabilirliği (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -11621,7 +11677,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -11941,7 +11997,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -12669,7 +12725,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik Tüzüğü)",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -12837,7 +12893,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -12925,7 +12981,7 @@
    "title": "2008 Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -12973,7 +13029,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harç ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -13061,7 +13117,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -13108,7 +13164,7 @@
    "id": "tuzuk-96-2010",
    "title": "Yerli İstihdamına Katkı Primlerinin Değerlendirilmesi, Yönetimi ve Kullanılması Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 1,
    "out": 3,
    "broken_in": 0
   },
@@ -13381,7 +13437,7 @@
    "title": "Pul Vergileri (Değişiklik) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 7,
    "broken_in": 0
   },
   {
@@ -13405,7 +13461,7 @@
    "title": "Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -13452,7 +13508,7 @@
    "id": "tuzuk-995-2018",
    "title": "Ambalaj ve Ambalaj Atıklarının Yönetimi Tüzüğü",
    "type": "tuzuk",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "broken_in": 0
   },
@@ -13645,7 +13701,7 @@
    "title": "AVCI EĞİTİM KOMİSYONU ATANMA VE AVCI EĞİTİM TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -13684,7 +13740,7 @@
    "id": "tuzuk-besin-maddeleri-tuzugu",
    "title": "BESİN MADDELERİ TÜZÜĞÜ",
    "type": "tuzuk",
-   "in": 0,
+   "in": 3,
    "out": 2,
    "broken_in": 0
   },
@@ -13724,7 +13780,7 @@
    "id": "tuzuk-buyuk-yakma-tesislerinden-kaynaklanan-hava-kirletici-emisyon",
    "title": "BÜYÜK YAKMA TESİSLERİNDEN KAYNAKLANAN HAVA KİRLETİCİ EMİSYONLARININ SINIRLANDIRILMASI TÜZÜĞÜ",
    "type": "tuzuk",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "broken_in": 0
   },
@@ -13764,7 +13820,7 @@
    "id": "tuzuk-cezaevi-tuzugu",
    "title": "CEZAEVİ TÜZÜĞÜ",
    "type": "tuzuk",
-   "in": 0,
+   "in": 2,
    "out": 1,
    "broken_in": 0
   },
@@ -14211,6 +14267,14 @@
   {
    "id": "tuzuk-merkezi-av-komisyonu-butcesi-ve-butcenin-kullanimina-iliskin",
    "title": "MERKEZİ AV KOMİSYONU BÜTÇESİ VE BÜTÇENİN KULLANIMINA İLİŞKİN USUL VE ESASLAR TÜZÜĞÜ",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 2,
+   "broken_in": 0
+  },
+  {
+   "id": "tuzuk-merkezi-av-komisyonu-usul-ve-calisma-esaslari-tuzugu",
+   "title": "MERKEZİ AV KOMİSYONU USUL VE ÇALIŞMA ESASLARI TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
    "out": 1,
@@ -15060,7 +15124,7 @@
    "id": "yasa-16-1987",
    "title": "Turizm Endüstri Teşvik Yasası",
    "type": "yasa",
-   "in": 18,
+   "in": 19,
    "out": 5,
    "broken_in": 0
   },
@@ -15260,7 +15324,7 @@
    "id": "yasa-19-1963",
    "title": "Pul Yasası",
    "type": "yasa",
-   "in": 34,
+   "in": 77,
    "out": 1,
    "broken_in": 0
   },
@@ -15404,7 +15468,7 @@
    "id": "yasa-20-2016",
    "title": "20/2016 SAYILI KAMU İHALE YASASI",
    "type": "yasa",
-   "in": 29,
+   "in": 30,
    "out": 0,
    "broken_in": 0
   },
@@ -15412,9 +15476,9 @@
    "id": "yasa-20-2018",
    "title": "20/2018 SAYILI ORGANİK TARIM YASASI",
    "type": "yasa",
-   "in": 49,
+   "in": 50,
    "out": 0,
-   "broken_in": 1
+   "broken_in": 2
   },
   {
    "id": "yasa-20-2022",
@@ -15484,7 +15548,7 @@
    "id": "yasa-21-1992",
    "title": "Banka Ve Sigorta İşlemleri Vergisi Yasası",
    "type": "yasa",
-   "in": 3,
+   "in": 4,
    "out": 0,
    "broken_in": 0
   },
@@ -15637,7 +15701,7 @@
    "title": "Anayasa Değişikliğine İlişkin Yasa",
    "type": "yasa",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -16828,7 +16892,7 @@
    "id": "yasa-41-2012",
    "title": "Hayvan Sağlığı Yasası",
    "type": "yasa",
-   "in": 19,
+   "in": 20,
    "out": 1,
    "broken_in": 6
   },
@@ -17237,7 +17301,7 @@
    "title": "Anayasanın Değişikliğine İlişkin Yasa",
    "type": "yasa",
    "in": 0,
-   "out": 1,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -17844,7 +17908,7 @@
    "id": "yasa-60-2010",
    "title": "60/2010 SAYILI SİGORTA HİZMETLERİ (DÜZENLEME VE DENETİM) YASASI",
    "type": "yasa",
-   "in": 27,
+   "in": 28,
    "out": 2,
    "broken_in": 0
   },
@@ -18204,7 +18268,7 @@
    "id": "yasa-8-2009",
    "title": "8/2009 SAYILI AV VE AVLA İLGİLİ YABAN HAYATINI DÜZENLEME YASASI",
    "type": "yasa",
-   "in": 45,
+   "in": 50,
    "out": 0,
    "broken_in": 0
   },
@@ -18524,7 +18588,7 @@
    "id": "yasa-fasil-219",
    "title": "Tapu Ve Kadastro Dairesi (Harç Ve Ücretler) Yasası",
    "type": "yasa",
-   "in": 41,
+   "in": 60,
    "out": 1,
    "broken_in": 0
   },
@@ -19143,7 +19207,7 @@
   {
    "source": "tuzuk-1029-2020",
    "target": "yasa-19-1963",
-   "count": 2,
+   "count": 7,
    "broken": 0
   },
   {
@@ -19173,7 +19237,7 @@
   {
    "source": "tuzuk-1032-2020",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -19389,7 +19453,7 @@
   {
    "source": "tuzuk-1086-2018",
    "target": "yasa-19-1963",
-   "count": 2,
+   "count": 7,
    "broken": 0
   },
   {
@@ -19419,7 +19483,7 @@
   {
    "source": "tuzuk-1089-2018",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -19959,7 +20023,7 @@
   {
    "source": "tuzuk-142-2012",
    "target": "yasa-60-2010",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -20182,6 +20246,12 @@
    "source": "tuzuk-164-2009",
    "target": "yasa-47-1992",
    "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-164-2014",
+   "target": "tuzuk-549-2011",
+   "count": 2,
    "broken": 0
   },
   {
@@ -20481,12 +20551,18 @@
   {
    "source": "tuzuk-189-2018",
    "target": "yasa-19-1963",
-   "count": 2,
+   "count": 7,
    "broken": 0
   },
   {
    "source": "tuzuk-19-1999",
    "target": "yasa-22-1992",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-19-2011",
+   "target": "tuzuk-784-2008",
    "count": 1,
    "broken": 0
   },
@@ -20529,7 +20605,7 @@
   {
    "source": "tuzuk-192-2018",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -21045,6 +21121,12 @@
   {
    "source": "tuzuk-217-2008",
    "target": "yasa-18-2012",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-217-2016",
+   "target": "tuzuk-besin-maddeleri-tuzugu",
    "count": 1,
    "broken": 0
   },
@@ -21896,6 +21978,12 @@
   },
   {
    "source": "tuzuk-290-2014",
+   "target": "tuzuk-cezaevi-tuzugu",
+   "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-290-2014",
    "target": "yasa-fasil-286",
    "count": 1,
    "broken": 0
@@ -22310,6 +22398,12 @@
   },
   {
    "source": "tuzuk-325-2014",
+   "target": "tuzuk-745-2009",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-325-2014",
    "target": "yasa-50-1989",
    "count": 1,
    "broken": 0
@@ -22640,6 +22734,12 @@
   },
   {
    "source": "tuzuk-349-2012",
+   "target": "tuzuk-154-2012",
+   "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-349-2012",
    "target": "yasa-50-2000",
    "count": 4,
    "broken": 0
@@ -22715,6 +22815,12 @@
    "target": "yasa-20-2018",
    "count": 1,
    "broken": 0
+  },
+  {
+   "source": "tuzuk-358-2024",
+   "target": "yasa-20-2018",
+   "count": 1,
+   "broken": 1
   },
   {
    "source": "tuzuk-359-2025",
@@ -22928,6 +23034,12 @@
   },
   {
    "source": "tuzuk-383-2023",
+   "target": "tuzuk-995-2018",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-383-2023",
    "target": "yasa-18-2012",
    "count": 2,
    "broken": 0
@@ -23068,6 +23180,12 @@
    "source": "tuzuk-392-2013",
    "target": "yasa-45-1992",
    "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-392-2015",
+   "target": "tuzuk-besin-maddeleri-tuzugu",
+   "count": 2,
    "broken": 0
   },
   {
@@ -23409,7 +23527,7 @@
   {
    "source": "tuzuk-427-2020",
    "target": "yasa-21-1992",
-   "count": 3,
+   "count": 4,
    "broken": 0
   },
   {
@@ -23465,6 +23583,12 @@
    "target": "yasa-27-2000",
    "count": 2,
    "broken": 0
+  },
+  {
+   "source": "tuzuk-433-2014",
+   "target": "tuzuk-351-2021",
+   "count": 1,
+   "broken": 1
   },
   {
    "source": "tuzuk-433-2014",
@@ -23774,6 +23898,12 @@
   },
   {
    "source": "tuzuk-457-2012",
+   "target": "tuzuk-745-2009",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-457-2012",
    "target": "yasa-50-1989",
    "count": 1,
    "broken": 0
@@ -23995,6 +24125,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-474-2014",
+   "target": "tuzuk-551-1994",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-474-2024",
    "target": "yasa-51-2015",
    "count": 1,
@@ -24142,6 +24278,12 @@
    "source": "tuzuk-483-2007",
    "target": "yasa-37-1983",
    "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-484-2022",
+   "target": "tuzuk-784-2008",
+   "count": 2,
    "broken": 0
   },
   {
@@ -24381,7 +24523,7 @@
   {
    "source": "tuzuk-50-2017",
    "target": "yasa-19-1963",
-   "count": 2,
+   "count": 7,
    "broken": 0
   },
   {
@@ -24513,7 +24655,7 @@
   {
    "source": "tuzuk-51-2015",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -24722,6 +24864,12 @@
   },
   {
    "source": "tuzuk-526-2016",
+   "target": "tuzuk-buyuk-yakma-tesislerinden-kaynaklanan-hava-kirletici-emisyon",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-526-2016",
    "target": "yasa-18-2012",
    "count": 1,
    "broken": 0
@@ -24860,6 +25008,12 @@
   },
   {
    "source": "tuzuk-538-2021",
+   "target": "tuzuk-784-2008",
+   "count": 3,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-538-2021",
    "target": "yasa-27-2000",
    "count": 2,
    "broken": 1
@@ -24897,7 +25051,7 @@
   {
    "source": "tuzuk-54-2017",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -25034,6 +25188,12 @@
   },
   {
    "source": "tuzuk-549-2017",
+   "target": "tuzuk-56-2012",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-549-2017",
    "target": "yasa-56-2000",
    "count": 2,
    "broken": 0
@@ -25053,7 +25213,7 @@
   {
    "source": "tuzuk-550-2011",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -25087,14 +25247,32 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-555-2009",
+   "target": "yasa-8-2009",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-555-2020",
    "target": "yasa-21-1974",
    "count": 1,
    "broken": 0
   },
   {
+   "source": "tuzuk-555-2024",
+   "target": "tuzuk-342-2023",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-555-2025",
    "target": "yasa-9-2023",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-556-2010",
+   "target": "tuzuk-745-2009",
    "count": 1,
    "broken": 0
   },
@@ -25263,7 +25441,7 @@
   {
    "source": "tuzuk-57-2016",
    "target": "yasa-19-1963",
-   "count": 2,
+   "count": 7,
    "broken": 0
   },
   {
@@ -25300,6 +25478,12 @@
    "source": "tuzuk-571-2010",
    "target": "yasa-25-1985",
    "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-575-2026",
+   "target": "tuzuk-774-2023",
+   "count": 3,
    "broken": 0
   },
   {
@@ -25383,7 +25567,7 @@
   {
    "source": "tuzuk-581-2009",
    "target": "yasa-8-2009",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -25653,7 +25837,7 @@
   {
    "source": "tuzuk-606-2024",
    "target": "yasa-16-1987",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -25695,7 +25879,7 @@
   {
    "source": "tuzuk-61-2016",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -25815,7 +25999,7 @@
   {
    "source": "tuzuk-618-2013",
    "target": "yasa-41-2012",
-   "count": 5,
+   "count": 6,
    "broken": 2
   },
   {
@@ -25875,7 +26059,7 @@
   {
    "source": "tuzuk-624-2012",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -25941,6 +26125,12 @@
   {
    "source": "tuzuk-630-2023",
    "target": "yasa-8-2009",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-631-2023",
+   "target": "tuzuk-745-2009",
    "count": 1,
    "broken": 0
   },
@@ -26036,6 +26226,12 @@
   },
   {
    "source": "tuzuk-640-2017",
+   "target": "tuzuk-784-2008",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-640-2017",
    "target": "yasa-27-2000",
    "count": 1,
    "broken": 0
@@ -26055,6 +26251,12 @@
   {
    "source": "tuzuk-644-2013",
    "target": "yasa-27-2000",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-645-2013",
+   "target": "tuzuk-401-2013",
    "count": 1,
    "broken": 0
   },
@@ -26241,7 +26443,7 @@
   {
    "source": "tuzuk-66-2014",
    "target": "yasa-19-1963",
-   "count": 2,
+   "count": 7,
    "broken": 0
   },
   {
@@ -26685,7 +26887,7 @@
   {
    "source": "tuzuk-694-2011",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -26967,7 +27169,7 @@
   {
    "source": "tuzuk-713-2012",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -27129,7 +27331,7 @@
   {
    "source": "tuzuk-725-2016",
    "target": "yasa-20-2016",
-   "count": 3,
+   "count": 4,
    "broken": 0
   },
   {
@@ -27220,6 +27422,12 @@
    "source": "tuzuk-732-2006",
    "target": "yasa-11-1970",
    "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-732-2010",
+   "target": "tuzuk-96-2010",
+   "count": 1,
    "broken": 0
   },
   {
@@ -27489,7 +27697,7 @@
   {
    "source": "tuzuk-75-2023",
    "target": "yasa-19-1963",
-   "count": 2,
+   "count": 7,
    "broken": 0
   },
   {
@@ -27555,7 +27763,7 @@
   {
    "source": "tuzuk-754-2010",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -27819,7 +28027,7 @@
   {
    "source": "tuzuk-78-2023",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -28088,6 +28296,12 @@
   },
   {
    "source": "tuzuk-807-2024",
+   "target": "tuzuk-329-2016",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-807-2024",
    "target": "yasa-6-2012",
    "count": 1,
    "broken": 0
@@ -28299,7 +28513,7 @@
   {
    "source": "tuzuk-84-2014",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -28557,7 +28771,7 @@
   {
    "source": "tuzuk-860-2009",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -29133,7 +29347,7 @@
   {
    "source": "tuzuk-924-2008",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -29259,7 +29473,7 @@
   {
    "source": "tuzuk-939-2007",
    "target": "yasa-19-1963",
-   "count": 1,
+   "count": 4,
    "broken": 0
   },
   {
@@ -29331,7 +29545,7 @@
   {
    "source": "tuzuk-944-2007",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -29373,7 +29587,7 @@
   {
    "source": "tuzuk-947-2026",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -29451,7 +29665,7 @@
   {
    "source": "tuzuk-955-2026",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -29709,7 +29923,7 @@
   {
    "source": "tuzuk-984-2019",
    "target": "yasa-19-1963",
-   "count": 2,
+   "count": 7,
    "broken": 0
   },
   {
@@ -29733,7 +29947,7 @@
   {
    "source": "tuzuk-987-2019",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -29955,7 +30169,7 @@
   {
    "source": "tuzuk-avci-egitim-komisyonu-atanma-ve-avci-egitim-tuzugu",
    "target": "yasa-8-2009",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -30422,6 +30636,12 @@
   },
   {
    "source": "tuzuk-merkezi-av-komisyonu-butcesi-ve-butcenin-kullanimina-iliskin",
+   "target": "yasa-8-2009",
+   "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-merkezi-av-komisyonu-usul-ve-calisma-esaslari-tuzugu",
    "target": "yasa-8-2009",
    "count": 1,
    "broken": 0
@@ -31785,7 +32005,7 @@
   {
    "source": "yasa-23-2010",
    "target": "anayasa-kktc-anayasasi",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -33213,7 +33433,7 @@
   {
    "source": "yasa-47-2014",
    "target": "anayasa-kktc-anayasasi",
-   "count": 1,
+   "count": 3,
    "broken": 0
   },
   {

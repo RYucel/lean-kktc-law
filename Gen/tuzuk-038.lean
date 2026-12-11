@@ -866,12 +866,12 @@ theorem d_tuzuk_860_2008_repealed_refs : repealedRefs d_tuzuk_860_2008 = [] := b
 def d_tuzuk_860_2009 : Instr :=
   { id := "tuzuk-860-2009",
     sections := Sec.s_tuzuk_860_2009,
-    internalRefs := [("ek", "body:4", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 60)] }
+    crossRefs := [("ek", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:4", 3), ("baslangic", "yasa-fasil-219", Sec.s_yasa_fasil_219, "body:3", 2), ("ek", "yasa-41-1977", Sec.s_yasa_41_1977, "body:64", 60)] }
 
-theorem d_tuzuk_860_2009_internal_faults : internalFaults d_tuzuk_860_2009 = [("ek", "body:4")] := by decide
+theorem d_tuzuk_860_2009_internal_faults : internalFaults d_tuzuk_860_2009 = [] := by decide
 theorem d_tuzuk_860_2009_external_faults : externalFaults docIndex d_tuzuk_860_2009 = [] := by decide
 theorem d_tuzuk_860_2009_numbering : orderFaults d_tuzuk_860_2009 = [] := by decide
 theorem d_tuzuk_860_2009_repealed_refs : repealedRefs d_tuzuk_860_2009 = [] := by decide

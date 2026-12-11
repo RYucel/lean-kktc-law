@@ -475,7 +475,7 @@ theorem d_yasa_7_2012_cross_repealed : crossRepealed d_yasa_7_2012 = [] := by de
 def d_yasa_7_2013 : Instr :=
   { id := "yasa-7-2013",
     sections := Sec.s_yasa_7_2013,
-    internalRefs := [("body:43", "body:27", 26), ("body:43", "body:20", 19), ("body:65", "body:58", 48)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:55", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:22", 21), ("body:59", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:22", 21), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }

@@ -417,7 +417,7 @@ theorem d_tuzuk_482_2009_repealed_refs : repealedRefs d_tuzuk_482_2009 = [] := b
 def d_tuzuk_482_2015 : Instr :=
   { id := "tuzuk-482-2015",
     sections := Sec.s_tuzuk_482_2015,
-    internalRefs := [("body:4", "body:2", 1)],
+    internalRefs := [],
     externalRefs := [("baslangic", "yasa-50-2000", 4592)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-50-2000", Sec.s_yasa_50_2000, "body:15", 13), ("baslangic", "yasa-50-2000", Sec.s_yasa_50_2000, "body:15", 13)] }
@@ -433,12 +433,12 @@ theorem d_tuzuk_482_2015_cross_repealed : crossRepealed d_tuzuk_482_2015 = [] :=
 def d_tuzuk_482_2020 : Instr :=
   { id := "tuzuk-482-2020",
     sections := Sec.s_tuzuk_482_2020,
-    internalRefs := [("body:2", "body:22", 4), ("body:2", "body:22", 4), ("body:2", "body:23", 4), ("body:2", "body:24", 4)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-34-1993", Sec.s_yasa_34_1993, "body:8", 7)] }
 
-theorem d_tuzuk_482_2020_internal_faults : internalFaults d_tuzuk_482_2020 = [("body:2", "body:22"), ("body:2", "body:22"), ("body:2", "body:23"), ("body:2", "body:24")] := by decide
+theorem d_tuzuk_482_2020_internal_faults : internalFaults d_tuzuk_482_2020 = [] := by decide
 theorem d_tuzuk_482_2020_external_faults : externalFaults docIndex d_tuzuk_482_2020 = [] := by decide
 theorem d_tuzuk_482_2020_numbering : orderFaults d_tuzuk_482_2020 = [] := by decide
 theorem d_tuzuk_482_2020_repealed_refs : repealedRefs d_tuzuk_482_2020 = [] := by decide
@@ -508,12 +508,12 @@ theorem d_tuzuk_484_2012_repealed_refs : repealedRefs d_tuzuk_484_2012 = [] := b
 def d_tuzuk_484_2022 : Instr :=
   { id := "tuzuk-484-2022",
     sections := Sec.s_tuzuk_484_2022,
-    internalRefs := [("body:2", "body:12", 3), ("ek", "body:12", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16)] }
+    crossRefs := [("body:2", "tuzuk-784-2008", Sec.s_tuzuk_784_2008, "body:12", 11), ("ek", "tuzuk-784-2008", Sec.s_tuzuk_784_2008, "body:12", 11), ("body:3", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16)] }
 
-theorem d_tuzuk_484_2022_internal_faults : internalFaults d_tuzuk_484_2022 = [("body:2", "body:12"), ("ek", "body:12")] := by decide
+theorem d_tuzuk_484_2022_internal_faults : internalFaults d_tuzuk_484_2022 = [] := by decide
 theorem d_tuzuk_484_2022_external_faults : externalFaults docIndex d_tuzuk_484_2022 = [] := by decide
 theorem d_tuzuk_484_2022_numbering : orderFaults d_tuzuk_484_2022 = [] := by decide
 theorem d_tuzuk_484_2022_repealed_refs : repealedRefs d_tuzuk_484_2022 = [] := by decide
@@ -968,7 +968,7 @@ theorem d_tuzuk_491_2014_repealed_refs : repealedRefs d_tuzuk_491_2014 = [] := b
 def d_tuzuk_491_2020 : Instr :=
   { id := "tuzuk-491-2020",
     sections := Sec.s_tuzuk_491_2020,
-    internalRefs := [("body:2", "body:4", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -1090,12 +1090,12 @@ theorem d_tuzuk_494_2014_cross_repealed : crossRepealed d_tuzuk_494_2014 = [] :=
 def d_tuzuk_494_2021 : Instr :=
   { id := "tuzuk-494-2021",
     sections := Sec.s_tuzuk_494_2021,
-    internalRefs := [("body:4", "body:11", 3)],
+    internalRefs := [],
     externalRefs := [("baslangic", "yasa-31-2020", 4305)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-31-2020", Sec.s_yasa_31_2020, "body:22", 21)] }
 
-theorem d_tuzuk_494_2021_internal_faults : internalFaults d_tuzuk_494_2021 = [("body:4", "body:11")] := by decide
+theorem d_tuzuk_494_2021_internal_faults : internalFaults d_tuzuk_494_2021 = [] := by decide
 theorem d_tuzuk_494_2021_external_faults : externalFaults docIndex d_tuzuk_494_2021 = [] := by decide
 theorem d_tuzuk_494_2021_numbering : orderFaults d_tuzuk_494_2021 = [] := by decide
 theorem d_tuzuk_494_2021_repealed_refs : repealedRefs d_tuzuk_494_2021 = [] := by decide

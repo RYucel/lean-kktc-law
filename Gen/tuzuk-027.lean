@@ -215,7 +215,7 @@ theorem d_tuzuk_585_2012_cross_repealed : crossRepealed d_tuzuk_585_2012 = [] :=
 def d_tuzuk_585_2022 : Instr :=
   { id := "tuzuk-585-2022",
     sections := Sec.s_tuzuk_585_2022,
-    internalRefs := [("body:2", "body:6", 5)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -229,12 +229,12 @@ theorem d_tuzuk_585_2022_repealed_refs : repealedRefs d_tuzuk_585_2022 = [] := b
 def d_tuzuk_586_2008 : Instr :=
   { id := "tuzuk-586-2008",
     sections := Sec.s_tuzuk_586_2008,
-    internalRefs := [("body:2", "body:5", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:2", "yasa-67-1999", Sec.s_yasa_67_1999, "body:20", 19), ("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:28", 27)] }
 
-theorem d_tuzuk_586_2008_internal_faults : internalFaults d_tuzuk_586_2008 = [("body:2", "body:5")] := by decide
+theorem d_tuzuk_586_2008_internal_faults : internalFaults d_tuzuk_586_2008 = [] := by decide
 theorem d_tuzuk_586_2008_external_faults : externalFaults docIndex d_tuzuk_586_2008 = [] := by decide
 theorem d_tuzuk_586_2008_numbering : orderFaults d_tuzuk_586_2008 = [] := by decide
 theorem d_tuzuk_586_2008_repealed_refs : repealedRefs d_tuzuk_586_2008 = [] := by decide
@@ -491,7 +491,7 @@ theorem d_tuzuk_588_2014_repealed_refs : repealedRefs d_tuzuk_588_2014 = [] := b
 def d_tuzuk_588_2017 : Instr :=
   { id := "tuzuk-588-2017",
     sections := Sec.s_tuzuk_588_2017,
-    internalRefs := [("body:3", "body:12", 11), ("body:4", "body:12", 11), ("body:5", "body:7", 6), ("body:9", "body:7", 6)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -982,12 +982,12 @@ theorem d_tuzuk_599_2026_cross_repealed : crossRepealed d_tuzuk_599_2026 = [] :=
 def d_tuzuk_6_2020 : Instr :=
   { id := "tuzuk-6-2020",
     sections := Sec.s_tuzuk_6_2020,
-    internalRefs := [("body:4", "body:16", 4)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
-theorem d_tuzuk_6_2020_internal_faults : internalFaults d_tuzuk_6_2020 = [("body:4", "body:16")] := by decide
+theorem d_tuzuk_6_2020_internal_faults : internalFaults d_tuzuk_6_2020 = [] := by decide
 theorem d_tuzuk_6_2020_external_faults : externalFaults docIndex d_tuzuk_6_2020 = [] := by decide
 theorem d_tuzuk_6_2020_numbering : orderFaults d_tuzuk_6_2020 = [] := by decide
 theorem d_tuzuk_6_2020_repealed_refs : repealedRefs d_tuzuk_6_2020 = [] := by decide
@@ -1161,12 +1161,12 @@ theorem d_tuzuk_602_2012_repealed_refs : repealedRefs d_tuzuk_602_2012 = [] := b
 def d_tuzuk_603_2011 : Instr :=
   { id := "tuzuk-603-2011",
     sections := Sec.s_tuzuk_603_2011,
-    internalRefs := [("body:21", "body:48", 25)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:2", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:4", 3), ("body:2", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:4", 3)] }
 
-theorem d_tuzuk_603_2011_internal_faults : internalFaults d_tuzuk_603_2011 = [("body:21", "body:48")] := by decide
+theorem d_tuzuk_603_2011_internal_faults : internalFaults d_tuzuk_603_2011 = [] := by decide
 theorem d_tuzuk_603_2011_external_faults : externalFaults docIndex d_tuzuk_603_2011 = [] := by decide
 theorem d_tuzuk_603_2011_numbering : orderFaults d_tuzuk_603_2011 = [] := by decide
 theorem d_tuzuk_603_2011_repealed_refs : repealedRefs d_tuzuk_603_2011 = [] := by decide
@@ -1221,10 +1221,10 @@ theorem d_tuzuk_604_2011_repealed_refs : repealedRefs d_tuzuk_604_2011 = [] := b
 def d_tuzuk_606_2024 : Instr :=
   { id := "tuzuk-606-2024",
     sections := Sec.s_tuzuk_606_2024,
-    internalRefs := [("body:9", "body:5", 4)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-16-1987", 3925)],
-    crossRefs := [("body:9", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 38), ("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:8A", 8)] }
+    crossRefs := [("body:9", "yasa-16-1987", Sec.s_yasa_16_1987, "body:5", 4), ("body:9", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 38), ("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:8A", 8)] }
 
 theorem d_tuzuk_606_2024_internal_faults : internalFaults d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_external_faults : externalFaults docIndex d_tuzuk_606_2024 = [] := by decide
