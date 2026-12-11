@@ -1,0 +1,59 @@
+# L4 pilotu: l4/*.l4 dosyalarını resmî L4 CLI ile tip denetler ve çalıştırır.
+# Her #ASSERT geçmeli; coverage raporu ve okunur HTML çıktı artefakt olarak saklanır.
+# Bilgisayardan bağımsız: her şey GitHub Actions'ta çalışır.
+name: L4
+
+on:
+  push:
+    paths: ["l4/**", ".github/workflows/l4.yml"]
+  pull_request:
+    paths: ["l4/**", ".github/workflows/l4.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # Sabitlenmiş sürüm (github.com/legalese/l4-ide, Apache-2.0); yükseltirken üç satırı birlikte değiştir.
+  L4_RELEASE: l4-ide-build-114
+  L4_VSIX: l4-vscode-linux-x64-1.6.114.vsix
+  L4_VSIX_SHA256: 9d689010affc5e27b950940b07666ac97d33826b5d0c92086f46c7442f82e2ab
+
+jobs:
+  l4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: L4 CLI'yi indir
+        run: |
+          curl -sfLo l4.vsix "https://github.com/legalese/l4-ide/releases/download/${L4_RELEASE}/${L4_VSIX}"
+          echo "${L4_VSIX_SHA256}  l4.vsix" | sha256sum -c -
+          unzip -q l4.vsix -d l4vsix
+          chmod +x l4vsix/extension/bin/linux-x64/*
+          echo "$PWD/l4vsix/extension/bin/linux-x64" >> "$GITHUB_PATH"
+      - name: Çalıştır ve denetle
+        run: |
+          l4 --version
+          mkdir -p out
+          status=0
+          for f in l4/*.l4; do
+            name=$(basename "$f" .l4)
+            l4 run "$f" --json > "out/$name.json" || status=1
+            python3 - "out/$name.json" <<'EOF' || status=1
+          import json, sys
+          d = json.load(open(sys.argv[1]))
+          res = d.get("results", [])
+          bad = [r for r in res if r.get("kind") == "assertion" and r.get("value") is not True]
+          refused = [x for x in d.get("diagnostics", []) if "assertion refused" in str(x)]
+          print(f"{sys.argv[1]}: {sum(r.get('kind') == 'assertion' for r in res)} assertion, {len(bad)} başarısız, {len(refused)} reddedilen")
+          sys.exit(0 if d.get("ok") and not bad and not refused else 1)
+          EOF
+            l4 coverage "$f" > "out/$name.coverage.txt" 2>&1 || true
+            l4 render "$f" --format html -o "out/$name.html" || true
+          done
+          cat out/*.coverage.txt | grep -v '^Info' | head -80
+          exit $status
+      - uses: actions/upload-artifact@v4
+        with:
+          name: l4-out
+          path: out/

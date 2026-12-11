@@ -20,6 +20,8 @@ on:
       - "KKTCLaw/Index.lean"
       - "KKTCLaw/Sec.lean"
       - "KKTCLaw/Sec/**"
+      - "l4/**"
+      - ".github/workflows/l4.yml"
       - "**.md"
   pull_request:
   workflow_dispatch:

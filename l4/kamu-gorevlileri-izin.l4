@@ -1,0 +1,143 @@
+-- Kamu Görevlileri Yasası (7/1979), Altıncı Kısım: İzinler — m.106, 108, 109
+-- Kaynak: mevzuat.gov.ct.tr, "7-1979 Sayılı Kamu Görevlileri Yasası Birleştirilmiş"
+-- (17.09.2026 tarihli birleştirilmiş metin, s. 64-66). Pilot: madde metnine bire bir
+-- (izomorfik) kodlama; yasanın düzenlemediği durumlar REFUSE ile işaretlenir.
+
+IMPORT prelude
+
+§ `Kamu Görevlileri Yasası 7/1979 — İzinler`
+
+`hizmet süresi tam iki yıl` MEANS
+  REFUSE "m.106(2) iki yıldan az ve iki yıldan fazla hizmeti düzenliyor; tam iki yıl (24 ay) hizmeti olanın aylık izin kazancı yazılmamış. m.106(3) ise aynı kişiyi 'iki yıla kadar' grubuna koyuyor."
+
+§§ `Madde 106 — İzin hakkı ve yıllık izinlerin düzenlenmesi`
+
+-- (1) "... her kamu görevlisi yılda en az on beş gün izin kullanmak zorundadır."
+`yılda en az kullanılacak izin` MEANS 15
+
+GIVEN `yıl içinde kullanılan izin günü` IS A NUMBER
+GIVETH A BOOLEAN
+DECIDE `asgari yıllık izin kullanılmış` IF
+  `yıl içinde kullanılan izin günü` AT LEAST `yılda en az kullanılacak izin`
+
+-- (2) "İki yıldan az hizmeti bulunan kamu görevlilerinin her tamamlanmış hizmet
+-- aylarına karşı iki buçuk gün; iki yıldan daha fazla hizmeti bulunan kamu
+-- görevlilerinin ise, her tamamlanmış hizmet aylarına karşı üç buçuk gün izin hakları vardır."
+@desc m.106(2): bir tamamlanmış hizmet ayına karşı kazanılan yıllık izin günü
+GIVEN `toplam hizmet ayı` IS A NUMBER
+GIVETH A NUMBER
+DECIDE `aylık izin kazancı` IS
+  BRANCH
+    IF `toplam hizmet ayı` LESS THAN 24    THEN 2.5
+    IF `toplam hizmet ayı` GREATER THAN 24 THEN 3.5
+    OTHERWISE `hizmet süresi tam iki yıl`
+
+-- (3) "İki yıla kadar hizmeti olanların kazanmış oldukları izin, toplam 32 günü aşmamak
+-- koşuluyla, herhangi bir hizmet yılı için 16 güne kadar; iki yıldan fazla hizmeti
+-- olanların kazandıkları izin, toplam 84 günü aşmamak koşuluyla herhangi bir hizmet
+-- yılı için 28 güne kadar biriktirilebilir."
+GIVEN `toplam hizmet ayı` IS A NUMBER
+GIVETH A NUMBER
+DECIDE `bir yıldan biriktirilebilecek en çok izin` IS
+  IF `toplam hizmet ayı` AT MOST 24 THEN 16 ELSE 28
+
+GIVEN `toplam hizmet ayı` IS A NUMBER
+GIVETH A NUMBER
+DECIDE `biriktirilebilecek toplam izin sınırı` IS
+  IF `toplam hizmet ayı` AT MOST 24 THEN 32 ELSE 84
+
+@export Kamu Görevlileri Yasası (7/1979) m.106(3) uyarınca bir kamu görevlisinin yıl sonunda bir sonraki yıla aktarabileceği (biriktirebileceği) yıllık izin gününü hesaplar.
+GIVEN `toplam hizmet ayı`      IS A NUMBER @desc Kamu görevlisinin tamamlanmış toplam hizmet süresi, ay olarak (ör. 30)
+      `önceki birikmiş izin`   IS A NUMBER @desc Önceki yıllardan biriktirilmiş ve hâlâ kullanılmamış izin günü
+      `bu yıldan artan izin`   IS A NUMBER @desc Bu yıl kazanılıp kullanılmadan kalan izin günü
+GIVETH A NUMBER
+DECIDE `biriktirilebilen izin` IS
+  LET `bu yıldan aktarılabilen` MEANS
+        min `bu yıldan artan izin` (`bir yıldan biriktirilebilecek en çok izin` `toplam hizmet ayı`)
+      `toplam` MEANS `önceki birikmiş izin` PLUS `bu yıldan aktarılabilen`
+  IN min `toplam` (`biriktirilebilecek toplam izin sınırı` `toplam hizmet ayı`)
+
+-- (4) "Üç iş gününden daha uzun bir süre izin alındığı takdirde, bu izin süresi arasına
+-- giren resmi tatiller ve hafta sonu tatilleri de kamu görevlisinin izninden sayılır."
+@export Kamu Görevlileri Yasası (7/1979) m.106(4) uyarınca bir yıllık izin talebinin izinden düşülecek gün sayısını hesaplar (üç iş gününden uzun izinlerde araya giren hafta sonu ve resmi tatiller de sayılır).
+GIVEN `izindeki iş günü`               IS A NUMBER @desc İzin süresince çalışılması gereken iş günü sayısı
+      `araya giren tatil ve hafta sonu` IS A NUMBER @desc İzin süresi arasına giren hafta sonu ve resmi tatil günü sayısı
+GIVETH A NUMBER
+DECIDE `izinden düşülecek gün` IS
+  IF `izindeki iş günü` GREATER THAN 3
+  THEN `izindeki iş günü` PLUS `araya giren tatil ve hafta sonu`
+  ELSE `izindeki iş günü`
+
+-- (6) "... ancak aşağıdaki durumlarda geri göreve çağrılabilir, aksi takdirde çağrılamaz;
+-- (a) Görevini doğrudan doğruya kendisinin yerine getirmesine zorunluluk olması halinde;
+-- (b) Görevi ile ilgili tanıklık yapmasının veya Kurumunu temsil etmesinin zorunlu olduğu hallerde;"
+DECLARE `geri çağırma nedeni` IS ONE OF
+  `görevi kendisinin yapması zorunlu`
+  `tanıklık zorunlu`
+  `kurumunu temsil zorunlu`
+  `başka bir neden`
+
+@export Kamu Görevlileri Yasası (7/1979) m.106(6) uyarınca yıllık izindeki bir kamu görevlisinin göreve geri çağrılıp çağrılamayacağını söyler.
+GIVEN `neden`                    IS A `geri çağırma nedeni` @desc Geri çağırma nedeni. Şunlardan biri: "görevi kendisinin yapması zorunlu", "tanıklık zorunlu", "kurumunu temsil zorunlu", "başka bir neden"
+      `kurum zararı karşılıyor`  IS A BOOLEAN @desc Geri çağrılma nedeniyle uğranacak maddi zararı kurum karşılıyor mu
+GIVETH A BOOLEAN
+DECIDE `izinden geri çağrılabilir` IF
+      `kurum zararı karşılıyor`
+  AND CONSIDER `neden`
+      WHEN `başka bir neden` THEN FALSE
+      OTHERWISE TRUE
+
+§§ `Madde 108 — Hamilelik, doğum ve emzirme izni`
+
+-- (1) "... doğumdan önce 40, doğumdan sonra 40 olmak üzere toplam 80 gün tam ödenekli hamilelik ve doğum izni verilir."
+`doğumdan önce izin` MEANS 40
+`doğumdan sonra izin` MEANS 40
+
+-- (2) "Doğumdan sonra her anne kamu görevlisine 6 aya kadar, ... her iş gününde iki saat emzirme izni verilir."
+@export Kamu Görevlileri Yasası (7/1979) m.108(2) uyarınca doğumdan sonra geçen süreye göre anne kamu görevlisinin günlük emzirme izni saatini verir.
+GIVEN `doğumdan bu yana geçen ay` IS A NUMBER @desc Doğumdan bu yana geçen süre, ay olarak (ör. 4.5)
+GIVETH A NUMBER
+DECIDE `günlük emzirme izni saati` IS
+  IF `doğumdan bu yana geçen ay` AT MOST 6 THEN 2 ELSE 0
+
+§§ `Madde 109 — Hastalık izni`
+
+-- (2) "(a) Üç yıla kadar (üç yıl dahil) hizmeti olanlara üç aya kadar; (b) Üç yıldan altı yıla
+-- kadar (altı yıl dahil) hizmeti olanlara altı aya kadar; (c) Altı yıldan fazla hizmeti
+-- olanlara on iki aya kadar; (ç) Kanser, verem ve akıl hastalıkları gibi uzun süreli bir
+-- tedaviye gereksinme gösteren hastalığa yakalananlara yirmi dört aya kadar."
+-- (3) "İzin süresinin sonunda, hastalıklarının devam ettiği, resmi sağlık kurullarının raporu
+-- ile saptananların izinleri bir katına kadar uzatılır."
+@export Kamu Görevlileri Yasası (7/1979) m.109(2)-(3) uyarınca raporlu hastalık izninin en uzun süresini ay olarak verir.
+GIVEN `toplam hizmet ayı`               IS A NUMBER  @desc Tamamlanmış toplam hizmet süresi, ay olarak
+      `uzun tedavi gerektiren hastalık`  IS A BOOLEAN @desc Kanser, verem, akıl hastalığı gibi uzun süreli tedavi gerektiren bir hastalık mı (m.109(2)(ç))
+      `sağlık kurulu uzatma raporu`      IS A BOOLEAN @desc İzin sonunda hastalığın sürdüğü resmi sağlık kurulu raporuyla saptandı mı (m.109(3))
+GIVETH A NUMBER
+DECIDE `en uzun hastalık izni ayı` IS
+  LET `temel süre` MEANS
+        BRANCH
+          IF `uzun tedavi gerektiren hastalık` THEN 24
+          IF `toplam hizmet ayı` AT MOST 36    THEN 3
+          IF `toplam hizmet ayı` AT MOST 72    THEN 6
+          OTHERWISE 12
+  IN IF `sağlık kurulu uzatma raporu`
+     THEN `temel süre` TIMES 2
+     ELSE `temel süre`
+
+§ `Örnekler`
+
+#ASSERT `aylık izin kazancı` 12 EQUALS 2.5
+#ASSERT `aylık izin kazancı` 30 EQUALS 3.5
+#ASSERT REFUSED `aylık izin kazancı` 24
+#ASSERT `biriktirilebilen izin` 30 70 20 EQUALS 84
+#ASSERT `biriktirilebilen izin` 12 10 20 EQUALS 26
+#ASSERT `izinden düşülecek gün` 3 2 EQUALS 3
+#ASSERT `izinden düşülecek gün` 5 2 EQUALS 7
+#ASSERT `izinden geri çağrılabilir` `tanıklık zorunlu` TRUE
+#ASSERT NOT `izinden geri çağrılabilir` `başka bir neden` TRUE
+#ASSERT NOT `izinden geri çağrılabilir` `tanıklık zorunlu` FALSE
+#ASSERT `en uzun hastalık izni ayı` 36 FALSE FALSE EQUALS 3
+#ASSERT `en uzun hastalık izni ayı` 37 FALSE FALSE EQUALS 6
+#ASSERT `en uzun hastalık izni ayı` 100 FALSE TRUE EQUALS 24
+#ASSERT `en uzun hastalık izni ayı` 10 TRUE FALSE EQUALS 24
+#EVAL `biriktirilebilen izin` 30 70 20

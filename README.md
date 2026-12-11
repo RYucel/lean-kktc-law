@@ -45,6 +45,13 @@ maddelerinin notunda geçenler önde. Eksik madde önceki maddenin metninde duru
 `metinde_gomulu` denir: bu büyük olasılıkla bizim bölme hatamızdır. Karşılaştırma
 yıl düzeyindedir; maddelerin gün gün sürümleri elimizde yok.
 
+### L4 pilotu
+
+[`l4/`](l4/) klasöründe Kamu Görevlileri Yasası'nın izin maddeleri (m.106, 108, 109)
+[L4](https://legalese.com/l4) ile çalıştırılabilir kural olarak yazıldı. Lean iskeleti denetler,
+L4 maddenin ne söylediğini hesaplar. Kodlama sırasında m.106(2)'de tam iki yıllık hizmetin
+düzenlenmediği görüldü; ayrıntı [`l4/README.md`](l4/README.md)'de.
+
 ## Nasıl çalışır (hepsi GitHub Actions'ta)
 
 ```
