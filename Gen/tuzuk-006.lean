@@ -44,7 +44,7 @@ def d_tuzuk_156_2019 : Instr :=
     internalRefs := [("body:6", "body:3", 2)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:34", 31)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:34", 33)] }
 
 theorem d_tuzuk_156_2019_internal_faults : internalFaults d_tuzuk_156_2019 = [] := by decide
 theorem d_tuzuk_156_2019_external_faults : externalFaults docIndex d_tuzuk_156_2019 = [] := by decide
@@ -890,7 +890,7 @@ def d_tuzuk_171_2013 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:79", 66)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:79", 69)] }
 
 theorem d_tuzuk_171_2013_internal_faults : internalFaults d_tuzuk_171_2013 = [] := by decide
 theorem d_tuzuk_171_2013_external_faults : externalFaults docIndex d_tuzuk_171_2013 = [] := by decide
@@ -1074,7 +1074,7 @@ def d_tuzuk_175_2006 : Instr :=
     internalRefs := [("body:21", "body:14", 12)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-27-2000", 4197)],
-    crossRefs := [("body:9", "yasa-27-2000", Sec.s_yasa_27_2000, "body:35", 32), ("body:11", "yasa-27-2000", Sec.s_yasa_27_2000, "body:6", 5), ("body:13", "yasa-27-2000", Sec.s_yasa_27_2000, "body:36", 33), ("body:18", "yasa-27-2000", Sec.s_yasa_27_2000, "body:22", 21), ("body:20", "yasa-27-2000", Sec.s_yasa_27_2000, "body:33", 30)] }
+    crossRefs := [("body:9", "yasa-27-2000", Sec.s_yasa_27_2000, "body:35", 33), ("body:11", "yasa-27-2000", Sec.s_yasa_27_2000, "body:6", 5), ("body:13", "yasa-27-2000", Sec.s_yasa_27_2000, "body:36", 34), ("body:18", "yasa-27-2000", Sec.s_yasa_27_2000, "body:22", 21), ("body:20", "yasa-27-2000", Sec.s_yasa_27_2000, "body:33", 31)] }
 
 theorem d_tuzuk_175_2006_internal_faults : internalFaults d_tuzuk_175_2006 = [] := by decide
 theorem d_tuzuk_175_2006_external_faults : externalFaults docIndex d_tuzuk_175_2006 = [] := by decide

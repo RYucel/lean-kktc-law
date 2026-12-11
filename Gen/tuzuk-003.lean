@@ -59,13 +59,13 @@ def d_tuzuk_1095_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 3)] }
+    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 5)] }
 
 theorem d_tuzuk_1095_2018_internal_faults : internalFaults d_tuzuk_1095_2018 = [] := by decide
 theorem d_tuzuk_1095_2018_external_faults : externalFaults docIndex d_tuzuk_1095_2018 = [] := by decide
 theorem d_tuzuk_1095_2018_numbering : orderFaults d_tuzuk_1095_2018 = [] := by decide
 theorem d_tuzuk_1095_2018_repealed_refs : repealedRefs d_tuzuk_1095_2018 = [] := by decide
-theorem d_tuzuk_1095_2018_cross_faults : crossFaults d_tuzuk_1095_2018 = [("baslangic", "yasa-11-1970", "body:5")] := by decide
+theorem d_tuzuk_1095_2018_cross_faults : crossFaults d_tuzuk_1095_2018 = [] := by decide
 theorem d_tuzuk_1095_2018_cross_repealed : crossRepealed d_tuzuk_1095_2018 = [] := by decide
 
 /-- D Sınıfı Akaryakıtın Nakliyesi İthali Depolanmasının Düzenlenmesi Muhafaza Edilmesi Satışı ve Gaz Tüplerinin Denetlenmesi (Değişiklik) Tüzüğü -/
@@ -731,7 +731,7 @@ def d_tuzuk_1124_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:4", "yasa-7-1979", Sec.s_yasa_7_1979, "body:67", 61), ("body:4", "yasa-6-2009", Sec.s_yasa_6_2009, "body:70", 68), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 57), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 64)] }
+    crossRefs := [("body:4", "yasa-7-1979", Sec.s_yasa_7_1979, "body:67", 67), ("body:4", "yasa-6-2009", Sec.s_yasa_6_2009, "body:70", 68), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 63), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 64)] }
 
 theorem d_tuzuk_1124_2024_internal_faults : internalFaults d_tuzuk_1124_2024 = [] := by decide
 theorem d_tuzuk_1124_2024_external_faults : externalFaults docIndex d_tuzuk_1124_2024 = [] := by decide
@@ -1187,13 +1187,13 @@ def d_tuzuk_118_2005 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:58", 173)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:58", 54)] }
 
 theorem d_tuzuk_118_2005_internal_faults : internalFaults d_tuzuk_118_2005 = [] := by decide
 theorem d_tuzuk_118_2005_external_faults : externalFaults docIndex d_tuzuk_118_2005 = [] := by decide
 theorem d_tuzuk_118_2005_numbering : orderFaults d_tuzuk_118_2005 = [] := by decide
 theorem d_tuzuk_118_2005_repealed_refs : repealedRefs d_tuzuk_118_2005 = [] := by decide
-theorem d_tuzuk_118_2005_cross_faults : crossFaults d_tuzuk_118_2005 = [("baslangic", "yasa-37-1983", "body:58")] := by decide
+theorem d_tuzuk_118_2005_cross_faults : crossFaults d_tuzuk_118_2005 = [] := by decide
 theorem d_tuzuk_118_2005_cross_repealed : crossRepealed d_tuzuk_118_2005 = [] := by decide
 
 end KKTCLaw.Gen

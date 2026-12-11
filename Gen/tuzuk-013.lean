@@ -272,7 +272,7 @@ def d_tuzuk_291_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 6)] }
+    crossRefs := [("baslangic", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 7)] }
 
 theorem d_tuzuk_291_2025_internal_faults : internalFaults d_tuzuk_291_2025 = [] := by decide
 theorem d_tuzuk_291_2025_external_faults : externalFaults docIndex d_tuzuk_291_2025 = [] := by decide
@@ -631,7 +631,7 @@ def d_tuzuk_296_2016 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-57-2014", Sec.s_yasa_57_2014, "body:32", 30)] }
+    crossRefs := [("baslangic", "yasa-57-2014", Sec.s_yasa_57_2014, "body:32", 31)] }
 
 theorem d_tuzuk_296_2016_internal_faults : internalFaults d_tuzuk_296_2016 = [] := by decide
 theorem d_tuzuk_296_2016_external_faults : externalFaults docIndex d_tuzuk_296_2016 = [] := by decide
@@ -862,12 +862,14 @@ def d_tuzuk_3_1989 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-51-1995", Sec.s_yasa_51_1995, "body:73", 72)] }
 
 theorem d_tuzuk_3_1989_internal_faults : internalFaults d_tuzuk_3_1989 = [] := by decide
 theorem d_tuzuk_3_1989_external_faults : externalFaults docIndex d_tuzuk_3_1989 = [] := by decide
 theorem d_tuzuk_3_1989_numbering : orderFaults d_tuzuk_3_1989 = [] := by decide
 theorem d_tuzuk_3_1989_repealed_refs : repealedRefs d_tuzuk_3_1989 = [] := by decide
+theorem d_tuzuk_3_1989_cross_faults : crossFaults d_tuzuk_3_1989 = [] := by decide
+theorem d_tuzuk_3_1989_cross_repealed : crossRepealed d_tuzuk_3_1989 = [] := by decide
 
 /-- Akaryakıt Satışı ve İştigali(Denetim Düzenleme)(Değişiklik) Tüzüğü -/
 def d_tuzuk_3_2017 : Instr :=
@@ -876,7 +878,7 @@ def d_tuzuk_3_2017 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7)] }
+    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
 
 theorem d_tuzuk_3_2017_internal_faults : internalFaults d_tuzuk_3_2017 = [] := by decide
 theorem d_tuzuk_3_2017_external_faults : externalFaults docIndex d_tuzuk_3_2017 = [] := by decide
@@ -908,7 +910,7 @@ def d_tuzuk_30_2007 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-33-1977", 4345)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7), ("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7)] }
+    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8), ("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
 
 theorem d_tuzuk_30_2007_internal_faults : internalFaults d_tuzuk_30_2007 = [] := by decide
 theorem d_tuzuk_30_2007_external_faults : externalFaults docIndex d_tuzuk_30_2007 = [] := by decide
@@ -1013,7 +1015,7 @@ def d_tuzuk_300_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-6-2012", Sec.s_yasa_6_2012, "body:62", 59)] }
+    crossRefs := [("baslangic", "yasa-6-2012", Sec.s_yasa_6_2012, "body:62", 61)] }
 
 theorem d_tuzuk_300_2022_internal_faults : internalFaults d_tuzuk_300_2022 = [] := by decide
 theorem d_tuzuk_300_2022_external_faults : externalFaults docIndex d_tuzuk_300_2022 = [] := by decide
@@ -1144,7 +1146,7 @@ def d_tuzuk_304_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41), ("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:34", 31)] }
+    crossRefs := [("body:3", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 41), ("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:34", 33)] }
 
 theorem d_tuzuk_304_2023_internal_faults : internalFaults d_tuzuk_304_2023 = [] := by decide
 theorem d_tuzuk_304_2023_external_faults : externalFaults docIndex d_tuzuk_304_2023 = [] := by decide

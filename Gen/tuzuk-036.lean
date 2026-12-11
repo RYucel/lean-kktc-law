@@ -234,12 +234,14 @@ def d_tuzuk_788_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:10", "yasa-51-1995", Sec.s_yasa_51_1995, "body:122", 121)] }
 
 theorem d_tuzuk_788_2008_internal_faults : internalFaults d_tuzuk_788_2008 = [] := by decide
 theorem d_tuzuk_788_2008_external_faults : externalFaults docIndex d_tuzuk_788_2008 = [] := by decide
 theorem d_tuzuk_788_2008_numbering : orderFaults d_tuzuk_788_2008 = [] := by decide
 theorem d_tuzuk_788_2008_repealed_refs : repealedRefs d_tuzuk_788_2008 = [] := by decide
+theorem d_tuzuk_788_2008_cross_faults : crossFaults d_tuzuk_788_2008 = [] := by decide
+theorem d_tuzuk_788_2008_cross_repealed : crossRepealed d_tuzuk_788_2008 = [] := by decide
 
 /-- Belge Sayı Sistemi Yönetmeliği -/
 def d_tuzuk_788_2015 : Instr :=
@@ -545,7 +547,7 @@ def d_tuzuk_795_2015 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-6-1976", 4681)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-6-1976", Sec.s_yasa_6_1976, "body:28", 25), ("body:1", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 6)] }
+    crossRefs := [("baslangic", "yasa-6-1976", Sec.s_yasa_6_1976, "body:28", 25), ("body:1", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 7)] }
 
 theorem d_tuzuk_795_2015_internal_faults : internalFaults d_tuzuk_795_2015 = [] := by decide
 theorem d_tuzuk_795_2015_external_faults : externalFaults docIndex d_tuzuk_795_2015 = [] := by decide
@@ -1201,7 +1203,7 @@ def d_tuzuk_807_2024 : Instr :=
     internalRefs := [("body:10", "body:8", 8)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-6-2012", Sec.s_yasa_6_2012, "body:46", 43)] }
+    crossRefs := [("baslangic", "yasa-6-2012", Sec.s_yasa_6_2012, "body:46", 45)] }
 
 theorem d_tuzuk_807_2024_internal_faults : internalFaults d_tuzuk_807_2024 = [("body:10", "body:8")] := by decide
 theorem d_tuzuk_807_2024_external_faults : externalFaults docIndex d_tuzuk_807_2024 = [] := by decide

@@ -92,7 +92,7 @@ def d_tuzuk_443_2011 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 6)] }
+    crossRefs := [("baslangic", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 7)] }
 
 theorem d_tuzuk_443_2011_internal_faults : internalFaults d_tuzuk_443_2011 = [] := by decide
 theorem d_tuzuk_443_2011_external_faults : externalFaults docIndex d_tuzuk_443_2011 = [] := by decide
@@ -199,12 +199,14 @@ def d_tuzuk_444_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:19", "yasa-51-1995", Sec.s_yasa_51_1995, "body:124", 123)] }
 
 theorem d_tuzuk_444_2015_internal_faults : internalFaults d_tuzuk_444_2015 = [] := by decide
 theorem d_tuzuk_444_2015_external_faults : externalFaults docIndex d_tuzuk_444_2015 = [] := by decide
 theorem d_tuzuk_444_2015_numbering : orderFaults d_tuzuk_444_2015 = [] := by decide
 theorem d_tuzuk_444_2015_repealed_refs : repealedRefs d_tuzuk_444_2015 = [] := by decide
+theorem d_tuzuk_444_2015_cross_faults : crossFaults d_tuzuk_444_2015 = [] := by decide
+theorem d_tuzuk_444_2015_cross_repealed : crossRepealed d_tuzuk_444_2015 = [] := by decide
 
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik No.2) Tüzüğü -/
 def d_tuzuk_444_2018 : Instr :=
@@ -709,7 +711,7 @@ def d_tuzuk_45_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:63", 57)] }
+    crossRefs := [("baslangic", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:63", 61)] }
 
 theorem d_tuzuk_45_2025_internal_faults : internalFaults d_tuzuk_45_2025 = [] := by decide
 theorem d_tuzuk_45_2025_external_faults : externalFaults docIndex d_tuzuk_45_2025 = [] := by decide

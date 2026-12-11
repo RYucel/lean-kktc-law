@@ -132,13 +132,13 @@ def d_tuzuk_993_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 3)] }
+    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 5)] }
 
 theorem d_tuzuk_993_2019_internal_faults : internalFaults d_tuzuk_993_2019 = [] := by decide
 theorem d_tuzuk_993_2019_external_faults : externalFaults docIndex d_tuzuk_993_2019 = [] := by decide
 theorem d_tuzuk_993_2019_numbering : orderFaults d_tuzuk_993_2019 = [] := by decide
 theorem d_tuzuk_993_2019_repealed_refs : repealedRefs d_tuzuk_993_2019 = [] := by decide
-theorem d_tuzuk_993_2019_cross_faults : crossFaults d_tuzuk_993_2019 = [("baslangic", "yasa-11-1970", "body:5")] := by decide
+theorem d_tuzuk_993_2019_cross_faults : crossFaults d_tuzuk_993_2019 = [] := by decide
 theorem d_tuzuk_993_2019_cross_repealed : crossRepealed d_tuzuk_993_2019 = [] := by decide
 
 /-- Sağlık Bakanlığı -/
@@ -292,7 +292,7 @@ def d_tuzuk_akaryakit_denetleme_muayene_onama_ve_analiz_ucretlerinin_sap : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-33-1977", 4345)],
-    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7)] }
+    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
 
 theorem d_tuzuk_akaryakit_denetleme_muayene_onama_ve_analiz_ucretlerinin_sap_internal_faults : internalFaults d_tuzuk_akaryakit_denetleme_muayene_onama_ve_analiz_ucretlerinin_sap = [] := by decide
 theorem d_tuzuk_akaryakit_denetleme_muayene_onama_ve_analiz_ucretlerinin_sap_external_faults : externalFaults docIndex d_tuzuk_akaryakit_denetleme_muayene_onama_ve_analiz_ucretlerinin_sap = [] := by decide
@@ -309,7 +309,7 @@ def d_tuzuk_akaryakitin_nakliyesi_ithali_ve_depolanmasi_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-33-1977", 4345)],
     parentRefs := [("baslik", "yasa-33-1977", 4345)],
-    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7), ("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7)] }
+    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8), ("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
 
 theorem d_tuzuk_akaryakitin_nakliyesi_ithali_ve_depolanmasi_tuzugu_internal_faults : internalFaults d_tuzuk_akaryakitin_nakliyesi_ithali_ve_depolanmasi_tuzugu = [] := by decide
 theorem d_tuzuk_akaryakitin_nakliyesi_ithali_ve_depolanmasi_tuzugu_external_faults : externalFaults docIndex d_tuzuk_akaryakitin_nakliyesi_ithali_ve_depolanmasi_tuzugu = [] := by decide
@@ -1225,7 +1225,7 @@ def d_tuzuk_d_sinifi_akaryakitin_nakliyesi_ithali_depolanmasinin_duzenle : Instr
     internalRefs := [],
     externalRefs := [("body:2", "yasa-33-1977", 4345), ("body:2", "yasa-33-1977", 4345)],
     parentRefs := [("baslik", "yasa-33-1977", 4345)],
-    crossRefs := [("body:2", "yasa-33-1977", Sec.s_yasa_33_1977, "body:3", 1), ("body:2", "yasa-33-1977", Sec.s_yasa_33_1977, "body:3", 1), ("body:2", "yasa-33-1977", Sec.s_yasa_33_1977, "body:3", 1), ("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7)] }
+    crossRefs := [("body:2", "yasa-33-1977", Sec.s_yasa_33_1977, "body:3", 2), ("body:2", "yasa-33-1977", Sec.s_yasa_33_1977, "body:3", 2), ("body:2", "yasa-33-1977", Sec.s_yasa_33_1977, "body:3", 2), ("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
 
 theorem d_tuzuk_d_sinifi_akaryakitin_nakliyesi_ithali_depolanmasinin_duzenle_internal_faults : internalFaults d_tuzuk_d_sinifi_akaryakitin_nakliyesi_ithali_depolanmasinin_duzenle = [] := by decide
 theorem d_tuzuk_d_sinifi_akaryakitin_nakliyesi_ithali_depolanmasinin_duzenle_external_faults : externalFaults docIndex d_tuzuk_d_sinifi_akaryakitin_nakliyesi_ithali_depolanmasinin_duzenle = [] := by decide
@@ -1293,12 +1293,14 @@ def d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-76-2023", 4786)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-76-2023", Sec.s_yasa_76_2023, "body:43", 42)] }
 
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_internal_faults : internalFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_external_faults : externalFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_parent_faults : parentFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_numbering : orderFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_repealed_refs : repealedRefs d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_cross_faults : crossFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_cross_repealed : crossRepealed d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
 
 end KKTCLaw.Gen

@@ -1041,7 +1041,7 @@ def d_tuzuk_19_2011 : Instr :=
     internalRefs := [("body:3", "body:24", 7)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:7", "yasa-27-2000", Sec.s_yasa_27_2000, "body:32", 29), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16)] }
+    crossRefs := [("body:7", "yasa-27-2000", Sec.s_yasa_27_2000, "body:32", 30), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16)] }
 
 theorem d_tuzuk_19_2011_internal_faults : internalFaults d_tuzuk_19_2011 = [("body:3", "body:24")] := by decide
 theorem d_tuzuk_19_2011_external_faults : externalFaults docIndex d_tuzuk_19_2011 = [] := by decide

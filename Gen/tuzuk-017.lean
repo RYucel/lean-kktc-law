@@ -299,7 +299,7 @@ def d_tuzuk_381_2016 : Instr :=
     internalRefs := [("body:2", "body:9", 8), ("body:25", "body:24", 23), ("body:25", "body:24", 23)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-57-2014", 4657)],
-    crossRefs := [("baslangic", "yasa-57-2014", Sec.s_yasa_57_2014, "body:32", 30)] }
+    crossRefs := [("baslangic", "yasa-57-2014", Sec.s_yasa_57_2014, "body:32", 31)] }
 
 theorem d_tuzuk_381_2016_internal_faults : internalFaults d_tuzuk_381_2016 = [] := by decide
 theorem d_tuzuk_381_2016_external_faults : externalFaults docIndex d_tuzuk_381_2016 = [] := by decide
@@ -1095,7 +1095,7 @@ def d_tuzuk_393_2013 : Instr :=
     internalRefs := [("ek", "body:6", 5), ("ek", "body:6", 5), ("ek", "body:6", 5), ("ek", "body:7", 6)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-35-2008", 4398)],
-    crossRefs := [("body:3", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 43), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 43)] }
+    crossRefs := [("body:3", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 42), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 42)] }
 
 theorem d_tuzuk_393_2013_internal_faults : internalFaults d_tuzuk_393_2013 = [] := by decide
 theorem d_tuzuk_393_2013_external_faults : externalFaults docIndex d_tuzuk_393_2013 = [] := by decide
@@ -1170,12 +1170,14 @@ def d_tuzuk_396_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:3", "yasa-51-1995", Sec.s_yasa_51_1995, "body:122", 121)] }
 
 theorem d_tuzuk_396_2008_internal_faults : internalFaults d_tuzuk_396_2008 = [] := by decide
 theorem d_tuzuk_396_2008_external_faults : externalFaults docIndex d_tuzuk_396_2008 = [] := by decide
 theorem d_tuzuk_396_2008_numbering : orderFaults d_tuzuk_396_2008 = [] := by decide
 theorem d_tuzuk_396_2008_repealed_refs : repealedRefs d_tuzuk_396_2008 = [] := by decide
+theorem d_tuzuk_396_2008_cross_faults : crossFaults d_tuzuk_396_2008 = [] := by decide
+theorem d_tuzuk_396_2008_cross_repealed : crossRepealed d_tuzuk_396_2008 = [] := by decide
 
 /-- Müze ve Ören Yerlerinin Giriş Ücretleri ve Açık Olduğu Saatler (Değişiklik) Tüzüğü -/
 def d_tuzuk_396_2013 : Instr :=

@@ -16,7 +16,7 @@ def d_yasa_fasil_352 : Instr :=
     internalRefs := [("body:45", "body:64", 59)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:4", 3), ("body:40", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:183", 165), ("body:45", "yasa-fasil-157", Sec.s_yasa_fasil_157, "body:14", 12)] }
+    crossRefs := [("body:2", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:4", 3), ("body:40", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:183", 179), ("body:45", "yasa-fasil-157", Sec.s_yasa_fasil_157, "body:14", 12)] }
 
 theorem d_yasa_fasil_352_internal_faults : internalFaults d_yasa_fasil_352 = [] := by decide
 theorem d_yasa_fasil_352_external_faults : externalFaults docIndex d_yasa_fasil_352 = [] := by decide
@@ -200,12 +200,14 @@ def d_yasa_fasil_56 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:7", "yasa-51-1995", Sec.s_yasa_51_1995, "body:130", 130)] }
 
 theorem d_yasa_fasil_56_internal_faults : internalFaults d_yasa_fasil_56 = [] := by decide
 theorem d_yasa_fasil_56_external_faults : externalFaults docIndex d_yasa_fasil_56 = [] := by decide
 theorem d_yasa_fasil_56_numbering : orderFaults d_yasa_fasil_56 = [] := by decide
 theorem d_yasa_fasil_56_repealed_refs : repealedRefs d_yasa_fasil_56 = [] := by decide
+theorem d_yasa_fasil_56_cross_faults : crossFaults d_yasa_fasil_56 = [] := by decide
+theorem d_yasa_fasil_56_cross_repealed : crossRepealed d_yasa_fasil_56 = [] := by decide
 
 /-- FASIL 57 ATEŞLİ SİLAHLAR YASASI -/
 def d_yasa_fasil_57 : Instr :=

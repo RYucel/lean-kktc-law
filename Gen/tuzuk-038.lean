@@ -222,7 +222,7 @@ def d_tuzuk_850_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4758)],
-    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 57)] }
+    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 63)] }
 
 theorem d_tuzuk_850_2009_internal_faults : internalFaults d_tuzuk_850_2009 = [] := by decide
 theorem d_tuzuk_850_2009_external_faults : externalFaults docIndex d_tuzuk_850_2009 = [] := by decide
@@ -518,7 +518,7 @@ def d_tuzuk_857_2007 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7)] }
+    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
 
 theorem d_tuzuk_857_2007_internal_faults : internalFaults d_tuzuk_857_2007 = [] := by decide
 theorem d_tuzuk_857_2007_external_faults : externalFaults docIndex d_tuzuk_857_2007 = [] := by decide
@@ -548,7 +548,7 @@ theorem d_tuzuk_857_2009_cross_repealed : crossRepealed d_tuzuk_857_2009 = [] :=
 def d_tuzuk_857_2018 : Instr :=
   { id := "tuzuk-857-2018",
     sections := Sec.s_tuzuk_857_2018,
-    internalRefs := [("body:12", "body:10", 8), ("body:15", "body:7", 5)],
+    internalRefs := [("body:12", "body:10", 9), ("body:15", "body:7", 6)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-39-1988", 4439)],
     crossRefs := [("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 10)] }
@@ -1088,13 +1088,13 @@ def d_tuzuk_864_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 3)] }
+    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 5)] }
 
 theorem d_tuzuk_864_2009_internal_faults : internalFaults d_tuzuk_864_2009 = [] := by decide
 theorem d_tuzuk_864_2009_external_faults : externalFaults docIndex d_tuzuk_864_2009 = [] := by decide
 theorem d_tuzuk_864_2009_numbering : orderFaults d_tuzuk_864_2009 = [] := by decide
 theorem d_tuzuk_864_2009_repealed_refs : repealedRefs d_tuzuk_864_2009 = [] := by decide
-theorem d_tuzuk_864_2009_cross_faults : crossFaults d_tuzuk_864_2009 = [("baslangic", "yasa-11-1970", "body:5")] := by decide
+theorem d_tuzuk_864_2009_cross_faults : crossFaults d_tuzuk_864_2009 = [] := by decide
 theorem d_tuzuk_864_2009_cross_repealed : crossRepealed d_tuzuk_864_2009 = [] := by decide
 
 /-- Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü -/

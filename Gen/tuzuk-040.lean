@@ -256,7 +256,7 @@ def d_tuzuk_908_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7)] }
+    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
 
 theorem d_tuzuk_908_2008_internal_faults : internalFaults d_tuzuk_908_2008 = [] := by decide
 theorem d_tuzuk_908_2008_external_faults : externalFaults docIndex d_tuzuk_908_2008 = [] := by decide
@@ -345,7 +345,7 @@ def d_tuzuk_91_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 7)] }
+    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
 
 theorem d_tuzuk_91_2023_internal_faults : internalFaults d_tuzuk_91_2023 = [] := by decide
 theorem d_tuzuk_91_2023_external_faults : externalFaults docIndex d_tuzuk_91_2023 = [] := by decide
@@ -1132,13 +1132,13 @@ def d_tuzuk_928_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 3), ("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 3)] }
+    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 5), ("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:5", 5)] }
 
 theorem d_tuzuk_928_2008_internal_faults : internalFaults d_tuzuk_928_2008 = [] := by decide
 theorem d_tuzuk_928_2008_external_faults : externalFaults docIndex d_tuzuk_928_2008 = [] := by decide
 theorem d_tuzuk_928_2008_numbering : orderFaults d_tuzuk_928_2008 = [] := by decide
 theorem d_tuzuk_928_2008_repealed_refs : repealedRefs d_tuzuk_928_2008 = [] := by decide
-theorem d_tuzuk_928_2008_cross_faults : crossFaults d_tuzuk_928_2008 = [("baslangic", "yasa-11-1970", "body:5"), ("baslangic", "yasa-11-1970", "body:5")] := by decide
+theorem d_tuzuk_928_2008_cross_faults : crossFaults d_tuzuk_928_2008 = [] := by decide
 theorem d_tuzuk_928_2008_cross_repealed : crossRepealed d_tuzuk_928_2008 = [] := by decide
 
 /-- 1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/

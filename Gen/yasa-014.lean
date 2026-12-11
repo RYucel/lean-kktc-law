@@ -850,7 +850,7 @@ def d_yasa_fasil_32 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:5", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:70", 62)] }
+    crossRefs := [("body:5", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:70", 68)] }
 
 theorem d_yasa_fasil_32_internal_faults : internalFaults d_yasa_fasil_32 = [] := by decide
 theorem d_yasa_fasil_32_external_faults : externalFaults docIndex d_yasa_fasil_32 = [] := by decide
@@ -1138,7 +1138,7 @@ def d_yasa_fasil_350 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:41", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:75", 74), ("body:41", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:18", 17)] }
+    crossRefs := [("body:8", "yasa-51-1995", Sec.s_yasa_51_1995, "body:16", 16), ("body:41", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:75", 74), ("body:41", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:18", 17)] }
 
 theorem d_yasa_fasil_350_internal_faults : internalFaults d_yasa_fasil_350 = [] := by decide
 theorem d_yasa_fasil_350_external_faults : externalFaults docIndex d_yasa_fasil_350 = [] := by decide

@@ -168,7 +168,7 @@ def d_tuzuk_141_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:79", 66)] }
+    crossRefs := [("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:79", 69)] }
 
 theorem d_tuzuk_141_2008_internal_faults : internalFaults d_tuzuk_141_2008 = [] := by decide
 theorem d_tuzuk_141_2008_external_faults : externalFaults docIndex d_tuzuk_141_2008 = [] := by decide
@@ -184,7 +184,7 @@ def d_tuzuk_141_2010 : Instr :=
     internalRefs := [("body:38", "body:33", 32)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-59-2000", 4672)],
-    crossRefs := [("baslangic", "yasa-59-2000", Sec.s_yasa_59_2000, "body:9", 7)] }
+    crossRefs := [("baslangic", "yasa-59-2000", Sec.s_yasa_59_2000, "body:9", 8)] }
 
 theorem d_tuzuk_141_2010_internal_faults : internalFaults d_tuzuk_141_2010 = [] := by decide
 theorem d_tuzuk_141_2010_external_faults : externalFaults docIndex d_tuzuk_141_2010 = [] := by decide
@@ -343,7 +343,7 @@ def d_tuzuk_143_2016 : Instr :=
     internalRefs := [("body:2", "body:13", 3)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:96", 86)] }
+    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:96", 96)] }
 
 theorem d_tuzuk_143_2016_internal_faults : internalFaults d_tuzuk_143_2016 = [("body:2", "body:13")] := by decide
 theorem d_tuzuk_143_2016_external_faults : externalFaults docIndex d_tuzuk_143_2016 = [] := by decide
@@ -359,7 +359,7 @@ def d_tuzuk_143_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-16-1980", 3923)],
-    crossRefs := [("baslangic", "yasa-16-1980", Sec.s_yasa_16_1980, "body:25A", 27)] }
+    crossRefs := [("baslangic", "yasa-16-1980", Sec.s_yasa_16_1980, "body:25A", 25)] }
 
 theorem d_tuzuk_143_2025_internal_faults : internalFaults d_tuzuk_143_2025 = [] := by decide
 theorem d_tuzuk_143_2025_external_faults : externalFaults docIndex d_tuzuk_143_2025 = [] := by decide
