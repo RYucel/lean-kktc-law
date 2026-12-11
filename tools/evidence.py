@@ -24,6 +24,7 @@ import argparse
 import hashlib
 import json
 import re
+import ssl
 import subprocess
 import sys
 import tempfile
@@ -38,21 +39,53 @@ OCR_PAGES = 80
 CACHE = Path(tempfile.gettempdir()) / "kktc-evidence"
 
 
+_contexts: dict[str, ssl.SSLContext] = {}
+
+
+def _aia_context(host: str) -> ssl.SSLContext | None:
+    """Sunucu ara sertifikasını göndermiyorsa (mevzuat.gov.ct.tr) tarayıcıların yaptığını
+    yapar: sunucu sertifikasındaki AIA 'CA Issuers' adresinden ara sertifikayı indirir ve
+    sistem güven listesine ekler. Doğrulama kapanmaz; zincir tamamlanır."""
+    leaf = run(["openssl", "s_client", "-connect", f"{host}:443", "-servername", host], timeout=60, stdin="")
+    m = re.search(r"-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----", leaf, re.S)
+    if not m:
+        return None
+    aia = subprocess.run(["openssl", "x509", "-noout", "-ext", "authorityInfoAccess"], input=m.group(0),
+                         capture_output=True, text=True, check=False).stdout
+    u = re.search(r"CA Issuers - URI:(\S+)", aia)
+    if not u:
+        return None
+    der = urllib.request.urlopen(urllib.request.Request(u.group(1), headers={"User-Agent": UA}), timeout=60).read()
+    pem = subprocess.run(["openssl", "x509", "-inform", "DER" if not der.startswith(b"-----") else "PEM"], input=der,
+                         capture_output=True, check=False).stdout.decode()
+    if "BEGIN CERTIFICATE" not in pem:
+        return None
+    ctx = ssl.create_default_context()
+    ctx.load_verify_locations(cadata=pem)
+    return ctx
+
+
 def fetch(url: str) -> bytes:
+    host = urllib.parse.urlparse(url).hostname or ""
     last = None
     for i in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=120, context=_contexts.get(host)) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001 - ağ hatası yeniden denenir
             last = e
+            if "CERTIFICATE_VERIFY_FAILED" in str(e) and host not in _contexts:
+                ctx = _aia_context(host)
+                if ctx:
+                    _contexts[host] = ctx
+                    continue
             time.sleep(3 * (i + 1))
     raise RuntimeError(f"indirilemedi: {url}: {last}")
 
 
-def run(cmd: list[str], timeout: int = 600) -> str:
-    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, check=False).stdout
+def run(cmd: list[str], timeout: int = 600, stdin: str | None = None) -> str:
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, check=False, input=stdin).stdout
 
 
 def pdf_text(path: Path) -> tuple[str, str]:
@@ -89,6 +122,8 @@ def official_text(url: str) -> tuple[str, str]:
         f.write_bytes(data)
         if data[:4] == b"%PDF":
             text, method = pdf_text(f)
+        elif data.lstrip()[:15].lower().startswith((b"<!doctype", b"<html", b"\xef\xbb\xbf<!")):
+            raise RuntimeError(f"dosya değil, HTML sayfası: {url}")
         else:
             text, method = office_text(f)
     cached.write_text(json.dumps({"text": text, "method": method}, ensure_ascii=False), encoding="utf-8")
@@ -162,7 +197,9 @@ def main() -> None:
             rec = {k: r.get(k) for k in ("fault_id", "code", "doc", "title", "site", "target", "article", "snippet")}
             rec["files"] = []
             try:
-                url = r.get("source_url") or doc_url(r["doc"])
+                # source_url kimi zaman bir giriş sayfasıdır (mahkemeler.net 'Duzenle'); dosyanın
+                # kendisi API'deki pdf_url'dedir
+                url = doc_url(r["doc"]) or r.get("source_url")
                 text, method = official_text(url)
                 rec["files"].append({"doc": r["doc"], "url": url, "method": method, "chars": len(text)})
                 rec["found_snippet"], rec["snippet_context"] = find_snippet(text, r.get("snippet", ""))
