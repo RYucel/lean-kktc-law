@@ -1,0 +1,50 @@
+name: evidence
+
+# Örneklem kuyruğundaki her bulgu için resmî PDF/DOC dosyasını kaynak kurumdan indirir,
+# API'den bağımsız okur (pdftotext / LibreOffice / Tesseract) ve alıntıları
+# 'evidence' dalına yazar. Karar vermez; main'e dokunmaz, build'i tetiklemez.
+
+on:
+  workflow_dispatch:
+    inputs:
+      queue:
+        description: "Kuyruk dosyası (boşsa verifications/queue altındaki en yenisi)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: evidence
+  cancel-in-progress: false
+
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Araçlar
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-tur libreoffice-writer
+      - name: Kanıt
+        id: ev
+        run: |
+          Q="${{ inputs.queue }}"
+          [ -n "$Q" ] || Q="$(ls -1 verifications/queue/queue-*.jsonl | sort | tail -1)"
+          echo "queue=$Q" >> "$GITHUB_OUTPUT"
+          python tools/evidence.py "$Q" --out /tmp/evidence
+      - name: evidence dalına yaz
+        run: |
+          git config user.name "kktc-lean-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q origin evidence; then git checkout -q -B evidence origin/evidence; else git checkout -q --orphan evidence && git rm -rfq .; fi
+          mkdir -p evidence && cp /tmp/evidence/*.jsonl evidence/
+          git add evidence
+          git diff --cached --quiet && exit 0
+          git commit -qm "Kanıt: $(basename '${{ steps.ev.outputs.queue }}')"
+          git push -q origin evidence
