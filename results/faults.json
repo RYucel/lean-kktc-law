@@ -15,8 +15,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=400",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "36/2016",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: nayı üzerine Kurum, ruhsatlılara, söz konusu ruhsatlar (*) için harç koyabilir ve tahsil edebilir. Pazarlamayı 30. Bu Yasanın 25’inci maddes"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "6395f44c0668",
@@ -42,8 +50,16 @@
   "cited_year": 1978,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "83eb8e220dce",
@@ -103,8 +119,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=401",
   "text_method": "soffice",
   "consolidated_through": "41/2016",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ere uymayıp, öngörülen kredileri iki yıllık süre içerisinde tamamlamamaları, bir disiplin suçu teşkil eder ve bu Yasanın 25B maddesinde öngö"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "e4310dbb7192",
@@ -156,8 +180,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=401",
   "text_method": "soffice",
   "consolidated_through": "41/2016",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f7958410969b",
@@ -175,8 +207,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=411",
   "text_method": "soffice",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ; veya 1963 olaylarından önce tahsil maksadıyla Kıbrıs dışında bulunup da tahsilini tamamladıktan sonra veya bu Yasanın 3'üncü maddesinin (a"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "09e799fe26f0",
@@ -224,8 +264,16 @@
    "27/2011"
   ],
   "removed_year": 2011,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "246410020b42",
@@ -262,8 +310,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=592",
   "text_method": "soffice",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "29b40e0af18b",
@@ -300,8 +356,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: z bin gün malullük, yaşlılılık ve ölüm sigortaları primi ödemiş olmaları ve işten durmuş olmaları koşulu ile bu Yasanın 62B maddesi kurallar"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "6733a5790420",
@@ -353,8 +417,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "419917e8d031",
@@ -391,8 +463,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «62 A. (1) Yaşlılık aylığı bağlanması ile ilgili öngörülen koşulları yerine ge¬tirerek yaş»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "340c5fcd4227",
@@ -410,8 +490,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "b930a87b6ba1",
@@ -429,8 +517,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: n 67’nci maddesinin (2)’nci fıkrasında öngörülen koşulları yerine getirmiş olan sigortalının ölümü halinde, bu Yasanın 62B maddesi kuralları"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f53665e8c9e5",
@@ -448,8 +544,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "b8c172b6eea5",
@@ -554,8 +658,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/16-1980%20MUCAHITLERIN%20TAZMINI%20ILE%20GAZILERIN%20HAK%20VE%20MENFAATLERININ%20BELIRLENMESi%20YASASI%20-26_03_2026.pdf",
   "text_method": "pypdf",
   "consolidated_through": "17/2026",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "044add487d70",
@@ -573,8 +685,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=810",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "31/2012",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: yardım ve bağışlar. 31/2012 (J) Bu Yasanın 8’inci maddesi uyarınca alınacak harçlar ve ücretler; 31/2012 (K) Bu Yasanın 37A maddesi uyarınca"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "85832d9fd7ce",
@@ -600,8 +720,16 @@
   "cited_year": 1987,
   "history_class": "hedef_atiftan_yeni",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "2b0794239001",
@@ -681,8 +809,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/20-2022%20Organize%20Sanayi%20Bolgeleri%20Yasas.pdf",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: önce yıkım emrinin alınması için karar verir. (B) Arazi içerisinde Devlete ait taşınmaz malın olması halinde, bu Yasanın 20’nci maddesinde b"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "04900ab6b7e8",
@@ -746,8 +882,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=161",
   "text_method": "soffice",
   "consolidated_through": "55/2017",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «8 B. (1) Komisyon, Din İşleri Başkanının Başkanlığında; iki Din İşleri Başkan Yardımcısı,»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "28f76f0bc880",
@@ -765,8 +909,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=161",
   "text_method": "soffice",
   "consolidated_through": "55/2017",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «8 B. (1) Komisyon, Din İşleri Başkanının Başkanlığında; iki Din İşleri Başkan Yardımcısı,»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "f89c49f60608",
@@ -803,8 +955,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/31-2009-SANS%20OYUNLARI%20YASASI.pdf",
   "text_method": "pypdf",
   "consolidated_through": "26/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ; Şans Oyunu Salonu Ruhsatını veya Şans Oyunu Salonu İşletmecilik Ruhsatını anlatır. 2(3).26/2025 “Turnuva”, bu Yasanın 24A maddesi kurallar"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "2c4b046573eb",
@@ -830,8 +990,16 @@
   "cited_year": 1993,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "0677f55b7dbb",
@@ -883,8 +1051,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/35-2008%20Sayl%20Is%20Saglg%20ve%20Guvenligi%20Yasas.pdf",
   "text_method": "pypdf",
   "consolidated_through": "5/2026",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: tığı her işte yürütülen faaliyetler, sağlık ve güvenlik riskleri, koruyucu ve önleyici önlemler hakkında, (B) Bu Yasanın 11’inci maddesinin "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "6b463dd65c67",
@@ -929,8 +1105,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=823",
   "text_method": "soffice",
   "consolidated_through": "16/2016",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "a8233f585813",
@@ -956,8 +1140,16 @@
   "cited_year": 1963,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "750d5f759799",
@@ -1036,8 +1228,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=81",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "51/2026",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "kulliyat_eksik",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: 35/1993 sayılı yasa API kataloğunda yok (yürürlükten kalkmış ya da eksik). Bağlam: yo Televizyon Kurumu tarafından yapılacak sınavlarda başarılı olmak. 35/1993 Sayılı Yasanın Geçici 1’inci maddesine bağlı BEŞİNCİ CETVEL İNT"
+   }
+  ],
+  "verdict": "kulliyat_eksik"
  },
  {
   "id": "b11da00068fe",
@@ -1074,8 +1274,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=579",
   "text_method": null,
   "consolidated_through": "10/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "70b5bcdbe033",
@@ -1192,8 +1400,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=515",
   "text_method": "soffice",
   "consolidated_through": "48/2024",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "81af6315134e",
@@ -1211,8 +1427,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Insan%20Hucre%2C%20Doku%20ve%20Organ%20Nakli%20ile%20Ilgili%20Kurallar%20Duzenleyen%20Yasa.pdf",
   "text_method": "pypdf",
   "consolidated_through": "49/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a uyarma cezası yanında ayrıca 20 (yirmi) asgari ücret tutarında idari para cezası verilir. 7.49/2025 (İ) Bu Yasanın 26A maddesinin (1)'inci"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "67e4a87fe52a",
@@ -1230,8 +1454,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Insan%20Hucre%2C%20Doku%20ve%20Organ%20Nakli%20ile%20Ilgili%20Kurallar%20Duzenleyen%20Yasa.pdf",
   "text_method": "pypdf",
   "consolidated_through": "49/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: cezasına veya 10 (on) yıla kadar hapis cezasına veya her iki cezaya birden çarptırılabilirler. 8.49/2025 (5) Bu Yasanın 26A maddesinin (1)'i"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "1fb3795c6699",
@@ -1257,8 +1489,16 @@
   "cited_year": 1990,
   "history_class": "hedef_atiftan_yeni",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "ce7faab2729f",
@@ -1276,8 +1516,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=201",
   "text_method": "soffice",
   "consolidated_through": "14/2017",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ul ve esaslar. Bakanlar Kurulunca çıkarılacak bir tüzükle saptanır. ALTINCI KISIM Suç ve Cezalar Suç ve cezalar 50 (1) (A) Bu Yasanın 5’inci"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f9c87f74f79e",
@@ -1295,8 +1543,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=201",
   "text_method": "soffice",
   "consolidated_through": "14/2017",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "98cb98b2d247",
@@ -1352,8 +1608,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=201",
   "text_method": "soffice",
   "consolidated_through": "14/2017",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "ae745f03a4a1",
@@ -1438,8 +1702,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/64-1993%20Sayl%20Engellileri%20Koruma%2C%20Rehabilite%20ve%20Istihdam%20Yasas.pdf",
   "text_method": "pypdf",
   "consolidated_through": "47/2023",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: meye devam edilir. https://mevzuat.gov.ct.tr/ Tel: 227 17 01 (3) Bu madde amaçları bakımından özel sektör, bu Yasanın 2’nci maddesinin kendi"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "6022d50b4e96",
@@ -1457,8 +1729,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/7-1974%20SAYILI%20SEHIT%20%20AILELERI%20VE%20MALULLERE%20YARDIM%20YASASI.pdf",
   "text_method": "pypdf",
   "consolidated_through": "21/2023",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a Kuralı 1. Bu Değişiklik Yasasının yürürlüğe girdiği tarihten önce, kimlik tesbiti yapılmış kişiler adına bu Yasanın 3A maddesi uyarınca ya"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "4fe1ed414d2b",
@@ -1481,8 +1761,16 @@
   "target_sections": 37,
   "cited_as": "avukatlar",
   "target_status": "mulga",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "c2001ca317bd",
@@ -1505,8 +1793,16 @@
   "target_sections": 37,
   "cited_as": "avukatlar",
   "target_status": "mulga",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "c33da45ac70a",
@@ -1524,8 +1820,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=741",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: herhangi bir şirketin, bu maddenin (1). fıkrası uyarınca kaydedilebilmesi için aşağıdaki koşullar aranır: (A) Bu Yasanın 112 B maddesinde ön"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "8732795fcf8e",
@@ -1589,8 +1893,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=194",
   "text_method": "soffice",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "0557649ec652",
@@ -1608,8 +1920,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=540",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: kuralları uyarınca alınan, duruma göre, Encümenin veya Hakem Kurulunun herhangi bir kararına; veya (*) (c) Bu Yasanın 14’üncü maddesi kurall"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "ebb7024f203e",
@@ -1646,8 +1966,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=129",
   "text_method": "soffice",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ına çarptırılabilir. İşlemler 4. Herhangi bir kişi bir Kaza Mahkemesi Başkanına, yargı yetkisindeki Kazada, bu Yasanın 3. maddesi altında bi"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "e47635914326",
@@ -1665,8 +1993,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=898",
   "text_method": "soffice",
   "consolidated_through": "21/2021",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f34c3a45e613",
@@ -1684,8 +2020,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=768",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "23/2018",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: r veya ipoteği, ayni mal sahibine ait arazinin devir veya ipoteğini de içerir şeklinde yorumlanır. Ağaçlar ve arazi 24. (1) Bu Yasanın 26. m"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "3518d9ab66f9",
@@ -1703,8 +2047,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=768",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "23/2018",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: arazi üzerine inşa edilen ve o arazinin sahibine ait olan bina, inşaat veya başka yapıları içerir. Taşınmaz malın 25. (1) Bu Yasanın 26. mad"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "64b3b29a8b68",
@@ -1722,8 +2074,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=331",
   "text_method": "soffice",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: k kayıt ve koşulları yerine getirmeksizin, herhangi bir cesedi mezardan çıkaramaz. Suçlar ve Cezalar 4. (1) Bu Yasanın 2. maddesi kuralların"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "e1bb939c5a48",
@@ -1760,8 +2120,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "32/2024",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Çek hesabı 74 B. (1) Banka, çek yasağına giren çek hesabı sahibi gerçek kişiler ve tüzel»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "510c12ff0301",
@@ -1779,8 +2147,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "32/2024",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Çek 73 B. (1) Çek karneleri bankalarca basılır veya bastırılır. Karnelerinin Basılması 2»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "3caf10001d64",
@@ -1798,8 +2174,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "32/2024",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: Merkez Bankası tarafından çıkarılacak ve Resmi Gazete’de yayımlanacak bir tebliğle artırılabilir. Suç ve cezalar 75. (1) Bu Yasanın 73A madd"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "9fc225d5b5e3",
@@ -1817,8 +2201,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "32/2024",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Çek hesabı 74 B. (1) Banka, çek yasağına giren çek hesabı sahibi gerçek kişiler ve tüzel»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "a393fcf1d8f6",
@@ -1836,8 +2228,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=277",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "37/2019",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ; hükümlü borçlunun bir aylık maaş tutarı kadar meblağ, bu madde tahtında hacizden muaf tutulur. Bu muafiyet, bu Yasanın 91A maddesi hükümle"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "365328465238",
@@ -1909,8 +2309,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=668",
   "text_method": null,
   "consolidated_through": "41/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Madde 2. 21. (1) Bu Yasa veya başka herhangi bir yasa veya tüzük gereğince yapılmış bir k»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "b7877315a938",
@@ -1928,8 +2336,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=734",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "33/2006",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: (yedi) yıla kadar hapis cezasına veya her iki cezaya birden çarptırılabilir. [33/2006] Bilgisayar ve 5 B. Bu Yasanın 5A maddesindeki kuralla"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "44866b7793c6",
@@ -1955,8 +2371,16 @@
   "cited_year": null,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "5f99ab70c562",
@@ -1974,8 +2398,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6863",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ KAMU HİZMETİ KOMİSYONU BAŞKANLIĞI KUZEYKUZEY KIBRIS TÜRK CUMHURİYETİ KIBRIS TÜRK CUMHURİYE"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "0588aca4b80b",
@@ -2001,8 +2433,16 @@
   "cited_year": 2018,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f4999f19bdb8",
@@ -2020,8 +2460,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6942",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 1036 3354 Sayı : 1037"
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "aa8aa471e2f9",
@@ -2066,8 +2514,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7161",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 269 Sayfa : 1395 KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE 28 Aralık 2024, Cumartesi KKTC Devlet Basımevinde bas"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "ff2c8b7b5db0",
@@ -2165,8 +2621,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7192",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 1120"
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "8df9d3c495bc",
@@ -2192,8 +2656,16 @@
   "cited_year": 2019,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "b2b5d769b0f3",
@@ -2272,8 +2744,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4645",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f214c9d95927",
@@ -2325,8 +2805,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4645",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «İstifa Eden Sporcular ve Transferleri | 52. (1) | 21 yaşından gün almış sporcular her sez»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "79bdb8e8439f",
@@ -2344,8 +2832,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4645",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: an karşılaşmadan ayrılan dernekler ile sporcular karşılaşmaya çıkmamış sayılırlar. Söz konusu dernekler için bu Tüzüğün 59’uncu madde kurall"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "eaf94d136ea6",
@@ -2405,8 +2901,16 @@
   "cited_year": 2020,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "6aa67364c574",
@@ -2424,8 +2928,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6788",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: BOLOM III TEKNtK KURULLARIN OLU~UM VE GOREVLERl 4. (1) Olusum : . Teknik Kurullar, her kurum blinyesinde ve ~gidaki seki"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "cf04d2235ef3",
@@ -2470,8 +2982,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7339",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 183 Sayı : 180 Sayfa :737 KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE 12 Eylül 2025, Cuma il ECZACILIK VE ZEHİRLER"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "729c6393fbd3",
@@ -2601,8 +3121,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/1997%20Anayasa%20Mahkemesi%20Tuzugu_1.pdf",
   "text_method": "pypdf",
   "consolidated_through": "2019-12-24",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Tel: 227 17 01 1997 ANAYASA MAHKEMESİ TÜZÜĞÜ [(25.12.1996 – R.G. 147 – EK III – A.E. 1190 Sayılı Tüzüğün), (16.04.1997 –"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "14b30938bebd",
@@ -2620,8 +3148,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/1997%20Yuksek%20Idare%20Mahkemesi%20Tuzugu.pdf",
   "text_method": "pypdf",
   "consolidated_through": "2025-10-03",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Tel: 227 17 01 1997 YÜKSEK İDARE MAHKEMESİ TÜZÜĞÜ [(25.12.1996 – R.G. 147 – EK III – A.E. 1191 Sayılı Tüzüğün), (16.04.1"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "cf6349ac429d",
@@ -2710,8 +3246,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6667",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: r taşıma süresince muhafaza edilir ve varış tesisine varışta süt sıcaklığı azami 1 o° C olabilir. (Ç) Sütün bu Tüzüğün 23 'üncü maddesi lait"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "44a0626e423d",
@@ -2729,8 +3273,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/2001%20PETROL%20URUNLERININ%20FIYATLANDIRMA%20ESASLARINI%20DUZENLEYEN%20TUZUK%20%2021_10_2026.pdf",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: 2001 PETROL ÜRÜNLERİNİN FİYATLANDIRMA ESASLARINI DÜZENLEYEN TÜZÜK (26.10.2001 – R.G. 111 – EK III – A.E.640 Sayılı Tüzüğ"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "eea5563ba53b",
@@ -2782,8 +3334,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4134",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: tüm mallardan ithal edilmiş olanların bakım, onarım ve kullanımına ait tanıtma ve kullanma kılavuzlarının, bu Tüzüğün 6'ncı maddesinde belir"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "9d64d58c7175",
@@ -2801,8 +3361,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6524",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Belediyeler 7. (1) Ana depolara, Belediyelerin kullanımlarındaki depolara ve/veya Tarafın»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "0b7d1490a24f",
@@ -2873,8 +3441,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4661",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 228 FAKTORİNG YASASI (52/2007 Sayılı Yasa) Madde 7 (2) ve 17 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Faktoring Yasası’nın 7’i"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "1145778b9f75",
@@ -2958,8 +3534,16 @@
   ],
   "near_acts": [],
   "evidence": "yalniz_tarih",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "c807e4fffc27",
@@ -3072,8 +3656,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6998",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 260 DOĞUM VE ÖLÜMLERİN KAYDI İLE İLGİLİ KANUNLARI TADİL EDEN VE BİRLEŞTİREN KANUN (2/1975, 29/1985, 23/1991, 28/1993, 32/2003 ve 9/2004 sayılı Yasalar) M"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "e3c21eb49405",
@@ -3216,8 +3808,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4309",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý: 304 VAKýFLAR ÖRGÜTÜ VE DIN iÞL :Ri DAiRESi (Kuruluþ, Görev ve Çalýþma Esa: ýlarý) YASASý (73/1991,51/1992,32/1993,"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "afbea3e3add2",
@@ -3279,8 +3879,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4312",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: rýna tabi olurlar. (7) Yükseköðretim kurumundan çE~þitli nedenlerle ayrýlan veya uzaklaþtýrýlan öðrencileý', bu Tüzüðün 4'üncü maddesindeki "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "126d260f1ec0",
@@ -3298,8 +3906,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4312",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK CUl'1HURÝYETÝ A RESMI GAZ]~TE Sayý 97 EK III 2 Haziran, 2006 TEBLÝÐ VE ÝLAN) ;,.ý\\R Sayý: 326 KUZEY KI"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "e9a8a8148eb3",
@@ -3317,8 +3933,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5106",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 326 701 Tarımsal İlaçlar Yasasının (64/1987, 28/1989 ve 82/2007 Sayılı Yasalar) 39. Maddenin L fıkrası Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanl"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "698eaea67cf0",
@@ -3371,8 +3995,16 @@
   "cited_year": 2018,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "02d13d0dbff4",
@@ -3398,8 +4030,16 @@
   "cited_year": 2018,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "d972918c5e8f",
@@ -3425,8 +4065,16 @@
   "cited_year": 2018,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "d99b5d36bcfb",
@@ -3452,8 +4100,16 @@
   "cited_year": 2024,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "80d973d37093",
@@ -3498,8 +4154,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6732",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 213 Sayı : 375 KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE 14 Eylül 2022, Çarşamba ECZACILlK VE ZEHİRLER TÜZÜĞÜ (1"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "3eb586300360",
@@ -3517,8 +4181,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4318",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK cuý\\IHURÝYETÝ ~ RESMI GAZ:E:TE EK III TEBLj:Ð VE tLANL/JlR 28 Haziran, 2006 MAJ!lXEKELER YASAS :1: 9/1"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "1a0f404a935b",
@@ -3536,8 +4208,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6648",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: altında olamaz. Teminatların, alacağın tamamını karşılayacak düzeyde olup olmadığı belirlenirken, öncelikle bu Tebliğ 6 ncı maddesinde belir"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "3aab11d9e60f",
@@ -3636,8 +4316,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5474",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: 14 A Maddesi Uyarınca Yapılan Tüzük Yüksek Mahkeme, Fasıl 2 Avukatlar Yasası’nın 14 A maddesinin verdiği yetkiyi kullanarak aşağıdaki Tüzüğü yapar. Kısa İsim | "
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "c060c8ff0431",
@@ -3655,8 +4343,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4320",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý: 411 ; TELSi4 TELGRAF YASASý (Fasýý 307 ve 11/1970, 251 1\"974, 37/1976'\\le'S/1986 Sayýlý Yasalar) '\" , ---'~ \\--:-:"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "8d0206977140",
@@ -3674,8 +4370,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6387",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: \u0018-,\u0018%b'\u0018\\# \\ b-\u0018'\u0018' b \u0005b\u0012\u000f\u0010\u000e\u000f\u0010b'.T_E_b-.N.\u0006b $.114b\u000f\u0011b\u0018EO_I1.b-.L_E.Ib)ZVZCb !PV4T\"_/M_Nb)ZMCb\u001aPG<PM?T4O?b\u0019.C.IE.Mb!PMPE"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "a33b9a84e566",
@@ -3704,8 +4408,16 @@
    "23/2024"
   ],
   "near_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "85fb6fb1797e",
@@ -3857,8 +4569,16 @@
   "cited_year": 2014,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f2ffe0b11b64",
@@ -3876,8 +4596,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6689",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 433"
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "01b76fada2c4",
@@ -3949,8 +4677,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4324",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: .1. Sayý: 437 BEDEN EÐÝTÝMÝ VE SPOR YASASý (67/1999 sayýlý Yasa) . Bakanlar KtD\"ulu,67/1999 sayýlý Beden Eaitimi ve Spor"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "127e3579d04a",
@@ -3995,8 +4731,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6791",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: uvarların yapılıp bitirilmiş olmasını anlatır. \"Tesis Kira Sözleşmesi\", Daire ile k.iı-acı arasında yapılan bu Tüzüğün 10 'uncu maddesinde v"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "711fd6f633e8",
@@ -4014,8 +4758,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7026",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE EK III TEBLİĞ VE İLANLAR Sayı : 116 31 Mayıs, 2024 (1373) Sayı : 456 BAKANLIKLAR.iN KURULUŞ İLKELERİ YASASI ( 57 / 1 "
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "b3b8452a01dc",
@@ -4104,8 +4856,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4328",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý:461 DIÞ TÝcARET (DÜZENLEME VE DENETÝM) YASASý (12/1983,46/1990 ve 22/1996 SayýlýYasalar) 4(2) ve 8 Altýnda YapýlanT"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "fc79d90c5281",
@@ -4204,8 +4964,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4330",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý:470 siviý SAVUNMA TEÞKiLATý PERSONEL YASASý (2/1980, 8/1982, 15/1982, 11/1984, 40/1984, 34/1986, 53/1987, 35/1988, "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "2fad6abf4ddd",
@@ -4223,8 +4991,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7294",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE EK III TEBLİĞ VE İLANLAR Sayı : 126 23 Haziran, 2025 (197) Sayı : 471 (1541) "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "038d32b873ea",
@@ -4374,8 +5150,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7031",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 487 AVUKATLAR YASASI (Fası l 2,42/ 1961 ,20/ 1963,9/ l 973, 1/1974, 12/1974, 1/ 1976,32/1982,49/1982,48/ l 984, 47/l 989,50/ 1998,8/2002,6/2006, 56/201O,"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "c40a1edeed2a",
@@ -4393,8 +5177,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4331",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý: 138 EK III 18 Aðustos, 2006 TEBLÝÐ VE ÝLANLAR Sayý: 488 AKARYAKýT (DEPOLAMA, NAKLÝYE VE SATIÞ) YASASý (33/1977,56/"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "b9d508778551",
@@ -4412,8 +5204,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4332",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: SULAMA BÖLGELERÝ (KÖYLER) YASASý (FASIL 342 ve 16/1983 SayýlýYasalar) ý7. Madde AltýndaTfizük BakanlarKuný1u,SulamaBölge"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "91c6fbdc025a",
@@ -4475,8 +5275,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4335",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý LÝsANSLI HARÝTA KADASTRO MÜHENDÝSLÝK BÜROLARý VE ÞÝRKETLERÝYASASý (5812006) (Madde 4 (2), II (3), 14ve 17) KKTC Bak"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "448fbe7e3cd2",
@@ -4548,8 +5356,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6412",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: .ÕVD\u0003øVLP\u0003 \u0014\u0011 %X\u00037]N\u000f\u0003$U\u0010*H\u00030HUNH]OHUL\u00037]÷\u0003RODUDN\u0003LVLPOHQGLULOLU\u0011 %ø5ø1&ø\u0003."
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "a1681dbc4030",
@@ -4713,8 +5529,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6054",
   "text_method": "ocr",
   "consolidated_through": "2/2018",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 525 YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI (19/2016 ve 2/2018 sayılı Değişiklik Yasasıyla değiştirilmiş ve birleşti"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "1f67a29bb3e8",
@@ -4740,8 +5564,16 @@
   "cited_year": 2021,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "292ebbf81065",
@@ -4786,8 +5618,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7502",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 548 BELEDiYELER Y ASASI (51 /1995, 33/2001 , 2/2003, 9/2006, 40/2007, 14/2008, 2/2009, 91 /2009; 3/2013, 33/2014,"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "584abd7a53b3",
@@ -4824,8 +5664,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4339",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayý 552 ENFORMASYON DAIRESI (KURULUÞ, GÖREV VE ÇALIÞMA ESASLARI) YASASý (46/1988, 58/1991 Sayýlý Yasalar) (Madde 5) KKT"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "5726536fbac8",
@@ -4843,8 +5691,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4340",
   "text_method": "pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "API'den metin alınamadı."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "4b727c6b019b",
@@ -4862,8 +5718,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4342",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Esas Tüzüğün 2. Esas Tüzük 6'ncı maddesinin (2)'nci fıkrası 6'ncı kaldırılmak ve yerine aşağıdaki yeni (2)'nci fıkra Maddesinin konmak suretiyle değiştirilir. D"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "6f542d9076aa",
@@ -4900,8 +5764,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4266",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE Sayı : 22 TEBLİĞ VE İLÂNLAR 2 Şubat, 2006 Sayı : 58 GENEL MUHASEBE YASASI (17/1999 Sayılı Yasa) Madde 20 Altında Yapı"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "d05cbd1b4b8d",
@@ -4919,8 +5791,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4817",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: vcılarının eğitimine ve av koruma çalışmalarına gönüllü destek sağlayan kişileri anlatır. “Kapalı Mevsim”, Bu Tüzüğün 7’inci maddesinde beli"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "dff0c9760d4a",
@@ -5137,8 +6017,16 @@
   "cited_year": 2013,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "7e73a3d585fa",
@@ -5164,8 +6052,16 @@
   "cited_year": 2013,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "bba81fe9e7af",
@@ -5202,8 +6098,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5156",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: umuna karşı standardize edilmelidir. BÖLÜM C Ulusal Referans Laboratuvar Ulusal Referans Laboratuvarı 1. Bu Tüzüğün 30'uncu maddesinin 2(B) "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "d790c35d4dc3",
@@ -5229,8 +6133,16 @@
   "cited_year": 2013,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "90cff599766f",
@@ -5256,8 +6168,16 @@
   "cited_year": 2013,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "c0a277f6a680",
@@ -5371,8 +6291,16 @@
   "cited_year": 2015,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "e15f28c41532",
@@ -5613,8 +6541,16 @@
   "cited_year": 2011,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "8bf163d1cb57",
@@ -5632,8 +6568,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4459",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: YÜKSEK MAHKEME Yasalar ve Kararlar 1981 AVUKATLAR (İCRAİ – MESLEK VE ETİKET) TÜZÜĞÜ Baro Konseyi, Avukatlar Yasasının 24 'üncü maddesi gereğince kendine verilen"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "12969303c891",
@@ -5744,8 +6688,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4362",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 706 ATEŞLİ SİLAHLAR (DEĞİŞİKLİK) YASASI (Fası! 57,11/59,85/63,12/70,27/74,3/79,23/82,32/85,7/89,15/92, 2/96,2/00) Madde 4(4), 7(3)(A)(B), 9(4), 11(1), 15("
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "ecd5083b86d7",
@@ -5763,8 +6715,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5354",
   "text_method": "python-docx",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: EK A KISIM I – FORM I BİR KÜÇÜKLE İLGİLİ OLARAK BİR EVLȂT EDİNME EMRİ İÇİN İŞLEM BAŞLATMA DİLEKÇESİ (Tüzüğün 3. maddesi) ............................. Mahkemesi"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "832cb3891add",
@@ -5835,8 +6795,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5872",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "df4682cc208e",
@@ -5854,8 +6822,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5872",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: n yarışmayı açan idarenin yetkilisine teslim edilir. İdare, yarışmanın sonucunu en geç onbeş (15) gün içinde bu Tüzüğün 14'üncü maddesinde b"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "d37b8865432e",
@@ -5996,8 +6972,16 @@
   "cited_year": 2010,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "dd9e1c98375d",
@@ -6110,8 +7094,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6240",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: eğiştirilir. “(b) Şoför Okulu çalıştıracak olan gerçek veya tüzel kişi veya kooperatif şirket adına kayıtlı, bu Tüzüğün 7'nci maddesinde bel"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "213259c42814",
@@ -6202,8 +7194,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7397",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE EK III TEBLİĞ VE İLANLARSayı : 179 17 Eylül, 2026 (4347) Sayı : 856 BAKANLIKL"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "cfcfefa4aaf2",
@@ -6229,8 +7229,16 @@
   "cited_year": 2009,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "fb478032da54",
@@ -6275,8 +7283,16 @@
   "cited_year": 1973,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "aa1604406c57",
@@ -6404,8 +7420,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4499",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 918 FİNANSAL KİRALAMA YASASI (45/2007) Madde 17(2) altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 45/2007 sayılı \"Finansal Kiralama Yasası\"n"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "c8014ff371ef",
@@ -6511,8 +7535,16 @@
   "cited_year": 2008,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "850e426ef632",
@@ -6538,8 +7570,16 @@
   "cited_year": 2018,
   "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "ec494a7d1d5d",
@@ -6596,8 +7636,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4104",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı: 95 TASARRUF MEVDUATI SİGORTASI VE FİNANSAL İSTIKRAR FONU KARARNAMESİ Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "70bb6a2a3415",
@@ -6696,8 +7744,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6769",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: 0(752/2-ø\u0003 g/dh\u00039(\u0003g/dh\u0003$/(7/(5ø <$6$6, \u0016\u0017\u0012\u0015\u0013\u0014\u0017\u0003VD\\ÕOÕ\u0003<DVD 0DGGH\u0003 \u0016 YH\u0003\u0014 $OWÕQG"
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "ab18a4a15013",
@@ -6769,8 +7825,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6772",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: 0(752/2-ø\u0003 g/dh\u00039(\u0003g/dh\u0003$/(7/(5ø <$6$6, \u0016\u0017\u0012\u0015\u0013\u0014\u0017\u0003VD\\ÕOÕ\u0003<DVD 0DGGH\u0003\u001a $OWÕQGD\u0003<DSÕ"
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "b0960e17651c",
@@ -6876,8 +7940,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7362",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 966"
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "db374f5bc58b",
@@ -6895,8 +7967,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7363",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: Sayı : 967"
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "0030b88ae44b",
@@ -6914,8 +7994,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/ADLI%20ECZACILIK%20TUZUGU.pdf",
   "text_method": "pypdf",
   "consolidated_through": "1992-09-30",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: 1 Merkezi Mevzuat Dairesi https://mevzuat.gov.ct.tr/ ADLİ ECZACILIK TÜZÜĞÜ [(4.04.1963 – R.G.241 – EK III – A.E.168 Sayılı Tüzük), (22.04.1982 – R.G.30 – EK III"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "0d82146e0817",
@@ -7021,8 +8109,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4363",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: ![logo: Republic of Northern Cyprus] KUZEY KIBRIS TÜRK CUMHURİYETİ RESMÎ GAZETE Sayı : 209 EK III 15 Aralık, 2006 TEBLİĞ"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "431fd20023e5",
@@ -7048,8 +8144,16 @@
   "cited_year": null,
   "history_class": "tarihce_yok",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "5e917deb6534",
@@ -7086,8 +8190,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/GUV_K_K_LIGI%20SAGLIK%20YETENEGI%20TUZUGU%20GUNCELLENMIS%20SEKLI%20%282025%29_1.pdf",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ası ya da fonksiyon bakımından yok hükmünde olması. (Bu fıkra Hava Kuvvetleri Komutanlığı uçucuları için, bu Tüzüğün 86’ncı maddesinin (1)’i"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "41ebcd62e6e0",
@@ -7139,8 +8251,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Kamu%20gorevlileri%20Performans%20Degerlendirme%20Tuzugu%20Birlestirilmis.pdf",
   "text_method": "pypdf",
   "consolidated_through": "2016-02-26",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «9. (1) Kamu görevlisi ve Birinci Değerlendirme Amiri arasında kamu görevlisinin görev ve»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "efd145426024",
@@ -7185,8 +8305,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4113",
   "text_method": "python-docx",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Kısa İsim 1. Bu Tüzük “1955 Tereke İdare Tüzüğü” olarak isimlendirilir. R.G. Ek. III 6.1.1955 A.E. 1 R.G. Ek. III 18.12."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "400c19b23874",
@@ -7204,8 +8332,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Yabanclarn%20Calsma%20Izinleri%20Tuzugu%20%2806_10_2026.pdf",
   "text_method": "pdftotext-layout",
   "consolidated_through": "2026-10-06",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: YABANCILARIN ÇALIŞMA İZİNLERİ TÜZÜĞÜ (26.2.2007 – R.G.36 – EK III – A.E. 140 Sayılı Tüzüğün, (18.1.2008 – R.G.13 – EK II"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "0df6e5a346ba",
@@ -7223,7 +8359,15 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Yar%20Bagmsz%20Hayata%20Gecis%20Evleri%20Tuzugu.pdf",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@73681ac4ea",
+    "date": "2026-12-11",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  }
 ]
