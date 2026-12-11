@@ -124,6 +124,62 @@ DECIDE `en uzun hastalık izni ayı` IS
      THEN `temel süre` TIMES 2
      ELSE `temel süre`
 
+
+§§ `Madde 106(1) — Yılda en az on beş gün izin: yükümlülük olarak`
+
+-- (1) "İzin, her kamu görevlisinin hakkıdır ve her kamu görevlisi yılda en az on beş gün
+-- izin kullanmak zorundadır. Bağlı bulunduğu kurum, bu hakkın kullanılmasını sağlamak
+-- amacıyla gerekli düzenlemeyi yapmakla yükümlüdür."
+-- (5) izin "tümüyle bir defada veya ayrı ayrı dönemlerde" kullanılabilir; (8) "yıl, takvim
+-- yılını anlatır". Zaman çizelgesi gün: 0 = 1 Ocak, 365 = yıl sonu.
+
+DECLARE `taraf` IS ONE OF
+  `kamu görevlisi`
+  `kurum`
+
+DECLARE `eylem` IS ONE OF
+  `izin kullanır` HAS `gün sayısı` IS A NUMBER, `yılın günü` IS A NUMBER
+  `izin kullanımını düzenler`
+
+`takvim yılı` MEANS 365
+
+-- Kalan gün bitene kadar her izin kullanımı yükümlülüğü azaltır; yıl sonu geçerse ihlal.
+GIVEN `kalan gün` IS A NUMBER, `şimdi` IS A NUMBER
+GIVETH A DEONTIC `taraf` `eylem`
+`en az on beş gün izin kullanma` MEANS
+  IF `kalan gün` AT MOST 0
+  THEN FULFILLED
+  ELSE
+    PARTY  `kamu görevlisi`
+    MUST   `izin kullanır` g t PROVIDED g ABOVE 0
+    WITHIN `takvim yılı` MINUS `şimdi`
+    HENCE  `en az on beş gün izin kullanma` (`kalan gün` MINUS g) t
+    LEST   BREACH BY `kamu görevlisi` BECAUSE "m.106(1): takvim yılında en az on beş gün izin kullanılmadı"
+
+GIVETH A DEONTIC `taraf` `eylem`
+`m.106(1) yükümlülükleri` MEANS
+     (PARTY  `kurum`
+      MUST   `izin kullanımını düzenler`
+      WITHIN `takvim yılı`
+      LEST   BREACH BY `kurum` BECAUSE "m.106(1): kurum, izin hakkının kullanılması için gerekli düzenlemeyi yapmadı")
+  RAND
+     `en az on beş gün izin kullanma` `yılda en az kullanılacak izin` 0
+
+-- Yıl içinde göreve başlayan: m.106(2)'ye göre ayda 2,5 gün kazanır; Ekim'de başlayan yıl
+-- sonuna kadar 15 gün kazanamaz, yine de (1) "yılda en az on beş gün" diyor. Yasa bu durumu
+-- düzenlemiyor; kural cevap vermek yerine gerekçesini söyler.
+`ilk yıl yetmeyen izin` MEANS
+  REFUSE "m.106(1) yılda en az 15 gün izin kullanılmasını istiyor, m.106(2)'ye göre bu yıl kazanılan izin 15 günden az; yasa bu durumda ne kadar izin kullanılacağını söylemiyor."
+
+@export Kamu Görevlileri Yasası (7/1979) m.106(1) uyarınca bir kamu görevlisinin bu takvim yılında en az kaç gün izin kullanmak zorunda olduğunu verir (yıl içinde kazanılan izin 15 günden azsa yasanın bunu düzenlemediğini söyler).
+GIVEN `bu yıl kazanılan izin` IS A NUMBER @desc m.106(2) uyarınca bu takvim yılında kazanılan yıllık izin günü (önceki yıllardan devreden hariç)
+      `devreden izin`         IS A NUMBER @desc Önceki yıllardan biriktirilip bu yıla devreden izin günü
+GIVETH A NUMBER
+DECIDE `yıl içinde en az kullanılacak izin` IS
+  IF `bu yıl kazanılan izin` PLUS `devreden izin` AT LEAST `yılda en az kullanılacak izin`
+  THEN `yılda en az kullanılacak izin`
+  ELSE `ilk yıl yetmeyen izin`
+
 § `Örnekler`
 
 #ASSERT `aylık izin kazancı` 12 EQUALS 2.5
@@ -141,3 +197,20 @@ DECIDE `en uzun hastalık izni ayı` IS
 #ASSERT `en uzun hastalık izni ayı` 100 FALSE TRUE EQUALS 24
 #ASSERT `en uzun hastalık izni ayı` 10 TRUE FALSE EQUALS 24
 #EVAL `biriktirilebilen izin` 30 70 20
+#ASSERT `yıl içinde en az kullanılacak izin` 42 0 EQUALS 15
+#ASSERT `yıl içinde en az kullanılacak izin` 7.5 10 EQUALS 15
+#ASSERT REFUSED `yıl içinde en az kullanılacak izin` 7.5 0
+
+-- İki parça izin (5 + 10 gün), kurum düzenlemiş: yükümlülük yerine gelir.
+#ASSERT EVALTRACE `m.106(1) yükümlülükleri` 0 (LIST EVENT `kurum` `izin kullanımını düzenler` 10, EVENT `kamu görevlisi` (`izin kullanır` 5 100) 100, EVENT `kamu görevlisi` (`izin kullanır` 10 200) 200) EQUALS FULFILLED
+
+-- Yıl boyunca yalnızca 5 gün izin: yıl sonunda kamu görevlisi ihlalde.
+#TRACE `m.106(1) yükümlülükleri` AT 0 WITH
+  PARTY `kurum` DOES `izin kullanımını düzenler` AT 10
+  PARTY `kamu görevlisi` DOES `izin kullanır` 5 100 AT 100
+  WAITUNTIL 366
+
+-- Görevli 20 gün kullanmış ama kurum düzenleme yapmamış: ihlal kurumda.
+#TRACE `m.106(1) yükümlülükleri` AT 0 WITH
+  PARTY `kamu görevlisi` DOES `izin kullanır` 20 50 AT 50
+  WAITUNTIL 366
