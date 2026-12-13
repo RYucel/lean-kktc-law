@@ -311,6 +311,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a gereğince iktisabı sebebiyle ödenecek olan tazminattan bir menfaat talebinde bulunan her hangi bir şahsı ve bu Yasanın 11’inci maddesinin "
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı."
    }
   ],
   "verdict": "belirsiz"
@@ -390,6 +397,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: nlardan doçent olanlara ayrıca bir yıl olmak üzere toplam üç yıl kıdem verilir. (B)Yukarıdaki (A) bendi ile bu Yasanın 56A maddesindeki kıde"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Bulunan '56A.' eşleşmeleri cetvel satırı («56A.Bilgisayar Operatörü …»), madde başı değil; 56A maddesi bulunamadı."
    }
   ],
   "verdict": "belirsiz"
@@ -458,6 +472,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: 56. (1) Yukarıdaki 55’inci maddede öngörülen koşulları yerine getirmiş olan sigortalıların malullük aylığı, bu Yasanın 62B maddesi kuralları"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (62B; 62 A bulunuyor)"
    }
   ],
   "verdict": "belirsiz"
@@ -526,6 +547,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (61A)"
    }
   ],
   "verdict": "belirsiz"
@@ -553,6 +581,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (61A)"
    }
   ],
   "verdict": "belirsiz"
@@ -771,9 +806,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî metin: «… özel uygulama ve tüzük yapma yetkisi 62,9/1981 154. l49. maddenin (4). (5)…»; 154. madde var."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "fa81ae22e88f",
@@ -977,9 +1019,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: [9,51/2002] Ancak söz konusu kitaplar Daire Müdürlüğünün uygun görmesi halinde Çalışma Dairesi personeline ve bu Yasanın 9 A Maddesinde beli"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî metnin dizininde: «Madde 9A. Resmi Devlet Kuruluşlarının Harç Bağışıklığı»; madde var, ayrılmamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "2c4b046573eb",
@@ -1162,9 +1211,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ıyabilen belli bir güzergahta düzenli olarak (tarifeli) sefer yapan motorlu bir aracı anlatır. “İzin Kurulu”, bu Yasanın 4’üncü maddesi ile "
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî metin: «İzin Kurulunun Oluşumu 14/2014 4. (1) Bakanlar Kurulu…» ve dizinde «Madde 4: İzin Kurulunun Oluşumu»; madde var, ayrılmamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "d3cf2a41dd0f",
@@ -1230,9 +1286,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: erhangi birini işleyip Belgesinin mahkum olan işletme sahibinin suç sayılan eylemi yinelemesi İptali halinde bu Yasanın 17’nci maddesinde ön"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî metnin dizininde: «Madde 17. Suç ve Cezalar»; madde var, ayrılmamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "94a95d88907b",
@@ -1509,6 +1572,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (60/1994)"
    }
   ],
   "verdict": "belirsiz"
@@ -1536,6 +1606,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (60/1994)"
    }
   ],
   "verdict": "belirsiz"
@@ -1604,6 +1681,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a külliyetli miktarda eski eser bulunduğu saptananlara, bu Yasanın miktarda eski eser bulunduğu saptananlara, bu Yasanın 6’ıncı maddesinin ("
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (60/1994: 5, 8, 11. maddeler de önceki turda aynı durumdaydı; resmî kopyanın madde biçimine elle bakılmalı)"
    }
   ],
   "verdict": "belirsiz"
@@ -1859,6 +1943,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almad»"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî metin: «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almadıkça…»; 3. madde var."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1968,6 +2059,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Küçük *49.(1) Ölümü üzerine kısıtlı varisler bırakan ölen bir kişinin malının değeri tere»"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî metnin dizininde: «49. Küçük terekeler»; metinde de «49. madde uyarınca bir emir»; madde var, ayrılmamış."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2200,6 +2298,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Çek 73 B. (1) Çek karneleri bankalarca basılır veya bastırılır. Karnelerinin Basılması 2»"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî metin: «Çek Karnelerinin Basılması 73 B. (1) Çek karneleri bankalarca basılır…»; yeni bölücüde de ayrılmamış."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3633,9 +3738,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Değişiklik tüzüğü; esas metin tuzuk-104-2008'de madde var: «20- Kesme ve iptal işlemleri 20.1- …»; '20-' biçimi ayrılmamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "762eb5f1931c",
@@ -3890,9 +4002,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: altında olamaz. Teminatların, alacağın tamamını karşılayacak düzeyde olup olmadığı belirlenirken, öncelikle bu Tebliğ 6 ncı maddesinde belir"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Taranmış resmî metin: «6- 1. Özel Karşılık: Bu Tebliğde belirtilen hususlar…»; '6-' biçimli madde hâlâ ayrılmıyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "50d1174a0814",
@@ -3917,6 +4036,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Yeni bulgu (bölücü değişikliği sonrası). Atıf resmî metinde var («Bu Tebliğ 4 üncü maddesine göre»); tebliğin maddeleri '6-' biçiminde, '4-' başı OCR metninde bulunamadı; bulunan «4. Banka tarafından…» bir alt bent."
    }
   ],
   "verdict": "belirsiz"
@@ -4807,9 +4933,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 549 BELEDiYELER Y ASASI (51/1995 , 33 /200 l, 2/2003 , 9/2006, 40/2007, 14/2008, 2/2009, 91/2009, 3/2013 , 33/201"
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî başlıkta dayanak açık: «BELEDİYELER YASASI (51/1995, …) Madde 95 ve 133 Altında Yapılan Tüzük»; 51/1995 katalogda var (yasa-51-1995). Metin katmanı kodlaması bozuk ('Say1h', 'Altmda')."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "6f542d9076aa",
@@ -4834,6 +4967,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 570 ÖZÜRLÜLERİ KORUMA, REHABİLİTE VE İSTİHDAM YASASI 64/1993 ve 51/1994 Madde 6 (7) (C) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kuru"
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî başlıkta dayanak açık: «ÖZÜRLÜLERİ KORUMA, REHABİLİTE VE İSTİHDAM YASASI 64/1993 ve 51/1994 Madde 6 (7) (G) Altında Yapılan Tüzük»; 64/1993 katalogda var (yasa-64-1993, bugünkü adı 'Engellileri…'), eşleştirilememiş."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4943,9 +5083,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: dürülemez ve yakalanamaz. (4) Yukındaki (1)’inci fıkra da öngörülen süreler dışında II. İnce Av ile ilgili; Bu Tüzüğün 6’ncı maddesinde beli"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Taranmış resmî PDF: kenar düzeni «İkinci İnce Av 6. Günleri … Kapalı Mevsim 7. Av Bölgeleri 8.»; 6. madde var."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "a0204787a033",
@@ -5129,6 +5276,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: rı Bursu\", bu Tüzüğün 11 \"inci maddesi uyarınca \"başarılı öğrencilere verilen bursu anlatır. \"Burs Encümeni\", bu Tüzüğün 25'inci maddesi ile"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (pdftotext)"
    }
   ],
   "verdict": "belirsiz"
@@ -5534,6 +5688,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ıt defteri tutmakta serbesttir. Bilgi ve İstatistik Verme | 50. (1) | Her otel müdürü veya işletme sahibi, bu Tüzüğün 49'uncu maddesinde bel"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Atıf resmî metinde var (Tesseract, 35 sayfa): «bu Tüzüğün 49'uncu maddesinde belirtilen … Kayıt Formlarını»; tablo düzenli OCR'da 49. madde başı bulunamadı."
    }
   ],
   "verdict": "belirsiz"
@@ -5848,6 +6009,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Tefsir 2. Bu Tüzük, Özel Veteriner Hekimlerin Yetkilendirilmesi Tüzüğü olarak isimlendirilir. BİRİNCİ KISIM Genel Kurall"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî dosya R.G. sayfasından «Kısa İsim 1.» ile başlıyor; dayanak satırı alıntıda görünmüyor."
    }
   ],
   "verdict": "belirsiz"
@@ -5992,6 +6160,13 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 858 Sayı : 859 1962 ZORLA MAL iKTiSABI YASASI (15/62 Say1h Yasa) Madde 4 Geregince Kamula~hrma ihban Bu ihbardaki cetvelde tarif edilen ta§mmaz mallar As"
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "API'deki resmî dosya başka bir belge: başlık Telekomünikasyon Hizmetleri Ücretleri Tüzüğü (859) ama pdf_url'deki dosya «Sayı : 858 … ZORLA MAL İKTİSABI YASASI … Kamulaştırma İhbarı». Katalog yanlış dosyaya bağlı."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -6185,9 +6360,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 919 FAKTORİNG YASASI (52/2007) Madde 16(2) altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 52/2007 sayılı Faktoring Yasası’nın 16(2) maddesi "
+   },
+   {
+    "verdict": "kulliyat_eksik",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-13",
+    "note": "Resmî başlıkta dayanak açık: «FAKTORİNG YASASI (52/2007) Madde 16(2) altında Tüzük»; 52/2007 katalogda yok."
    }
   ],
-  "verdict": "cikarici_hatasi"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "df787d6b6131",
