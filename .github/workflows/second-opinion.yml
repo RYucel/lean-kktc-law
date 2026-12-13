@@ -66,3 +66,5 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "Doğrulama: ${{ inputs.provider }} ikinci karar ($(basename '${{ steps.q.outputs.queue }}'))"
           git pull --rebase -q origin main && git push -q origin HEAD:main
+          # GITHUB_TOKEN ile yapılan push build'i tetiklemez; elle başlatılır (sample ile aynı)
+          gh workflow run build.yml -f force=true
