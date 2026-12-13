@@ -304,8 +304,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=965",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a gereğince iktisabı sebebiyle ödenecek olan tazminattan bir menfaat talebinde bulunan her hangi bir şahsı ve bu Yasanın 11’inci maddesinin "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "8da198b551e4",
@@ -375,8 +383,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=242",
   "text_method": null,
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: nlardan doçent olanlara ayrıca bir yıl olmak üzere toplam üç yıl kıdem verilir. (B)Yukarıdaki (A) bendi ile bu Yasanın 56A maddesindeki kıde"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "79a4ade5cce4",
@@ -435,8 +451,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: 56. (1) Yukarıdaki 55’inci maddede öngörülen koşulları yerine getirmiş olan sigortalıların malullük aylığı, bu Yasanın 62B maddesi kuralları"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "b9e4c4870c00",
@@ -495,8 +519,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "14c4b9116ebe",
@@ -514,8 +546,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "340c5fcd4227",
@@ -724,8 +764,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
   "text_method": null,
   "consolidated_through": "5/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "fa81ae22e88f",
@@ -861,8 +909,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/20-2022%20Organize%20Sanayi%20Bolgeleri%20Yasas.pdf",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: erini ve Küçük Esnaf Sanayi Bölgelerini anlatır. “Organize Sanayi Bölgeleri Komisyonu” veya “OSB Komisyonu”, bu Yasanın 9’uncu maddesine gör"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "4d4faad8ed0f",
@@ -914,8 +970,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=304",
   "text_method": null,
   "consolidated_through": "1/2026",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: [9,51/2002] Ancak söz konusu kitaplar Daire Müdürlüğünün uygun görmesi halinde Çalışma Dairesi personeline ve bu Yasanın 9 A Maddesinde beli"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "2c4b046573eb",
@@ -1091,8 +1155,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=579",
   "text_method": null,
   "consolidated_through": "10/2025",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ıyabilen belli bir güzergahta düzenli olarak (tarifeli) sefer yapan motorlu bir aracı anlatır. “İzin Kurulu”, bu Yasanın 4’üncü maddesi ile "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "d3cf2a41dd0f",
@@ -1151,8 +1223,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=809",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: erhangi birini işleyip Belgesinin mahkum olan işletme sahibinin suç sayılan eylemi yinelemesi İptali halinde bu Yasanın 17’nci maddesinde ön"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "94a95d88907b",
@@ -1422,8 +1502,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=201",
   "text_method": "soffice",
   "consolidated_through": "14/2017",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "21d7855da3e0",
@@ -1441,8 +1529,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=201",
   "text_method": "soffice",
   "consolidated_through": "14/2017",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "5a9f148cb830",
@@ -1501,8 +1597,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=201",
   "text_method": "soffice",
   "consolidated_through": "14/2017",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a külliyetli miktarda eski eser bulunduğu saptananlara, bu Yasanın miktarda eski eser bulunduğu saptananlara, bu Yasanın 6’ıncı maddesinin ("
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f2cfb4a828ae",
@@ -1748,8 +1852,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=565",
   "text_method": "soffice",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almad»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "88542c19501c",
@@ -1849,8 +1961,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=788",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Küçük *49.(1) Ölümü üzerine kısıtlı varisler bırakan ölen bir kişinin malının değeri tere»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "b4314b4ea7e4",
@@ -2073,8 +2193,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=641",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "32/2024",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Çek 73 B. (1) Çek karneleri bankalarca basılır veya bastırılır. Karnelerinin Basılması 2»"
+   }
+  ],
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "3caf10001d64",
@@ -3498,8 +3626,16 @@
    "tuzuk-178-2009"
   ],
   "near_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "762eb5f1931c",
@@ -3747,8 +3883,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6648",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: altında olamaz. Teminatların, alacağın tamamını karşılayacak düzeyde olup olmadığı belirlenirken, öncelikle bu Tebliğ 6 ncı maddesinde belir"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "50d1174a0814",
@@ -3766,8 +3910,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6648",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "10d89942f2ef",
@@ -4648,8 +4800,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7503",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 549 BELEDiYELER Y ASASI (51/1995 , 33 /200 l, 2/2003 , 9/2006, 40/2007, 14/2008, 2/2009, 91/2009, 3/2013 , 33/201"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "6f542d9076aa",
@@ -4667,8 +4827,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4631",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 570 ÖZÜRLÜLERİ KORUMA, REHABİLİTE VE İSTİHDAM YASASI 64/1993 ve 51/1994 Madde 6 (7) (C) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kuru"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "6a3bc66e13ab",
@@ -4768,8 +4936,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4817",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: dürülemez ve yakalanamaz. (4) Yukındaki (1)’inci fıkra da öngörülen süreler dışında II. İnce Av ile ilgili; Bu Tüzüğün 6’ncı maddesinde beli"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "a0204787a033",
@@ -4946,8 +5122,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4348",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: rı Bursu\", bu Tüzüğün 11 \"inci maddesi uyarınca \"başarılı öğrencilere verilen bursu anlatır. \"Burs Encümeni\", bu Tüzüğün 25'inci maddesi ile"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "be568b38faf7",
@@ -5343,8 +5527,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4694",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ıt defteri tutmakta serbesttir. Bilgi ve İstatistik Verme | 50. (1) | Her otel müdürü veya işletme sahibi, bu Tüzüğün 49'uncu maddesinde bel"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "fdc75d797eb3",
@@ -5649,8 +5841,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6545",
   "text_method": "python-docx",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Tefsir 2. Bu Tüzük, Özel Veteriner Hekimlerin Yetkilendirilmesi Tüzüğü olarak isimlendirilir. BİRİNCİ KISIM Genel Kurall"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "19546399f7f4",
@@ -5785,8 +5985,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7399",
   "text_method": "pypdf",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 858 Sayı : 859 1962 ZORLA MAL iKTiSABI YASASI (15/62 Say1h Yasa) Madde 4 Geregince Kamula~hrma ihban Bu ihbardaki cetvelde tarif edilen ta§mmaz mallar As"
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "45e59b7a00cd",
@@ -5970,8 +6178,16 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4500",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı: 919 FAKTORİNG YASASI (52/2007) Madde 16(2) altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 52/2007 sayılı Faktoring Yasası’nın 16(2) maddesi "
+   }
+  ],
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "df787d6b6131",
@@ -6243,8 +6459,16 @@
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Genel%20Tarm%20Sigortas%20Fonu%20Bitkisel%20Uretim%20Zorunlu%20Sigorta%20Tuzugu27_08_26.pdf",
   "text_method": "pypdf",
   "consolidated_through": "2026-08-27",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@161cf202c7",
+    "date": "2026-12-13",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: tahıl arazilerindeki zararlara tazminat ödenmez. Tahıl ve baklagillerde tazminat hesaplamasında ve ödemesinde bu Tüzüğün 14 'üncü maddesinin"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "e68e1e848a58",
