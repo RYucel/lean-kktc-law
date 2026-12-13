@@ -318,6 +318,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı."
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Resmî alıntılarda yalnızca 2. maddedeki «bu Yasanın 11'inci maddesinin hükümleri gereğince» atfı görülmekte olup, belgenin devamında 11. maddenin bulunup bulunmadığını doğrulamak için verilen alıntılar yetersizdir."
    }
   ],
   "verdict": "belirsiz"
@@ -404,6 +411,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Bulunan '56A.' eşleşmeleri cetvel satırı («56A.Bilgisayar Operatörü …»), madde başı değil; 56A maddesi bulunamadı."
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Metinde «bu Yasanın 56A maddesindeki» atfı mevcuttur. Aday listesinde görülen «56A.Bilgisayar Operatörü...» ifadesi kadro/hizmet şemasına ait göründüğünden, 56A maddesinin esas metinde bulunup bulunmadığı sunulan alıntılardan kesin olarak anlaşılamamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -479,6 +493,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (62B; 62 A bulunuyor)"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Alıntıda «bu Yasanın 62B maddesi kuralları çerçevesinde hesaplanır» atfı yer almaktadır; ancak sunulan kesitlerde 62B maddesinin resmî metinde bulunup bulunmadığını doğrulamak için yeterli alıntı yer almamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -554,9 +575,16 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (61A)"
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Araç metni yanlış okumuştur. Resmî metin bağlamında «Bu Yasanın 55'inci maddesinin (2)'nci fıkrasına göre» ifadesi yer almakta olup 61A maddesine bir atıf bulunmamaktadır."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "14c4b9116ebe",
@@ -588,6 +616,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (61A)"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Alıntıda yalnızca 62A maddesindeki «Bu Yasanın 61A maddesinin (1)'inci fıkrasına göre» atfı yer almakta olup, 61A maddesinin resmî metinde bulunup bulunmadığını veya bir bölme hatası olup olmadığını doğrulamak için yeterli alıntı verilmemiştir."
    }
   ],
   "verdict": "belirsiz"
@@ -813,6 +848,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî metin: «… özel uygulama ve tüzük yapma yetkisi 62,9/1981 154. l49. maddenin (4). (5)…»; 154. madde var."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 154'üncü madde resmî metinde «Doğmuş haklara göre özel uygulama ve tüzük yapma yetkisi 62,9/1981 154.» başlığı altında bulunmaktadır. Aracın maddeyi tespit edip ayıramamasından dolayı hata üretilmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1026,6 +1068,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî metnin dizininde: «Madde 9A. Resmi Devlet Kuruluşlarının Harç Bağışıklığı»; madde var, ayrılmamış."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 9A maddesi resmî metin adaylarında «Madde 9A. Resmi Devlet Kuruluşlarının Harç Bağışıklığı.» başlığıyla mevcut olduğundan, araç maddeyi ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1218,6 +1267,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî metin: «İzin Kurulunun Oluşumu 14/2014 4. (1) Bakanlar Kurulu…» ve dizinde «Madde 4: İzin Kurulunun Oluşumu»; madde var, ayrılmamış."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 4'üncü madde resmî metinde «4. (1) Bakanlar Kurulu, Bu Yasa amaçları doğrultusunda…» şeklinde mevcut olup araç tarafından ayrıştırılamamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1293,6 +1349,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî metnin dizininde: «Madde 17. Suç ve Cezalar»; madde var, ayrılmamış."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 17'nci madde resmî metinde «Madde 17. Suç ve Cezalar» şeklinde yer almaktadır, ancak otomatik denetim aracı maddeyi ayıramadığı için bulgu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1579,6 +1642,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (60/1994)"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 13'üncü maddenin resmî metinde yer alıp almadığını veya bölme hatasından mı kaynaklandığını tespit etmek için verilen alıntılar yetersizdir («Bu Yasanın 13'üncü maddesinin kurallarına...»)."
    }
   ],
   "verdict": "belirsiz"
@@ -1613,6 +1683,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (60/1994)"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Sunulan alıntıda «Bu Yasanın 15'inci maddesinin kurallarına» atfı yer almaktadır; ancak resmî metin alıntılarında 15'inci maddenin bulunup bulunmadığını veya bölme hatası olup olmadığını teyit edecek hedef madde alıntısı verilmediğinden karar verilememektedir."
    }
   ],
   "verdict": "belirsiz"
@@ -1688,6 +1765,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (60/1994: 5, 8, 11. maddeler de önceki turda aynı durumdaydı; resmî kopyanın madde biçimine elle bakılmalı)"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Alıntılarda hedef 6. maddenin belgede yer alıp almadığını veya bölme hatası olup olmadığını teyit edecek yeterli metin/dizin parçası bulunmamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -1950,6 +2034,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî metin: «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almadıkça…»; 3. madde var."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 3. madde resmî metinde «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almadıkça...» şeklinde mevcuttur. Aracın maddeyi bölememesinden kaynaklanan bir bölme hatasıdır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2066,6 +2157,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî metnin dizininde: «49. Küçük terekeler»; metinde de «49. madde uyarınca bir emir»; madde var, ayrılmamış."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 49. madde resmî metinde «49. Küçük terekeler» başlığıyla mevcuttur; ancak araç maddeyi ayrıştıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2305,6 +2403,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî metin: «Çek Karnelerinin Basılması 73 B. (1) Çek karneleri bankalarca basılır…»; yeni bölücüde de ayrılmamış."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 73B maddesi resmî metinde «Çek Karnelerinin Basılması 73 B. (1) Çek karneleri bankalarca basılır...» şeklinde mevcuttur ancak araç maddeyi ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3745,6 +3850,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Değişiklik tüzüğü; esas metin tuzuk-104-2008'de madde var: «20- Kesme ve iptal işlemleri 20.1- …»; '20-' biçimi ayrılmamış."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Hedef belgede 20. madde «20- Kesme ve iptal işlemleri» biçiminde mevcut olmasına rağmen araç maddeyi doğru ayıramamış ve eksik olarak değerlendirmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -4009,6 +4121,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Taranmış resmî metin: «6- 1. Özel Karşılık: Bu Tebliğde belirtilen hususlar…»; '6-' biçimli madde hâlâ ayrılmıyor."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 6. madde resmî metin alıntısında «6- 1. Özel Karşılık: Bu Tebliğde belirtilen» biçiminde yer almaktadır. Hedef madde metinde bulunmasına rağmen araç ayrıştırma hatası nedeniyle maddeyi tespit edememiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -4043,9 +4162,16 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Yeni bulgu (bölücü değişikliği sonrası). Atıf resmî metinde var («Bu Tebliğ 4 üncü maddesine göre»); tebliğin maddeleri '6-' biçiminde, '4-' başı OCR metninde bulunamadı; bulunan «4. Banka tarafından…» bir alt bent."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 4. madde resmî metinde «4. Banka tarafından, teminat tutarı dikkate alınmaksızın...» biçiminde yer almaktadır. Aracın maddeyi ayıramamasından kaynaklanan bir bölme hatası mevcuttur."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "10d89942f2ef",
@@ -4940,6 +5066,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî başlıkta dayanak açık: «BELEDİYELER YASASI (51/1995, …) Madde 95 ve 133 Altında Yapılan Tüzük»; 51/1995 katalogda var (yasa-51-1995). Metin katmanı kodlaması bozuk ('Say1h', 'Altmda')."
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Tüzüğün dayanak yasası resmî metnin başında «BELEDiYELER YASASI (51/1995... Madde 95 ve 133 Altmda Yaptlan Tiiziik» ifadesiyle açıkça yer almaktadır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4974,6 +5107,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî başlıkta dayanak açık: «ÖZÜRLÜLERİ KORUMA, REHABİLİTE VE İSTİHDAM YASASI 64/1993 ve 51/1994 Madde 6 (7) (G) Altında Yapılan Tüzük»; 64/1993 katalogda var (yasa-64-1993, bugünkü adı 'Engellileri…'), eşleştirilememiş."
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Tüzüğün dayanak yasası resmî metnin başında «ÖZÜRLÜLERİ KORUMA, REHABİLİTE VE İSTİHDAM YASASI 64/1993 ve 51/1994 Madde 6 (7) (G) Altında Yapılan Tüzük» ifadesiyle açıkça belirtilmiştir. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5090,6 +5230,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Taranmış resmî PDF: kenar düzeni «İkinci İnce Av 6. Günleri … Kapalı Mevsim 7. Av Bölgeleri 8.»; 6. madde var."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Atıf yapılan 6. madde resmî metin başlıklarında «İkinci İnce Av 6. Günleri» şeklinde yer almaktadır; ancak araç maddeyi doğru şekilde bölüp ayrıştıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -5283,6 +5430,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (pdftotext)"
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Sunulan alıntı yalnızca tanım metnini («...bu Tüzüğün 25'inci maddesi ile oluşturulan Encümeni anlatır...») içermekte olup belgenin genelinde 25. maddenin bulunup bulunmadığını doğrulamak için alıntılar yetersizdir."
    }
   ],
   "verdict": "belirsiz"
@@ -5695,6 +5849,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Atıf resmî metinde var (Tesseract, 35 sayfa): «bu Tüzüğün 49'uncu maddesinde belirtilen … Kayıt Formlarını»; tablo düzenli OCR'da 49. madde başı bulunamadı."
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Alıntıda 50. maddede «bu Tüzüğün 49'uncu maddesinde belirtilen» atfı görülmekle birlikte, sunulan metin parçalarında 49. maddenin resmî metinde var olup olmadığını veya bölme hatasından mı kaynaklandığını teyit edecek yeterli veri bulunmamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -6016,9 +6177,16 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî dosya R.G. sayfasından «Kısa İsim 1.» ile başlıyor; dayanak satırı alıntıda görünmüyor."
+   },
+   {
+    "verdict": "gercek_hata",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Resmî metnin girişinde Tüzüğün dayanağı olan Yasa belirtilmemiş, metin doğrudan «18 Şubat, 2021 Sayı : 81 (161) Kısa İsim 1.» ifadesiyle başlamıştır. Dayanak resmî metinde de yer almadığından bulgu gerçek bir hatadır."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "19546399f7f4",
@@ -6167,9 +6335,16 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "API'deki resmî dosya başka bir belge: başlık Telekomünikasyon Hizmetleri Ücretleri Tüzüğü (859) ama pdf_url'deki dosya «Sayı : 858 … ZORLA MAL İKTİSABI YASASI … Kamulaştırma İhbarı». Katalog yanlış dosyaya bağlı."
+   },
+   {
+    "verdict": "ocr_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Resmî metin alıntısında yoğun OCR ve karakter kodlama hataları («Kamula~hrma ihban», «ta§mmaz», «i9i§leri Bakanhg1'na») yer almakta ve Tüzük başlığı/metni alıntıda bulunmamaktadır. Bu nedenle sağlıklı bir değerlendirme yapılamamaktadır."
    }
   ],
-  "verdict": "cikarici_hatasi"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "45e59b7a00cd",
@@ -6367,6 +6542,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-13",
     "note": "Resmî başlıkta dayanak açık: «FAKTORİNG YASASI (52/2007) Madde 16(2) altında Tüzük»; 52/2007 katalogda yok."
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-13",
+    "note": "Resmî metinde dayanak yasa «FAKTORİNG YASASI (52/2007) Madde 16(2) altında Tüzük» ve «52/2007 sayılı Faktoring Yasası'nın 16(2) maddesi tahtında» ifadeleriyle açıkça belirtilmiştir. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "anlasmazlik"
