@@ -754,13 +754,13 @@ def d_yasa_45_1963 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:31", "yasa-fasil-113", Sec.s_yasa_fasil_113, "body:90", 88), ("body:84", "yasa-46-1963", Sec.s_yasa_46_1963, "body:2", 88), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
+    crossRefs := [("body:31", "yasa-fasil-113", Sec.s_yasa_fasil_113, "body:90", 88), ("body:84", "yasa-46-1963", Sec.s_yasa_46_1963, "body:2", 1), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
 
 theorem d_yasa_45_1963_internal_faults : internalFaults d_yasa_45_1963 = [] := by decide
 theorem d_yasa_45_1963_external_faults : externalFaults docIndex d_yasa_45_1963 = [] := by decide
 theorem d_yasa_45_1963_numbering : orderFaults d_yasa_45_1963 = [] := by decide
 theorem d_yasa_45_1963_repealed_refs : repealedRefs d_yasa_45_1963 = [] := by decide
-theorem d_yasa_45_1963_cross_faults : crossFaults d_yasa_45_1963 = [("body:84", "yasa-46-1963", "body:2")] := by decide
+theorem d_yasa_45_1963_cross_faults : crossFaults d_yasa_45_1963 = [] := by decide
 theorem d_yasa_45_1963_cross_repealed : crossRepealed d_yasa_45_1963 = [] := by decide
 
 /-- Güzel Sanatlarda Olağanüstü Yetenekli Çocukların Devlet Tarafından Yetiştirilmesi Yasası -/

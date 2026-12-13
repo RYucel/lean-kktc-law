@@ -17286,7 +17286,7 @@
    "type": "yasa",
    "in": 4,
    "out": 1,
-   "broken_in": 1
+   "broken_in": 0
   },
   {
    "id": "yasa-46-1977",
@@ -33434,7 +33434,7 @@
    "source": "yasa-45-1963",
    "target": "yasa-46-1963",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-45-1963",

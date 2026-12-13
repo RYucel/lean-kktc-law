@@ -637,7 +637,7 @@ theorem d_yasa_73_repealed_refs : repealedRefs d_yasa_73 = [] := by decide
 def d_yasa_73_1991 : Instr :=
   { id := "yasa-73-1991",
     sections := Sec.s_yasa_73_1991,
-    internalRefs := [("body:2", "body:33", 32), ("body:2", "body:33", 32), ("body:2", "body:8", 7), ("body:7", "body:6", 5), ("body:8", "body:9", 8), ("body:51", "body:138", 136), ("body:61", "body:41", 40), ("body:65", "body:53", 52), ("body:83", "body:17", 16), ("body:83", "body:18", 17), ("body:83", "body:16", 15), ("body:85", "body:102", 100), ("body:88", "body:16", 15), ("body:91", "body:88", 87), ("body:116", "body:39", 38), ("body:127", "body:125", 123), ("body:130", "body:53", 52), ("body:131", "body:53", 52), ("body:150", "body:39", 38), ("ek", "body:102", 100)],
+    internalRefs := [("body:2", "body:33", 32), ("body:2", "body:33", 32), ("body:2", "body:8", 7), ("body:7", "body:6", 5), ("body:8", "body:9", 8), ("body:51", "body:138", 137), ("body:61", "body:41", 40), ("body:65", "body:53", 52), ("body:83", "body:17", 16), ("body:83", "body:18", 17), ("body:83", "body:16", 15), ("body:85", "body:102", 101), ("body:88", "body:16", 15), ("body:91", "body:88", 87), ("body:116", "body:39", 38), ("body:127", "body:125", 124), ("body:130", "body:53", 52), ("body:131", "body:53", 52), ("body:150", "body:39", 38), ("ek", "body:102", 101)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:51", "yasa-7-1979", Sec.s_yasa_7_1979, "body:113", 115), ("body:138", "yasa-56-1987", Sec.s_yasa_56_1987, "body:16", 14), ("body:150", "yasa-7-1979", Sec.s_yasa_7_1979, "body:113", 115)] }

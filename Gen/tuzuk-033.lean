@@ -930,7 +930,7 @@ def d_tuzuk_73_2020 : Instr :=
     internalRefs := [("body:7", "body:5", 4), ("body:8", "body:5", 4), ("body:8", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-35-2008", 4398)],
-    crossRefs := [("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 23), ("body:8", "yasa-35-2008", Sec.s_yasa_35_2008, "body:46", 44), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:34", 32)] }
+    crossRefs := [("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 24), ("body:8", "yasa-35-2008", Sec.s_yasa_35_2008, "body:46", 45), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:34", 33)] }
 
 theorem d_tuzuk_73_2020_internal_faults : internalFaults d_tuzuk_73_2020 = [] := by decide
 theorem d_tuzuk_73_2020_external_faults : externalFaults docIndex d_tuzuk_73_2020 = [] := by decide

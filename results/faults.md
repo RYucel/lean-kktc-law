@@ -4,9 +4,9 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `47c875d38c78e06b…`, API derlemesi 2026-12-11T05:04:39Z
-- Generator: `f05f538117`, 61 shard
-- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53373, iç atıf: 5265, dış atıf: 347, dayanak atfı: 796
+- Girdi: `lean-input.db.gz` sha256 `c53962730c6b623a…`, API derlemesi 2026-12-13T06:42:01Z
+- Generator: `16cd7b0799`, 61 shard
+- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53454, iç atıf: 5265, dış atıf: 347, dayanak atfı: 812
 - Maddelere bölünemeyen belge: 255; atlanan: metin_yok 236, mukerrer_belge 92
 
 ## Bulgular
@@ -16,12 +16,12 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 42 | 41 | %5–34 |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 41 | 40 | %5–35 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 2 | 2 | %0–100 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 12 | 12 | %8–42 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 67 | 46 | %2–44 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 66 | 44 | %2–41 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
-| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 59 | 54 | %0–11 |
+| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 54 | 49 | %0–8 |
 
 ## Kırık yasalar arası atıfların tarihçesi
 
@@ -36,7 +36,7 @@ koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
 | `degisiklikle_kaldirildi` | Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı | 2 |
 | `hedef_atiftan_yeni` | Atıf yapan metin hedef yasadan eski; atıf yerine geçilen eski yasaya yazılmış | 1 |
 | `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 14 |
-| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 11 |
+| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 10 |
 
 Komşu madde notuna göre en olası bağ koparan değişiklikler:
 

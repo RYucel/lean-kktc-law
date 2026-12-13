@@ -925,12 +925,12 @@ theorem d_yasa_30_2002_cross_repealed : crossRepealed d_yasa_30_2002 = [] := by 
 def d_yasa_30_2026 : Instr :=
   { id := "yasa-30-2026",
     sections := Sec.s_yasa_30_2026,
-    internalRefs := [("body:4", "body:8", 6), ("body:7", "body:5", 11)],
+    internalRefs := [("body:5", "body:8", 7), ("body:7", "body:5", 4)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
 
-theorem d_yasa_30_2026_internal_faults : internalFaults d_yasa_30_2026 = [("body:7", "body:5")] := by decide
+theorem d_yasa_30_2026_internal_faults : internalFaults d_yasa_30_2026 = [] := by decide
 theorem d_yasa_30_2026_external_faults : externalFaults docIndex d_yasa_30_2026 = [] := by decide
 theorem d_yasa_30_2026_numbering : orderFaults d_yasa_30_2026 = [] := by decide
 theorem d_yasa_30_2026_repealed_refs : repealedRefs d_yasa_30_2026 = [] := by decide

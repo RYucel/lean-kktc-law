@@ -1023,7 +1023,7 @@ def d_tuzuk_774_2023 : Instr :=
     internalRefs := [("body:2", "body:8", 7), ("body:5", "body:6", 5), ("body:5", "body:8", 7), ("body:12", "body:9", 8), ("body:16", "body:17", 16), ("body:22", "body:9", 8), ("body:22", "body:9", 8)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-35-2008", 4398)],
-    crossRefs := [("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 23), ("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:6", 5), ("body:9", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 23), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 42)] }
+    crossRefs := [("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 24), ("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:6", 5), ("body:9", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 24), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:44", 43)] }
 
 theorem d_tuzuk_774_2023_internal_faults : internalFaults d_tuzuk_774_2023 = [] := by decide
 theorem d_tuzuk_774_2023_external_faults : externalFaults docIndex d_tuzuk_774_2023 = [] := by decide

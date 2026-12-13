@@ -680,12 +680,12 @@ def d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu : Instr :=
     sections := Sec.s_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [("baslik", "yasa-60-1990", 4696)],
     crossRefs := [("body:11", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:152", 151), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
 
 theorem d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu_internal_faults : internalFaults d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu = [] := by decide
 theorem d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu_external_faults : externalFaults docIndex d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu = [] := by decide
-theorem d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu = [("baslik", "")] := by decide
+theorem d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu = [] := by decide
 theorem d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu_numbering : orderFaults d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu = [] := by decide
 theorem d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu_repealed_refs : repealedRefs d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu = [] := by decide
 theorem d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu_cross_faults : crossFaults d_tuzuk_1997_yuksek_idare_mahkemesi_tuzugu = [] := by decide
@@ -778,7 +778,7 @@ def d_tuzuk_20_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-16-1976", Sec.s_yasa_16_1976, "body:154", 159)] }
+    crossRefs := [("baslangic", "yasa-16-1976", Sec.s_yasa_16_1976, "body:154", 160)] }
 
 theorem d_tuzuk_20_2015_internal_faults : internalFaults d_tuzuk_20_2015 = [] := by decide
 theorem d_tuzuk_20_2015_external_faults : externalFaults docIndex d_tuzuk_20_2015 = [] := by decide

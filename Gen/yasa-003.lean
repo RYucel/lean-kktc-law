@@ -631,7 +631,7 @@ theorem d_yasa_19_repealed_refs : repealedRefs d_yasa_19 = [] := by decide
 def d_yasa_19_1963 : Instr :=
   { id := "yasa-19-1963",
     sections := Sec.s_yasa_19_1963,
-    internalRefs := [("body:18", "body:64", 59), ("body:34", "body:20", 18), ("body:34", "body:20", 18), ("body:34", "body:32", 29), ("body:34", "body:20", 18), ("body:35", "body:20", 18), ("body:52", "body:13", 12), ("body:55", "body:9", 8), ("body:65", "body:26", 23)],
+    internalRefs := [("body:18", "body:64", 60), ("body:34", "body:20", 18), ("body:34", "body:20", 18), ("body:34", "body:32", 29), ("body:34", "body:20", 18), ("body:35", "body:20", 18), ("body:52", "body:13", 12), ("body:55", "body:9", 8), ("body:65", "body:26", 23)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }

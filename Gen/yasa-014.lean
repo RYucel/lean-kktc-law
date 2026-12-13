@@ -389,7 +389,7 @@ theorem d_yasa_fasil_268_cross_repealed : crossRepealed d_yasa_fasil_268 = [] :=
 def d_yasa_fasil_270 : Instr :=
   { id := "yasa-fasil-270",
     sections := Sec.s_yasa_fasil_270,
-    internalRefs := [("body:39", "body:22", 20)],
+    internalRefs := [("body:39", "body:22", 21)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:47", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:5", 5)] }
@@ -620,7 +620,7 @@ def d_yasa_fasil_292 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:10", "yasa-46-1963", Sec.s_yasa_46_1963, "body:112", 87), ("body:11", "yasa-46-1963", Sec.s_yasa_46_1963, "body:112", 87)] }
+    crossRefs := [("body:10", "yasa-46-1963", Sec.s_yasa_46_1963, "body:112", 110), ("body:11", "yasa-46-1963", Sec.s_yasa_46_1963, "body:112", 110)] }
 
 theorem d_yasa_fasil_292_internal_faults : internalFaults d_yasa_fasil_292 = [] := by decide
 theorem d_yasa_fasil_292_external_faults : externalFaults docIndex d_yasa_fasil_292 = [] := by decide

@@ -13,7 +13,7 @@ open KKTCLaw
 def d_yasa_fasil_352 : Instr :=
   { id := "yasa-fasil-352",
     sections := Sec.s_yasa_fasil_352,
-    internalRefs := [("body:45", "body:64", 59)],
+    internalRefs := [("body:45", "body:64", 61)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:2", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:4", 3), ("body:40", "yasa-fasil-154", Sec.s_yasa_fasil_154, "body:183", 187), ("body:45", "yasa-fasil-157", Sec.s_yasa_fasil_157, "body:14", 13)] }

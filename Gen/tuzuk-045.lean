@@ -404,12 +404,12 @@ def d_tuzuk_tereke_idare_tuzugu : Instr :=
     sections := Sec.s_tuzuk_tereke_idare_tuzugu,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [("baslik", "yasa-fasil-189", 4897)],
     crossRefs := [] }
 
 theorem d_tuzuk_tereke_idare_tuzugu_internal_faults : internalFaults d_tuzuk_tereke_idare_tuzugu = [] := by decide
 theorem d_tuzuk_tereke_idare_tuzugu_external_faults : externalFaults docIndex d_tuzuk_tereke_idare_tuzugu = [] := by decide
-theorem d_tuzuk_tereke_idare_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_tereke_idare_tuzugu = [("baslik", "")] := by decide
+theorem d_tuzuk_tereke_idare_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_tereke_idare_tuzugu = [] := by decide
 theorem d_tuzuk_tereke_idare_tuzugu_numbering : orderFaults d_tuzuk_tereke_idare_tuzugu = [] := by decide
 theorem d_tuzuk_tereke_idare_tuzugu_repealed_refs : repealedRefs d_tuzuk_tereke_idare_tuzugu = [] := by decide
 
@@ -500,12 +500,12 @@ def d_tuzuk_yabancilarin_calisma_izinleri_tuzugu : Instr :=
     sections := Sec.s_tuzuk_yabancilarin_calisma_izinleri_tuzugu,
     internalRefs := [("body:9", "body:37", 36), ("body:13", "body:8", 7), ("body:13", "body:37", 36), ("body:16", "body:37", 36), ("body:17", "body:12", 11), ("body:17", "body:37", 36), ("body:17", "body:37", 36), ("body:19", "body:37", 36), ("body:22", "body:37", 36), ("body:25", "body:21", 20), ("body:25", "body:37", 36), ("body:27", "body:37", 36), ("body:27", "body:37", 36), ("body:29", "body:37", 36), ("body:30", "body:15", 14), ("body:34", "body:37", 36)],
     externalRefs := [("baslangic", "yasa-63-2006", 4726)],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [("baslik", "yasa-63-2006", 4726)],
     crossRefs := [("baslangic", "yasa-63-2006", Sec.s_yasa_63_2006, "body:23", 23), ("body:32", "yasa-63-2006", Sec.s_yasa_63_2006, "body:7", 7), ("baslangic", "yasa-63-2006", Sec.s_yasa_63_2006, "body:23", 23)] }
 
 theorem d_tuzuk_yabancilarin_calisma_izinleri_tuzugu_internal_faults : internalFaults d_tuzuk_yabancilarin_calisma_izinleri_tuzugu = [] := by decide
 theorem d_tuzuk_yabancilarin_calisma_izinleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_yabancilarin_calisma_izinleri_tuzugu = [] := by decide
-theorem d_tuzuk_yabancilarin_calisma_izinleri_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_yabancilarin_calisma_izinleri_tuzugu = [("baslik", "")] := by decide
+theorem d_tuzuk_yabancilarin_calisma_izinleri_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_yabancilarin_calisma_izinleri_tuzugu = [] := by decide
 theorem d_tuzuk_yabancilarin_calisma_izinleri_tuzugu_numbering : orderFaults d_tuzuk_yabancilarin_calisma_izinleri_tuzugu = [] := by decide
 theorem d_tuzuk_yabancilarin_calisma_izinleri_tuzugu_repealed_refs : repealedRefs d_tuzuk_yabancilarin_calisma_izinleri_tuzugu = [] := by decide
 theorem d_tuzuk_yabancilarin_calisma_izinleri_tuzugu_cross_faults : crossFaults d_tuzuk_yabancilarin_calisma_izinleri_tuzugu = [] := by decide

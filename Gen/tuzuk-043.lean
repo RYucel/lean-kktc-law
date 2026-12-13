@@ -829,7 +829,7 @@ theorem d_tuzuk_besin_katki_maddeleri_tuzugu_repealed_refs : repealedRefs d_tuzu
 def d_tuzuk_besin_maddeleri_tuzugu : Instr :=
   { id := "tuzuk-besin-maddeleri-tuzugu",
     sections := Sec.s_tuzuk_besin_maddeleri_tuzugu,
-    internalRefs := [("body:24", "body:25", 25), ("body:79", "body:44", 43), ("body:121", "body:116", 115), ("body:121", "body:114", 113), ("body:389", "body:388", 374), ("body:395", "body:384", 370), ("body:607", "body:101", 100)],
+    internalRefs := [("body:24", "body:25", 25), ("body:79", "body:44", 44), ("body:121", "body:116", 116), ("body:121", "body:114", 114), ("body:389", "body:388", 379), ("body:395", "body:384", 375), ("body:607", "body:101", 101)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-261", 4937)],
     crossRefs := [("body:395", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:4", 3), ("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }
@@ -1057,7 +1057,7 @@ theorem d_tuzuk_cevresel_gurultu_degerlendirmesi_ve_yonetimi_tuzugu_cross_repeal
 def d_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu : Instr :=
   { id := "tuzuk-cezaevi-personeli-kilik-ve-kiyafet-tuzugu",
     sections := Sec.s_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu,
-    internalRefs := [("body:8", "body:9", 7), ("body:9", "body:8", 6)],
+    internalRefs := [("body:8", "body:9", 8), ("body:9", "body:8", 7)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-45-1988", 4530)],
     crossRefs := [("baslangic", "yasa-45-1988", Sec.s_yasa_45_1988, "body:9A", 10)] }

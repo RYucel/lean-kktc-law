@@ -1,20 +1,21 @@
 {
  "cross_missing": {
-  "faults": 42,
-  "judged": 41,
+  "faults": 41,
+  "judged": 40,
   "verdicts": {
+   "anlasmazlik": 1,
    "belirsiz": 12,
-   "bolme_hatasi": 24,
+   "bolme_hatasi": 22,
    "cikarici_hatasi": 3,
    "gercek_hata": 2
   },
-  "precision_low": 0.049,
-  "precision_high": 0.341,
+  "precision_low": 0.05,
+  "precision_high": 0.35,
   "precision": null,
   "cross_model": {
-   "both": 0,
-   "agree": 0,
-   "agreement": null
+   "both": 13,
+   "agree": 12,
+   "agreement": 0.923
   }
  },
  "cross_repealed": {
@@ -44,26 +45,27 @@
   "precision_high": 0.417,
   "precision": null,
   "cross_model": {
-   "both": 0,
-   "agree": 0,
-   "agreement": null
+   "both": 5,
+   "agree": 5,
+   "agreement": 1.0
   }
  },
  "internal_missing": {
-  "faults": 67,
-  "judged": 46,
+  "faults": 66,
+  "judged": 44,
   "verdicts": {
-   "belirsiz": 19,
-   "bolme_hatasi": 26,
-   "gercek_hata": 1
+   "belirsiz": 17,
+   "bolme_hatasi": 25,
+   "gercek_hata": 1,
+   "ocr_hatasi": 1
   },
-  "precision_low": 0.022,
-  "precision_high": 0.435,
+  "precision_low": 0.023,
+  "precision_high": 0.409,
   "precision": null,
   "cross_model": {
-   "both": 0,
-   "agree": 0,
-   "agreement": null
+   "both": 19,
+   "agree": 19,
+   "agreement": 1.0
   }
  },
  "internal_no_sections": {
@@ -83,22 +85,21 @@
   }
  },
  "parent_missing": {
-  "faults": 59,
-  "judged": 54,
+  "faults": 54,
+  "judged": 49,
   "verdicts": {
-   "anlasmazlik": 3,
-   "belirsiz": 6,
-   "cikarici_hatasi": 35,
-   "kulliyat_eksik": 1,
+   "anlasmazlik": 4,
+   "belirsiz": 4,
+   "cikarici_hatasi": 32,
    "ocr_hatasi": 9
   },
   "precision_low": 0.0,
-  "precision_high": 0.111,
+  "precision_high": 0.082,
   "precision": null,
   "cross_model": {
-   "both": 0,
-   "agree": 0,
-   "agreement": null
+   "both": 19,
+   "agree": 15,
+   "agreement": 0.789
   }
  }
 }

@@ -276,7 +276,7 @@
      "doc": "yasa-21-1962",
      "title": "Âmme Menfaati Yararına Maksatlar İçin Mala Elkoyma Hakkında Kanun",
      "type": "yasa",
-     "site": "body:3",
+     "site": "body:4",
      "status": "ok",
      "snippet": "inde, Bakanlar Kurulu tarafından ısdar edilir ; (b) el koymayı yapan makamın Anayasanın 23’üncü maddesinin 8’inci fıkrasında gösterilen"
     },
@@ -4395,7 +4395,7 @@
  "tuzuk-besin-maddeleri-tuzugu": {
   "title": "BESİN MADDELERİ TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 583,
+  "sections": 590,
   "articles": {
    "body:3": [
     {
@@ -7203,7 +7203,7 @@
  "yasa-16-1976": {
   "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
   "type": "yasa",
-  "sections": 159,
+  "sections": 160,
   "articles": {
    "body:4": [
     {
@@ -7608,7 +7608,7 @@
  "yasa-16-2019": {
   "title": "16/2019 SAYILI ARAŞTIRMA, GELİŞTİRME VE TASARIM FAALİYETLERİNİN DESTEKLENMESİ YASASI",
   "type": "yasa",
-  "sections": 26,
+  "sections": 27,
   "articles": {
    "body:9": [
     {
@@ -8605,7 +8605,7 @@
  "yasa-19-1963": {
   "title": "Pul Yasası",
   "type": "yasa",
-  "sections": 62,
+  "sections": 63,
   "articles": {
    "body:3": [
     {
@@ -11659,7 +11659,7 @@
      "type": "tuzuk",
      "site": "body:7",
      "status": "ok",
-     "snippet": "45/1995 (d) Ek gelirin taşınır ve taşınmaz mal sermaye iratlarından oluşması halinde bu gelirin vergilendirilmesinde Gelir Vergisi Yasası’nın 31’inci maddesinin (6)’ncı fıkrası ile 32’nci ma"
+     "snippet": "5/1995 (d) Ek gelirin taşınır ve taşınmaz mal sermaye iratlarından oluşması halinde bu gelirin vergilendirilmesinde Gelir Vergisi Yasası’nın 31’inci maddesinin (6)’ncı fıkrası ile 32’nci ma"
     },
     {
      "doc": "yasa-15-2023",
@@ -15992,7 +15992,7 @@
  "yasa-34-2007": {
   "title": "Yataklı Tedavi Kurumları Dairesi (Kuruluş Görev ve Çalışma Esasları Yasası",
   "type": "yasa",
-  "sections": 28,
+  "sections": 22,
   "articles": {
    "body:20": [
     {
@@ -16130,7 +16130,7 @@
  "yasa-35-2008": {
   "title": "35/2008 SAYILI İŞ SAĞLIĞI VE GÜVENLİĞİ YASASI",
   "type": "yasa",
-  "sections": 48,
+  "sections": 49,
   "articles": {
    "body:5": [
     {
@@ -19415,7 +19415,7 @@
  "yasa-46-1963": {
   "title": "Deniz Ticaret (Kaptan ve Gemiciler) Kanunu",
   "type": "yasa",
-  "sections": 88,
+  "sections": 111,
   "articles": {
    "body:2": [
     {
@@ -19423,10 +19423,8 @@
      "title": "Deniz Ticaret (Gemilerin Kaydı,Satış ve İpotekler) Yasası",
      "type": "yasa",
      "site": "body:84",
-     "status": "kirik",
-     "snippet": "60 $ “ 4000 ton ve yukarı 240 $ “ Bu cetvel amaçları bakımından \"yolcu gemisi\" sözcükleri 1963 Deniz Ticaret (Kaptan ve Gemiciler) Yasasının 2'nci maddesinin (1)'nci fıkrasında bu sözcükl",
-     "history_class": "tarihce_yok",
-     "cited_year": 1963
+     "status": "ok",
+     "snippet": "60 $ “ 4000 ton ve yukarı 240 $ “ Bu cetvel amaçları bakımından \"yolcu gemisi\" sözcükleri 1963 Deniz Ticaret (Kaptan ve Gemiciler) Yasasının 2'nci maddesinin (1)'nci fıkrasında bu sözcükl"
     }
    ],
    "body:109": [
@@ -20546,7 +20544,7 @@
  "yasa-5-1976": {
   "title": "Seçim Ve Halkoylaması Yasası",
   "type": "yasa",
-  "sections": 241,
+  "sections": 243,
   "articles": {
    "body:9": [
     {
@@ -22069,7 +22067,7 @@
      "type": "tuzuk",
      "site": "body:7",
      "status": "ok",
-     "snippet": "7 .(1) İmar Yasanın 16'ncı maddesinde belirtilen ve gelişme olarak"
+     "snippet": "Kazanılmış 7.(1) İmar Yasanın 16'ncı maddesinde belirtilen ve gelişme olarak"
     },
     {
      "doc": "tuzuk-744-2024",
@@ -22077,7 +22075,7 @@
      "type": "tuzuk",
      "site": "body:7",
      "status": "ok",
-     "snippet": "7 .(1) imar Yasanın 16'ncı maddesinde belirtilen ve gelişme olarak"
+     "snippet": "7.(1) imar Yasanın 16'ncı maddesinde belirtilen ve gelişme olarak"
     }
    ],
    "body:17": [
@@ -25937,7 +25935,7 @@
      "type": "yasa",
      "site": "body:10A",
      "status": "ok",
-     "snippet": "10 A. Cumhurbaşkanı, Kamu Görevlileri Yasasının 6'ıncı maddesi kuralları çerçevesinde ve her yı"
+     "snippet": "Sözleşmeli Personelin İstihdamı 10 A. Cumhurbaşkanı, Kamu Görevlileri Yasasının 6'ıncı maddesi kuralları çerçevesinde ve her yı"
     },
     {
      "doc": "yasa-11-1990",
@@ -29335,7 +29333,7 @@
  "yasa-73-1991": {
   "title": "Vakıflar Örgütü ve Din İşleri Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 152,
+  "sections": 153,
   "articles": {
    "body:5": [
     {
@@ -33579,7 +33577,7 @@
  "yasa-fasil-270": {
   "title": "Maden ve Taş Ocakları (Düzenleme) Yasası",
   "type": "yasa",
-  "sections": 46,
+  "sections": 47,
   "articles": {
    "body:36": [
     {
@@ -34586,7 +34584,7 @@
  "yasa-fasil-352": {
   "title": "BÖLÜM 352 ÇOCUKLAR YASASI",
   "type": "yasa",
-  "sections": 67,
+  "sections": 70,
   "articles": {
    "body:9": [
     {
