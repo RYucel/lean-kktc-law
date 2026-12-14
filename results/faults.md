@@ -5,7 +5,7 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `408a7a02c27b5de2…`, API derlemesi 2026-12-14T06:20:17Z
-- Generator: `e08220c82e`, 61 shard
+- Generator: `5e68882f6a`, 61 shard
 - Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53454, iç atıf: 5265, dış atıf: 347, dayanak atfı: 812
 - Maddelere bölünemeyen belge: 255; atlanan: metin_yok 236, mukerrer_belge 92
 
@@ -16,12 +16,11 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 41 | 41 | %5–34 |
-| `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 2 | 2 | %0–100 |
-| `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 12 | 12 | %8–42 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 66 | 66 | %2–44 |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 41 | 41 | %7–32 |
+| `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 12 | 12 | %8–25 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 66 | 66 | %2–36 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
-| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 54 | 54 | %2–9 |
+| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 54 | 54 | %2–6 |
 
 ## Kırık yasalar arası atıfların tarihçesi
 
@@ -56,12 +55,12 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 - `yasa-15-1962` Zorla Mal İktisabı Yasası: 2
 - `yasa-20-2022` 20/2022 SAYILI ORGANİZE SANAYİ BÖLGELERİ YASASI: 2
 - `yasa-50-2000` Motorlu Araçlarla Yolcu Ve Eşya Taşınması (Denetim) Yasası: 2
-- `yasa-9-1976` Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa: 2
 - `yasa-fasil-141` Mermer İmalâtı (Düzenleme) Yasası: 2
 - `yasa-fasil-224` Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası: 2
 - `yasa-fasil-262` Poliçeler Yasası: 2
 - `tuzuk-200-2022` Hayvansal Gıda İşletmelerinin Özel Hijyen Kuralları Tüzüğü: 2
 - `tuzuk-343-2018` Reçeteler, Laboratuar Tetkik Formları ve Dinlenme Raporları Tüzüğü: 2
+- `tuzuk-39-2002` Bankaların kredileri diğer alacaklarının nitelikleri ve karşılıklar tebliği: 2
 
 ## Lean dışı bulgular
 

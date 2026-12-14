@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "doc": "yasa-9-1976",
+  "site": "body:86",
+  "target": "yasa-fasil-2#body:12",
+  "reason": "otomatik: hedef madde bu belgeyle kaldırılmış (kaldıran yasanın atfı)"
+ },
+ {
+  "doc": "yasa-9-1976",
+  "site": "body:87",
+  "target": "yasa-fasil-2#body:12",
+  "reason": "otomatik: hedef madde bu belgeyle kaldırılmış (kaldıran yasanın atfı)"
+ }
+]

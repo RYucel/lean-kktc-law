@@ -18429,7 +18429,7 @@
    "title": "Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa",
    "type": "yasa",
    "in": 1,
-   "out": 38,
+   "out": 36,
    "broken_in": 0
   },
   {
@@ -18668,9 +18668,9 @@
    "id": "yasa-fasil-2",
    "title": "BÖLÜM 2 AVUKATLAR YASASI",
    "type": "yasa",
-   "in": 33,
+   "in": 31,
    "out": 2,
-   "broken_in": 2
+   "broken_in": 0
   },
   {
    "id": "yasa-fasil-218",
@@ -34515,12 +34515,6 @@
    "target": "yasa-7-1979",
    "count": 2,
    "broken": 0
-  },
-  {
-   "source": "yasa-9-1976",
-   "target": "yasa-fasil-2",
-   "count": 2,
-   "broken": 2
   },
   {
    "source": "yasa-9-1976",

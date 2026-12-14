@@ -884,14 +884,14 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "cikarici_hatasi",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Atıf, birleştirilmiş metne eklenmiş değişiklik yasasının geçici maddesinde: «Bu Yasanın 2'nci maddesi ile Esas Yasaya getirilen yeni 4'üncü madde». 'Bu Yasa' değişiklik yasasıdır, esas metne iç atıf değil."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "044add487d70",
@@ -1000,9 +1000,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: erini ve Küçük Esnaf Sanayi Bölgelerini anlatır. “Organize Sanayi Bölgeleri Komisyonu” veya “OSB Komisyonu”, bu Yasanın 9’uncu maddesine gör"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî metinde içindekilerde «Madde 9. OSB Komisyonunun Oluşumu ve Çalışma Kuralları» var."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "4d4faad8ed0f",
@@ -1029,14 +1036,14 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: önce yıkım emrinin alınması için karar verir. (B) Arazi içerisinde Devlete ait taşınmaz malın olması halinde, bu Yasanın 20’nci maddesinde b"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "bolme_hatasi",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Resmî metinde içindekilerde «Madde 20. Kiralanacak Yerin Üzerindeki Mevcut Yapılar» var."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "04900ab6b7e8",
@@ -1849,92 +1856,14 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: meye devam edilir. https://mevzuat.gov.ct.tr/ Tel: 227 17 01 (3) Bu madde amaçları bakımından özel sektör, bu Yasanın 2’nci maddesinin kendi"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "bolme_hatasi",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Resmî metinde «Madde 2: Tefsir» ve gövdede «Tefsir 2. Bu Yasada …» var."
    }
   ],
-  "verdict": "belirsiz"
- },
- {
-  "id": "4fe1ed414d2b",
-  "code": "cross_repealed",
-  "doc": "yasa-9-1976",
-  "title": "Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa",
-  "type": "yasa",
-  "site": "body:86",
-  "target": "yasa-fasil-2#body:12",
-  "article": "BÖLÜM 2 AVUKATLAR YASASI, Madde 12",
-  "snippet": "e onu değiştiren yasalar ve 1961, Avukatlar (Tadil) Kanununun 6. maddesi ile değiştirilmiş şekli ile Avukatlar Kanununun 12. maddesi, 1975 Yargıçlar (Geçici Kurallar",
-  "theorem": "d_yasa_9_1976_cross_repealed",
-  "shard": "yasa-012",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=387",
-  "text_method": null,
-  "consolidated_through": "6/2026",
-  "target_doc": "yasa-fasil-2",
-  "target_title": "BÖLÜM 2 AVUKATLAR YASASI",
-  "target_sections": 37,
-  "cited_as": "avukatlar",
-  "target_status": "mulga",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde bir saklı tutma hükmünde: «1961, Avukatlar (Tadil) Kanununun 6. maddesi ile değiştirilmiş şekli ile Avukatlar Kanununun 12. maddesi». Hedef Fasıl 2'nin resmî PDF'i indirilemedi."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
-  "id": "c2001ca317bd",
-  "code": "cross_repealed",
-  "doc": "yasa-9-1976",
-  "title": "Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa",
-  "type": "yasa",
-  "site": "body:87",
-  "target": "yasa-fasil-2#body:12",
-  "article": "BÖLÜM 2 AVUKATLAR YASASI, Madde 12",
-  "snippet": "e onu değiştiren yasalar ve 1961, Avukatlar (Tadil) Kanununun 6. maddesi ile değiştirilmiş şekli ile Avukatlar Kanununun 12. maddesi, 1975 Yargıçlar (Geçici Kurallar",
-  "theorem": "d_yasa_9_1976_cross_repealed",
-  "shard": "yasa-012",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=387",
-  "text_method": null,
-  "consolidated_through": "6/2026",
-  "target_doc": "yasa-fasil-2",
-  "target_title": "BÖLÜM 2 AVUKATLAR YASASI",
-  "target_sections": 37,
-  "cited_as": "avukatlar",
-  "target_status": "mulga",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "belirsiz",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Aynı saklı tutma hükmü (Avukatlar Kanununun 12. maddesi); hedef Fasıl 2'nin resmî PDF'i indirilemedi."
-   }
-  ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "c33da45ac70a",
@@ -3071,14 +3000,14 @@
     "note": "Bu kod için kural yok."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "bolme_hatasi",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var: «Organik Tarım Yasasının 20'nci maddesinin (l)'inci ve (2)'nci fıkraları». Hedef 20/2018'in resmî PDF'i indirilemedi (sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Hedef 20/2018'in resmî metninde içindekilerde «Madde 20. Organik Üretimde Kullanımı Zorunlu İşaretler» ve gövdede «Organik Üretimde 20.» var. Madde bölücü ayırmamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "6aa67364c574",
@@ -3326,14 +3255,14 @@
     "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Tel: 227 17 01 1997 ANAYASA MAHKEMESİ TÜZÜĞÜ [(25.12.1996 – R.G. 147 – EK III – A.E. 1190 Sayılı Tüzüğün), (16.04.1997 –"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "cikarici_hatasi",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Dayanak resmî metinde açık: «Anayasası'nın 154'üncü maddesinin kendisine verdiği yetkiye dayanarak». Anayasa katalogda var; dayanak çıkarılmamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "cf6349ac429d",
@@ -3472,14 +3401,14 @@
     "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: 2001 PETROL ÜRÜNLERİNİN FİYATLANDIRMA ESASLARINI DÜZENLEYEN TÜZÜK (26.10.2001 – R.G. 111 – EK III – A.E.640 Sayılı Tüzüğ"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "cikarici_hatasi",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Metinde uzun değişiklik listesinden sonra «AKARYAKIT (DEPOLAMA, NAKLİYE VE SATIŞ) YASASI (33/1977 …) Madde 9 Altında Tüzük» yazıyor; 33/1977 katalogda var (yasa-33-1977). Resmî PDF indi ama kanıt başlığı listeden önce kesildiği için bu satır kanıtta görünmüyor; metin API'den."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "518ca6d006dc",
@@ -4041,14 +3970,14 @@
     "note": "Bu kod için kural yok."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var: «bu Yasanın 54'üncü maddenin (!)' inci fıkrasının». Hedef 20/2018'in resmî PDF'i indirilemedi (sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Resmî Tüzük metni «bu Yasanın 54'üncü maddenin (1)'inci fıkrası» diyor; 20/2018 Organik Tarım Yasası 42 maddedir, resmî metinde 54. madde yok. Bağlam (müteşebbis grubu kriterleri, Tüzüğün 55. maddesi de 'bu tüzüğün 54'üncü maddesi' diyor) Tüzüğün kendi 54. maddesinin kastedildiğini gösteriyor: metinde 'Yasa'/'Tüzük' yazım hatası."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "2a11331b3512",
@@ -6672,8 +6601,8 @@
     "verdict": "belirsiz",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var (Tesseract): «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca». Hedef Fasıl 114'ün resmî PDF'i indirilemedi (mevzuat.gov.ct.tr sertifika zinciri); 40A'nın varlığı denetlenemedi."
+    "date": "2026-12-14",
+    "note": "Atıf resmî metinde var: «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca». Fasıl 114'ün resmî birleştirilmiş metninde 40A başlığı bulunamadı (40'tan 41'e geçiyor). Madde kaldırılmış ya da birleştirilmiş metne işlenmemiş olabilir; değişiklik yasalarına bakılmadan karar verilemez."
    }
   ],
   "verdict": "belirsiz"
@@ -6742,6 +6671,13 @@
     "model": "tools/triage.py@73681ac4ea",
     "date": "2026-12-11",
     "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: 1 Merkezi Mevzuat Dairesi https://mevzuat.gov.ct.tr/ ADLİ ECZACILIK TÜZÜĞÜ [(4.04.1963 – R.G.241 – EK III – A.E.168 Sayılı Tüzük), (22.04.1982 – R.G.30 – EK III"
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî metin: «Fasıl 254 ECZACILIK VE ZEHİRLER YASASI … 9.Maddenin 1.Fıkrasının (c) Bendinin (a) Şart Bendi Altında Yapılan Tüzük». Fasıl 254 katalogda var (yasa-fasil-254)."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -6830,9 +6766,16 @@
     "model": "tools/triage.py@161cf202c7",
     "date": "2026-12-13",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: tahıl arazilerindeki zararlara tazminat ödenmez. Tahıl ve baklagillerde tazminat hesaplamasında ve ödemesinde bu Tüzüğün 14 'üncü maddesinin"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî metinde «Kuraklık 14. … (1) Tahıl ve baklagiller …» maddesi var. Bölücü ayırmamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "e68e1e848a58",
@@ -6859,14 +6802,14 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ası ya da fonksiyon bakımından yok hükmünde olması. (Bu fıkra Hava Kuvvetleri Komutanlığı uçucuları için, bu Tüzüğün 86’ncı maddesinin (1)’i"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "bolme_hatasi",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Resmî metinde «Yetişmiş Uçuculara … 86. Güvenlik Kuvvetlerindeki yetişmiş uçucular …» maddesi var. Bölücü ayırmamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "41ebcd62e6e0",
@@ -6925,6 +6868,13 @@
     "model": "tools/triage.py@73681ac4ea",
     "date": "2026-12-11",
     "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «9. (1) Kamu görevlisi ve Birinci Değerlendirme Amiri arasında kamu görevlisinin görev ve»"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî metinde «Uyuşmazlık 9. (1) Kamu görevlisi ve Birinci Değerlendirme Amiri arasında …» maddesi var."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -6981,13 +6931,13 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "bolme_hatasi",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
+    "date": "2026-12-14",
+    "note": "Resmî metinde «Uyulacak 6- Yarı Bağımsız Hayata Geçiş Evine yerleştirilen kişi …» var: '6-' biçimli madde başı bölünmemiş."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  }
 ]
