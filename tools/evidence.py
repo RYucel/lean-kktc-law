@@ -247,6 +247,8 @@ def outline(text: str) -> dict:
     if len(arts) < 3:
         return {}
     nums = [int(re.match(r"\d+", a).group()) for a in arts]
+    if source == "gövde" and len(set(nums)) < 0.8 * max(nums):
+        return {}  # gövde düzeni okunamadı (tablolu .doc): eksik liste yanıltır, hiç vermemek iyi
     return {"toc": arts[:400], "max": max(nums), "count": len(arts), "source": source}
 
 
