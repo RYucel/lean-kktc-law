@@ -13,9 +13,9 @@
   "precision_high": 0.5,
   "precision": null,
   "cross_model": {
-   "both": 4,
-   "agree": 3,
-   "agreement": 0.75
+   "both": 6,
+   "agree": 5,
+   "agreement": 0.833
   },
   "causes": {
    "bolme_hatasi": {
