@@ -174,13 +174,18 @@ def ask(url: str, model: str, key: str, user: str) -> dict:
                 raise ValueError(f"geçersiz karar: {out.get('verdict')}")
             return {"verdict": out["verdict"], "note": str(out.get("note", ""))[:400], "usage": data.get("usage", {})}
         except urllib.error.HTTPError as e:
-            last = e
+            body = e.read().decode("utf-8", "replace")[:500]
+            last = RuntimeError(f"HTTP {e.code}: {body}")
+            print(f"  HTTP {e.code}: {body}", file=sys.stderr, flush=True)
+            if e.code in (401, 403, 404):
+                raise last  # yeniden denemek işe yaramaz: anahtar ya da model adı yanlış
             if e.code == 400 and "response_format" in payload:
                 payload.pop("response_format")  # JSON kipini desteklemeyen uç: istemdeki biçim yeter
                 continue
             time.sleep(20 * (i + 1))
         except Exception as e:  # noqa: BLE001 - ağ/biçim hatası (429 dahil) yeniden denenir
             last = e
+            print(f"  hata: {type(e).__name__}: {str(e)[:300]}", file=sys.stderr, flush=True)
             time.sleep(20 * (i + 1))
     raise RuntimeError(f"model yanıt vermedi: {last}")
 
@@ -200,6 +205,17 @@ def main() -> int:
     key = os.environ.get(key_env)
     if not key:
         sys.exit(f"{key_env} yok")
+    if args.provider == "nvidia":
+        # model adı uçta var mı: yoksa benzerlerini yazıp dur
+        try:
+            req = urllib.request.Request(url.rsplit("/chat/", 1)[0] + "/models", headers={"Authorization": f"Bearer {key}"})
+            ids = [m["id"] for m in json.loads(urllib.request.urlopen(req, timeout=60).read())["data"]]
+            if model not in ids:
+                fam = model.split("/")[0]
+                sys.exit(f"{model} uçta yok. Aynı yayıncıdan: {[i for i in ids if i.startswith(fam)]}\nTümü ({len(ids)}): {ids}")
+            print(f"model {model} uçta var ({len(ids)} model)", flush=True)
+        except urllib.error.HTTPError as e:
+            sys.exit(f"model listesi alınamadı: HTTP {e.code} {e.read()[:300]!r}")
     catalog = load_catalog(args.catalog)
     only = set(args.only.split(",")) if args.only else None
     today = dt.date.today().isoformat()
