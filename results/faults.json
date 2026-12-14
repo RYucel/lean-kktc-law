@@ -1300,7 +1300,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Hedef yasada 9. madde açıkça vardır: dizinde «Madde 9. Kadro dışından atama.», metinde «Kadro 9. (1)» başlığı görünür. Atıf çözülebilir; araç madde başını ayıramamıştır."
+    "note": "Hedef yasada 9. madde açıkça vardır: dizinde «Madde 9. Kadro dışından atama.», metinde ise «Kadro 9. (1)» başlığıyla görünmektedir. Araç madde başını ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2064,7 +2064,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Hedef yasanın madde dizininde 9. madde açıkça görülüyor: «Bölge Kurulları Madde 9.». Atıf yapılan madde resmî metinde vardır; araç maddeyi ayıramamıştır."
+    "note": "Yasa 20/2022’nin resmî içindekilerinde «Bölge Kurulları Madde 9.» açıkça görülüyor; atıf yapılan 9. madde mevcut. Araç, hedef yasanın gövdesinde madde başını ayıramamış."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2425,7 +2425,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Atıf açık: «Motorlu Araçlar ve Yol Trafik Yasası'nın 53'üncü madde kapsamındaki». Ancak hedef yasadan 53. maddeyi veya madde dizinini gösteren alıntı verilmemiş; maddenin gerçekten yokluğu ile aracın ayıramaması arasında karar verilemiyor."
+    "note": "Kaynak metindeki «Yasası'nın 53'üncü … madde kapsamındaki» atfı okunabiliyor; ancak hedef yasanın resmî metninden 53. maddeyi veya madde dizinini gösteren alıntı yok. Otomatik aramanın başlık bulamaması, maddenin gerçekten yok olduğunu kanıtlamaz."
    }
   ],
   "verdict": "gercek_hata"
@@ -2971,7 +2971,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Hedef yasanın dizininde «Bölge Kurulları Madde 9. OSB Komisyonunun Oluşumu ve Çalışma Kuralları Madde 10.» yazıyor; 9. madde mevcut ve komisyon atfıyla uyumlu. Araç madde başını ayıramamış."
+    "note": "Hedef yasanın resmî dizininde «Bölge Kurulları Madde 9.» açıkça yer alıyor. Dolayısıyla 9. madde mevcut; araç madde başını gövde metninde ayıramamış."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3071,15 +3071,15 @@
     "note": "Hedef 51/1984 Polis Örgütü Yasası resmî .doc metninde noktasız «67 A (1) Polis Örgütüne, 8'inci derece Polis Çavuşu yetiştirilmek üzere…» maddesi var. Noktasız harfli madde başı bölünmemiş."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Atıf açık: «Yasanın 67A maddesi uyarınca». Ancak hedef yasadan 67A’nın bulunmadığını veya farklı biçimde yazıldığını gösteren resmî alıntı yok; salt otomatik aramanın bulamaması, gerçek hata ile bölme hatasını ayırmaya yetmez."
+    "note": "Tüzüğün resmî bağlamında atıf açıkça «Yasanın 67A maddesi uyarınca» biçimindedir. 51/1984 sayılı Yasanın resmî metninde 67A madde başı bulunamadığından atıf çözülememektedir."
    }
   ],
-  "verdict": "bolme_hatasi"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "c8273a84e631",
@@ -3908,15 +3908,15 @@
     "note": "Resmî metin: «Tarımsal İlâçlar Yasası ile kendilerine bu hak verilen kişiler, Yasanın 20. Maddesindeki belgeler». 'Yasa' hemen önce anılan Tarımsal İlaçlar Yasası'nı gösteriyor; araç adsız atfı tüzüğün dayanağı Fasıl 28'e (Tarım Ürünleri İhracat, 9 madde) bağlamış. Ayrıca bu (Değişiklik) Tüzüğü'nün metni başlığıyla (İhraç) uyuşmuyor; dosya kontrolü gerekli."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Kaynak metinde «Yasanın 20. Maddesindeki belgeler» atfı görülüyor; ancak yasa-fasil-28’in resmî metninden 20. maddenin varlığını veya yokluğunu gösterecek alıntı verilmemiştir. Salt otomatik arama sonucuyla gerçek hata denemez."
+    "note": "Resmî değişiklik metni açıkça «Yasanın 20. Maddesindeki belgeler» atfını yapıyor. Hedef Fasıl 28 metninin madde dizininde yalnız 1–9 numaralı maddeler var; 20. madde bulunmadığından atıf resmî metinde çözülemiyor."
    }
   ],
-  "verdict": "cikarici_hatasi"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "3292566bb854",
@@ -4738,7 +4738,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Atıf «Motorlu Araçlar ve Yol Trafik Yasasının 53'üncü madde…» biçiminde açık; ancak hedef yasadan 53. maddeyi veya son maddeyi gösteren resmî alıntı yok. Otomatik aramanın aday bulamaması tek başına maddenin yokluğunu kanıtlamaz."
+    "note": "Atıf açıkça «Motorlu Araçlar ve Yol Trafik Yasasının 53'üncü madde…» biçiminde; ancak hedef yasadan 53. maddeyi veya son maddeyi gösteren alıntı yok. Otomatik aramanın bulamaması, gerçek yokluk ile bölme hatasını ayırmaya yetmez."
    }
   ],
   "verdict": "gercek_hata"
@@ -5144,7 +5144,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Tüzükte «“Fon”, Yasanın 30. maddesi uyarınca kurulan» denilerek 30. maddeye atıf yapılıyor. Hedef yasada ise «Fonun kuruluş 30. ... 29/2014 Sayılı ... Yasası ile Yürürlükten Kaldırıldı» yazdığından atıf yapılan madde mülgadır."
+    "note": "Resmî metinde 30. madde için «4.29/2014 Sayılı (Değişiklik) Yasası ile Yürürlükten Kaldırıldı» deniyor. Tüzük ise Fonu «Yasanın 30. maddesi uyarınca kurulan» şeklinde tanımlayarak mülga maddeye atıf yapıyor."
    }
   ],
   "verdict": "gercek_hata"
@@ -5193,7 +5193,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Tüzük, resmî metinde «28/88 sayılı Yasanın 31 (1) maddesinde» atfını yapıyor. Hedef yasada 31. madde için «29/2014 Sayılı (Değişiklik) Yasası ile Yürürlükten Kaldırıldı» denildiğinden atıf mülga maddeyedir."
+    "note": "Tüzük, fon kaynaklarına «28/88 sayılı Yasanın 31 (1) maddesinde» atıf yapıyor. Hedef yasanın resmî metninde ise 31. madde için «29/2014 Sayılı (Değişiklik) Yasası ile Yürürlükten Kaldırıldı» yazıyor; atıf mülga maddeyedir."
    }
   ],
   "verdict": "gercek_hata"
@@ -5242,7 +5242,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Tüzükteki «Yasanın 32. maddesinde belirlenen amaçlar» atfı resmî metinde de vardır. Hedef yasada 32. madde için «29/2014 Sayılı (Değişiklik) Yasası ile Yürürlükten Kaldırıldı» denildiğinden atıf mülga maddeye yapılmıştır."
+    "note": "Yasa 28/1988’in resmî metninde 32. maddeye ilişkin kayıtta «29/2014 Sayılı (Değişiklik) Yasası ile Yürürlükten Kaldırıldı» yazıyor. Tüzükteki «Yasanın 32. maddesinde» atfı bu nedenle mülga bir maddeyedir; bulgu araç hatası değildir."
    }
   ],
   "verdict": "gercek_hata"
@@ -5410,7 +5410,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
-    "note": "Atıf «Motorlu Araçlar ve Yol Trafik Yasasının 53'üncü madde kapsamındaki» biçiminde açık; ancak hedef yasadan 53. maddenin varlığını veya yokluğunu gösteren alıntı verilmemiştir. Gerçek eksiklik ile bölme hatası ayırt edilemez."
+    "note": "Atıf açıkça «Motorlu Araçlar ve Yol Trafik Yasasının 53'üncü madde» şeklindedir; ancak hedef yasadan 53. maddeyi veya madde dizinini gösteren resmî alıntı verilmemiştir. Gerçek eksiklik ile bölme hatası ayırt edilemez."
    }
   ],
   "verdict": "gercek_hata"
