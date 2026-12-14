@@ -1,0 +1,4 @@
+// otomatik-kurallar: queue-2026-12-14-20261214.jsonl için ön karar. 'belirsiz' olanlar resmî PDF ile incelenmeli.
+{"fault_id": "9d186a709eb7", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@a47a2b1080", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "7dc8036f0a08", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@a47a2b1080", "date": "2026-12-14", "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "}
+{"fault_id": "584897d97c94", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@a47a2b1080", "date": "2026-12-14", "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: sına veya 7 (yedi) yıla kadar hapis cezasına veya her iki cezaya birden çarptırılabilir. [33/2006] Bilgisayar ve 5 B. Bu Yasanın 5A maddesin"}
