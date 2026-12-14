@@ -62,7 +62,13 @@ alıntıdan kısa bir parçayı «…» içinde ver. Yanıtın yalnızca şu JSO
 {"verdict": "<karar>", "note": "<en çok 300 karakter Türkçe gerekçe>"}"""
 
 
-_LAWNUM = re.compile(r"(?<![\d/])(\d{1,3})\s*/\s*(\d{4}|\d{2})(?![\d/])|\b(?:FASIL|Fas[ıi]l)\s*:?\s*(\d{1,3})\b", re.I)
+_LAWNUM = re.compile(r"(?<![\d/])(\d{1,3})\s*/\s*(\d{4}|\d{2})(?![\d/])|\b(?:FASIL|Fas[ıi][ \t]?[lı]|Bölüm)\s*:?\s*(\d{1,3})\b", re.I)
+
+
+def _norm_number(n: str) -> str:
+    """'09/1976' -> '9/1976'; 'Fasıl 2' olduğu gibi."""
+    m = re.fullmatch(r"\s*0*(\d+)\s*/\s*(\d{4})\s*", n or "")
+    return f"{int(m.group(1))}/{m.group(2)}" if m else (n or "").strip()
 
 
 def load_catalog(path: str | None) -> dict[str, str]:
@@ -82,7 +88,7 @@ def load_catalog(path: str | None) -> dict[str, str]:
     for doc_id, number, title in sqlite3.connect(db).execute(
             "select id, number, title from documents where type in ('yasa','anayasa') and duplicate_of is null"):
         m = re.match(r"yasa-fasil-(\d+)$", doc_id)
-        key = f"Fasıl {int(m.group(1))}" if m else (number or "")
+        key = f"Fasıl {int(m.group(1))}" if m else _norm_number(number)
         if key:
             out.setdefault(key, f"{doc_id} — {title}")
     return out
