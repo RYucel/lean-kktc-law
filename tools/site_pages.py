@@ -21,7 +21,7 @@ th { color:var(--mut); font-weight:600 } code { font-size:13px }
 a { color:var(--acc) }
 """
 
-NAV = """<nav><a href="index.html"{a}>Bulgular</a><a href="etki.html"{b}>Etki analizi</a><a href="ag.html"{c}>Atıf ağı</a></nav>"""
+NAV = """<nav><a href="index.html"{a}>Bulgular</a><a href="etki.html"{b}>Etki analizi</a><a href="ag.html"{c}>Atıf ağı</a><a href="kurallar.html"{d}>Kurallar (L4)</a></nav>"""
 
 COMMON_JS = r"""
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -250,7 +250,73 @@ fetch("results/graph.json").then(r => r.json()).then(G => {
 """
 
 
+def nav(active: str) -> str:
+    on = lambda k: ' class="on"' if active == k else ""  # noqa: E731
+    return NAV.format(a=on("index"), b=on("etki"), c=on("ag"), d=on("kurallar"))
+
+
 def render(page: str, active: str) -> str:
-    nav = NAV.format(a=' class="on"' if active == "index" else "", b=' class="on"' if active == "etki" else "",
-                     c=' class="on"' if active == "ag" else "")
-    return page.replace("__STYLE__", STYLE).replace("__NAV__", nav).replace("__COMMON__", COMMON_JS)
+    nav_html = nav(active)
+    return page.replace("__STYLE__", STYLE).replace("__NAV__", nav_html).replace("__COMMON__", COMMON_JS)
+
+
+KURALLAR = r"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KKTC mevzuatı: kurallar katmanı (L4)</title>
+<style>__STYLE__
+.layers { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px; margin:18px 0 }
+.layer { border:1px solid var(--line); border-radius:8px; padding:12px 14px }
+.layer h3 { margin:0 0 4px; font-size:15px } .layer .tag { font-size:12px; color:var(--mut); text-transform:uppercase; letter-spacing:.04em }
+.ok { color:#2f7d32 } .part { color:var(--acc) }
+pre { overflow:auto; border:1px solid var(--line); border-radius:8px; padding:12px; font-size:12.5px; line-height:1.45; max-height:560px }
+.gap { border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin:10px 0 }
+</style>
+</head>
+<body>__NAV__<main>
+<h1>Kurallar katmanı: maddelerin ne söylediği</h1>
+<p class="mut">Pilot: Kamu Görevlileri Yasası (7/1979), izinler · <a href="__REPO__/blob/main/l4/kamu-gorevlileri-izin.l4">kaynak dosya</a> · <a href="__REPO__/actions/workflows/l4.yml">testler</a></p>
+<div class="note">Resmî değildir ve hukuki görüş değildir. Kurallar birleştirilmiş metnin (mevzuat.gov.ct.tr, 17.09.2026) fıkra fıkra kodlamasıdır; <b>hukukçu onayından geçmedi</b>. Yorum gerektiren yerlerde kural cevap vermez, gerekçesini söyler.</div>
+
+<div class="layers">
+  <div class="layer"><span class="tag">Katman 1 · yapı</span><h3 class="ok">Tamam</h3><span id="l1" class="mut"></span></div>
+  <div class="layer"><span class="tag">Katman 2 · kurallar</span><h3 class="part">Pilot</h3><span class="mut">1 yasa, 3 madde (106, 108, 109), 8 kural; __NASSERT__ test L4 ile her derlemede çalışıyor</span></div>
+  <div class="layer"><span class="tag">Katman 3 · yükümlülük ve zaman</span><h3 class="part">Pilot</h3><span class="mut">m.106(1) yükümlülük olarak yazıldı; bir yıl olay olay oynatılıp kimin ihlalde olduğu bulunuyor</span></div>
+</div>
+
+<h2>Yazılan kurallar</h2>
+<table>
+<thead><tr><th>Kural</th><th>Fıkra</th><th>Ne hesaplar</th><th>Örnek (testte)</th></tr></thead>
+<tbody>
+<tr><td><code>aylık izin kazancı</code></td><td>106(2)</td><td>Bir tamamlanmış hizmet ayına karşı kazanılan izin günü</td><td>12 ay → 2,5 · 30 ay → 3,5 · 24 ay → <b>cevap yok</b> (aşağıda)</td></tr>
+<tr><td><code>biriktirilebilen izin</code></td><td>106(3)</td><td>Yıl sonunda sonraki yıla aktarılabilen izin (16/32 ve 28/84 sınırları)</td><td>30 ay, 70 birikmiş, 20 kalan → 84</td></tr>
+<tr><td><code>izinden düşülecek gün</code></td><td>106(4)</td><td>Üç iş gününden uzun izinde araya giren tatiller de sayılır</td><td>3 iş günü, araya 2 tatil → 3 · 5 iş günü, araya 2 tatil → 7</td></tr>
+<tr><td><code>izinden geri çağrılabilir</code></td><td>106(6)</td><td>İzindeki görevli hangi hallerde geri çağrılabilir</td><td>tanıklık zorunlu → evet · başka neden → hayır</td></tr>
+<tr><td><code>yıl içinde en az kullanılacak izin</code></td><td>106(1)–(2)</td><td>Bu yıl en az kaç gün izin kullanılmalı</td><td>42 gün kazanılmış → 15 · 7,5 kazanılmış, devreden yok → <b>cevap yok</b></td></tr>
+<tr><td><code>günlük emzirme izni saati</code></td><td>108(2)</td><td>Doğumdan sonra 6 aya kadar günde 2 saat</td><td></td></tr>
+<tr><td><code>en uzun hastalık izni ayı</code></td><td>109(2)–(3)</td><td>Hizmet süresine göre 3/6/12/24 ay, kurul raporuyla bir katı</td><td>36 ay → 3 · 37 ay → 6 · 100 ay + rapor → 24</td></tr>
+<tr><td><code>m.106(1) yükümlülükleri</code></td><td>106(1), (5), (8)</td><td>Kurumun düzenleme ve görevlinin yılda en az 15 gün kullanma yükümlülüğü; kim ihlalde</td><td>5 + 10 gün, kurum düzenlemiş → yerine geldi · yalnız 5 gün → görevli ihlalde · 20 gün, düzenleme yok → kurum ihlalde</td></tr>
+</tbody></table>
+
+<h2>Kodlarken bulunan boşluklar</h2>
+<p class="mut">Bir maddeyi çalıştırılabilir kurala çevirmek, metnin cevap vermediği durumları ortaya çıkarır. İkisi de hukukçu görüşü bekliyor.</p>
+<div class="gap"><b>1. Tam iki yıllık hizmet (m.106(2)–(3))</b><br>m.106(2) "iki yıldan az" ve "iki yıldan daha fazla" hizmeti olanın aylık izin kazancını yazıyor; tam iki yıl (24 ay) hizmeti olanı yazmıyor. m.106(3) ise aynı kişiyi "iki yıla kadar" grubuna koyuyor. Kural bu durumda değer uydurmuyor, gerekçesiyle reddediyor.</div>
+<div class="gap"><b>2. Yıl içinde göreve başlayan (m.106(1)–(2))</b><br>m.106(1) herkesin yılda en az 15 gün izin kullanmasını istiyor; m.106(2)'ye göre iki yıldan az hizmeti olan ayda 2,5 gün kazanıyor. Ekim'de başlayan biri yıl sonuna kadar en çok 7,5 gün kazanır. Yasa bu durumda ne kadar izin kullanılacağını söylemiyor.</div>
+
+<h2>Nasıl çalışıyor</h2>
+<p>Kurallar <a href="https://legalese.com/l4">L4</a> diliyle yazıldı (Legalese, Apache-2.0). Her değişiklikte GitHub Actions sabitlenmiş L4 sürümüyle bütün <code>#ASSERT</code>'leri çalıştırır; biri bile tutmazsa derleme düşer. Dışa açık işaretli 6 kural bir API ve MCP aracı olarak Google Cloud Run'da çalışıyor; dışarıya açılması kenar katmanı (Cloudflare) kurulunca olacak. Kendiniz denemek için dosyayı <a href="https://play.legalese.com">play.legalese.com</a> düzenleyicisine yapıştırabilirsiniz.</p>
+<p class="mut">Katman 1 (Lean) atfın <i>var olduğunu</i>, bu katman maddenin <i>ne dediğini</i> denetler. Örneğin 106(2)'deki boşluk Lean'in yapısal kontrolünde görünmez; ancak kural yazılınca ortaya çıkar.</p>
+
+<h2>Kaynak</h2>
+<pre>__L4SRC__</pre>
+</main>
+<script>
+fetch("results/counts.json").then(r => r.json()).then(c => {
+  const t = c.totals, n = x => Number(x).toLocaleString("tr-TR");
+  document.getElementById("l1").textContent = `${n(t.documents)} belge, ${n(t.sections)} madde, ${n(t.internal_refs + t.cross_refs)} atıf Lean'de denetleniyor; ${n(t.faults)} bulgu`;
+});
+</script>
+</body></html>
+"""

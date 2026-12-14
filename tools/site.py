@@ -37,6 +37,8 @@ code { font-size:13px } a { color:var(--acc) }
 .filters { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 }
 select,input { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:transparent; color:inherit }
 .snip { color:var(--mut); font-size:13px }
+.real { border:1px solid var(--line); border-left:3px solid var(--acc); border-radius:8px; padding:10px 14px; margin:10px 0 }
+.real .v { font-size:13px; margin-top:6px } .real .v b { font-weight:600 }
 </style>
 </head>
 <body>__NAV__<main>
@@ -44,6 +46,9 @@ select,input { font:inherit; padding:6px 8px; border:1px solid var(--line); bord
 <p class="mut" id="src"></p>
 <div class="note">Resmî değildir; bağlayıcı metin kaynak kurumun yayımladığıdır. Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey <b>çıkarılmış veriye göre</b> atfın çözülmediğidir. Gerçek bir hata mı, çıkarıcı ya da madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür; kesinlik ölçülmemiş kategoriler “aday” olarak okunmalıdır.</div>
 <div class="stats" id="stats"></div>
+<h2>Doğrulanmış gerçek hatalar</h2>
+<p class="mut">Resmî metinle karşılaştırıldığında da çözülmeyen atıflar: madde yok ya da kaldırılmış. Her biri en az bir modelin resmî metin alıntısına dayanan kararıdır. <b>Hukukçu onayı bekliyor.</b></p>
+<div id="real"></div>
 <h2>Kategoriler</h2>
 <table id="codes"><thead><tr><th>Kod</th><th>Açıklama</th><th class="n">Bulgu</th><th class="n">Karar</th><th class="n" title="Alt sınır: doğrulanmış gerçek hata; üst sınır: + henüz karar verilemeyenler">Kesinlik</th></tr></thead><tbody></tbody></table>
 <h2>Bulgular</h2>
@@ -73,6 +78,14 @@ Promise.all(["counts","precision","source","faults"].map(n => fetch(`results/${n
     tb.insertAdjacentHTML("beforeend", `<tr><td><code>${code}</code></td><td>${esc(CODES[code] || "")}</td><td class="n">${num(n)}</td><td class="n">${num(p.judged || 0)}</td><td class="n">${pr}</td></tr>`);
     sel.insertAdjacentHTML("beforeend", `<option>${code}</option>`);
   }
+  const LABEL = {gercek_hata:"gerçek hata", cikarici_hatasi:"çıkarıcı hatası", bolme_hatasi:"bölme hatası", ocr_hatasi:"OCR hatası", kulliyat_eksik:"külliyat eksik", belirsiz:"belirsiz", anlasmazlik:"modeller anlaşamadı"};
+  const MODEL = m => /^claude/.test(m) ? "Claude" : /^gemini/.test(m) ? "Gemini" : /^deepseek/.test(m) ? "DeepSeek" : null;
+  const real = faults.filter(f => f.verdict === "gercek_hata");
+  document.getElementById("real").innerHTML = real.length ? real.map(f => `<div class="real">
+    <a href="${esc(f.source_url)}"><b>${esc(f.title)}</b></a> <code class="mut">${esc(f.doc)} · ${esc(f.site)} → ${esc(f.target || "dayanak")}</code>
+    ${f.snippet ? `<div class="snip">${esc(f.snippet)}</div>` : ""}
+    ${(f.verdicts || []).filter(v => MODEL(v.model)).map(v => `<div class="v"><b>${MODEL(v.model)}:</b> ${esc(LABEL[v.verdict] || v.verdict)}. ${esc(v.note || "")}</div>`).join("")}
+  </div>`).join("") : `<p class="mut">Henüz yok.</p>`;
   const body = document.querySelector("#faults tbody");
   function render() {
     const c = sel.value, ty = document.getElementById("ftype").value, q = document.getElementById("fq").value.toLocaleLowerCase("tr");
@@ -83,7 +96,7 @@ Promise.all(["counts","precision","source","faults"].map(n => fetch(`results/${n
       <td><code>${esc(f.site)}</code></td>
       <td><code>${esc(f.target || "—")}</code>${f.target_doc ? ` <a class="mut" href="ag.html?doc=${encodeURIComponent(f.target_doc)}">ağ</a>` : ""}${f.snippet ? `<div class="snip">${esc(f.snippet)}</div>` : ""}</td>
       <td><code>${f.code}</code><br><a class="mut" href="${REPO}/blob/main/Gen/${f.shard}.lean">${esc(f.theorem)}</a></td>
-      <td>${esc(f.verdict || "—")}</td></tr>`).join("");
+      <td>${esc(LABEL[f.verdict] || f.verdict || "—")}</td></tr>`).join("");
   }
   for (const id of ["fcode","ftype","fq"]) document.getElementById(id).addEventListener("input", render);
   render();
@@ -111,11 +124,17 @@ def main() -> None:
     for p in (ROOT / "results").glob("*.json"):
         shutil.copy(p, out / "results" / p.name)
     import site_pages
-    nav = site_pages.NAV.format(a=' class="on"', b="", c="")
+    nav = site_pages.nav("index")
     page = PAGE.replace("CODES_JSON", json.dumps(CODES, ensure_ascii=False)).replace("__REPO__", args.repo).replace("__NAV__", nav)
     (out / "index.html").write_text(page, encoding="utf-8")
     (out / "etki.html").write_text(site_pages.render(site_pages.ETKI, "etki"), encoding="utf-8")
     (out / "ag.html").write_text(site_pages.render(site_pages.AG, "ag"), encoding="utf-8")
+    import html as _html
+    l4 = (ROOT / "l4" / "kamu-gorevlileri-izin.l4").read_text(encoding="utf-8")
+    nassert = sum(1 for line in l4.splitlines() if line.startswith("#ASSERT"))
+    kur = (site_pages.render(site_pages.KURALLAR, "kurallar").replace("__L4SRC__", _html.escape(l4))
+           .replace("__NASSERT__", str(nassert)).replace("__REPO__", args.repo))
+    (out / "kurallar.html").write_text(kur, encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     print(f"site -> {out}")
 
