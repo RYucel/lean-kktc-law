@@ -4,13 +4,13 @@
   "judged": 30,
   "verdicts": {
    "anlasmazlik": 1,
-   "belirsiz": 17,
-   "bolme_hatasi": 7,
-   "cikarici_hatasi": 2,
-   "gercek_hata": 3
+   "belirsiz": 9,
+   "bolme_hatasi": 11,
+   "cikarici_hatasi": 3,
+   "gercek_hata": 6
   },
-  "precision_low": 0.1,
-  "precision_high": 0.667,
+  "precision_low": 0.2,
+  "precision_high": 0.5,
   "precision": null,
   "cross_model": {
    "both": 4,
@@ -19,8 +19,8 @@
   },
   "causes": {
    "bolme_hatasi": {
-    "bolunmemis": 2,
-    "metin_eksik": 1,
+    "bolunmemis": 4,
+    "metin_eksik": 3,
     "yok": 4
    }
   }
@@ -29,11 +29,11 @@
   "faults": 3,
   "judged": 3,
   "verdicts": {
-   "belirsiz": 3
+   "gercek_hata": 3
   },
-  "precision_low": 0.0,
+  "precision_low": 1.0,
   "precision_high": 1.0,
-  "precision": null,
+  "precision": 1.0,
   "cross_model": {
    "both": 0,
    "agree": 0,

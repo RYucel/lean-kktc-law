@@ -1285,9 +1285,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Hedef 53/1977 resmî metninde içindekilerde «Madde 9. Kadro dışından atama.», gövdede «Kadro 9. (1) Müsteşar ve Özel Kalem Müdürleri…» var. Bölünmemiş."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "c33da45ac70a",
@@ -2033,9 +2041,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": "metin_eksik",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Hedef 20/2022 resmî metninde içindekilerde «Madde 9. OSB Komisyonunun Oluşumu ve Çalışma Kuralları» var; çıkarılmış metinde madde yok (e872aa9f9eea ile aynı madde)."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "cf04d2235ef3",
@@ -2378,9 +2394,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî .doc metni (21/1974, 1974 Motorlu Araçlar ve Yol Trafik Yasası, 33 değişiklikle birleştirilmiş): Yasa 29 maddede bitiyor, 53. madde yok. Tüzük «Motorlu Araçlar ve Yol Trafik Yasası'nın 53'üncü maddesi kapsamındaki sol direksiyon araçlar» diyor; ya başka bir yasa kastediliyor ya atıf hatalı. Hukukçu kontrolü gerekli."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "5bd7c00f7748",
@@ -2908,9 +2932,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": "metin_eksik",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Aynı hedef: 20/2022 m.9 resmî içindekilerde var, çıkarılmış metinde yok."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "711fd6f633e8",
@@ -2997,9 +3029,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Hedef 51/1984 Polis Örgütü Yasası resmî .doc metninde noktasız «67 A (1) Polis Örgütüne, 8'inci derece Polis Çavuşu yetiştirilmek üzere…» maddesi var. Noktasız harfli madde başı bölünmemiş."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "c8273a84e631",
@@ -3818,9 +3858,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî metin: «Tarımsal İlâçlar Yasası ile kendilerine bu hak verilen kişiler, Yasanın 20. Maddesindeki belgeler». 'Yasa' hemen önce anılan Tarımsal İlaçlar Yasası'nı gösteriyor; araç adsız atfı tüzüğün dayanağı Fasıl 28'e (Tarım Ürünleri İhracat, 9 madde) bağlamış. Ayrıca bu (Değişiklik) Tüzüğü'nün metni başlığıyla (İhraç) uyuşmuyor; dosya kontrolü gerekli."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "3292566bb854",
@@ -4627,9 +4675,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî .doc metni (21/1974, 1974 Motorlu Araçlar ve Yol Trafik Yasası, 33 değişiklikle birleştirilmiş): Yasa 29 maddede bitiyor, 53. madde yok. Tüzük «Motorlu Araçlar ve Yol Trafik Yasası'nın 53'üncü maddesi kapsamındaki sol direksiyon araçlar» diyor; ya başka bir yasa kastediliyor ya atıf hatalı. Hukukçu kontrolü gerekli."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "aa1604406c57",
@@ -5017,9 +5073,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî hedef metin (28/1988, mevzuat.gov.ct.tr PDF): «Fonun kuruluş amacı 30. … Fonun kaynakları 31. … Fon kaynaklarının kullanımı 32. 29/2014 Sayılı (Değişiklik) Yasası ile Yürürlükten Kaldırıldı». Fon Tüzüğü hâlâ yürürlükteki külliyatta ve kaldırılmış maddelere dayanıyor: eskimiş atıf; Tüzüğün kendisi de dayanaksız kalmış olabilir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "7644c6ebebd3",
@@ -5050,9 +5114,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî hedef metin (28/1988, mevzuat.gov.ct.tr PDF): «Fonun kuruluş amacı 30. … Fonun kaynakları 31. … Fon kaynaklarının kullanımı 32. 29/2014 Sayılı (Değişiklik) Yasası ile Yürürlükten Kaldırıldı». Fon Tüzüğü hâlâ yürürlükteki külliyatta ve kaldırılmış maddelere dayanıyor: eskimiş atıf; Tüzüğün kendisi de dayanaksız kalmış olabilir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "8a690e31aaed",
@@ -5083,9 +5155,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî hedef metin (28/1988, mevzuat.gov.ct.tr PDF): «Fonun kuruluş amacı 30. … Fonun kaynakları 31. … Fon kaynaklarının kullanımı 32. 29/2014 Sayılı (Değişiklik) Yasası ile Yürürlükten Kaldırıldı». Fon Tüzüğü hâlâ yürürlükteki külliyatta ve kaldırılmış maddelere dayanıyor: eskimiş atıf; Tüzüğün kendisi de dayanaksız kalmış olabilir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "3f9066a0f310",
@@ -5235,9 +5315,17 @@
     "model": "tools/triage.py@001d18b38d",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî .doc metni (21/1974, 1974 Motorlu Araçlar ve Yol Trafik Yasası, 33 değişiklikle birleştirilmiş): Yasa 29 maddede bitiyor, 53. madde yok. Tüzük «Motorlu Araçlar ve Yol Trafik Yasası'nın 53'üncü maddesi kapsamındaki sol direksiyon araçlar» diyor; ya başka bir yasa kastediliyor ya atıf hatalı. Hukukçu kontrolü gerekli."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "efd145426024",
