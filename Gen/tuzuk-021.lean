@@ -630,7 +630,7 @@ def d_tuzuk_469_2025 : Instr :=
     internalRefs := [("body:5", "body:7", 6), ("body:5", "body:7", 6), ("body:8", "body:5", 4), ("body:9", "body:9", 8)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-1-2024", 3787)],
-    crossRefs := [("body:16", "yasa-fasil-113", Sec.s_yasa_fasil_113, "body:327", 324)] }
+    crossRefs := [("body:16", "yasa-fasil-113", Sec.s_yasa_fasil_113, "body:327", 325)] }
 
 theorem d_tuzuk_469_2025_internal_faults : internalFaults d_tuzuk_469_2025 = [] := by decide
 theorem d_tuzuk_469_2025_external_faults : externalFaults docIndex d_tuzuk_469_2025 = [] := by decide

@@ -365,7 +365,7 @@ theorem d_yasa_25_1990_cross_repealed : crossRepealed d_yasa_25_1990 = [] := by 
 def d_yasa_25_1993 : Instr :=
   { id := "yasa-25-1993",
     sections := Sec.s_yasa_25_1993,
-    internalRefs := [("body:9", "body:8", 6), ("body:12", "body:25", 24), ("body:27", "body:4", 2)],
+    internalRefs := [("body:9", "body:8", 7), ("body:12", "body:25", 25), ("body:27", "body:4", 3)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:4", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:67", 66)] }

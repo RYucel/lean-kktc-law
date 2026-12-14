@@ -802,7 +802,7 @@ theorem d_tuzuk_647_2015_cross_repealed : crossRepealed d_tuzuk_647_2015 = [] :=
 def d_tuzuk_647_2025 : Instr :=
   { id := "tuzuk-647-2025",
     sections := Sec.s_tuzuk_647_2025,
-    internalRefs := [("body:12", "body:5", 3), ("body:15", "body:13", 11)],
+    internalRefs := [("body:12", "body:5", 4), ("body:15", "body:13", 12)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-42-2014", 4497)],
     crossRefs := [] }
@@ -1028,7 +1028,7 @@ def d_tuzuk_651_22 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 11)] }
+    crossRefs := [("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 13)] }
 
 theorem d_tuzuk_651_22_internal_faults : internalFaults d_tuzuk_651_22 = [] := by decide
 theorem d_tuzuk_651_22_external_faults : externalFaults docIndex d_tuzuk_651_22 = [] := by decide

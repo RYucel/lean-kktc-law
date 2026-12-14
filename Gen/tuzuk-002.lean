@@ -494,7 +494,7 @@ def d_tuzuk_107_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-61-2014", 4709)],
-    crossRefs := [("body:16", "yasa-15-1962", Sec.s_yasa_15_1962, "body:6", 4)] }
+    crossRefs := [("body:16", "yasa-15-1962", Sec.s_yasa_15_1962, "body:6", 5)] }
 
 theorem d_tuzuk_107_2015_internal_faults : internalFaults d_tuzuk_107_2015 = [] := by decide
 theorem d_tuzuk_107_2015_external_faults : externalFaults docIndex d_tuzuk_107_2015 = [] := by decide

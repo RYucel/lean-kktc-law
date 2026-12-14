@@ -16,7 +16,7 @@ def d_tuzuk_192_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 42)] }
+    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 43)] }
 
 theorem d_tuzuk_192_2024_internal_faults : internalFaults d_tuzuk_192_2024 = [] := by decide
 theorem d_tuzuk_192_2024_external_faults : externalFaults docIndex d_tuzuk_192_2024 = [] := by decide
@@ -413,7 +413,7 @@ def d_tuzuk_1979_ozel_giysi_giyecek_kamu_gorevlilerine_giyecek_yardim_tu : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4758)],
-    crossRefs := [("body:11", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("body:11", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:31", 31)] }
+    crossRefs := [("body:12", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("body:12", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:31", 31)] }
 
 theorem d_tuzuk_1979_ozel_giysi_giyecek_kamu_gorevlilerine_giyecek_yardim_tu_internal_faults : internalFaults d_tuzuk_1979_ozel_giysi_giyecek_kamu_gorevlilerine_giyecek_yardim_tu = [] := by decide
 theorem d_tuzuk_1979_ozel_giysi_giyecek_kamu_gorevlilerine_giyecek_yardim_tu_external_faults : externalFaults docIndex d_tuzuk_1979_ozel_giysi_giyecek_kamu_gorevlilerine_giyecek_yardim_tu = [] := by decide
@@ -964,7 +964,7 @@ theorem d_tuzuk_2008_vinc_ucretleri_tuzugu_repealed_refs : repealedRefs d_tuzuk_
 def d_tuzuk_2008_yatlar_ve_benzeri_eglence_ve_turistik_teknelerle_ilgili : Instr :=
   { id := "tuzuk-2008-yatlar-ve-benzeri-eglence-ve-turistik-teknelerle-ilgili",
     sections := Sec.s_tuzuk_2008_yatlar_ve_benzeri_eglence_ve_turistik_teknelerle_ilgili,
-    internalRefs := [("body:5", "body:11", 9)],
+    internalRefs := [("body:5", "body:11", 10)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-83-2007", 4805)],
     crossRefs := [] }

@@ -715,7 +715,7 @@ def d_tuzuk_281_2008 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-39-1988", 4439)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 11), ("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 11)] }
+    crossRefs := [("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 13), ("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 13)] }
 
 theorem d_tuzuk_281_2008_internal_faults : internalFaults d_tuzuk_281_2008 = [] := by decide
 theorem d_tuzuk_281_2008_external_faults : externalFaults docIndex d_tuzuk_281_2008 = [] := by decide

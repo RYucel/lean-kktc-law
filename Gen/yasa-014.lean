@@ -157,7 +157,7 @@ theorem d_yasa_fasil_247_repealed_refs : repealedRefs d_yasa_fasil_247 = [] := b
 def d_yasa_fasil_251 : Instr :=
   { id := "yasa-fasil-251",
     sections := Sec.s_yasa_fasil_251,
-    internalRefs := [("body:8", "body:6", 3)],
+    internalRefs := [("body:7", "body:6", 5)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -203,7 +203,7 @@ theorem d_yasa_fasil_254_cross_repealed : crossRepealed d_yasa_fasil_254 = [] :=
 def d_yasa_fasil_256 : Instr :=
   { id := "yasa-fasil-256",
     sections := Sec.s_yasa_fasil_256,
-    internalRefs := [("body:7", "body:4", 1)],
+    internalRefs := [("body:4", "body:3", 2), ("body:4", "body:6", 5), ("body:6", "body:4", 3)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -217,12 +217,12 @@ theorem d_yasa_fasil_256_repealed_refs : repealedRefs d_yasa_fasil_256 = [] := b
 def d_yasa_fasil_257 : Instr :=
   { id := "yasa-fasil-257",
     sections := Sec.s_yasa_fasil_257,
-    internalRefs := [("body:5", "body:2", 4), ("body:5", "body:3", 1)],
+    internalRefs := [("body:4", "body:2", 1), ("body:4", "body:3", 2)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
-theorem d_yasa_fasil_257_internal_faults : internalFaults d_yasa_fasil_257 = [("body:5", "body:2")] := by decide
+theorem d_yasa_fasil_257_internal_faults : internalFaults d_yasa_fasil_257 = [] := by decide
 theorem d_yasa_fasil_257_external_faults : externalFaults docIndex d_yasa_fasil_257 = [] := by decide
 theorem d_yasa_fasil_257_numbering : orderFaults d_yasa_fasil_257 = [] := by decide
 theorem d_yasa_fasil_257_repealed_refs : repealedRefs d_yasa_fasil_257 = [] := by decide
@@ -547,7 +547,7 @@ theorem d_yasa_fasil_286_repealed_refs : repealedRefs d_yasa_fasil_286 = [] := b
 def d_yasa_fasil_287 : Instr :=
   { id := "yasa-fasil-287",
     sections := Sec.s_yasa_fasil_287,
-    internalRefs := [("body:2", "body:40", 37), ("body:7", "body:5", 3), ("body:7", "body:5", 3), ("body:7", "body:5", 3), ("body:8", "body:9", 7), ("body:13", "body:12", 10), ("body:20", "body:33", 30), ("body:21", "body:6", 4), ("body:24", "body:8", 6), ("body:24", "body:8", 6), ("body:24", "body:8", 6), ("body:26", "body:21", 18), ("body:32", "body:31", 28), ("body:32", "body:33", 30), ("body:33", "body:32", 29), ("body:35", "body:30", 27), ("body:36", "body:35", 32), ("body:37", "body:36", 33)],
+    internalRefs := [("body:2", "body:40", 38), ("body:7", "body:5", 4), ("body:7", "body:5", 4), ("body:7", "body:5", 4), ("body:8", "body:9", 8), ("body:13", "body:12", 11), ("body:20", "body:33", 31), ("body:21", "body:6", 5), ("body:24", "body:8", 7), ("body:24", "body:8", 7), ("body:24", "body:8", 7), ("body:26", "body:21", 19), ("body:32", "body:31", 29), ("body:32", "body:33", 31), ("body:33", "body:32", 30), ("body:35", "body:30", 28), ("body:36", "body:35", 33), ("body:37", "body:36", 34)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }

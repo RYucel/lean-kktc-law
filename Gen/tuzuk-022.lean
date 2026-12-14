@@ -552,9 +552,9 @@ def d_tuzuk_485_2017 : Instr :=
   { id := "tuzuk-485-2017",
     sections := Sec.s_tuzuk_485_2017,
     internalRefs := [],
-    externalRefs := [("body:15", "yasa-6-2009", 4688), ("body:15", "yasa-6-2009", 4688)],
+    externalRefs := [("body:16", "yasa-6-2009", 4688), ("body:16", "yasa-6-2009", 4688)],
     parentRefs := [],
-    crossRefs := [("body:15", "yasa-6-2009", Sec.s_yasa_6_2009, "body:102", 102), ("body:15", "yasa-6-2009", Sec.s_yasa_6_2009, "body:102", 102), ("body:12", "yasa-34-2007", Sec.s_yasa_34_2007, "body:20", 19), ("body:12", "yasa-6-2009", Sec.s_yasa_6_2009, "body:40", 40), ("body:12", "yasa-8-2012", Sec.s_yasa_8_2012, "body:12", 11)] }
+    crossRefs := [("body:16", "yasa-6-2009", Sec.s_yasa_6_2009, "body:102", 102), ("body:16", "yasa-6-2009", Sec.s_yasa_6_2009, "body:102", 102), ("body:12", "yasa-34-2007", Sec.s_yasa_34_2007, "body:20", 19), ("body:12", "yasa-6-2009", Sec.s_yasa_6_2009, "body:40", 40), ("body:12", "yasa-8-2012", Sec.s_yasa_8_2012, "body:12", 11)] }
 
 theorem d_tuzuk_485_2017_internal_faults : internalFaults d_tuzuk_485_2017 = [] := by decide
 theorem d_tuzuk_485_2017_external_faults : externalFaults docIndex d_tuzuk_485_2017 = [] := by decide

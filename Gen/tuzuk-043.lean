@@ -1074,7 +1074,7 @@ theorem d_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu_cross_repealed : cross
 def d_tuzuk_cezaevi_tuzugu : Instr :=
   { id := "tuzuk-cezaevi-tuzugu",
     sections := Sec.s_tuzuk_cezaevi_tuzugu,
-    internalRefs := [("body:83", "body:119", 109)],
+    internalRefs := [("body:83", "body:119", 110)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-286", 4959)],
     crossRefs := [("baslangic", "yasa-fasil-286", Sec.s_yasa_fasil_286, "body:4", 3)] }

@@ -1245,50 +1245,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "14af8df8d31e",
-  "code": "internal_missing",
-  "doc": "yasa-64-1993",
-  "title": "64/1993 SAYILI ENGELLİLERİ KORUMA REHABİLİTE VE İSTİHDAM YASASI",
-  "type": "yasa",
-  "site": "body:6A",
-  "target": "body:2",
-  "article": "Madde 2",
-  "snippet": ".ct.tr/ Tel: 227 17 01 (3) Bu madde amaçları bakımından özel sektör, bu Yasanın 2’nci maddesinin kendisine verdiği anlamı yanı",
-  "theorem": "d_yasa_64_1993_internal_faults",
-  "shard": "yasa-011",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/64-1993%20Sayl%20Engellileri%20Koruma%2C%20Rehabilite%20ve%20Istihdam%20Yasas.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "47/2023",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: meye devam edilir. https://mevzuat.gov.ct.tr/ Tel: 227 17 01 (3) Bu madde amaçları bakımından özel sektör, bu Yasanın 2’nci maddesinin kendi"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metinde «Madde 2: Tefsir» ve gövdede «Tefsir 2. Bu Yasada …» var."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan 2'nci madde resmî metinde «Tefsir 2. Bu Yasada metin başka türlü gerektirmedikçe;» şeklinde ve madde dizininde «Madde 2: Tefsir» olarak yer almaktadır. Aracın maddeyi bölememesinden kaynaklı bir hatadır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "c33da45ac70a",
   "code": "internal_missing",
   "doc": "yasa-fasil-113",
@@ -1328,122 +1284,6 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Resmî metinde «112B. 15 Temmuz 1974 Öncesi Kıbrıs'ta Kayıtlı Şirketlerin Tescili» maddesi bulunmaktadır. Araç bu maddeyi ayıramadığı için hatalı olarak iç atıf eksik bulgusu üretmiştir."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "8732795fcf8e",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-141",
-  "title": "Mermer İmalâtı (Düzenleme) Yasası",
-  "type": "yasa",
-  "site": "body:6",
-  "target": "body:3",
-  "article": "Madde 3",
-  "snippet": "n 31’inci günü sona ererler. İmalatçıla-rın Tutacakları Defterler. 4. Bu Yasanın 3. maddesi uyarınca kendisine bir ruhsat ve",
-  "theorem": "d_yasa_fasil_141_internal_faults",
-  "shard": "yasa-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=565",
-  "text_method": "soffice",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almad»"
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "a83fff614d8b",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-141",
-  "title": "Mermer İmalâtı (Düzenleme) Yasası",
-  "type": "yasa",
-  "site": "body:6",
-  "target": "body:3",
-  "article": "Madde 3",
-  "snippet": "eşkil eden mermer müsadere edilir. Suçlar. Herhangi bir kişi - 6. (a) Bu Yasanın 3. maddesinin (1) fıkrasına aykırı bir davr",
-  "theorem": "d_yasa_fasil_141_internal_faults",
-  "shard": "yasa-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=565",
-  "text_method": "soffice",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@161cf202c7",
-    "date": "2026-12-13",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almad»"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metin: «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almadıkça…»; 3. madde var."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Atıf yapılan 3. madde resmî metinde «Eşya İmalinde Mermer Kullanımına Kısıtlamalar. 3. (1)Kimse, önceden Müdürden ruhsat almadıkça...» şeklinde mevcuttur. Aracın maddeyi bölememesinden kaynaklanan bir bölme hatasıdır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "88542c19501c",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-175-a",
-  "title": "Emtia ve Hizmetler (Geçici Yetkiler) (Devam) Yasası",
-  "type": "yasa",
-  "site": "body:6",
-  "target": "body:3",
-  "article": "Madde 3",
-  "snippet": "nü veya herhangi bir bölümünü yürürlükten kaldırabilir veya onu ; (a) bu Yasanın 3. maddesi kapsamına giren bir Nizamname ol",
-  "theorem": "d_yasa_fasil_175_a_internal_faults",
-  "shard": "yasa-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=194",
-  "text_method": "soffice",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metin: «…geçerliliğini uzatma yetkisi 3. (1) İngiliz Yasasının sona ermesinden sonra…»; 3. madde var."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 3. madde resmî metinde «Belirli Savunma Nizamname-lerinin amaçlarının geçerliliğini uzatma yetkisi 3. (1)» şeklinde mevcuttur. Araç maddeyi doğru şekilde ayıramadığı için hatayı üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1491,50 +1331,6 @@
    }
   ],
   "verdict": "belirsiz"
- },
- {
-  "id": "b4314b4ea7e4",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-19",
-  "title": "Davacıların Korunması Yasası",
-  "type": "yasa",
-  "site": "body:4",
-  "target": "body:3",
-  "article": "Madde 3",
-  "snippet": "ngi bir kişi bir Kaza Mahkemesi Başkanına, yargı yetkisindeki Kazada, bu Yasanın 3. maddesi altında bir suç işlendiği yolund",
-  "theorem": "d_yasa_fasil_19_internal_faults",
-  "shard": "yasa-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=129",
-  "text_method": "soffice",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ına çarptırılabilir. İşlemler 4. Herhangi bir kişi bir Kaza Mahkemesi Başkanına, yargı yetkisindeki Kazada, bu Yasanın 3. maddesi altında bi"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metin: «Suçlar 3. Her kim - (a) bir avukata…»; 3. madde var."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan 3. madde resmî metinde «Suçlar 3. Her kim - (a) bir avukata...» şeklinde mevcuttur; ancak otomatik denetim aracı maddeyi ayıramamıştır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "f34c3a45e613",
@@ -1620,50 +1416,6 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Resmî metinde 26. madde «24.ve 25. maddelerin bazı hallerde uygulanmayacağı 26. 24.ve25. maddelerin içerdiği...» ifadesiyle mevcuttur. Araç maddeyi ayıramadığı için hatalı bulgu üretmiştir."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "64b3b29a8b68",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-257",
-  "title": "Kamu Sağlığı (Defin Ve Mezardan Çıkarma) Yasası",
-  "type": "yasa",
-  "site": "body:5",
-  "target": "body:2",
-  "article": "Madde 2",
-  "snippet": "in, herhangi bir cesedi mezardan çıkaramaz. Suçlar ve Cezalar 4. (1) Bu Yasanın 2. maddesi kurallarına aykırı davranan herh",
-  "theorem": "d_yasa_fasil_257_internal_faults",
-  "shard": "yasa-014",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=331",
-  "text_method": "soffice",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: k kayıt ve koşulları yerine getirmeksizin, herhangi bir cesedi mezardan çıkaramaz. Suçlar ve Cezalar 4. (1) Bu Yasanın 2. maddesi kuralların"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metin: «Mezarın Derinliği 2. Bir kimse, herhangi bir mezarlıkta…»; 2. madde var."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 2. madde resmî metinde «Mezarın Derinliği 2. Bir kimse, herhangi bir mezarlıkta…» şeklinde açıkça bulunmaktadır. Aracın bu maddeyi ayrıştıramaması bölme hatasıdır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1911,58 +1663,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "0588aca4b80b",
-  "code": "cross_missing",
-  "doc": "tuzuk-1024-2018",
-  "title": "Kanatlı Kümes Hayvancılığı Sektöründe Önemli Hastalıkların Kontrolü Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:72",
-  "target": "yasa-41-2012#body:15",
-  "article": "Hayvan Sağlığı Yasası, Madde 15",
-  "snippet": "Tazminat | 72. Yetkili Makam; Hayvan Sağlığı Yasasının 15’inci maddesi uyarınca, Kuş Gribi ve Newcastle",
-  "theorem": "d_tuzuk_1024_2018_cross_faults",
-  "shard": "tuzuk-001",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6101",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-41-2012",
-  "target_title": "Hayvan Sağlığı Yasası",
-  "target_sections": 29,
-  "cited_as": "hayvan sağlığı",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2018,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedefin resmî metninde: «…Finansmanı 40/1982 47/1995 15. (1)…»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın 15'inci maddesi resmî metinde «15. (1) Bakanlık bu Yasanın...» şeklinde mevcut olmasına rağmen araç tarafından doğru bölünemediği için bulunamamıştır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "b2b5d769b0f3",
   "code": "parent_missing",
   "doc": "tuzuk-122-2013",
@@ -2190,58 +1890,6 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Atıf yapılan 59'uncu madde resmî metinde «Yönetmelikler 59.» şeklinde bulunmaktadır; ancak araç maddeyi tespit edip ayıramadığı için internal_beyond hatası vermiştir."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "bd433464cfc6",
-  "code": "cross_missing",
-  "doc": "tuzuk-162-2020",
-  "title": "Organik Tarım Yasası",
-  "type": "tuzuk",
-  "site": "body:5",
-  "target": "yasa-20-2018#body:20",
-  "article": "20/2018 SAYILI ORGANİK TARIM YASASI, Madde 20",
-  "snippet": "genel Üretim Yerinin formatı bu Tüzüğe ekli EK-1 'de belirtilmiştir. Kullanımı İçin (2) Organik Tarım Yasasının 20'nci maddesinin (l)'inci ve (2)'nci Koşullar",
-  "theorem": "d_tuzuk_162_2020_cross_faults",
-  "shard": "tuzuk-006",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6350",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "target_doc": "yasa-20-2018",
-  "target_title": "20/2018 SAYILI ORGANİK TARIM YASASI",
-  "target_sections": 41,
-  "cited_as": "organik tarım",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2020,
-  "history_class": "tarihce_yok",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedef 20/2018'in resmî metninde içindekilerde «Madde 20. Organik Üretimde Kullanımı Zorunlu İşaretler» ve gövdede «Organik Üretimde 20.» var. Madde bölücü ayırmamış."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Hedef Yasa (20/2018) metninde 20. madde «Madde 20. Organik Üretimde Kullanımı Zorunlu İşaretler» başlığıyla yer almaktadır. Araç hedef belgedeki maddeyi ayıramadığı için yanlış bulgu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2756,7 +2404,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-20-2018",
   "target_title": "20/2018 SAYILI ORGANİK TARIM YASASI",
-  "target_sections": 41,
+  "target_sections": 42,
   "cited_as": "bu yasa",
   "target_position": "son_maddeden_sonra",
   "cited_year": 2024,
@@ -3830,110 +3478,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "fbb2fb2de276",
-  "code": "cross_missing",
-  "doc": "tuzuk-618-2013",
-  "title": "Büyükbaş Brusellozunun Kontrolü ve Eradikasyonu Kurallarına İlişkin Tüzük",
-  "type": "tuzuk",
-  "site": "body:22",
-  "target": "yasa-41-2012#body:15",
-  "article": "Hayvan Sağlığı Yasası, Madde 15",
-  "snippet": "Tazminat | 22. (1)(A)Yetkili makam, Hayvan Sağlığı Yasası’nın 15’inci maddesi kuralları uyarınca belirtilen br",
-  "theorem": "d_tuzuk_618_2013_cross_faults",
-  "shard": "tuzuk-028",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5155",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-41-2012",
-  "target_title": "Hayvan Sağlığı Yasası",
-  "target_sections": 29,
-  "cited_as": "hayvan sağlığı",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2013,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedefin resmî metninde: «…İmha Edilenlerin Finansmanı 40/1982 47/1995 15. (1) Bakanlık…»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın 15. maddesi hedef belgede «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde mevcuttur. Aracın maddeyi bölememesinden kaynaklanan yanlış bir bulgudur."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "7e73a3d585fa",
-  "code": "cross_missing",
-  "doc": "tuzuk-618-2013",
-  "title": "Büyükbaş Brusellozunun Kontrolü ve Eradikasyonu Kurallarına İlişkin Tüzük",
-  "type": "tuzuk",
-  "site": "body:22",
-  "target": "yasa-41-2012#body:15",
-  "article": "Hayvan Sağlığı Yasası, Madde 15",
-  "snippet": "Tazminat | 22. (1)(A)Yetkili makam, Hayvan Sağlığı Yasası’nın 15’inci maddesi kuralları uyarınca belirtilen br",
-  "theorem": "d_tuzuk_618_2013_cross_faults",
-  "shard": "tuzuk-028",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5155",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-41-2012",
-  "target_title": "Hayvan Sağlığı Yasası",
-  "target_sections": 29,
-  "cited_as": "hayvan sağlığı",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2013,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedefin resmî metninde: «…Finansmanı 40/1982 47/1995 15. (1) Bakanlık…»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın (41/2012) 15'inci maddesi hedef belgede «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde mevcuttur. Aracın hedef maddeyi ayıramadığı görülmektedir."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "bba81fe9e7af",
   "code": "internal_missing",
   "doc": "tuzuk-619-2006",
@@ -4022,110 +3566,6 @@
   "verdict": "belirsiz"
  },
  {
-  "id": "d790c35d4dc3",
-  "code": "cross_missing",
-  "doc": "tuzuk-619-2013",
-  "title": "Koyun ve Keçi Cinsi Hayvanlarda Brusellozun Kontrol ve Eradikasyon Önlemlerine İlişkin Tüzük",
-  "type": "tuzuk",
-  "site": "body:23",
-  "target": "yasa-41-2012#body:15",
-  "article": "Hayvan Sağlığı Yasası, Madde 15",
-  "snippet": "Tazminat 23. (1)(A) Yetkili makam, Hayvan Sağlığı Yasası'nın 15'inci maddesi kuralları uyarınca belirtilen br",
-  "theorem": "d_tuzuk_619_2013_cross_faults",
-  "shard": "tuzuk-028",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5156",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-41-2012",
-  "target_title": "Hayvan Sağlığı Yasası",
-  "target_sections": 29,
-  "cited_as": "hayvan sağlığı",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2013,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedefin resmî metninde: «…Finansmanı 40/1982 47/1995 15. (1)…»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın 15'inci maddesi resmî metinde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin» başlığı altında yer almaktadır; ancak araç maddeyi ayıramamıştır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "90cff599766f",
-  "code": "cross_missing",
-  "doc": "tuzuk-619-2013",
-  "title": "Koyun ve Keçi Cinsi Hayvanlarda Brusellozun Kontrol ve Eradikasyon Önlemlerine İlişkin Tüzük",
-  "type": "tuzuk",
-  "site": "body:23",
-  "target": "yasa-41-2012#body:15",
-  "article": "Hayvan Sağlığı Yasası, Madde 15",
-  "snippet": "Tazminat 23. (1)(A) Yetkili makam, Hayvan Sağlığı Yasası'nın 15'inci maddesi kuralları uyarınca belirtilen br",
-  "theorem": "d_tuzuk_619_2013_cross_faults",
-  "shard": "tuzuk-028",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5156",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-41-2012",
-  "target_title": "Hayvan Sağlığı Yasası",
-  "target_sections": 29,
-  "cited_as": "hayvan sağlığı",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2013,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedefin resmî metninde: «Eradikasyon Kapsamında İtlaf ve İmha Edilenlerin Finansmanı 40/1982 47/1995 15. (1) Bakanlık…»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın 15'inci maddesi resmî metinde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde mevcut olmasına rağmen çıkarıcı araç maddeyi ayıramamıştır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "3292566bb854",
   "code": "parent_missing",
   "doc": "tuzuk-636-2009",
@@ -4152,58 +3592,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "407b62839927",
-  "code": "cross_missing",
-  "doc": "tuzuk-663-2015",
-  "title": "Sığır Tüberkülozu Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:22",
-  "target": "yasa-41-2012#body:15",
-  "article": "Hayvan Sağlığı Yasası, Madde 15",
-  "snippet": "ı Yasası uyarınca kulak küpleri ve bir sigır pasaportuyla tanımlanan hayvanlarla ilgili olarak, Bakanlık tarafından Hayvan Sağlığı Yasası’nın 15’inci maddesi uyarınca tazminat ödenebilir ve",
-  "theorem": "d_tuzuk_663_2015_cross_faults",
-  "shard": "tuzuk-030",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5694",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-41-2012",
-  "target_title": "Hayvan Sağlığı Yasası",
-  "target_sections": 29,
-  "cited_as": "hayvan sağlığı",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2015,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedefin resmî metninde: «…Finansmanı 40/1982 47/1995 15. (1)…»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Hedef Hayvan Sağlığı Yasası'nda 15. madde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde resmî metinde mevcuttur. Aracın hedef maddeyi bulamaması bölme hatasından kaynaklanmaktadır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "e15f28c41532",
@@ -4299,7 +3687,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-fasil-307",
   "target_title": "Telsiz Telgraf Yasası",
-  "target_sections": 9,
+  "target_sections": 10,
   "cited_as": "Fasıl 307",
   "target_position": "numara_boslugunda",
   "cited_year": 2011,
@@ -4547,7 +3935,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-fasil-307",
   "target_title": "Telsiz Telgraf Yasası",
-  "target_sections": 9,
+  "target_sections": 10,
   "cited_as": "Fasıl 307",
   "target_position": "numara_boslugunda",
   "cited_year": 2010,
@@ -4815,7 +4203,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-fasil-307",
   "target_title": "Telsiz Telgraf Yasası",
-  "target_sections": 9,
+  "target_sections": 10,
   "cited_as": "Fasıl 307",
   "target_position": "numara_boslugunda",
   "cited_year": 2009,
@@ -5172,7 +4560,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-fasil-307",
   "target_title": "Telsiz Telgraf Yasası",
-  "target_sections": 9,
+  "target_sections": 10,
   "cited_as": "Fasıl 307",
   "target_position": "numara_boslugunda",
   "cited_year": 2008,
@@ -5339,42 +4727,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "5e917deb6534",
-  "code": "internal_missing",
-  "doc": "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t",
-  "title": "GENEL TARIM SİGORTASI FONU BİTKİSEL ÜRETİM ZORUNLU SİGORTA TÜZÜĞÜ",
-  "type": "tuzuk",
-  "site": "body:18",
-  "target": "body:14",
-  "article": "Madde 14",
-  "snippet": "ödenmez. Tahıl ve baklagillerde tazminat hesaplamasında ve ödemesinde bu Tüzüğün 14 'üncü maddesinin (2)'nci fıkra kuralları uygul",
-  "theorem": "d_tuzuk_genel_tarim_sigortasi_fonu_bitkisel_uretim_zorunlu_sigorta_t_internal_faults",
-  "shard": "tuzuk-044",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Genel%20Tarm%20Sigortas%20Fonu%20Bitkisel%20Uretim%20Zorunlu%20Sigorta%20Tuzugu27_08_26.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "2026-08-27",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@161cf202c7",
-    "date": "2026-12-13",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: tahıl arazilerindeki zararlara tazminat ödenmez. Tahıl ve baklagillerde tazminat hesaplamasında ve ödemesinde bu Tüzüğün 14 'üncü maddesinin"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metinde «Kuraklık 14. … (1) Tahıl ve baklagiller …» maddesi var. Bölücü ayırmamış."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "e68e1e848a58",
   "code": "internal_beyond",
   "doc": "tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu",
@@ -5481,49 +4833,5 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "0df6e5a346ba",
-  "code": "internal_beyond",
-  "doc": "tuzuk-yari-bagimsiz-hayata-gecis-evleri-tuzugu",
-  "title": "YARI BAĞIMSIZ HAYATA GEÇİŞ EVLERİ TÜZÜĞÜ",
-  "type": "tuzuk",
-  "site": "body:2",
-  "target": "body:6",
-  "article": "Madde 6",
-  "snippet": "e istediği zaman Yarı Bağımsız Hayata Geçiş Evinden ayrılabilir. (3) Bu Tüzüğün 6’ıncı maddesi ile 8’inci maddenin 1(C), 2(B) m",
-  "theorem": "d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu_internal_faults",
-  "shard": "tuzuk-045",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Yar%20Bagmsz%20Hayata%20Gecis%20Evleri%20Tuzugu.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metinde «Uyulacak 6- Yarı Bağımsız Hayata Geçiş Evine yerleştirilen kişi …» var: '6-' biçimli madde başı bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan 6. madde resmî metinde «6- Yarı Bağımsız Hayata Geçiş Evine yerleştirilen kişi;» başlığıyla mevcuttur. Aracın bu maddeyi ayıramayarak internal_beyond bulgusu üretmesi bölme hatasıdır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  }
 ]

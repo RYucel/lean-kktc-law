@@ -82,7 +82,7 @@
      "doc": "yasa-6-1969",
      "title": "Kıbrıs Türk Cemaatine Mensup Olmayan Şahıslara Gayri Menkul Mal Satışını Men Eden Kural",
      "type": "yasa",
-     "site": "baslangic",
+     "site": "body:2",
      "status": "ok",
      "snippet": "erektirmedikçe: \"Türk Cemaatna mensup olmayan şahıslar\" tabiri Kıbrıs Cumhuriyeti Anayasasının 2'nci maddesinin (2)'nci bendinin kapsadığı şa"
     },
@@ -2289,14 +2289,6 @@
      "snippet": "Altmışıncı Birleşiminde Oybirliğiyle kabul olunan, “Basın İş Yasası”, Anayasa’nın 94’üncü maddesinin (1)’inci fıkrası gereğince, K"
     },
     {
-     "doc": "yasa-44-2008",
-     "title": "44/2008 SAYILI TÜTÜN ÜRÜNLERİNİN ZARARLARINDAN KORUNMA VE DENETİM YASASI",
-     "type": "yasa",
-     "site": "baslangic",
-     "status": "ok",
-     "snippet": "ul olunan “Tütün Ürünlerinin Zararlarından Korunma ve Denetim Yasası” Anayasanın 94’üncü maddesinin (1)’inci fıkrası gereğince Ku"
-    },
-    {
      "doc": "yasa-44-2024",
      "title": "Seçim ve Halkoylaması (Geçici Kurallar) Yasası",
      "type": "yasa",
@@ -2719,14 +2711,6 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "kin Protokolün Onaylanmasına Uygun Bulunmasına İlişkin (Onay) Yasası\" Anayasanın 94'üncü maddesinin (l)'inci fıkrası gereğince Ku"
-    },
-    {
-     "doc": "yasa-9-2023",
-     "title": "9/2023 SAYILI HAL YASASI",
-     "type": "yasa",
-     "site": "body:1",
-     "status": "ok",
-     "snippet": "rihli Otuzbeşinci Birleşiminde Oybirliğiyle kabul olunan “Hal Yasası” Anayasanın 94'üncü maddesinin (1)'inci fıkrası gereğince Ku"
     },
     {
      "doc": "yasa-92-2009",
@@ -4395,7 +4379,7 @@
  "tuzuk-besin-maddeleri-tuzugu": {
   "title": "BESİN MADDELERİ TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 590,
+  "sections": 596,
   "articles": {
    "body:3": [
     {
@@ -4449,7 +4433,7 @@
  "tuzuk-cezaevi-tuzugu": {
   "title": "CEZAEVİ TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 154,
+  "sections": 155,
   "articles": {
    "body:83": [
     {
@@ -4476,7 +4460,7 @@
  "tuzuk-genel-tarim-sigortasi-fonu-bitkisel-uretim-zorunlu-sigorta-t": {
   "title": "GENEL TARIM SİGORTASI FONU BİTKİSEL ÜRETİM ZORUNLU SİGORTA TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 25,
+  "sections": 26,
   "articles": {
    "body:3": [
     {
@@ -6493,7 +6477,7 @@
  "yasa-15-1962": {
   "title": "Zorla Mal İktisabı Yasası",
   "type": "yasa",
-  "sections": 22,
+  "sections": 23,
   "articles": {
    "body:4": [
     {
@@ -6663,7 +6647,7 @@
      "doc": "tuzuk-545-2025",
      "title": "Kayıt Memuru Atama Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:11",
      "status": "ok",
      "snippet": "04.03.1998 RG.23 EKIII Madde 76 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Güvenlik Kamu Görevlileri Yasası'nın 76'ncı maddesinin kendisine verdiği yetkiye day"
     },
@@ -9659,7 +9643,7 @@
  "yasa-20-2018": {
   "title": "20/2018 SAYILI ORGANİK TARIM YASASI",
   "type": "yasa",
-  "sections": 41,
+  "sections": 42,
   "articles": {
    "body:2": [
     {
@@ -9911,10 +9895,8 @@
      "title": "Organik Tarım Yasası",
      "type": "tuzuk",
      "site": "body:5",
-     "status": "kirik",
-     "snippet": "genel Üretim Yerinin formatı bu Tüzüğe ekli EK-1 'de belirtilmiştir. Kullanımı İçin (2) Organik Tarım Yasasının 20'nci maddesinin (l)'inci ve (2)'nci Koşullar",
-     "history_class": "tarihce_yok",
-     "cited_year": 2020
+     "status": "ok",
+     "snippet": "genel Üretim Yerinin formatı bu Tüzüğe ekli EK-1 'de belirtilmiştir. Kullanımı İçin (2) Organik Tarım Yasasının 20'nci maddesinin (l)'inci ve (2)'nci Koşullar"
     }
    ],
    "body:21": [
@@ -12272,7 +12254,7 @@
  "yasa-25-1993": {
   "title": "25/1993 SAYILI YURTTAŞLIK YASASI",
   "type": "yasa",
-  "sections": 28,
+  "sections": 29,
   "articles": {
    "body:25": [
     {
@@ -13869,7 +13851,7 @@
  "yasa-31-2018": {
   "title": "31/2018 SAYILI KENT GÜVENLİK YÖNETİM SİSTEMİ YASASI",
   "type": "yasa",
-  "sections": 17,
+  "sections": 18,
   "articles": {
    "body:16": [
     {
@@ -17300,7 +17282,7 @@
  "yasa-39-1988": {
   "title": "Su İşleri Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 15,
+  "sections": 17,
   "articles": {
    "body:14": [
     {
@@ -18462,7 +18444,7 @@
  "yasa-41-2012": {
   "title": "Hayvan Sağlığı Yasası",
   "type": "yasa",
-  "sections": 29,
+  "sections": 30,
   "articles": {
    "body:13": [
     {
@@ -18554,60 +18536,48 @@
      "title": "Kanatlı Kümes Hayvancılığı Sektöründe Önemli Hastalıkların Kontrolü Tüzüğü",
      "type": "tuzuk",
      "site": "body:72",
-     "status": "kirik",
-     "snippet": "Tazminat | 72. Yetkili Makam; Hayvan Sağlığı Yasasının 15’inci maddesi uyarınca, Kuş Gribi ve Newcastle",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2018
+     "status": "ok",
+     "snippet": "Tazminat | 72. Yetkili Makam; Hayvan Sağlığı Yasasının 15’inci maddesi uyarınca, Kuş Gribi ve Newcastle"
     },
     {
      "doc": "tuzuk-618-2013",
      "title": "Büyükbaş Brusellozunun Kontrolü ve Eradikasyonu Kurallarına İlişkin Tüzük",
      "type": "tuzuk",
      "site": "body:22",
-     "status": "kirik",
-     "snippet": "Tazminat | 22. (1)(A)Yetkili makam, Hayvan Sağlığı Yasası’nın 15’inci maddesi kuralları uyarınca belirtilen br",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2013
+     "status": "ok",
+     "snippet": "Tazminat | 22. (1)(A)Yetkili makam, Hayvan Sağlığı Yasası’nın 15’inci maddesi kuralları uyarınca belirtilen br"
     },
     {
      "doc": "tuzuk-618-2013",
      "title": "Büyükbaş Brusellozunun Kontrolü ve Eradikasyonu Kurallarına İlişkin Tüzük",
      "type": "tuzuk",
      "site": "body:22",
-     "status": "kirik",
-     "snippet": "bilgilendirilir ve yetkili makamın onayı istenir. (4) Bu madde kuralları uyarınca ödenmesi öngörülen tazminatlar, Hayvan Sağlığı Yasası'nın 15'inci maddesinin (2)'nci fıkrası uyarınca son",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2013
+     "status": "ok",
+     "snippet": "bilgilendirilir ve yetkili makamın onayı istenir. (4) Bu madde kuralları uyarınca ödenmesi öngörülen tazminatlar, Hayvan Sağlığı Yasası'nın 15'inci maddesinin (2)'nci fıkrası uyarınca son"
     },
     {
      "doc": "tuzuk-619-2013",
      "title": "Koyun ve Keçi Cinsi Hayvanlarda Brusellozun Kontrol ve Eradikasyon Önlemlerine İlişkin Tüzük",
      "type": "tuzuk",
      "site": "body:23",
-     "status": "kirik",
-     "snippet": "Tazminat 23. (1)(A) Yetkili makam, Hayvan Sağlığı Yasası'nın 15'inci maddesi kuralları uyarınca belirtilen br",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2013
+     "status": "ok",
+     "snippet": "Tazminat 23. (1)(A) Yetkili makam, Hayvan Sağlığı Yasası'nın 15'inci maddesi kuralları uyarınca belirtilen br"
     },
     {
      "doc": "tuzuk-619-2013",
      "title": "Koyun ve Keçi Cinsi Hayvanlarda Brusellozun Kontrol ve Eradikasyon Önlemlerine İlişkin Tüzük",
      "type": "tuzuk",
      "site": "body:23",
-     "status": "kirik",
-     "snippet": "mesine veya kesime gönderilmesine karar verebilir. (4) Bu madde kuralları uyarınca ödenmesi öngörülen tazminatlar, Hayvan Sağlığı Yasası'nın 15'inci maddesinin (2)'nci fikrası uyarınca son",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2013
+     "status": "ok",
+     "snippet": "mesine veya kesime gönderilmesine karar verebilir. (4) Bu madde kuralları uyarınca ödenmesi öngörülen tazminatlar, Hayvan Sağlığı Yasası'nın 15'inci maddesinin (2)'nci fikrası uyarınca son"
     },
     {
      "doc": "tuzuk-663-2015",
      "title": "Sığır Tüberkülozu Tüzüğü",
      "type": "tuzuk",
      "site": "body:22",
-     "status": "kirik",
-     "snippet": "ı Yasası uyarınca kulak küpleri ve bir sigır pasaportuyla tanımlanan hayvanlarla ilgili olarak, Bakanlık tarafından Hayvan Sağlığı Yasası’nın 15’inci maddesi uyarınca tazminat ödenebilir ve",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2015
+     "status": "ok",
+     "snippet": "ı Yasası uyarınca kulak küpleri ve bir sigır pasaportuyla tanımlanan hayvanlarla ilgili olarak, Bakanlık tarafından Hayvan Sağlığı Yasası’nın 15’inci maddesi uyarınca tazminat ödenebilir ve"
     }
    ],
    "body:18": [
@@ -18834,7 +18804,7 @@
  "yasa-43-1991": {
   "title": "Yol Ve Trafik Suçlarının Davasız Halli Ve Ceza Puanı Yasası",
   "type": "yasa",
-  "sections": 14,
+  "sections": 15,
   "articles": {
    "body:12": [
     {
@@ -21732,7 +21702,7 @@
      "doc": "tuzuk-hali-araziler-icarlama-ve-yonetim-usul-ve-esaslari-tuzugu",
      "title": "HALİ ARAZİLER (İCARLAMA VE YÖNETİM) USUL VE ESASLARI TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:2",
      "status": "ok",
      "snippet": "ığı anlatır. “Kaymakam” ilçenin en yüksek Mülki İdare Amirini anlatır. “Hali Arazi” Hali Araziler (İcarlama ve Yönetim) Yasası’nın 2’nci maddesindeki anlamı anlatır. “Hali Arazi"
     }
@@ -21742,7 +21712,7 @@
      "doc": "tuzuk-hali-araziler-icarlama-ve-yonetim-usul-ve-esaslari-tuzugu",
      "title": "HALİ ARAZİLER (İCARLAMA VE YÖNETİM) USUL VE ESASLARI TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:2",
      "status": "ok",
      "snippet": "a ve Yönetim) Yasası’nın 2’nci maddesindeki anlamı anlatır. “Hali Arazi İcar Takdir Komisyonu” Hali Araziler (İcarlama ve Yönetim) Yasasının 5’nci maddesi uyarınca oluşturulan Komisyonu a"
     }
@@ -22257,7 +22227,7 @@
  "yasa-56-1987": {
   "title": "Vakıflar Ve Din İşleri Dairesi (Evkaf Ve Müftülük Daireleri) Memurları Emeklilik Yasası",
   "type": "yasa",
-  "sections": 39,
+  "sections": 40,
   "articles": {
    "body:16": [
     {
@@ -23286,7 +23256,7 @@
      "doc": "tuzuk-485-2017",
      "title": "Sağlık Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:15",
+     "site": "body:16",
      "status": "ok",
      "snippet": "ğü’nün 14, 15 ve 16’ncı maddeleri gereğince, özel Sağlık Kuruluşunun, 6/2009 sayılı Kamu Sağlık Çalışanları Yasası’nın 102’nci maddesi gereğince belirlenen mesai saatl"
     },
@@ -23294,7 +23264,7 @@
      "doc": "tuzuk-485-2017",
      "title": "Sağlık Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:15",
+     "site": "body:16",
      "status": "ok",
      "snippet": "ağlık Kuruluşu, bu protokol kapsamında kamuda görev yapan hekimlerin, 6/2009 sayılı Kamu Sağlık Çalışanları Yasası’nın 102’nci maddesi gereğince belirlenen mesai saatl"
     },
@@ -24920,7 +24890,7 @@
  "yasa-64-1993": {
   "title": "64/1993 SAYILI ENGELLİLERİ KORUMA REHABİLİTE VE İSTİHDAM YASASI",
   "type": "yasa",
-  "sections": 12,
+  "sections": 15,
   "articles": {
    "body:6A": [
     {
@@ -25813,7 +25783,7 @@
      "doc": "tuzuk-1979-ozel-giysi-giyecek-kamu-gorevlilerine-giyecek-yardim-tu",
      "title": "1979 ÖZEL GİYSİ GİYECEK KAMU GÖREVLİLERİNE GİYECEK YARDIM TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:11",
+     "site": "body:12",
      "status": "ok",
      "snippet": "i ve yanda kapaklı içten iki cep olacak, kollara şerit takılmayacak. 7/79 Sayılı kamu Görevlileri Yasası’nın 6 (2) maddesi tahtında istihdam edilen Geçici"
     },
@@ -25821,7 +25791,7 @@
      "doc": "tuzuk-1979-ozel-giysi-giyecek-kamu-gorevlilerine-giyecek-yardim-tu",
      "title": "1979 ÖZEL GİYSİ GİYECEK KAMU GÖREVLİLERİNE GİYECEK YARDIM TÜZÜĞÜ",
      "type": "tuzuk",
-     "site": "body:11",
+     "site": "body:12",
      "status": "ok",
      "snippet": "t tutan görevlilere ayrıca iki yılda bir palto ve yağmurluk verilir. 7/79 Sayılı Kamu Görevlileri Yasası’nın 6 (2) maddesi tahtında istihdam edilen Geçici"
     },
@@ -27501,7 +27471,7 @@
      "doc": "yasa-45-1989",
      "title": "Karayolları Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:13",
+     "site": "body:14",
      "status": "ok",
      "snippet": "tified veya Chartered Accountant ünvannı taşımak; veya (B) Lise veya dengi bir ortaöğretim kurumunu bitirmiş olup Kamu Görevlileri Yasasının 75'nci maddesinin (2)'inci fıkrası uyarınca bu"
     },
@@ -27509,7 +27479,7 @@
      "doc": "yasa-45-1989",
      "title": "Karayolları Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:13",
+     "site": "body:14",
      "status": "ok",
      "snippet": "ccountant unvanını taşımak; veya (B) Lise veya dengi bir ortaöğretim .kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75'inci maddesinin (2)'inci fıkrası uyarınca bu"
     },
@@ -30749,7 +30719,7 @@
  "yasa-fasil-113": {
   "title": "Şirketler Yasası",
   "type": "yasa",
-  "sections": 389,
+  "sections": 390,
   "articles": {
    "body:15": [
     {
@@ -30965,7 +30935,7 @@
      "doc": "tuzuk-875-2024",
      "title": "Karma Hayvan Yemi Harup Ürünü ve LP Gaz Üretimi ve Pazarlama Kooperatifi Binboğa Yem Ltd. Nizamnamede Değişiklik Yapma Emirnamesi",
      "type": "tuzuk",
-     "site": "body:2",
+     "site": "body:3",
      "status": "ok",
      "snippet": "rak is imlendirilir Karma Hayvan Yemi Harup Ürünü ve LP Gaz Üretim ve Pazarlama Kooperatifi (BİNBOĞA-YEM) Ltd Kooperatif Şirketler Yasası'nın 54'üncü maddesi uyarınca yapılan Kooperatif Şirk"
     },
@@ -31716,7 +31686,7 @@
  "yasa-fasil-171": {
   "title": "Elektrik İnkişaf Yasası",
   "type": "yasa",
-  "sections": 43,
+  "sections": 44,
   "articles": {
    "body:23": [
     {
@@ -33137,7 +33107,7 @@
  "yasa-fasil-257": {
   "title": "Kamu Sağlığı (Defin Ve Mezardan Çıkarma) Yasası",
   "type": "yasa",
-  "sections": 4,
+  "sections": 5,
   "articles": {
    "body:3": [
     {
@@ -34292,7 +34262,7 @@
  "yasa-fasil-307": {
   "title": "Telsiz Telgraf Yasası",
   "type": "yasa",
-  "sections": 9,
+  "sections": 10,
   "articles": {
    "body:3": [
     {
@@ -34566,7 +34536,7 @@
  "yasa-fasil-50": {
   "title": "Reklamların Teşhiri (Denetim) Yasası",
   "type": "yasa",
-  "sections": 14,
+  "sections": 15,
   "articles": {
    "body:6": [
     {

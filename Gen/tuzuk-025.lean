@@ -465,7 +465,7 @@ def d_tuzuk_545_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:4", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:3", 2), ("body:4", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:3", 2), ("body:4", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:4", 3), ("body:4", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:4", 3), ("body:4", "yasa-15-1979", Sec.s_yasa_15_1979, "body:76", 81), ("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:34", 33)] }
+    crossRefs := [("body:4", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:3", 2), ("body:4", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:3", 2), ("body:4", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:4", 3), ("body:4", "yasa-fasil-85", Sec.s_yasa_fasil_85, "body:4", 3), ("body:11", "yasa-15-1979", Sec.s_yasa_15_1979, "body:76", 81), ("baslangic", "yasa-37-1983", Sec.s_yasa_37_1983, "body:34", 33)] }
 
 theorem d_tuzuk_545_2025_internal_faults : internalFaults d_tuzuk_545_2025 = [] := by decide
 theorem d_tuzuk_545_2025_external_faults : externalFaults docIndex d_tuzuk_545_2025 = [] := by decide

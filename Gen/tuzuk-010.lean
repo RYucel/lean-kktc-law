@@ -526,7 +526,7 @@ def d_tuzuk_231_2016 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:23", 21)] }
+    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:23", 22)] }
 
 theorem d_tuzuk_231_2016_internal_faults : internalFaults d_tuzuk_231_2016 = [] := by decide
 theorem d_tuzuk_231_2016_external_faults : externalFaults docIndex d_tuzuk_231_2016 = [] := by decide

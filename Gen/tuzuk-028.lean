@@ -641,14 +641,14 @@ def d_tuzuk_618_2013 : Instr :=
     internalRefs := [("body:2", "body:18", 16), ("body:2", "body:16", 14), ("body:2", "body:17", 15), ("body:10", "body:14", 12), ("body:10", "body:12", 10), ("body:12", "body:9", 7), ("body:13", "body:10", 8), ("body:13", "body:12", 10), ("body:13", "body:12", 10), ("body:16", "body:15", 13), ("body:16", "body:15", 13), ("body:16", "body:15", 13), ("body:22", "body:10", 8)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-41-2012", 4486)],
-    crossRefs := [("body:28", "yasa-41-2012", Sec.s_yasa_41_2012, "body:26", 24), ("body:7", "yasa-41-2012", Sec.s_yasa_41_2012, "body:14", 13), ("body:9", "yasa-41-2012", Sec.s_yasa_41_2012, "body:14", 13), ("body:22", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 29), ("body:22", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 29), ("baslangic", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12)] }
+    crossRefs := [("body:28", "yasa-41-2012", Sec.s_yasa_41_2012, "body:26", 25), ("body:7", "yasa-41-2012", Sec.s_yasa_41_2012, "body:14", 13), ("body:9", "yasa-41-2012", Sec.s_yasa_41_2012, "body:14", 13), ("body:22", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 14), ("body:22", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 14), ("baslangic", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12)] }
 
 theorem d_tuzuk_618_2013_internal_faults : internalFaults d_tuzuk_618_2013 = [] := by decide
 theorem d_tuzuk_618_2013_external_faults : externalFaults docIndex d_tuzuk_618_2013 = [] := by decide
 theorem d_tuzuk_618_2013_parent_faults : parentFaults docIndex d_tuzuk_618_2013 = [] := by decide
 theorem d_tuzuk_618_2013_numbering : orderFaults d_tuzuk_618_2013 = [] := by decide
 theorem d_tuzuk_618_2013_repealed_refs : repealedRefs d_tuzuk_618_2013 = [] := by decide
-theorem d_tuzuk_618_2013_cross_faults : crossFaults d_tuzuk_618_2013 = [("body:22", "yasa-41-2012", "body:15"), ("body:22", "yasa-41-2012", "body:15")] := by decide
+theorem d_tuzuk_618_2013_cross_faults : crossFaults d_tuzuk_618_2013 = [] := by decide
 theorem d_tuzuk_618_2013_cross_repealed : crossRepealed d_tuzuk_618_2013 = [] := by decide
 
 /-- 2015 Geçitkale Belediyesi, Sağlık Resmi (Değişiklik) Tüzüğü -/
@@ -689,14 +689,14 @@ def d_tuzuk_619_2013 : Instr :=
     internalRefs := [("body:2", "body:18", 17), ("body:2", "body:16", 15), ("body:2", "body:15", 14), ("body:2", "body:17", 16), ("body:10", "body:14", 13), ("body:10", "body:12", 11), ("body:12", "body:9", 8), ("body:13", "body:10", 9), ("body:13", "body:10", 9), ("body:13", "body:12", 11), ("body:13", "body:12", 11), ("body:15", "body:17", 16), ("body:15", "body:6", 5), ("body:16", "body:6", 5), ("body:22", "body:7", 6), ("body:22", "body:7", 6), ("body:22", "body:21", 20), ("body:23", "body:10", 9), ("body:29", "body:30", 29)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-41-2012", 4486)],
-    crossRefs := [("body:8", "yasa-41-2012", Sec.s_yasa_41_2012, "body:14", 13), ("body:9", "yasa-41-2012", Sec.s_yasa_41_2012, "body:14", 13), ("body:23", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 29), ("body:23", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 29), ("baslangic", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12)] }
+    crossRefs := [("body:8", "yasa-41-2012", Sec.s_yasa_41_2012, "body:14", 13), ("body:9", "yasa-41-2012", Sec.s_yasa_41_2012, "body:14", 13), ("body:23", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 14), ("body:23", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 14), ("baslangic", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12)] }
 
 theorem d_tuzuk_619_2013_internal_faults : internalFaults d_tuzuk_619_2013 = [("body:29", "body:30")] := by decide
 theorem d_tuzuk_619_2013_external_faults : externalFaults docIndex d_tuzuk_619_2013 = [] := by decide
 theorem d_tuzuk_619_2013_parent_faults : parentFaults docIndex d_tuzuk_619_2013 = [] := by decide
 theorem d_tuzuk_619_2013_numbering : orderFaults d_tuzuk_619_2013 = [] := by decide
 theorem d_tuzuk_619_2013_repealed_refs : repealedRefs d_tuzuk_619_2013 = [] := by decide
-theorem d_tuzuk_619_2013_cross_faults : crossFaults d_tuzuk_619_2013 = [("body:23", "yasa-41-2012", "body:15"), ("body:23", "yasa-41-2012", "body:15")] := by decide
+theorem d_tuzuk_619_2013_cross_faults : crossFaults d_tuzuk_619_2013 = [] := by decide
 theorem d_tuzuk_619_2013_cross_repealed : crossRepealed d_tuzuk_619_2013 = [] := by decide
 
 /-- 2015 Geçitkale Belediyesi, Temizlik ve Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü -/

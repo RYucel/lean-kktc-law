@@ -532,12 +532,12 @@ theorem d_tuzuk_yabancilarin_tasinmaz_mal_edinmelerine_konan_sinirlamalar_tu_cro
 def d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu : Instr :=
   { id := "tuzuk-yari-bagimsiz-hayata-gecis-evleri-tuzugu",
     sections := Sec.s_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu,
-    internalRefs := [("body:2", "body:6", 2)],
+    internalRefs := [("body:9", "body:6", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-352", 5005)],
     crossRefs := [] }
 
-theorem d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu_internal_faults : internalFaults d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu = [("body:2", "body:6")] := by decide
+theorem d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu_internal_faults : internalFaults d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu = [] := by decide
 theorem d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu = [] := by decide
 theorem d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu = [] := by decide
 theorem d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu_numbering : orderFaults d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu = [] := by decide

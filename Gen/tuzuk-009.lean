@@ -92,7 +92,7 @@ def d_tuzuk_206_2013 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 42)] }
+    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 43)] }
 
 theorem d_tuzuk_206_2013_internal_faults : internalFaults d_tuzuk_206_2013 = [] := by decide
 theorem d_tuzuk_206_2013_external_faults : externalFaults docIndex d_tuzuk_206_2013 = [] := by decide
@@ -891,7 +891,7 @@ def d_tuzuk_218_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 11)] }
+    crossRefs := [("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 13)] }
 
 theorem d_tuzuk_218_2021_internal_faults : internalFaults d_tuzuk_218_2021 = [] := by decide
 theorem d_tuzuk_218_2021_external_faults : externalFaults docIndex d_tuzuk_218_2021 = [] := by decide

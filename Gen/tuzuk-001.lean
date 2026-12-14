@@ -154,7 +154,7 @@ def d_tuzuk_10_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-31-2018", 4304)],
-    crossRefs := [("baslangic", "yasa-31-2018", Sec.s_yasa_31_2018, "body:16", 14)] }
+    crossRefs := [("baslangic", "yasa-31-2018", Sec.s_yasa_31_2018, "body:16", 15)] }
 
 theorem d_tuzuk_10_2019_internal_faults : internalFaults d_tuzuk_10_2019 = [] := by decide
 theorem d_tuzuk_10_2019_external_faults : externalFaults docIndex d_tuzuk_10_2019 = [] := by decide
@@ -826,14 +826,14 @@ def d_tuzuk_1024_2018 : Instr :=
     internalRefs := [("body:2", "body:70", 69), ("body:8", "body:70", 69), ("body:9", "body:61", 60), ("body:9", "body:8", 7), ("body:10", "body:9", 8), ("body:10", "body:9", 8), ("body:10", "body:9", 8), ("body:11", "body:9", 8), ("body:12", "body:13", 12), ("body:12", "body:61", 60), ("body:12", "body:9", 8), ("body:12", "body:9", 8), ("body:13", "body:9", 8), ("body:13", "body:9", 8), ("body:13", "body:9", 8), ("body:13", "body:59", 58), ("body:13", "body:59", 58), ("body:13", "body:62", 61), ("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:14", "body:10", 9), ("body:15", "body:13", 12), ("body:16", "body:13", 12), ("body:16", "body:14", 13), ("body:17", "body:9", 8), ("body:17", "body:13", 12), ("body:17", "body:13", 12), ("body:17", "body:59", 58), ("body:21", "body:59", 58), ("body:21", "body:59", 58), ("body:25", "body:24", 23), ("body:25", "body:24", 23), ("body:26", "body:24", 23), ("body:26", "body:24", 23), ("body:27", "body:24", 23), ("body:28", "body:24", 23), ("body:28", "body:24", 23), ("body:30", "body:59", 58), ("body:31", "body:59", 58), ("body:31", "body:33", 32), ("body:31", "body:32", 31), ("body:32", "body:25", 24), ("body:32", "body:59", 58), ("body:32", "body:32", 31), ("body:32", "body:76", 75), ("body:33", "body:59", 58), ("body:34", "body:18", 17), ("body:39", "body:9", 8), ("body:40", "body:59", 58), ("body:40", "body:59", 58), ("body:40", "body:9", 8), ("body:40", "body:8", 7), ("body:40", "body:13", 12), ("body:41", "body:9", 8), ("body:41", "body:59", 58), ("body:41", "body:59", 58), ("body:41", "body:59", 58), ("body:41", "body:62", 61), ("body:42", "body:41", 40), ("body:42", "body:41", 40), ("body:43", "body:41", 40), ("body:44", "body:9", 8), ("body:44", "body:41", 40), ("body:44", "body:41", 40), ("body:44", "body:59", 58), ("body:46", "body:59", 58), ("body:47", "body:59", 58), ("body:49", "body:9", 8), ("body:49", "body:59", 58), ("body:49", "body:8", 7), ("body:49", "body:9", 8), ("body:50", "body:49", 48), ("body:53", "body:51", 50), ("body:53", "body:59", 58), ("body:54", "body:59", 58), ("body:54", "body:8", 7), ("body:57", "body:49", 48), ("body:57", "body:8", 7), ("body:60", "body:59", 58), ("body:64", "body:59", 58), ("body:66", "body:70", 69), ("body:68", "body:9", 8), ("ek", "body:59", 58), ("ek", "body:59", 58), ("ek", "body:59", 58)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-41-2012", 4486)],
-    crossRefs := [("body:70", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12), ("body:72", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 29), ("body:76", "yasa-41-2012", Sec.s_yasa_41_2012, "body:26", 24), ("baslangic", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12)] }
+    crossRefs := [("body:70", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12), ("body:72", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 14), ("body:76", "yasa-41-2012", Sec.s_yasa_41_2012, "body:26", 25), ("baslangic", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12)] }
 
 theorem d_tuzuk_1024_2018_internal_faults : internalFaults d_tuzuk_1024_2018 = [] := by decide
 theorem d_tuzuk_1024_2018_external_faults : externalFaults docIndex d_tuzuk_1024_2018 = [] := by decide
 theorem d_tuzuk_1024_2018_parent_faults : parentFaults docIndex d_tuzuk_1024_2018 = [] := by decide
 theorem d_tuzuk_1024_2018_numbering : orderFaults d_tuzuk_1024_2018 = [] := by decide
 theorem d_tuzuk_1024_2018_repealed_refs : repealedRefs d_tuzuk_1024_2018 = [] := by decide
-theorem d_tuzuk_1024_2018_cross_faults : crossFaults d_tuzuk_1024_2018 = [("body:72", "yasa-41-2012", "body:15")] := by decide
+theorem d_tuzuk_1024_2018_cross_faults : crossFaults d_tuzuk_1024_2018 = [] := by decide
 theorem d_tuzuk_1024_2018_cross_repealed : crossRepealed d_tuzuk_1024_2018 = [] := by decide
 
 /-- Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri için Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü -/

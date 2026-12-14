@@ -12,7 +12,7 @@
    "id": "anayasa-kktc-anayasasi",
    "title": "KKTC ANAYASASI",
    "type": "anayasa",
-   "in": 478,
+   "in": 476,
    "out": 0,
    "broken_in": 1
   },
@@ -15574,7 +15574,7 @@
    "type": "yasa",
    "in": 50,
    "out": 0,
-   "broken_in": 2
+   "broken_in": 1
   },
   {
    "id": "yasa-20-2022",
@@ -16990,7 +16990,7 @@
    "type": "yasa",
    "in": 20,
    "out": 1,
-   "broken_in": 6
+   "broken_in": 0
   },
   {
    "id": "yasa-41-2014",
@@ -17189,7 +17189,7 @@
    "title": "44/2008 SAYILI TÜTÜN ÜRÜNLERİNİN ZARARLARINDAN KORUNMA VE DENETİM YASASI",
    "type": "yasa",
    "in": 2,
-   "out": 1,
+   "out": 0,
    "broken_in": 0
   },
   {
@@ -18461,7 +18461,7 @@
    "title": "9/2023 SAYILI HAL YASASI",
    "type": "yasa",
    "in": 2,
-   "out": 1,
+   "out": 0,
    "broken_in": 0
   },
   {
@@ -19274,7 +19274,7 @@
    "source": "tuzuk-1024-2018",
    "target": "yasa-41-2012",
    "count": 4,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-1024-2020",
@@ -20318,7 +20318,7 @@
    "source": "tuzuk-162-2020",
    "target": "yasa-20-2018",
    "count": 8,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-163-2006",
@@ -26144,7 +26144,7 @@
    "source": "tuzuk-618-2013",
    "target": "yasa-41-2012",
    "count": 6,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-619-2006",
@@ -26156,7 +26156,7 @@
    "source": "tuzuk-619-2013",
    "target": "yasa-41-2012",
    "count": 5,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-619-2025",
@@ -26624,7 +26624,7 @@
    "source": "tuzuk-663-2015",
    "target": "yasa-41-2012",
    "count": 3,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-664-2015",
@@ -33413,12 +33413,6 @@
    "broken": 0
   },
   {
-   "source": "yasa-44-2008",
-   "target": "anayasa-kktc-anayasasi",
-   "count": 1,
-   "broken": 0
-  },
-  {
    "source": "yasa-44-2024",
    "target": "anayasa-kktc-anayasasi",
    "count": 1,
@@ -34536,12 +34530,6 @@
   },
   {
    "source": "yasa-9-2022",
-   "target": "anayasa-kktc-anayasasi",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-9-2023",
    "target": "anayasa-kktc-anayasasi",
    "count": 1,
    "broken": 0

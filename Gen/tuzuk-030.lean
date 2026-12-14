@@ -399,14 +399,14 @@ def d_tuzuk_663_2015 : Instr :=
     internalRefs := [("body:8", "body:12", 11), ("body:9", "body:13", 12), ("body:9", "body:11", 10), ("body:12", "body:9", 8), ("body:12", "body:11", 10), ("body:12", "body:11", 10), ("body:18", "body:16", 15), ("body:18", "body:16", 15), ("body:20", "body:14", 13)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-41-2012", 4486)],
-    crossRefs := [("body:22", "yasa-41-2012", Sec.s_yasa_41_2012, "body:18", 16), ("body:22", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 29), ("baslangic", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12)] }
+    crossRefs := [("body:22", "yasa-41-2012", Sec.s_yasa_41_2012, "body:18", 17), ("body:22", "yasa-41-2012", Sec.s_yasa_41_2012, "body:15", 14), ("baslangic", "yasa-41-2012", Sec.s_yasa_41_2012, "body:13", 12)] }
 
 theorem d_tuzuk_663_2015_internal_faults : internalFaults d_tuzuk_663_2015 = [] := by decide
 theorem d_tuzuk_663_2015_external_faults : externalFaults docIndex d_tuzuk_663_2015 = [] := by decide
 theorem d_tuzuk_663_2015_parent_faults : parentFaults docIndex d_tuzuk_663_2015 = [] := by decide
 theorem d_tuzuk_663_2015_numbering : orderFaults d_tuzuk_663_2015 = [] := by decide
 theorem d_tuzuk_663_2015_repealed_refs : repealedRefs d_tuzuk_663_2015 = [] := by decide
-theorem d_tuzuk_663_2015_cross_faults : crossFaults d_tuzuk_663_2015 = [("body:22", "yasa-41-2012", "body:15")] := by decide
+theorem d_tuzuk_663_2015_cross_faults : crossFaults d_tuzuk_663_2015 = [] := by decide
 theorem d_tuzuk_663_2015_cross_repealed : crossRepealed d_tuzuk_663_2015 = [] := by decide
 
 /-- Av Günleri Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü -/

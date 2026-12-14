@@ -1088,7 +1088,7 @@ def d_tuzuk_600_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:6", "yasa-15-1962", Sec.s_yasa_15_1962, "body:6", 4)] }
+    crossRefs := [("body:6", "yasa-15-1962", Sec.s_yasa_15_1962, "body:6", 5)] }
 
 theorem d_tuzuk_600_2021_internal_faults : internalFaults d_tuzuk_600_2021 = [] := by decide
 theorem d_tuzuk_600_2021_external_faults : externalFaults docIndex d_tuzuk_600_2021 = [] := by decide

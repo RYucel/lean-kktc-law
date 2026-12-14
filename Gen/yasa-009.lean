@@ -197,7 +197,7 @@ theorem d_yasa_41_2011_cross_repealed : crossRepealed d_yasa_41_2011 = [] := by 
 def d_yasa_41_2012 : Instr :=
   { id := "yasa-41-2012",
     sections := Sec.s_yasa_41_2012,
-    internalRefs := [("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:16", "body:13", 12), ("body:17", "body:13", 12), ("body:18", "body:13", 12), ("body:18", "body:13", 12), ("body:19", "body:16", 14), ("body:19", "body:16", 14), ("body:19", "body:13", 12), ("body:19", "body:16", 14), ("body:19", "body:13", 12), ("body:22", "body:13", 12), ("body:22", "body:13", 12), ("body:22", "body:16", 14), ("body:26", "body:5", 4), ("body:26", "body:25", 23), ("body:26", "body:6", 5), ("body:26", "body:25", 23), ("body:26", "body:7", 6), ("body:26", "body:25", 23), ("body:26", "body:8", 7), ("body:26", "body:25", 23), ("body:26", "body:9", 8), ("body:26", "body:25", 23), ("body:26", "body:11", 10), ("body:26", "body:25", 23), ("body:26", "body:12", 11), ("body:26", "body:25", 23), ("body:26", "body:14", 13), ("body:26", "body:25", 23), ("body:26", "body:16", 14), ("body:26", "body:25", 23), ("body:26", "body:16", 14), ("body:26", "body:25", 23), ("body:26", "body:19", 17), ("body:26", "body:25", 23), ("body:26", "body:20", 18), ("body:26", "body:25", 23), ("body:26", "body:21", 19), ("body:26", "body:25", 23), ("body:26", "body:22", 20), ("body:26", "body:25", 23)],
+    internalRefs := [("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:14", "body:13", 12), ("body:15", "body:13", 12), ("body:15", "body:13", 12), ("body:16", "body:13", 12), ("body:17", "body:13", 12), ("body:18", "body:13", 12), ("body:18", "body:13", 12), ("body:19", "body:16", 15), ("body:19", "body:16", 15), ("body:19", "body:13", 12), ("body:19", "body:16", 15), ("body:19", "body:13", 12), ("body:22", "body:13", 12), ("body:22", "body:13", 12), ("body:22", "body:16", 15), ("body:26", "body:5", 4), ("body:26", "body:25", 24), ("body:26", "body:6", 5), ("body:26", "body:25", 24), ("body:26", "body:7", 6), ("body:26", "body:25", 24), ("body:26", "body:8", 7), ("body:26", "body:25", 24), ("body:26", "body:9", 8), ("body:26", "body:25", 24), ("body:26", "body:11", 10), ("body:26", "body:25", 24), ("body:26", "body:12", 11), ("body:26", "body:25", 24), ("body:26", "body:14", 13), ("body:26", "body:25", 24), ("body:26", "body:16", 15), ("body:26", "body:25", 24), ("body:26", "body:16", 15), ("body:26", "body:25", 24), ("body:26", "body:19", 18), ("body:26", "body:25", 24), ("body:26", "body:20", 19), ("body:26", "body:25", 24), ("body:26", "body:21", 20), ("body:26", "body:25", 24), ("body:26", "body:22", 21), ("body:26", "body:25", 24)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
@@ -708,14 +708,12 @@ def d_yasa_44_2008 : Instr :=
     internalRefs := [("body:2", "body:17", 16), ("body:19", "body:18", 17), ("body:23", "body:9", 8), ("body:23", "body:5", 4), ("body:26", "body:5", 4), ("body:26", "body:6", 5), ("body:26", "body:7", 6), ("body:26", "body:9", 8), ("body:26", "body:9", 8), ("body:26", "body:9", 8), ("body:26", "body:11", 10), ("body:26", "body:11", 10), ("body:26", "body:14", 13), ("body:26", "body:15", 14), ("body:26", "body:15", 14), ("body:26", "body:15", 14), ("body:26", "body:19", 18), ("body:26", "body:19", 18), ("body:26", "body:22", 21), ("body:26", "body:23", 22), ("body:26", "body:23", 22), ("body:27", "body:9", 8), ("body:27", "body:9", 8), ("body:27", "body:9", 8)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
+    crossRefs := [] }
 
 theorem d_yasa_44_2008_internal_faults : internalFaults d_yasa_44_2008 = [] := by decide
 theorem d_yasa_44_2008_external_faults : externalFaults docIndex d_yasa_44_2008 = [] := by decide
 theorem d_yasa_44_2008_numbering : orderFaults d_yasa_44_2008 = [] := by decide
 theorem d_yasa_44_2008_repealed_refs : repealedRefs d_yasa_44_2008 = [] := by decide
-theorem d_yasa_44_2008_cross_faults : crossFaults d_yasa_44_2008 = [] := by decide
-theorem d_yasa_44_2008_cross_repealed : crossRepealed d_yasa_44_2008 = [] := by decide
 
 /-- Seçim ve Halkoylaması (Geçici Kurallar) Yasası -/
 def d_yasa_44_2024 : Instr :=
@@ -814,7 +812,7 @@ def d_yasa_45_1989 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78)] }
+    crossRefs := [("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("body:14", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:14", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78)] }
 
 theorem d_yasa_45_1989_internal_faults : internalFaults d_yasa_45_1989 = [] := by decide
 theorem d_yasa_45_1989_external_faults : externalFaults docIndex d_yasa_45_1989 = [] := by decide

@@ -274,7 +274,7 @@ def d_tuzuk_934_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-25-1993", 4153)],
-    crossRefs := [("baslangic", "yasa-25-1993", Sec.s_yasa_25_1993, "body:25", 24)] }
+    crossRefs := [("baslangic", "yasa-25-1993", Sec.s_yasa_25_1993, "body:25", 25)] }
 
 theorem d_tuzuk_934_2008_internal_faults : internalFaults d_tuzuk_934_2008 = [] := by decide
 theorem d_tuzuk_934_2008_external_faults : externalFaults docIndex d_tuzuk_934_2008 = [] := by decide
@@ -322,7 +322,7 @@ def d_tuzuk_935_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-307", 4981)],
-    crossRefs := [("baslangic", "yasa-fasil-307", Sec.s_yasa_fasil_307, "body:3A", 9)] }
+    crossRefs := [("baslangic", "yasa-fasil-307", Sec.s_yasa_fasil_307, "body:3A", 10)] }
 
 theorem d_tuzuk_935_2008_internal_faults : internalFaults d_tuzuk_935_2008 = [] := by decide
 theorem d_tuzuk_935_2008_external_faults : externalFaults docIndex d_tuzuk_935_2008 = [] := by decide
@@ -998,7 +998,7 @@ def d_tuzuk_95_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 42)] }
+    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 43)] }
 
 theorem d_tuzuk_95_2008_internal_faults : internalFaults d_tuzuk_95_2008 = [] := by decide
 theorem d_tuzuk_95_2008_external_faults : externalFaults docIndex d_tuzuk_95_2008 = [] := by decide
@@ -1183,7 +1183,7 @@ def d_tuzuk_953_2007_bak_rg_ek_iii_7 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-25-1993", Sec.s_yasa_25_1993, "body:25", 24)] }
+    crossRefs := [("baslangic", "yasa-25-1993", Sec.s_yasa_25_1993, "body:25", 25)] }
 
 theorem d_tuzuk_953_2007_bak_rg_ek_iii_7_internal_faults : internalFaults d_tuzuk_953_2007_bak_rg_ek_iii_7 = [] := by decide
 theorem d_tuzuk_953_2007_bak_rg_ek_iii_7_external_faults : externalFaults docIndex d_tuzuk_953_2007_bak_rg_ek_iii_7 = [] := by decide
