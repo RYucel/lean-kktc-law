@@ -270,6 +270,18 @@ def order_faults(sections: list[tuple[str, int]]) -> list[tuple[str, int, int]]:
     return out
 
 
+def repealed_by(src, target_text: str) -> bool:
+    """Hedef maddenin kaldırma notunda kaynak belgenin numarası geçiyor mu ('9/1976 sayılı ... kaldırılmıştır')."""
+    m = re.fullmatch(r"\s*0*(\d+)\s*/\s*(\d{4})\s*", src.number or "")
+    if not m:
+        return False
+    num = re.compile(rf"(?<![\d/]){m.group(1)}\s*/\s*{m.group(2)}(?!\d)")
+    return any(_KALDIR.search(target_text[h.end(): h.end() + 200]) for h in num.finditer(target_text))
+
+
+_KALDIR = re.compile(r"kald[ıi]r[ıi]l|y[üu]r[üu]rl[üu]kten\s+kalk", re.I)
+
+
 def repealed_refs(sections: list[tuple[str, str]], refs: list[tuple[str, str, int]]) -> list[tuple[str, str]]:
     out = []
     for s, t, p in refs:
@@ -364,7 +376,13 @@ def run(args: argparse.Namespace) -> dict:
             unchecked.append({"doc": d.id, "title": d.title, "type": d.type, "site": site, "target": target, "article": key,
                               "reason": "hedef kapsam dışı" if t is None else "hedef maddelere bölünmemiş", **{k: meta[k] for k in ("name", "snippet")}})
             return
-        d.cross.append((site, target, key, first_pos[target].get(key, len(t.parsed.sections))))
+        pos = first_pos[target].get(key, len(t.parsed.sections))
+        if pos < len(t.parsed.sections) and t.parsed.sections[pos].status != "yururlukte" and repealed_by(d, t.parsed.sections[pos].text):
+            # Kaldıran yasanın kendisi (ya da saklı tutma hükmü) kaldırdığı maddeyi anıyor: hata değil.
+            ignored.append({"doc": d.id, "site": site, "target": f"{target}#{key}",
+                            "reason": "otomatik: hedef madde bu belgeyle kaldırılmış (kaldıran yasanın atfı)"})
+            return
+        d.cross.append((site, target, key, pos))
         d.cross_meta.append(meta)
 
     for d in scope:

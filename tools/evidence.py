@@ -94,7 +94,16 @@ def _aia_context(host: str) -> ssl.SSLContext | None:
     return None
 
 
+def _quote_url(url: str) -> str:
+    """Boşluk ve Türkçe harf içeren yolları yüzde-kodla (zaten kodlanmışları bozmadan)."""
+    parts = urllib.parse.urlsplit(url)
+    path = urllib.parse.quote(parts.path, safe="/%:@!$&'()*+,;=-._~")
+    query = urllib.parse.quote(parts.query, safe="=&%/:+,;-._~")
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, path, query, parts.fragment))
+
+
 def fetch(url: str) -> bytes:
+    url = _quote_url(url)
     host = urllib.parse.urlparse(url).hostname or ""
     last = None
     for i in range(3):
