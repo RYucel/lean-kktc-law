@@ -154,8 +154,17 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=401",
   "text_method": "soffice",
   "consolidated_through": "41/2016",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@a47a2b1080",
+    "date": "2026-12-14",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "f7958410969b",
@@ -1596,8 +1605,17 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=734",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "33/2006",
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@a47a2b1080",
+    "date": "2026-12-14",
+    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: sına veya 7 (yedi) yıla kadar hapis cezasına veya her iki cezaya birden çarptırılabilir. [33/2006] Bilgisayar ve 5 B. Bu Yasanın 5A maddesin"
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "9d186a709eb7",
@@ -1623,8 +1641,17 @@
   "cited_year": null,
   "history_class": "metinde_gomulu",
   "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "otomatik-kurallar",
+    "model": "tools/triage.py@a47a2b1080",
+    "date": "2026-12-14",
+    "note": "Bu kod için kural yok."
+   }
+  ],
+  "verdict": "belirsiz"
  },
  {
   "id": "5f99ab70c562",
