@@ -162,9 +162,17 @@
     "model": "tools/triage.py@a47a2b1080",
     "date": "2026-12-14",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî metin (soffice): «Bu Yasanın 24C maddesinin (2)'nci fıkrası uyarınca belirlenen mükellefiyet»; resmî birleştirilmiş metinde 24C maddesi yok (madde başı bulunamadı; 24C yalnız bu atıfta geçiyor). 10 Aralık'taki e4310dbb7192 bulgusuyla aynı atıf: ya birleştirmede eksik ya atıf hatalı."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "f7958410969b",
@@ -1613,9 +1621,17 @@
     "model": "tools/triage.py@a47a2b1080",
     "date": "2026-12-14",
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: sına veya 7 (yedi) yıla kadar hapis cezasına veya her iki cezaya birden çarptırılabilir. [33/2006] Bilgisayar ve 5 B. Bu Yasanın 5A maddesin"
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Resmî .doc metninde «Bilgisayardan Alınan Belgelerdeki Beyanların Şahadet Olarak Kabulü 33/2006 5.A. (1) Bilgisayardan elde edilen belgenin…» var. '5.A.' (rakam-nokta-harf-nokta) biçimi bölünmemiş."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "9d186a709eb7",
@@ -1649,9 +1665,17 @@
     "model": "tools/triage.py@a47a2b1080",
     "date": "2026-12-14",
     "note": "Bu kod için kural yok."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14",
+    "note": "Hedef 60/1994 Eski Eserler Yasası resmî .doc metninde içindekilerde «Madde 10 Taşınmaz Eski Eserler ve Koruma Alanları İle İlgili Karar Alma, İzin Verme Yetkisi ve Yöntem», gövdede başlık satırından sonra noktasız «10» ve «(1) Mülkiyetine bakılmaksızın…» var. Noktasız madde numarası bölünmemiş. Eski girdide (c53962730c6b) 60/1994 m.10 bölünmüştü; 0ac2ff37 girdisinde gerileme olabilir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "5f99ab70c562",
