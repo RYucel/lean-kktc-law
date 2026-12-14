@@ -20,6 +20,9 @@ on:
       model:
         description: "Model (boşsa sağlayıcının varsayılanı: gemini-3.5-flash / deepseek-v4-pro)"
         default: ""
+      only:
+        description: "Yalnızca bu bulgu kodları (virgülle, boşsa hepsi), ör. parent_missing"
+        default: ""
 
 permissions:
   contents: write
@@ -55,9 +58,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
-          M="${{ inputs.model }}"
+          M="${{ inputs.model }}"; O="${{ inputs.only }}"
+          # dayanak bulgularında katalog üyeliği için API girdisi
+          curl -sfL -o /tmp/lean-input.db.gz https://github.com/RYucel/kktc-mevzuat-api/releases/download/lean-input/lean-input.db.gz
           python tools/second_opinion.py "${{ steps.q.outputs.queue }}" "${{ steps.q.outputs.evidence }}" \
-            --provider "${{ inputs.provider }}" ${M:+--model "$M"} | tee -a "$GITHUB_STEP_SUMMARY"
+            --provider "${{ inputs.provider }}" ${M:+--model "$M"} ${O:+--only "$O"} --catalog /tmp/lean-input.db.gz \
+            | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit ve build
         run: |
           git config user.name "kktc-lean-bot"

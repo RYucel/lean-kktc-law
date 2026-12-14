@@ -18,6 +18,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -52,7 +53,8 @@ Kararlar (birini seç):
 - bolme_hatasi: hedef madde resmî metinde var (madde başı alıntılarda görünüyor: '25 B.', '15. (1)', '2.-',
   madde dizininde 'Madde 43 A.'), ama araç maddeyi ayıramamış.
 - ocr_hatasi: resmî metin okunamayacak kadar bozuk (font kodlaması, OCR), karar verilemiyor.
-- kulliyat_eksik: atıf yapılan / dayanak yasa kataloğda yok; metin hatası değil.
+- kulliyat_eksik: atıf yapılan / dayanak yasa katalogda yok; metin hatası değil. Dayanak resmî başlıkta
+  açıkça yazıyor ama o yasa katalogda YOK ise karar kulliyat_eksik'tir (cikarici_hatasi değil).
 - belirsiz: alıntılar karar için yetmiyor.
 
 Kurallar: Sadece alıntılara dayan, tahmin etme. Emin değilsen 'belirsiz' de. Gerekçede resmî
@@ -60,7 +62,50 @@ alıntıdan kısa bir parçayı «…» içinde ver. Yanıtın yalnızca şu JSO
 {"verdict": "<karar>", "note": "<en çok 300 karakter Türkçe gerekçe>"}"""
 
 
-def prompt(q: dict, ev: dict) -> str:
+_LAWNUM = re.compile(r"(?<![\d/])(\d{1,3})\s*/\s*(\d{4}|\d{2})(?![\d/])|\b(?:FASIL|Fas[ıi]l)\s*:?\s*(\d{1,3})\b", re.I)
+
+
+def load_catalog(path: str | None) -> dict[str, str]:
+    """lean-input.db(.gz) -> {'46/1988': 'yasa-46-1988 — BAŞLIK', 'Fasıl 274': …} (yalnızca yasalar)."""
+    if not path:
+        return {}
+    import gzip
+    import shutil
+    import sqlite3
+    import tempfile
+    db = path
+    if path.endswith(".gz"):
+        db = tempfile.mktemp(suffix=".db")
+        with gzip.open(path) as f, open(db, "wb") as o:
+            shutil.copyfileobj(f, o)
+    out: dict[str, str] = {}
+    for doc_id, number, title in sqlite3.connect(db).execute(
+            "select id, number, title from documents where type in ('yasa','anayasa') and duplicate_of is null"):
+        m = re.match(r"yasa-fasil-(\d+)$", doc_id)
+        key = f"Fasıl {int(m.group(1))}" if m else (number or "")
+        if key:
+            out.setdefault(key, f"{doc_id} — {title}")
+    return out
+
+
+def catalog_lines(text: str, catalog: dict[str, str]) -> list[str]:
+    """Belge başındaki yasa numaraları için katalog üyeliği (ilk 6 farklı numara)."""
+    seen: list[str] = []
+    for m in _LAWNUM.finditer(text or ""):
+        if m.group(3):
+            key = f"Fasıl {int(m.group(3))}"
+        else:
+            y = int(m.group(2))
+            y = y if y > 999 else (1900 + y if y > 30 else 2000 + y)
+            key = f"{int(m.group(1))}/{y}"
+        if key not in seen:
+            seen.append(key)
+        if len(seen) >= 6:
+            break
+    return [f"- {k}: " + (f"katalogda VAR ({catalog[k]})" if k in catalog else "katalogda YOK") for k in seen]
+
+
+def prompt(q: dict, ev: dict, catalog: dict[str, str] | None = None) -> str:
     parts = [
         f"Bulgu kodu: {q['code']}",
         f"Belge: {q['doc']} — {q.get('title') or ''}",
@@ -79,6 +124,11 @@ def prompt(q: dict, ev: dict) -> str:
         parts.append("Hedef belgede bu madde için madde başı adayı otomatik aramada bulunamadı.")
     if q["code"] == "parent_missing":
         parts.append(f"Resmî belgenin başı: «{ev.get('head', '')}»")
+        if catalog:
+            lines = catalog_lines(ev.get("head", ""), catalog)
+            if lines:
+                parts.append("Belge başında geçen yasa numaralarının API kataloğundaki durumu "
+                             "(araç dayanağı yalnızca katalogdaki yasalara bağlayabilir):\n" + "\n".join(lines))
     return "\n".join(parts)
 
 
@@ -113,14 +163,19 @@ def main() -> int:
     ap.add_argument("--provider", default="gemini", choices=sorted(PROVIDERS))
     ap.add_argument("--model")
     ap.add_argument("--out")
+    ap.add_argument("--catalog", help="lean-input.db.gz: dayanak bulgularında katalog üyeliği istemde verilir")
+    ap.add_argument("--only", help="yalnızca bu bulgu kodları (virgülle), ör. parent_missing")
     args = ap.parse_args()
     url, key_env, default_model, pause = PROVIDERS[args.provider]
     model = args.model or default_model
     key = os.environ.get(key_env)
     if not key:
         sys.exit(f"{key_env} yok")
+    catalog = load_catalog(args.catalog)
+    only = set(args.only.split(",")) if args.only else None
     today = dt.date.today().isoformat()
-    out = Path(args.out or f"verifications/{args.provider}-{today}.jsonl")
+    seed = Path(args.queue).stem.rsplit("-", 1)[-1]  # aynı gün birden çok kuyruk üst üste yazılmasın
+    out = Path(args.out or f"verifications/{args.provider}-{today}-{seed}.jsonl")
     q = {json.loads(l)["fault_id"]: json.loads(l) for l in Path(args.queue).read_text(encoding="utf-8").splitlines() if l.strip()}
     ev = {json.loads(l)["fault_id"]: json.loads(l) for l in Path(args.evidence).read_text(encoding="utf-8").splitlines() if l.strip()}
     done = skipped = 0
@@ -130,12 +185,14 @@ def main() -> int:
                  f"dosya alıntıları ({Path(args.evidence).name}) ve ölçütler verildi, diğer kararlar verilmedi.\n")
         for fid, row in q.items():
             e = ev.get(fid)
+            if only and row["code"] not in only:
+                continue
             if not e or e.get("error") or not e.get("files"):
                 skipped += 1
                 continue
             if done:
                 time.sleep(pause)
-            r = ask(url, model, key, prompt(row, e))
+            r = ask(url, model, key, prompt(row, e, catalog))
             for k in tokens:
                 tokens[k] += r["usage"].get(k, 0)
             fh.write(json.dumps({"fault_id": fid, "verdict": r["verdict"], "agent": args.provider, "model": model,
