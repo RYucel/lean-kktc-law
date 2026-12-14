@@ -370,12 +370,14 @@ def d_yasa_42_2018 : Instr :=
     internalRefs := [("body:2", "body:7", 6), ("body:2", "body:5", 4), ("body:8", "body:15", 14), ("body:9", "body:8", 7), ("body:9", "body:10", 9), ("body:14", "body:9", 8), ("body:16", "body:15", 14)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-65-2005", Sec.s_yasa_65_2005, "body:14", 13)] }
 
 theorem d_yasa_42_2018_internal_faults : internalFaults d_yasa_42_2018 = [] := by decide
 theorem d_yasa_42_2018_external_faults : externalFaults docIndex d_yasa_42_2018 = [] := by decide
 theorem d_yasa_42_2018_numbering : orderFaults d_yasa_42_2018 = [] := by decide
 theorem d_yasa_42_2018_repealed_refs : repealedRefs d_yasa_42_2018 = [] := by decide
+theorem d_yasa_42_2018_cross_faults : crossFaults d_yasa_42_2018 = [] := by decide
+theorem d_yasa_42_2018_cross_repealed : crossRepealed d_yasa_42_2018 = [] := by decide
 
 /-- 2020 Mali Yılı Ek Bütçe Yasası -/
 def d_yasa_42_2020 : Instr :=

@@ -15,15 +15,17 @@
   "internal_refs": 5267,
   "external_refs": 347,
   "parent_refs": 815,
-  "faults": 122,
+  "faults": 129,
   "index_size": 5052,
-  "cross_refs": 4294,
+  "cross_refs": 5200,
   "sections_recovered": 21,
-  "cross_unchecked": 376,
-  "unresolved_names": 1264
+  "cross_unchecked": 457,
+  "unresolved_names": 395,
+  "bare_refs_unresolved": 123
  },
  "faults_by_code": {
-  "cross_missing": 26,
+  "cross_missing": 30,
+  "cross_repealed": 3,
   "internal_beyond": 11,
   "internal_missing": 41,
   "internal_no_sections": 3,
@@ -34,8 +36,8 @@
   "ayni_yil": 2,
   "degisiklikle_kaldirildi": 2,
   "metinde_gomulu": 2,
-  "sonradan_degisti": 9,
-  "tarihce_yok": 9
+  "sonradan_degisti": 10,
+  "tarihce_yok": 12
  },
  "skipped": {
   "metin_yok": 236,

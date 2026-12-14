@@ -5,7 +5,7 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `0ac2ff37bed4b614…`, API derlemesi 2026-12-14T09:13:21Z
-- Generator: `c6fd864e02`, 61 shard
+- Generator: `0a41a85f4b`, 61 shard
 - Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53812, iç atıf: 5267, dış atıf: 347, dayanak atfı: 815
 - Maddelere bölünemeyen belge: 256; atlanan: metin_yok 236, mukerrer_belge 92
 
@@ -16,7 +16,8 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 26 | 22 | %14–55 |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 30 | 22 | %14–55 |
+| `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 3 | 0 | ölçülmedi |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 11 | 11 | %9–27 |
 | `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 41 | 41 | %2–42 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
@@ -34,32 +35,32 @@ koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
 | `ayni_yil` | Değişiklik atıfla aynı yılda; sıra bilinemiyor | 2 |
 | `degisiklikle_kaldirildi` | Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı | 2 |
 | `metinde_gomulu` | Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı | 2 |
-| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 9 |
-| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 9 |
+| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 10 |
+| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 12 |
 
 Komşu madde notuna göre en olası bağ koparan değişiklikler:
 
+- 64/2026 (Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası): 2 atıf
 - 23/2002 (Emeklilik Yasası): 1 atıf
 - 32/2001 (Öğretmenler Yasası): 1 atıf
-- 64/2026 (Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası): 1 atıf
 
 ## En çok bulgu olan belgeler
 
 - `yasa-16-1976` Kıbrıs Türk Sosyal Sigortalar Yasası: 6
 - `tuzuk-132-2008` Coğrafi İşaretler ve Geleneksel Özellikli Ürün Adlarının Korunması Tüzüğü: 5
+- `tuzuk-ciraklik-mesleki-ve-teknik-egitimi-gelistirme-ve-yayginlasti` ÇIRAKLIK, MESLEKİ VE TEKNİK EĞİTİMİ GELİŞTİRME VE YAYGINLAŞTIRMA FONU TÜZÜĞÜ: 3
 - `yasa-11-1978` Taşınmaz Mal (Devir ve İpotek) Yasası: 2
 - `yasa-15-1962` Zorla Mal İktisabı Yasası: 2
 - `yasa-20-2022` 20/2022 SAYILI ORGANİZE SANAYİ BÖLGELERİ YASASI: 2
 - `yasa-fasil-224` Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası: 2
 - `tuzuk-200-2022` Hayvansal Gıda İşletmelerinin Özel Hijyen Kuralları Tüzüğü: 2
 - `tuzuk-39-2002` Bankaların kredileri diğer alacaklarının nitelikleri ve karşılıklar tebliği: 2
+- `tuzuk-45-2023` Organize Sanayi Bölgeleri Kira Tüzüğü: 2
+- `tuzuk-457-2020` Polis Örgütü Sınav Tüzüğü: 2
 - `tuzuk-581-2009` Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri Tüzüğü: 2
 - `tuzuk-723-2012` Oteller Tüzüğü: 2
 - `tuzuk-726-2016` Hizmet Alımlarında Mimari ve Mühendislik Projeler ile Bu Kapsamda Yapılacak Yarışmaların Esas ve Usulleri Tüzüğü: 2
 - `tuzuk-755-2023` Doğu Akdeniz Üniversitesi Öğrenci Disiplin Yönetmeliği: 2
-- `tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu` GÜVENLİK KUVVETLERİ KOMUTANLIĞI SAĞLIK YETENEĞİ TÜZÜĞÜ: 2
-- `yasa-1-1977` Kıbrıs Türk Süt Endüstrisi Kurumu Yasası: 1
-- `yasa-13-1976` Kıbrıs Türk Tabipleri Birliği Yasası: 1
 
 ## Lean dışı bulgular
 

@@ -453,12 +453,14 @@ def d_tuzuk_482_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:5", "yasa-64-1987", Sec.s_yasa_64_1987, "body:20", 19)] }
 
 theorem d_tuzuk_482_2024_internal_faults : internalFaults d_tuzuk_482_2024 = [] := by decide
 theorem d_tuzuk_482_2024_external_faults : externalFaults docIndex d_tuzuk_482_2024 = [] := by decide
 theorem d_tuzuk_482_2024_numbering : orderFaults d_tuzuk_482_2024 = [] := by decide
 theorem d_tuzuk_482_2024_repealed_refs : repealedRefs d_tuzuk_482_2024 = [] := by decide
+theorem d_tuzuk_482_2024_cross_faults : crossFaults d_tuzuk_482_2024 = [] := by decide
+theorem d_tuzuk_482_2024_cross_repealed : crossRepealed d_tuzuk_482_2024 = [] := by decide
 
 /-- Gümrük Komisyoncuları ve Komisyon Yardımcıları (Ruhsatlandırma) Tüzüğü -/
 def d_tuzuk_483_2007 : Instr :=
@@ -484,12 +486,14 @@ def d_tuzuk_483_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-fasil-28", Sec.s_yasa_fasil_28, "body:8", 7)] }
 
 theorem d_tuzuk_483_2024_internal_faults : internalFaults d_tuzuk_483_2024 = [] := by decide
 theorem d_tuzuk_483_2024_external_faults : externalFaults docIndex d_tuzuk_483_2024 = [] := by decide
 theorem d_tuzuk_483_2024_numbering : orderFaults d_tuzuk_483_2024 = [] := by decide
 theorem d_tuzuk_483_2024_repealed_refs : repealedRefs d_tuzuk_483_2024 = [] := by decide
+theorem d_tuzuk_483_2024_cross_faults : crossFaults d_tuzuk_483_2024 = [] := by decide
+theorem d_tuzuk_483_2024_cross_repealed : crossRepealed d_tuzuk_483_2024 = [] := by decide
 
 /-- Turizm amaçlı Kamu Emlaki (Değişiklik) Tüzüğü -/
 def d_tuzuk_484_2012 : Instr :=
@@ -634,13 +638,15 @@ def d_tuzuk_486_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-35-2020", 4402)],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-35-2020", Sec.s_yasa_35_2020, "body:24", 23)] }
 
 theorem d_tuzuk_486_2021_internal_faults : internalFaults d_tuzuk_486_2021 = [] := by decide
 theorem d_tuzuk_486_2021_external_faults : externalFaults docIndex d_tuzuk_486_2021 = [] := by decide
 theorem d_tuzuk_486_2021_parent_faults : parentFaults docIndex d_tuzuk_486_2021 = [] := by decide
 theorem d_tuzuk_486_2021_numbering : orderFaults d_tuzuk_486_2021 = [] := by decide
 theorem d_tuzuk_486_2021_repealed_refs : repealedRefs d_tuzuk_486_2021 = [] := by decide
+theorem d_tuzuk_486_2021_cross_faults : crossFaults d_tuzuk_486_2021 = [] := by decide
+theorem d_tuzuk_486_2021_cross_repealed : crossRepealed d_tuzuk_486_2021 = [] := by decide
 
 /-- Yabancıların Çalışma İzinleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_486_2024 : Instr :=
@@ -744,12 +750,14 @@ def d_tuzuk_488_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
 
 theorem d_tuzuk_488_2021_internal_faults : internalFaults d_tuzuk_488_2021 = [] := by decide
 theorem d_tuzuk_488_2021_external_faults : externalFaults docIndex d_tuzuk_488_2021 = [] := by decide
 theorem d_tuzuk_488_2021_numbering : orderFaults d_tuzuk_488_2021 = [] := by decide
 theorem d_tuzuk_488_2021_repealed_refs : repealedRefs d_tuzuk_488_2021 = [] := by decide
+theorem d_tuzuk_488_2021_cross_faults : crossFaults d_tuzuk_488_2021 = [] := by decide
+theorem d_tuzuk_488_2021_cross_repealed : crossRepealed d_tuzuk_488_2021 = [] := by decide
 
 /-- 2024 Yabancılar ve Muhaceret Emirnamesi -/
 def d_tuzuk_488_2024 : Instr :=
@@ -976,12 +984,14 @@ def d_tuzuk_491_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
 
 theorem d_tuzuk_491_2020_internal_faults : internalFaults d_tuzuk_491_2020 = [] := by decide
 theorem d_tuzuk_491_2020_external_faults : externalFaults docIndex d_tuzuk_491_2020 = [] := by decide
 theorem d_tuzuk_491_2020_numbering : orderFaults d_tuzuk_491_2020 = [] := by decide
 theorem d_tuzuk_491_2020_repealed_refs : repealedRefs d_tuzuk_491_2020 = [] := by decide
+theorem d_tuzuk_491_2020_cross_faults : crossFaults d_tuzuk_491_2020 = [] := by decide
+theorem d_tuzuk_491_2020_cross_repealed : crossRepealed d_tuzuk_491_2020 = [] := by decide
 
 /-- Eğitsel Kol Etkinliklerinin Ders Saatlerine Denkliği Tüzüğü -/
 def d_tuzuk_491_2022 : Instr :=

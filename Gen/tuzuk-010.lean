@@ -45,7 +45,7 @@ def d_tuzuk_225_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-47-1992", Sec.s_yasa_47_1992, "body:28", 27)] }
+    crossRefs := [("body:2", "yasa-44-1996", Sec.s_yasa_44_1996, "body:10", 9), ("baslangic", "yasa-47-1992", Sec.s_yasa_47_1992, "body:28", 27)] }
 
 theorem d_tuzuk_225_2008_internal_faults : internalFaults d_tuzuk_225_2008 = [] := by decide
 theorem d_tuzuk_225_2008_external_faults : externalFaults docIndex d_tuzuk_225_2008 = [] := by decide
@@ -77,7 +77,7 @@ def d_tuzuk_225_2022 : Instr :=
     internalRefs := [("body:21", "body:32", 31), ("body:40", "body:42", 41)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-67-1999", 4744)],
-    crossRefs := [("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38), ("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38)] }
+    crossRefs := [("body:16", "yasa-67-1999", Sec.s_yasa_67_1999, "body:15", 14), ("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38), ("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38)] }
 
 theorem d_tuzuk_225_2022_internal_faults : internalFaults d_tuzuk_225_2022 = [] := by decide
 theorem d_tuzuk_225_2022_external_faults : externalFaults docIndex d_tuzuk_225_2022 = [] := by decide
@@ -490,12 +490,14 @@ def d_tuzuk_230_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-39-1988", Sec.s_yasa_39_1988, "body:14", 13)] }
 
 theorem d_tuzuk_230_2023_internal_faults : internalFaults d_tuzuk_230_2023 = [] := by decide
 theorem d_tuzuk_230_2023_external_faults : externalFaults docIndex d_tuzuk_230_2023 = [] := by decide
 theorem d_tuzuk_230_2023_numbering : orderFaults d_tuzuk_230_2023 = [] := by decide
 theorem d_tuzuk_230_2023_repealed_refs : repealedRefs d_tuzuk_230_2023 = [] := by decide
+theorem d_tuzuk_230_2023_cross_faults : crossFaults d_tuzuk_230_2023 = [] := by decide
+theorem d_tuzuk_230_2023_cross_repealed : crossRepealed d_tuzuk_230_2023 = [] := by decide
 
 /-- 2008 Değirmenlik Belediyesi İşyeri Bulundurma Harcı (Değişiklik) Tüzüğü -/
 def d_tuzuk_231_2008 : Instr :=
@@ -534,7 +536,7 @@ def d_tuzuk_231_2016 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:23", 22)] }
+    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:23", 22), ("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 43)] }
 
 theorem d_tuzuk_231_2016_internal_faults : internalFaults d_tuzuk_231_2016 = [] := by decide
 theorem d_tuzuk_231_2016_external_faults : externalFaults docIndex d_tuzuk_231_2016 = [] := by decide
@@ -550,12 +552,14 @@ def d_tuzuk_231_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 42)] }
 
 theorem d_tuzuk_231_2019_internal_faults : internalFaults d_tuzuk_231_2019 = [] := by decide
 theorem d_tuzuk_231_2019_external_faults : externalFaults docIndex d_tuzuk_231_2019 = [] := by decide
 theorem d_tuzuk_231_2019_numbering : orderFaults d_tuzuk_231_2019 = [] := by decide
 theorem d_tuzuk_231_2019_repealed_refs : repealedRefs d_tuzuk_231_2019 = [] := by decide
+theorem d_tuzuk_231_2019_cross_faults : crossFaults d_tuzuk_231_2019 = [] := by decide
+theorem d_tuzuk_231_2019_cross_repealed : crossRepealed d_tuzuk_231_2019 = [] := by decide
 
 /-- Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
 def d_tuzuk_231_2023 : Instr :=
@@ -732,12 +736,14 @@ def d_tuzuk_234_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:5", "yasa-40-2003", Sec.s_yasa_40_2003, "body:23A", 26), ("body:5", "yasa-40-2003", Sec.s_yasa_40_2003, "body:23A", 26)] }
 
 theorem d_tuzuk_234_2024_internal_faults : internalFaults d_tuzuk_234_2024 = [] := by decide
 theorem d_tuzuk_234_2024_external_faults : externalFaults docIndex d_tuzuk_234_2024 = [] := by decide
 theorem d_tuzuk_234_2024_numbering : orderFaults d_tuzuk_234_2024 = [] := by decide
 theorem d_tuzuk_234_2024_repealed_refs : repealedRefs d_tuzuk_234_2024 = [] := by decide
+theorem d_tuzuk_234_2024_cross_faults : crossFaults d_tuzuk_234_2024 = [] := by decide
+theorem d_tuzuk_234_2024_cross_repealed : crossRepealed d_tuzuk_234_2024 = [] := by decide
 
 /-- Su Ortamlarının ve Sulak Alanların Korunması (Değişiklik) Tüzüğü -/
 def d_tuzuk_235_2006 : Instr :=
@@ -776,7 +782,7 @@ def d_tuzuk_235_2024 : Instr :=
     internalRefs := [("body:7", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-40-2003", 4469)],
-    crossRefs := [("baslangic", "yasa-40-2003", Sec.s_yasa_40_2003, "body:23A", 26)] }
+    crossRefs := [("body:19", "yasa-40-2003", Sec.s_yasa_40_2003, "body:23A", 26), ("baslangic", "yasa-40-2003", Sec.s_yasa_40_2003, "body:23A", 26)] }
 
 theorem d_tuzuk_235_2024_internal_faults : internalFaults d_tuzuk_235_2024 = [] := by decide
 theorem d_tuzuk_235_2024_external_faults : externalFaults docIndex d_tuzuk_235_2024 = [] := by decide
@@ -793,12 +799,14 @@ def d_tuzuk_235_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12)] }
 
 theorem d_tuzuk_235_2025_internal_faults : internalFaults d_tuzuk_235_2025 = [] := by decide
 theorem d_tuzuk_235_2025_external_faults : externalFaults docIndex d_tuzuk_235_2025 = [] := by decide
 theorem d_tuzuk_235_2025_numbering : orderFaults d_tuzuk_235_2025 = [] := by decide
 theorem d_tuzuk_235_2025_repealed_refs : repealedRefs d_tuzuk_235_2025 = [] := by decide
+theorem d_tuzuk_235_2025_cross_faults : crossFaults d_tuzuk_235_2025 = [] := by decide
+theorem d_tuzuk_235_2025_cross_repealed : crossRepealed d_tuzuk_235_2025 = [] := by decide
 
 /-- Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü -/
 def d_tuzuk_236_2006 : Instr :=
@@ -942,7 +950,7 @@ def d_tuzuk_239_2010 : Instr :=
     internalRefs := [("body:2", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-46-2008", 4547)],
-    crossRefs := [("baslangic", "yasa-46-2008", Sec.s_yasa_46_2008, "body:5", 4)] }
+    crossRefs := [("body:2", "yasa-46-2008", Sec.s_yasa_46_2008, "body:6", 5), ("body:5", "yasa-46-2008", Sec.s_yasa_46_2008, "body:5", 4), ("baslangic", "yasa-46-2008", Sec.s_yasa_46_2008, "body:5", 4)] }
 
 theorem d_tuzuk_239_2010_internal_faults : internalFaults d_tuzuk_239_2010 = [] := by decide
 theorem d_tuzuk_239_2010_external_faults : externalFaults docIndex d_tuzuk_239_2010 = [] := by decide
@@ -1064,7 +1072,7 @@ def d_tuzuk_240_2010 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-46-2008", 4547)],
-    crossRefs := [("baslangic", "yasa-46-2008", Sec.s_yasa_46_2008, "body:27", 26)] }
+    crossRefs := [("body:2", "yasa-46-2008", Sec.s_yasa_46_2008, "body:6", 5), ("baslangic", "yasa-46-2008", Sec.s_yasa_46_2008, "body:27", 26)] }
 
 theorem d_tuzuk_240_2010_internal_faults : internalFaults d_tuzuk_240_2010 = [] := by decide
 theorem d_tuzuk_240_2010_external_faults : externalFaults docIndex d_tuzuk_240_2010 = [] := by decide

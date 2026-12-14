@@ -636,12 +636,14 @@ def d_yasa_fasil_148 : Instr :=
     internalRefs := [("body:19", "body:22", 20), ("body:49", "body:45", 43), ("body:57", "body:58", 56), ("body:57", "body:58", 56), ("body:57", "body:58", 56), ("body:68", "body:58", 56)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:68", "yasa-fasil-189", Sec.s_yasa_fasil_189, "body:34", 32)] }
 
 theorem d_yasa_fasil_148_internal_faults : internalFaults d_yasa_fasil_148 = [] := by decide
 theorem d_yasa_fasil_148_external_faults : externalFaults docIndex d_yasa_fasil_148 = [] := by decide
 theorem d_yasa_fasil_148_numbering : orderFaults d_yasa_fasil_148 = [] := by decide
 theorem d_yasa_fasil_148_repealed_refs : repealedRefs d_yasa_fasil_148 = [] := by decide
+theorem d_yasa_fasil_148_cross_faults : crossFaults d_yasa_fasil_148 = [] := by decide
+theorem d_yasa_fasil_148_cross_repealed : crossRepealed d_yasa_fasil_148 = [] := by decide
 
 /-- Sözleşmeler Yasası -/
 def d_yasa_fasil_149 : Instr :=

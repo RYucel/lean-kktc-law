@@ -16,7 +16,7 @@ def d_tuzuk_52_2016 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_52_2016_internal_faults : internalFaults d_tuzuk_52_2016 = [] := by decide
 theorem d_tuzuk_52_2016_external_faults : externalFaults docIndex d_tuzuk_52_2016 = [] := by decide
@@ -664,12 +664,14 @@ def d_tuzuk_53_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("metin", "yasa-fasil-28", Sec.s_yasa_fasil_28, "body:8", 7)] }
 
 theorem d_tuzuk_53_2015_internal_faults : internalFaults d_tuzuk_53_2015 = [] := by decide
 theorem d_tuzuk_53_2015_external_faults : externalFaults docIndex d_tuzuk_53_2015 = [] := by decide
 theorem d_tuzuk_53_2015_numbering : orderFaults d_tuzuk_53_2015 = [] := by decide
 theorem d_tuzuk_53_2015_repealed_refs : repealedRefs d_tuzuk_53_2015 = [] := by decide
+theorem d_tuzuk_53_2015_cross_faults : crossFaults d_tuzuk_53_2015 = [] := by decide
+theorem d_tuzuk_53_2015_cross_repealed : crossRepealed d_tuzuk_53_2015 = [] := by decide
 
 /-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_53_2016 : Instr :=
@@ -831,13 +833,15 @@ def d_tuzuk_533_1989 : Instr :=
     internalRefs := [("body:3", "body:4", 3)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-41-1977", 4476)],
-    crossRefs := [] }
+    crossRefs := [("body:3", "yasa-41-1977", Sec.s_yasa_41_1977, "body:48A", 47), ("body:17", "yasa-41-1977", Sec.s_yasa_41_1977, "body:71", 74), ("body:17", "yasa-41-1977", Sec.s_yasa_41_1977, "body:72B", 77)] }
 
 theorem d_tuzuk_533_1989_internal_faults : internalFaults d_tuzuk_533_1989 = [] := by decide
 theorem d_tuzuk_533_1989_external_faults : externalFaults docIndex d_tuzuk_533_1989 = [] := by decide
 theorem d_tuzuk_533_1989_parent_faults : parentFaults docIndex d_tuzuk_533_1989 = [] := by decide
 theorem d_tuzuk_533_1989_numbering : orderFaults d_tuzuk_533_1989 = [] := by decide
 theorem d_tuzuk_533_1989_repealed_refs : repealedRefs d_tuzuk_533_1989 = [] := by decide
+theorem d_tuzuk_533_1989_cross_faults : crossFaults d_tuzuk_533_1989 = [] := by decide
+theorem d_tuzuk_533_1989_cross_repealed : crossRepealed d_tuzuk_533_1989 = [] := by decide
 
 /-- Paşaköy Belediyesi Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü -/
 def d_tuzuk_533_2008 : Instr :=

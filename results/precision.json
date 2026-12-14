@@ -1,6 +1,6 @@
 {
  "cross_missing": {
-  "faults": 26,
+  "faults": 30,
   "judged": 22,
   "verdicts": {
    "anlasmazlik": 1,
@@ -24,6 +24,20 @@
     "yok": 4
    }
   }
+ },
+ "cross_repealed": {
+  "faults": 3,
+  "judged": 0,
+  "verdicts": {},
+  "precision_low": null,
+  "precision_high": null,
+  "precision": null,
+  "cross_model": {
+   "both": 0,
+   "agree": 0,
+   "agreement": null
+  },
+  "causes": {}
  },
  "internal_beyond": {
   "faults": 11,

@@ -2926,6 +2926,17 @@
   "snippet": "atılır. (B) Yolcu Taşıyan Araç Mesleki Sürücü Belgesi sahipleri için bu Tüzüğün 5’inci maddesinde belirtilen niteliklerden herh"
  },
  {
+  "doc": "tuzuk-86-2010",
+  "title": "KTMMOB Elektrik Mühendisliği Mesleki Hizmet ve Denetim Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:4",
+  "target": "yasa-12-1976",
+  "article": "body:18",
+  "reason": "hedef kapsam dışı",
+  "name": "kıbrıs türk mühendis ve mimar odaları birliğinin kuruluş",
+  "snippet": "gördüğü yönetmelikleri hazırlayarak Bakanlar Kurulu onayına sunar; (2) Kibris Türk Mühendis ve Mimar Odaları Birliği’nin Kuruluş Yasasının 18. maddesinin 3. fıkrasında konu edilen eği"
+ },
+ {
   "doc": "tuzuk-627-2012",
   "title": "Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü",
   "type": "tuzuk",
@@ -3237,6 +3248,17 @@
   "doc": "tuzuk-144-2011",
   "title": "Esnaf ve Zanaatkarlar Odasının Raporlama Tüzüğü",
   "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-29-2019",
+  "article": "body:11",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ci maddesinde belirtilen yetkili makamları anlatır. “Yönetim Kurulu”, Yasa’nın 11’inci maddesi kuralları uyarınca seçilen Yönet"
+ },
+ {
+  "doc": "tuzuk-144-2011",
+  "title": "Esnaf ve Zanaatkarlar Odasının Raporlama Tüzüğü",
+  "type": "tuzuk",
   "site": "baslangic",
   "target": "yasa-29-2019",
   "article": "body:3",
@@ -3289,6 +3311,28 @@
   "snippet": "TLERİ) YASASI Madde 3 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Hava Alanları ve Limanlar (Ücretleri) Yasası’nın 3’üncü maddesinin kendisine verdiği yetkiye day"
  },
  {
+  "doc": "tuzuk-318-2012",
+  "title": "Yer Hizmetleri ve Terminal Hizmetleri (Ücretleri) (Değişiklik) Tüzüğü",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-30-1975",
+  "article": "body:3",
+  "reason": "hedef kapsam dışı",
+  "name": "hava alanları ve limanlar ücretleri",
+  "snippet": "TLERİ) YASASI Madde 3 Tahtında Tüzük [30/1975] Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Havaalanları ve Limanlar (Ücretleri) Yasasının 3.maddesinin kendisine verdiği yetkiyi kul"
+ },
+ {
+  "doc": "tuzuk-336-2008",
+  "title": "Havaalanları (Yer Hizmetleri ve Terminal Hizmetleri Ücretleri) (Değişiklik) Tüzüğü",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-30-1975",
+  "article": "body:3",
+  "reason": "hedef kapsam dışı",
+  "name": "hava alanları ve limanlar ücretleri",
+  "snippet": "Sayılı Yasalar) Madde 3 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Havaalanları ve Limanlar (Ücretleri) Yasası’nın 3’üncü maddesinin kendine verdiği yetkiyi kulla"
+ },
+ {
   "doc": "tuzuk-363-2005",
   "title": "Havaalanları ve Limanlar ( Hizmetlerin Geliştirilmesi Ücretleri ) (Değişiklik) Tüzüğü",
   "type": "tuzuk",
@@ -3320,6 +3364,17 @@
   "reason": "hedef kapsam dışı",
   "name": "hava alanları ve limanlar ücretleri",
   "snippet": "Sayılı Yasa) Madde 3 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Hava Alanları ve Limanlar (Ücretleri) Yasası'nın 3. Maddesinin kendisine verdiği yetkiye day"
+ },
+ {
+  "doc": "tuzuk-721-2008",
+  "title": "Havaalanları (Yer Hizmetleri ve Terminal Hizmetleri) (Değişiklik) Tüzüğü",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-30-1975",
+  "article": "body:3",
+  "reason": "hedef kapsam dışı",
+  "name": "hava alanları ve limanlar ücretleri",
+  "snippet": "ayılı Yasalar) Madde 3 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Havaalanları ve Limanlar (Ücretleri) Yasası'nın 3'üncü maddesinin kendine verdiği yetkiyi kulla"
  },
  {
   "doc": "tuzuk-752-2005",
@@ -3375,6 +3430,17 @@
   "reason": "hedef kapsam dışı",
   "name": "33/1970 sayılı",
   "snippet": "ONU YASASI (33/1970, 60/1977) Bakanlar Kurulu, değiştirilmiş şekliyle 33/1970 sayılı Türk Hastahaneleri İnşa ve Techizat Fonu Yasası'nın 8'inci maddesi tahtında aşağıdaki Tüzüğü yapar:"
+ },
+ {
+  "doc": "tuzuk-371-2005",
+  "title": "KKTC'deki Yabancılardan Ücretsiz Sağlık Sağlık Hizmeti İçin Tahsil Edilecek Primin Türk Hastahaneleri İnşa ve Teçhizat Fonuna Gelir Olarak Aktarılması Tüzüğü",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-33-1970",
+  "article": "body:8",
+  "reason": "hedef kapsam dışı",
+  "name": "türk hastahaneleri inşa ve teçhizat fonu",
+  "snippet": "ZAT FONU YASASI (33/1970, 60/1977) Bakanlar Kurulu, değiştirilmiş şekliyle 33/1970 sayılı Türk Hastahaneleri İnşa ve Techizat Fonu Yasası'nın 8'inci maddesi tahtında aşağıdaki Tüzüğü yapar:"
  },
  {
   "doc": "tuzuk-438-2005",
@@ -3443,6 +3509,50 @@
   "snippet": "maya devam ederler. (D) Bu madde amaçları bakımından, “kadro fazlası”; Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Teşkilat Yasasının 11’inci maddesinin (2)’nci fıkra ve 12’nci madde"
  },
  {
+  "doc": "tuzuk-683-2018",
+  "title": "Özel Güvenlik Hizmetleri Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:5",
+  "target": "yasa-33-2017",
+  "article": "body:10",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "bu Formda belirtilen belgeler ile birlikte Komisyona başvurulur. (2) Yasa’nın 10’uncu maddesinin (1)’inci, (2)’nci, (3)’üncü,"
+ },
+ {
+  "doc": "tuzuk-1032-2018",
+  "title": "Özel Güvenlik Kimlik Belgesi Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-33-2017",
+  "article": "body:11",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": ". “Temel Eğitim Başarı Sınavı”, Temel Eğitimi tamamlayan adayların ve Yasa’nın 11’inci maddesinin (2)’nci fıkrası kapsamına gir"
+ },
+ {
+  "doc": "tuzuk-683-2018",
+  "title": "Özel Güvenlik Hizmetleri Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-33-2017",
+  "article": "body:11",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": ". \"Temel Eğitim Başarı Sınavı\", Temel Eğitimi tamamlayan adayların ve Yasa'nın 11'inci maddesinin (2)'nci fıkrası kapsamına gir"
+ },
+ {
+  "doc": "tuzuk-426-2018",
+  "title": "Özel Güvenlik Hizmetleri Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:23",
+  "target": "yasa-33-2017",
+  "article": "body:21",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ç ve cezaları düzenleyen 21'inci maddesinin kapsamında olması halinde Yasa'nın 21'inci maddesi kuralları uygulanır. BEŞİNCİ KI"
+ },
+ {
   "doc": "tuzuk-1032-2018",
   "title": "Özel Güvenlik Kimlik Belgesi Tüzüğü",
   "type": "tuzuk",
@@ -3485,6 +3595,28 @@
   "reason": "hedef maddelere bölünmemiş",
   "name": "özel güvenlik hizmetleri",
   "snippet": "ASI (33/2017 Sayılı Yasa) Madde 25 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Özel Güvenlik Hizmetleri Yasası’nın 25’inci maddesinin (5)’inci fıkrasının kendisine"
+ },
+ {
+  "doc": "tuzuk-1032-2018",
+  "title": "Özel Güvenlik Kimlik Belgesi Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-33-2017",
+  "article": "body:5",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "mı anlatır. “Kurum” , Yasada ona verilen anlamı anlatır . “Komisyon”, Yasa’nın 5’inci maddesi uyarınca oluşturulan Özel Güvenl"
+ },
+ {
+  "doc": "tuzuk-1034-2018",
+  "title": "Özel Güvenlik Hizmetleri Üniforma Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-33-2017",
+  "article": "body:5",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "atır. “Bakanlık”, İçişleri ile görevli Bakanlığı anlatır. “Komisyon”, Yasa’nın 5’inci maddesi uyarınca oluşturulan Özel Güvenl"
  },
  {
   "doc": "tuzuk-426-2018",
@@ -3553,6 +3685,160 @@
   "snippet": "varsa kaşesi: .................................................. Not: 33/2017 sayılı Özel Güvenlik Hizmetleri Yasası'nın 5'inci maddesinin (5)'inci fıkrası uyarınca, Ko"
  },
  {
+  "doc": "tuzuk-426-2018",
+  "title": "Özel Güvenlik Hizmetleri Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-33-2017",
+  "article": "body:5",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "yarınca verilmesi öngörülen özel güvenlik iznini anlatır. “Komisyon”, Yasa’nın 5’inci maddesi uyarınca oluşturulan Özel Güvenl"
+ },
+ {
+  "doc": "tuzuk-426-2018",
+  "title": "Özel Güvenlik Hizmetleri Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-33-2017",
+  "article": "body:5",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "l Güvenlik Şirketi”, Yasada ona verilen anlamı anlatır. “Sekreterya”, Yasa’nın 5’inci maddesinin (4)’üncü fıkrası uyarınca olu"
+ },
+ {
+  "doc": "tuzuk-683-2018",
+  "title": "Özel Güvenlik Hizmetleri Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-33-2017",
+  "article": "body:5",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "nlatır. \"Bakanlık\", İşleri ile Görevli Bakanlığı anlatır. \"Komisyon\", Yasa'nın 5'inci maddesi uyarınca oluşturulan Özel Güvenl"
+ },
+ {
+  "doc": "tuzuk-426-2018",
+  "title": "Özel Güvenlik Hizmetleri Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-33-2017",
+  "article": "body:7",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ı anlatır. “Değerli Eşya”, Yasada ona verilen anlamı anlatır. “İzin,” Yasa’nın 7’nci maddesi uyarınca verilmesi öngörülen öze"
+ },
+ {
+  "doc": "tuzuk-109-2025",
+  "title": "İskele Bölgesi 2025 Su İnkişaf Komisyonu Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:3",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 3 'üncü maddesinin kendisine verdiği yetkiye day"
+ },
+ {
+  "doc": "tuzuk-110-2025",
+  "title": "Lefkoşa Bölgesi 2025 Su İnkişaf Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:3",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 3'üncü maddesinin kendisine verdiği yetkiye day"
+ },
+ {
+  "doc": "tuzuk-111-2025",
+  "title": "Güzelyurt Bölgesi 2025 Su İnkişaf Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:3",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 3'üncü maddesinin kendisine verdiği yetkiye day"
+ },
+ {
+  "doc": "tuzuk-112-2025",
+  "title": "Gazimağusa Bölgesi 2025 Su İnkişaf Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:3",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 3'üncü maddesinin kendisine verdiği yetkiye day"
+ },
+ {
+  "doc": "tuzuk-113-2025",
+  "title": "Girne Bölgesi 2025 Su İnkişaf Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:3",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 3'üncü maddesinin kendisine verdiği yetkiye day"
+ },
+ {
+  "doc": "tuzuk-104-2025",
+  "title": "Gazimağusa Bölgesi 2025 Su İnkişaf Komisyonu Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:4",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 4'üncü maddesinin (l)inci fıkrasının kendisine"
+ },
+ {
+  "doc": "tuzuk-105-2024",
+  "title": "Girne Bölgesi 2025 İnkişaf Komisyonu Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:4",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 4'üncü maddesinin (l)inci fıkrasının kendisine"
+ },
+ {
+  "doc": "tuzuk-106-2025",
+  "title": "Lefkoşa Bölgesi 2025 Su İnkişaf Komisyonu Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:4",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 4'üncü maddesinin (l)inci fıkrasının kendisine"
+ },
+ {
+  "doc": "tuzuk-107-2025",
+  "title": "İskele Bölgesi 2025 Su İnkişaf Komisyonu Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:4",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 4'üncü maddesinin (l)inci fıkrasının kendisine"
+ },
+ {
+  "doc": "tuzuk-108-2025",
+  "title": "Güzelyurt Bölgesi 2025 Su İnkişaf Komisyonu Emirnamesi",
+  "type": "tuzuk",
+  "site": "baslangic",
+  "target": "yasa-348",
+  "article": "body:4",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "su kaynaklarının korunması ve kullanılması suların daha iyi bir şekilde dağıtımı ve bu amaçlarla ilgili kural öngören",
+  "snippet": "lar Kurulu, Su Kaynaklarının Korunması ve Kullanılması, Suların Daha İyi Bir Şekilde Dağıtımı Ve Bu Amaçlarla İlgili Kural Öngören Yasa'nın 4'üncü maddesinin (l)inci fıkrasının kendisine"
+ },
+ {
   "doc": "tuzuk-771-2019",
   "title": "Mevduat ve Zamanaşımına ilişkin Tebliğ",
   "type": "tuzuk",
@@ -3597,6 +3883,50 @@
   "snippet": "iLDİ R iM BEY AN N A M ES İ MAL BİLDİRİMİ ŞİRKET GÖREVİ KİMLİK Nü 43/2020 sayılı Finansal Kiralama, Faktoring ve Finansman Ş irketleri ile Tefeciliğin Önlenmesine İlişkin Yasasının 18'inci maddesinin (3)'üncü fıkrası gereği mal b"
  },
  {
+  "doc": "tuzuk-1-2021",
+  "title": "Finansal Kiralama Faktoring ve Finansman Şirketleri ile Tefeciliğin Önlenmesine İlişkin Yasa altında yapılan Tebliğ",
+  "type": "tuzuk",
+  "site": "ek",
+  "target": "yasa-43-2020",
+  "article": "body:18",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "finansal kiralama faktoring ve finansman şirketleri ile tefeciliğin önlenmesine ilişkin",
+  "snippet": "ŞİRKET GÖREVİ KİMLİK Nü 43/2020 sayılı Finansal Kiralama, Faktoring ve Finansman Ş irketleri ile Tefeciliğin Önlenmesine İlişkin Yasasının 18'inci maddesinin (3)'üncü fıkrası gereği mal b"
+ },
+ {
+  "doc": "tuzuk-187-2021",
+  "title": "Sanayi Sicil Yasası Uygulama Usul ve Esasları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-46-2019",
+  "article": "body:14",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "tır. “Yasa”, Sanayi Sicil Yasasını anlatır. “Yıllık İşletme Cetveli”, Yasanın 14’üncü maddesi ve bu Tüzük kuralları uyarınca v"
+ },
+ {
+  "doc": "tuzuk-187-2021",
+  "title": "Sanayi Sicil Yasası Uygulama Usul ve Esasları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-46-2019",
+  "article": "body:2",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "a Kıbrıs Türk Esnaf ve Zanaatkârlar Odasını anlatır. “Sanayi İşleri”, Yasanın 2’nci maddesinde sanayi işleri tefsirinde ona"
+ },
+ {
+  "doc": "tuzuk-187-2021",
+  "title": "Sanayi Sicil Yasası Uygulama Usul ve Esasları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-46-2019",
+  "article": "body:5",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ayi işleri tefsirinde ona verilen anlamı anlatır. “Sanayi İşletmesi”, Yasanın 5’inci maddesi uyarınca belirtilen sanayi işlet"
+ },
+ {
   "doc": "tuzuk-187-2021",
   "title": "Sanayi Sicil Yasası Uygulama Usul ve Esasları Tüzüğü",
   "type": "tuzuk",
@@ -3617,6 +3947,17 @@
   "reason": "hedef maddelere bölünmemiş",
   "name": "46/2019 sayılı",
   "snippet": ": *Yukarıda kimlik bilgileri yazılı İşletme/Kişi 31.12.2019 tarih ve 46/2019 sayılı Yasa’nın 9’uncu maddesi gereğince tescil edilmiştir. *Bu"
+ },
+ {
+  "doc": "tuzuk-187-2021",
+  "title": "Sanayi Sicil Yasası Uygulama Usul ve Esasları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-46-2019",
+  "article": "body:9",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "Sicil Belgesi”, sanayi işletmesi olarak faaliyet gösteren işletmelere Yasanın 9’uncu madde kuralları ve bu Tüzük kuralları uy"
  },
  {
   "doc": "tuzuk-109-2019",
@@ -3883,6 +4224,61 @@
   "snippet": "roje önermelerini içeren karar metnini anlatır. \"Konsey\", Toplumsal Cinsiyet Eşitliği Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 25'inci maddesi uyarınca kurulan Toplumsal Cinsi"
  },
  {
+  "doc": "tuzuk-107-2015",
+  "title": "Toplumsal Cinsiyet Eşitliği Danışma ve İzleme Konseyi'nin Oluşumu, Toplanması ve Çalışma Usul ve Esasları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-61-2014",
+  "article": "body:25",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ık plan ve proje önermelerini içeren karar metnini anlatır. \"Konsey\", Yasanın 25'inci maddesi ile oluşturulan Toplumsal Cinsiy"
+ },
+ {
+  "doc": "tuzuk-107-2015",
+  "title": "Toplumsal Cinsiyet Eşitliği Danışma ve İzleme Konseyi'nin Oluşumu, Toplanması ve Çalışma Usul ve Esasları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:3",
+  "target": "yasa-61-2014",
+  "article": "body:25",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "şekilde izlenmesi ve denetlenmesi amacıyla faaliyetler yürütmek üzere Yasa'nın 25'inci maddesi ile kurulması öngörülen Toplumsa"
+ },
+ {
+  "doc": "tuzuk-106-2015",
+  "title": "Toplumsal Cinsiyet Eşitliği Çalıştayı Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-61-2014",
+  "article": "body:27",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ık\", Sosyal Güvenlik İşleriyle Görevli Bakanlığı anlatır. \"Çalıştay\", Yasa'nın 27'nci maddesi uyarınca düzenlenen Toplumsal Ci"
+ },
+ {
+  "doc": "tuzuk-106-2015",
+  "title": "Toplumsal Cinsiyet Eşitliği Çalıştayı Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:3",
+  "target": "yasa-61-2014",
+  "article": "body:27",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "e politikalarının saptanması ve Eylem Planının oluşturulması amacıyla Yasa'nın 27'nci maddesi ile düzenlenmesi öngörülen Toplu"
+ },
+ {
+  "doc": "tuzuk-107-2015",
+  "title": "Toplumsal Cinsiyet Eşitliği Danışma ve İzleme Konseyi'nin Oluşumu, Toplanması ve Çalışma Usul ve Esasları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-61-2014",
+  "article": "body:27",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ık\", Sosyal Güvenlik İşleriyle Görevli Bakanlığı anlatır. \"Çalıştay\", Yasa'nın 27'nci maddesi uyarınca düzenlenen Toplumsal Ci"
+ },
+ {
   "doc": "tuzuk-106-2015",
   "title": "Toplumsal Cinsiyet Eşitliği Çalıştayı Tüzüğü",
   "type": "tuzuk",
@@ -3927,6 +4323,39 @@
   "snippet": ") ve 22 Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 62/2017 sayılı Bankacılık Yasasının 17'nci maddesinin (3)'üncü fıkrasının (1) bendi"
  },
  {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:7",
+  "target": "yasa-62-2017",
+  "article": "body:19",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "nun, risklerle ilgili olarak devredebileceği yetkiyi kullanmak üzere, Yasanın 19’uncu maddesinin (3)’üncü fıkrasına göre gerek"
+ },
+ {
+  "doc": "tuzuk-395-2019",
+  "title": "İç Sistemlerden Sorumlu Üyelerin Nitelikleri, Görev Yetki ve Sorumlulukları Tebliği",
+  "type": "tuzuk",
+  "site": "body:5",
+  "target": "yasa-62-2017",
+  "article": "body:20",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "bir ad altında ücret veya benzeri bir gelir sağlamamaları, 1036 (E) Yasanın 20'nci maddesinin (3)'üncü fıkrası kapsamında a"
+ },
+ {
+  "doc": "tuzuk-395-2019",
+  "title": "İç Sistemlerden Sorumlu Üyelerin Nitelikleri, Görev Yetki ve Sorumlulukları Tebliği",
+  "type": "tuzuk",
+  "site": "ek",
+  "target": "yasa-62-2017",
+  "article": "body:20",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "k herhangi bir ad altında ücret veya benzeri bir gelir sağlamamaları, Yasanın 20'nci maddesinin (3)'üncü fıkrası kapsamında a"
+ },
+ {
   "doc": "tuzuk-1-2021",
   "title": "Finansal Kiralama Faktoring ve Finansman Şirketleri ile Tefeciliğin Önlenmesine İlişkin Yasa altında yapılan Tebliğ",
   "type": "tuzuk",
@@ -3938,6 +4367,61 @@
   "snippet": "n\", Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonunu anlatır. \"Finansal Kuruluş\", Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 23'üncü maddesinin (2)'nci fıkrasında yer alan f"
  },
  {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:23",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "iyle faaliyet gösteren şube bankalarını anlatır. “Finansal Kuruluş”, Yasanın 23’üncü maddesinin (2)’nci fıkrasında yer alan f"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:21",
+  "target": "yasa-62-2017",
+  "article": "body:23",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "n “Bankalarda Kredi Komitesinin Oluşumu ve Çalışma Esasları Tebliği”, Yasanın 23’üncü maddesinin (2)’nci fıkrasının (B) ve (Ç)"
+ },
+ {
+  "doc": "yasa-12-2013",
+  "title": "Borç İlişkilerinden Kaynaklanıp Tahsili Geciken ve/veya Tahsil Edilemez Hale Gelen Borçların Ekonomik İyileştirme Kapsamında Yeniden Yapılandırılması Yasası",
+  "type": "yasa",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:23",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "tine uygun olarak başlatılan hukuki işlemlerle ilgili belgeyi anlatır. “Tebliğ”, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 23’üncü maddesi uyarınca yayımlanan, Bankaların"
+ },
+ {
+  "doc": "yasa-29-2013",
+  "title": "Borç İlişkilerinden Kaynaklanıp Tahsili Geciken ve/veya Tahsil Edilemez Hale Gelen Borçların Yapılandırılması Yasası",
+  "type": "yasa",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:23",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": ".142 8.6.1993 R.G.55 E.K.III A.E. 263 23.9.2009 R.G.146 E.K. III A.E. 596 “Donuk Alacak”, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 23’üncü maddesi uyarınca yayımlanan, Bankaların"
+ },
+ {
+  "doc": "yasa-29-2013",
+  "title": "Borç İlişkilerinden Kaynaklanıp Tahsili Geciken ve/veya Tahsil Edilemez Hale Gelen Borçların Yapılandırılması Yasası",
+  "type": "yasa",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:23",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "tahsilinin 90 (doksan) günden fazla gecikmiş olduğu alacağı anlatır. “Tebliğ”, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 23’üncü maddesi uyarınca 28 Ocak 2002 tarihinde"
+ },
+ {
   "doc": "tuzuk-281-2020",
   "title": "Fon Tarafından Verilecek Garantilere İlişkin Tebliğ",
   "type": "tuzuk",
@@ -3947,6 +4431,17 @@
   "reason": "hedef maddelere bölünmemiş",
   "name": "62/2017 sayılı",
   "snippet": "z vb) gerekse tarafımızdan verilecek her türlü bilginin verilmesinin, 62/2017 sayılı Bankacılık Yasası'nın 27. maddesine aykırılık teşkil etmeyeceğini"
+ },
+ {
+  "doc": "tuzuk-541-2025",
+  "title": "Gayrımenkul Değerlendirme Kuruluşları Tebliği",
+  "type": "tuzuk",
+  "site": "body:17",
+  "target": "yasa-62-2017",
+  "article": "body:27",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "lışanları, değerleme faaliyetleri dolayısıyla öğrendikleri bilgilerin Yasanın 27'nci maddesi kapsamında korunmasına yönelik h"
  },
  {
   "doc": "yasa-32-2020",
@@ -3971,6 +4466,149 @@
   "snippet": "arşılıklar Tebliği\" kapsamında sınıflandırmak ve karşılık ayırmakla, (3) Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 28'inci maddesi altında çıkarılan Müşteri Haklar"
  },
  {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:21",
+  "target": "yasa-62-2017",
+  "article": "body:33",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "rası altında çıkarılan “Kredilerle İlgili Esas ve Usuller Tebliği” ve Yasanın 33’üncü maddesi altında çıkarılan “Bankaların Se"
+ },
+ {
+  "doc": "tuzuk-771-2019",
+  "title": "Mevduat ve Zamanaşımına ilişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:8",
+  "target": "yasa-62-2017",
+  "article": "body:34",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "rak bu faiz oranlarını internet sayfalarında yayımlar. (3) Bankalar, Yasanın 34'üncü maddesindeki yasağı, şubelerinde halkın"
+ },
+ {
+  "doc": "yasa-32-2009",
+  "title": "Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonu Yasası",
+  "type": "yasa",
+  "site": "body:13",
+  "target": "yasa-62-2017",
+  "article": "body:37",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "çüncü kişilere satış, devir veya intikalinden sonra da kullanılabilir. (4) Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 37’nci maddesinin (6)’ncı fıkrasının (B) bendi"
+ },
+ {
+  "doc": "yasa-41-2008-doc",
+  "title": "Uluslararası Bankacılık Birimleri Yasası",
+  "type": "yasa",
+  "site": "body:16",
+  "target": "yasa-62-2017",
+  "article": "body:37",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "(4) Yüz kızartıcı suçlardan dolayı mahkum olanlar, müflisler, eylemleri sonucu bir bankanın Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 37’nci maddesi kapsamına alınmasına neden olup"
+ },
+ {
+  "doc": "yasa-41-2008-doc",
+  "title": "Uluslararası Bankacılık Birimleri Yasası",
+  "type": "yasa",
+  "site": "body:17",
+  "target": "yasa-62-2017",
+  "article": "body:37",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "(2) Yüz kızartıcı suçlardan dolayı mahkum olanlar, müflisler, eylemleri sonucu bir bankanın Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 37’nci maddesi kapsamına alınmasına neden olup"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:38",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": ", Yasanın 40’ncı maddesinde tanımlanan risk grubunu anlatır. “Risk”, Yasanın 38’inci maddesinin (1)’inci fıkrası uyarınca ris"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:12",
+  "target": "yasa-62-2017",
+  "article": "body:38",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "Gayrinakdi Risklerin Dikkate Alınma Oranları 12. (1) Yasanın 38'inci maddesinde sayılan işlemler ve bu işleml"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:14",
+  "target": "yasa-62-2017",
+  "article": "body:38",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "rine ve/veya yurt dışında kurulu diğer şubelerine yaptıkları tevdiat, Yasanın 38'inci maddesinin (1)'inci fıkrasının (A) bendi"
+ },
+ {
+  "doc": "tuzuk-771-2019",
+  "title": "Mevduat ve Zamanaşımına ilişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:38",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "onunu anlatır. \"Kişi\", gerçek veya tüzel kişileri anlatır. \"Kredi\", Yasanın 38'inci maddesinin (1)'inci fıkrası uyarınca ris"
+ },
+ {
+  "doc": "tuzuk-442-2008",
+  "title": "Tasarruf Mevduatı Sigorta Fonu Yönetim Kurulu'nun Görevleri, Yetkileri, Çalışma Usül ve Esasları Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:3",
+  "target": "yasa-62-2017",
+  "article": "body:39",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "plerinin haklarını korumaya yönelik tedbirler almak. (6) Mevduat izni kaldırılan bankaların Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasası'nın 39uncu maddesinde belirtilen şahsi sorumluların"
+ },
+ {
+  "doc": "tuzuk-89-2019",
+  "title": "Üstlenilen Risklere İlişkin (Değişiklik) Tebliği",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:39",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "urulların yetkilendirdikleri merciiler tarafından üstlenilen riskler, Yasanın 39'uncu maddesinin (1)'inci fıkrasının (A) bendi"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:40",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "İlişkin Tebliğ” uyarınca hesaplanan özkaynağı anlatır. “Risk Grubu”, Yasanın 40’ncı maddesinde tanımlanan risk grubunu anlat"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:6",
+  "target": "yasa-62-2017",
+  "article": "body:40",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ulu üyeleri ve genel müdürlerinden yalnızca bu sıfatları dolayısıyla, Yasanın 40’ncı maddesinin (2)’nci fıkrası uyarınca bank"
+ },
+ {
   "doc": "yasa-42-2009",
   "title": "Kredi Garanti Fonu Yasası",
   "type": "yasa",
@@ -3980,6 +4618,204 @@
   "reason": "hedef maddelere bölünmemiş",
   "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
   "snippet": "vereceği garanti miktarı, Fon kaynaklarının % 10 (yüzde on)’nu aşamaz. Bu sınır, Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 40’ıncı maddesinde düzenlenen risk grubuna dahil"
+ },
+ {
+  "doc": "tuzuk-205-2025",
+  "title": "Üstlenilen Risklere İlişkin (Değişiklik) Tebliği",
+  "type": "tuzuk",
+  "site": "body:1",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "andırım yapılmadığı sürece, kur değişimlerinden kaynaklanan artışlar, Yasanın 41'inci maddesindeki sınırlamalardan muaf olurla"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:10",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "lgelerinin yetkili ve sorumlu şahıslarca imza edilmiş olmalıdır. (3) Yasanın 41’inci maddesinin 10’uncu fıkrası uyarınca risk"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:12",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "an riskinin dikkate alınma oranı ile aynı oranda, dikkate alınır. (3) Yasanın 41'inci maddesinde belirlenen risk üstlenme sını"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:14",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "i maddesinin (1)'inci fıkrasının (A) bendi kapsamında risk sayılır ve Yasanın 41'inci maddesinin (1)'inci fıkrasında yer alan"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:14",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ıyla, merkez ve yurt dışında kurulu diğer şubelerden sağlanan fonlar, Yasanın 41'inci maddesi kapsamında nakit karşılık olarak"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:15",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "yarınca yürürlüğe konulan düzenlemelere göre, ana ortaklık tarafından Yasanın 41'inci maddesinde yer alan risk üstlenme sınırl"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:15",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "şlar topluluğunun da dâhil olduğu risk grubu\" şeklinde uygulanır. (5) Yasanın 41'inci maddesinde yer alan risk üstlenme sınırl"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:16",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ler ile bunların oran, süre, usul ve esasları aşağıdaki gibidir: (1) Yasanın 41’inci maddesinin (9)’uncu fıkrasının (A) bendi"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:16",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ulmaksızın teminat olarak tutulan nakit bloke serbest bırakılır. (2) Yasanın 41’inci maddesinin (9)’uncu fıkrasının (D) bendi"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:16",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "erisinde Merkez Bankasına belgelenip istisna talep edilmesi şartıyla, Yasanın 41'inci maddesinin (1)'nci fıkrası gereği bir ri"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:17",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "me sınırlarının her bir kişi bazında ayrı ayrı izlenmesi gerekir. (2) Yasanın 41'inci maddesinin (2)'nci fıkrası gereği özkayn"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:19",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ır. Özkaynak ve konsolide özkaynaklarda olabilecek düşüşler nedeniyle Yasanın 41'inci maddesinde yer alan sınırlamaların hesab"
+ },
+ {
+  "doc": "tuzuk-495-2021",
+  "title": "Üstlenilen Risklere İlişkin (Değişiklik) Tebliği",
+  "type": "tuzuk",
+  "site": "body:10",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "z 2021 ile 1 Ekim 2021 tarihleri arasında yapılandırılan riskler için Yasanın 41'inci maddesinin (1)'inci fıkrasında belirtile"
+ },
+ {
+  "doc": "tuzuk-495-2021",
+  "title": "Üstlenilen Risklere İlişkin (Değişiklik) Tebliği",
+  "type": "tuzuk",
+  "site": "body:10",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "fıkrasında belirtilen %25 risk sınırının aşılması halinde aşan tutara Yasanın 41'inci maddesinin (9)'uncu fıkrasının (D) bendi"
+ },
+ {
+  "doc": "tuzuk-739-2020",
+  "title": "Üstlenilen Risklere İlişkin (Değişiklik) Tebliği",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "ikrasında belirtilen %25 risk sınırının aşılması halinde aşıan tutara Yasanın 41'inci maddesinin (9)'uncu fikrasının (D) bendi"
+ },
+ {
+  "doc": "tuzuk-906-2021",
+  "title": "Üstlenilen Risklere İlişkin Değişiklik Tebliği",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "2021 ile 1 Şubat 2022 tarihleri arasında yapılandırılan riskler ıçın Yasanın 41'inci maddesinin (l)'inci fıkrasında belirtile"
+ },
+ {
+  "doc": "tuzuk-906-2021",
+  "title": "Üstlenilen Risklere İlişkin Değişiklik Tebliği",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:41",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "fıkrasında belirtilen %25 risk sınırının aşılması halinde aşan tutara Yasanın 41'inci maddesinin (9)'uncu fıkrasının (D) bendi"
+ },
+ {
+  "doc": "tuzuk-416-2018",
+  "title": "Üstlenilen Risklere İlişkin Tebliğ",
+  "type": "tuzuk",
+  "site": "body:19",
+  "target": "yasa-62-2017",
+  "article": "body:45",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "a aşıma neden olan işlemlerin azaltılması suretiyle, ve her halükarda Yasanın 45'inci maddesi ve Yasanın onuncu kısmında belir"
  },
  {
   "doc": "tuzuk-120-2023",
@@ -4013,6 +4849,61 @@
   "reason": "hedef maddelere bölünmemiş",
   "name": "62/2017 sayılı",
   "snippet": "8 ve 49 Altında Tebliğ Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası, 62/2017 sayılı Bankacılık Yasasının 46'ncı maddesinin {1}'inci fıkrasının (B) bendi"
+ },
+ {
+  "doc": "tuzuk-1052-2018",
+  "title": "Yabancı Para Net Pozisyon Oranı Tebliği",
+  "type": "tuzuk",
+  "site": "body:6",
+  "target": "yasa-62-2017",
+  "article": "body:53",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "da kullanılan muhasebe verileri, Merkez Bankası tarafından hazırlanan Yasanın 53’üncü maddesi gereği uygulanan muhasebe standa"
+ },
+ {
+  "doc": "tuzuk-789-2019",
+  "title": "Bağımsız Denetim Kuruluşlarına İlişkin (Değişiklik) Tebliği",
+  "type": "tuzuk",
+  "site": "body:5",
+  "target": "yasa-62-2017",
+  "article": "body:53",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "uygulanmasına ilişkin izahname ile muhasebe ve değerleme esaslarına, Yasanın 53'üncü maddesi ile 50, 51 ve 52'nci madde hüküm"
+ },
+ {
+  "doc": "tuzuk-395-2019",
+  "title": "İç Sistemlerden Sorumlu Üyelerin Nitelikleri, Görev Yetki ve Sorumlulukları Tebliği",
+  "type": "tuzuk",
+  "site": "body:5",
+  "target": "yasa-62-2017",
+  "article": "body:6",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "sı, Bu fıkranın uygulanmasında kefalet, teminat olarak sayılmaz. (I) Yasanın 6'ncı maddesinin (1)'inci fıkrası kapsamında k"
+ },
+ {
+  "doc": "tuzuk-541-2025",
+  "title": "Gayrımenkul Değerlendirme Kuruluşları Tebliği",
+  "type": "tuzuk",
+  "site": "body:5",
+  "target": "yasa-62-2017",
+  "article": "body:6",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "değerleme uzmanı, ya da bağımsız denetçi olarak görev yapmaması, (B) Yasanın 6'ncı maddesinin (l)'inci fıkrasında aranan ni"
+ },
+ {
+  "doc": "tuzuk-541-2025",
+  "title": "Gayrımenkul Değerlendirme Kuruluşları Tebliği",
+  "type": "tuzuk",
+  "site": "body:6",
+  "target": "yasa-62-2017",
+  "article": "body:6",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "Yasa (adsız)",
+  "snippet": "manı ya da değerleme uzman yardımcısı sıfatı ile görev yapmaması (E) Yasanın 6'ncı maddesinin (l)'inci fıkrasında aranan ni"
  },
  {
   "doc": "tuzuk-945-2018",

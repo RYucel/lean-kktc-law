@@ -16,7 +16,7 @@ def d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-76-2023", 4786)],
-    crossRefs := [("baslangic", "yasa-76-2023", Sec.s_yasa_76_2023, "body:43", 42)] }
+    crossRefs := [("body:5", "yasa-76-2023", Sec.s_yasa_76_2023, "body:4", 3), ("baslangic", "yasa-76-2023", Sec.s_yasa_76_2023, "body:43", 42)] }
 
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_internal_faults : internalFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_external_faults : externalFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
@@ -33,13 +33,15 @@ def d_tuzuk_din_isleri_dairesi_sinav_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-29-1993", 4242)],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-29-1993", Sec.s_yasa_29_1993, "body:8B", 10), ("body:4", "yasa-29-1993", Sec.s_yasa_29_1993, "body:58", 59), ("body:8", "yasa-29-1993", Sec.s_yasa_29_1993, "body:75", 77)] }
 
 theorem d_tuzuk_din_isleri_dairesi_sinav_tuzugu_internal_faults : internalFaults d_tuzuk_din_isleri_dairesi_sinav_tuzugu = [] := by decide
 theorem d_tuzuk_din_isleri_dairesi_sinav_tuzugu_external_faults : externalFaults docIndex d_tuzuk_din_isleri_dairesi_sinav_tuzugu = [] := by decide
 theorem d_tuzuk_din_isleri_dairesi_sinav_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_din_isleri_dairesi_sinav_tuzugu = [] := by decide
 theorem d_tuzuk_din_isleri_dairesi_sinav_tuzugu_numbering : orderFaults d_tuzuk_din_isleri_dairesi_sinav_tuzugu = [] := by decide
 theorem d_tuzuk_din_isleri_dairesi_sinav_tuzugu_repealed_refs : repealedRefs d_tuzuk_din_isleri_dairesi_sinav_tuzugu = [] := by decide
+theorem d_tuzuk_din_isleri_dairesi_sinav_tuzugu_cross_faults : crossFaults d_tuzuk_din_isleri_dairesi_sinav_tuzugu = [] := by decide
+theorem d_tuzuk_din_isleri_dairesi_sinav_tuzugu_cross_repealed : crossRepealed d_tuzuk_din_isleri_dairesi_sinav_tuzugu = [] := by decide
 
 /-- DIŞ İŞLERİ DAİRESİ PERSONELİNİN MİSYONLARDA GÖREVLENDİRİLMELERİNE İLİŞKİN USUL VE ESASLAR TÜZÜĞÜ -/
 def d_tuzuk_dis_isleri_dairesi_personelinin_misyonlarda_gorevlendirilmel : Instr :=
@@ -48,7 +50,7 @@ def d_tuzuk_dis_isleri_dairesi_personelinin_misyonlarda_gorevlendirilmel : Instr
     internalRefs := [("body:2", "body:5", 4), ("body:13", "body:12", 11)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-15-2013", 3904)],
-    crossRefs := [("body:19", "yasa-7-1979", Sec.s_yasa_7_1979, "body:100", 101), ("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:26", 25)] }
+    crossRefs := [("body:2", "yasa-15-2013", Sec.s_yasa_15_2013, "body:31", 30), ("body:6", "yasa-15-2013", Sec.s_yasa_15_2013, "body:32", 31), ("body:7", "yasa-15-2013", Sec.s_yasa_15_2013, "body:27", 26), ("body:7", "yasa-15-2013", Sec.s_yasa_15_2013, "body:30", 29), ("body:19", "yasa-7-1979", Sec.s_yasa_7_1979, "body:100", 101), ("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:26", 25)] }
 
 theorem d_tuzuk_dis_isleri_dairesi_personelinin_misyonlarda_gorevlendirilmel_internal_faults : internalFaults d_tuzuk_dis_isleri_dairesi_personelinin_misyonlarda_gorevlendirilmel = [] := by decide
 theorem d_tuzuk_dis_isleri_dairesi_personelinin_misyonlarda_gorevlendirilmel_external_faults : externalFaults docIndex d_tuzuk_dis_isleri_dairesi_personelinin_misyonlarda_gorevlendirilmel = [] := by decide
@@ -65,13 +67,15 @@ def d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1983", 3834)],
-    crossRefs := [] }
+    crossRefs := [("body:4", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3), ("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
 
 theorem d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye_internal_faults : internalFaults d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye = [] := by decide
 theorem d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye_external_faults : externalFaults docIndex d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye = [] := by decide
 theorem d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye_parent_faults : parentFaults docIndex d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye = [] := by decide
 theorem d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye_numbering : orderFaults d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye = [] := by decide
 theorem d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye_repealed_refs : repealedRefs d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye = [] := by decide
+theorem d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye_cross_faults : crossFaults d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye = [] := by decide
+theorem d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye_cross_repealed : crossRepealed d_tuzuk_dis_ticaret_duzenleme_ve_denetim_kuzey_kibris_turk_cumhuriye = [] := by decide
 
 /-- DİSTİLE ALKOLLÜ İÇKİLER TÜZÜĞÜ -/
 def d_tuzuk_distile_alkollu_ickiler_tuzugu : Instr :=
@@ -112,7 +116,7 @@ def d_tuzuk_doviz_burolari_kurulus_ve_faaliyet_esaslari_tuzugu : Instr :=
     internalRefs := [("body:7", "body:5", 4), ("body:7", "body:8", 7), ("body:15", "body:5", 4), ("body:20", "body:6", 5), ("body:20", "body:8", 7), ("body:20", "body:8", 7), ("body:20", "body:8", 7), ("body:21", "body:19", 18), ("body:22", "body:6", 5)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-38-1997", 4426)],
-    crossRefs := [("baslangic", "yasa-38-1997", Sec.s_yasa_38_1997, "body:9", 8)] }
+    crossRefs := [("body:9", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:10", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:11", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:13", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:13", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:21", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:21", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:26", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("baslangic", "yasa-38-1997", Sec.s_yasa_38_1997, "body:9", 8)] }
 
 theorem d_tuzuk_doviz_burolari_kurulus_ve_faaliyet_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_doviz_burolari_kurulus_ve_faaliyet_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_doviz_burolari_kurulus_ve_faaliyet_esaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_doviz_burolari_kurulus_ve_faaliyet_esaslari_tuzugu = [] := by decide
@@ -143,7 +147,7 @@ def d_tuzuk_e_vize_elektronik_vize_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-105", 4844)],
-    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 19)] }
+    crossRefs := [("body:8", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:6", 5), ("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 19)] }
 
 theorem d_tuzuk_e_vize_elektronik_vize_tuzugu_internal_faults : internalFaults d_tuzuk_e_vize_elektronik_vize_tuzugu = [] := by decide
 theorem d_tuzuk_e_vize_elektronik_vize_tuzugu_external_faults : externalFaults docIndex d_tuzuk_e_vize_elektronik_vize_tuzugu = [] := by decide
@@ -160,13 +164,15 @@ def d_tuzuk_eczacilik_ve_zehirler_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-254", 4930)],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-fasil-254", Sec.s_yasa_fasil_254, "body:32", 32), ("body:6", "yasa-fasil-254", Sec.s_yasa_fasil_254, "body:24", 24)] }
 
 theorem d_tuzuk_eczacilik_ve_zehirler_tuzugu_internal_faults : internalFaults d_tuzuk_eczacilik_ve_zehirler_tuzugu = [] := by decide
 theorem d_tuzuk_eczacilik_ve_zehirler_tuzugu_external_faults : externalFaults docIndex d_tuzuk_eczacilik_ve_zehirler_tuzugu = [] := by decide
 theorem d_tuzuk_eczacilik_ve_zehirler_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_eczacilik_ve_zehirler_tuzugu = [] := by decide
 theorem d_tuzuk_eczacilik_ve_zehirler_tuzugu_numbering : orderFaults d_tuzuk_eczacilik_ve_zehirler_tuzugu = [] := by decide
 theorem d_tuzuk_eczacilik_ve_zehirler_tuzugu_repealed_refs : repealedRefs d_tuzuk_eczacilik_ve_zehirler_tuzugu = [] := by decide
+theorem d_tuzuk_eczacilik_ve_zehirler_tuzugu_cross_faults : crossFaults d_tuzuk_eczacilik_ve_zehirler_tuzugu = [] := by decide
+theorem d_tuzuk_eczacilik_ve_zehirler_tuzugu_cross_repealed : crossRepealed d_tuzuk_eczacilik_ve_zehirler_tuzugu = [] := by decide
 
 /-- EĞİTSEL KOL ETKİNLİKLERİNİN DERS SAATLERİNE DENKLİĞİ TÜZÜĞÜ -/
 def d_tuzuk_egitsel_kol_etkinliklerinin_ders_saatlerine_denkligi_tuzugu : Instr :=
@@ -226,7 +232,7 @@ def d_tuzuk_elektronik_kimlik_bilgisini_haiz_cihazlara_dair_tuzuk : Instr :=
     internalRefs := [("body:7", "body:12", 11), ("body:11", "body:12", 11), ("body:15", "body:7", 6)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-6-2012", 4689)],
-    crossRefs := [("body:11", "yasa-93-2007", Sec.s_yasa_93_2007, "body:5", 4)] }
+    crossRefs := [("body:11", "yasa-93-2007", Sec.s_yasa_93_2007, "body:5", 4), ("body:19", "yasa-6-2012", Sec.s_yasa_6_2012, "body:88", 87)] }
 
 theorem d_tuzuk_elektronik_kimlik_bilgisini_haiz_cihazlara_dair_tuzuk_internal_faults : internalFaults d_tuzuk_elektronik_kimlik_bilgisini_haiz_cihazlara_dair_tuzuk = [] := by decide
 theorem d_tuzuk_elektronik_kimlik_bilgisini_haiz_cihazlara_dair_tuzuk_external_faults : externalFaults docIndex d_tuzuk_elektronik_kimlik_bilgisini_haiz_cihazlara_dair_tuzuk = [] := by decide
@@ -392,13 +398,15 @@ def d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu : Instr :=
     internalRefs := [("body:7", "body:6", 5)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-67-1999", 4744)],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-67-1999", Sec.s_yasa_67_1999, "body:20", 19)] }
 
 theorem d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu_numbering : orderFaults d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu_repealed_refs : repealedRefs d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu = [] := by decide
+theorem d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu_cross_faults : crossFaults d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu = [] := by decide
+theorem d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu_cross_repealed : crossRepealed d_tuzuk_genel_yonetim_kurulu_toplanti_ve_calisma_esaslari_tuzugu = [] := by decide
 
 /-- GÖTÜRÜ USULDE VERGİLENDİRME ESAS VE KISTASLARI TÜZÜĞÜ -/
 def d_tuzuk_goturu_usulde_vergilendirme_esas_ve_kistaslari_tuzugu : Instr :=
@@ -407,7 +415,7 @@ def d_tuzuk_goturu_usulde_vergilendirme_esas_ve_kistaslari_tuzugu : Instr :=
     internalRefs := [("body:6", "body:7", 5), ("body:6", "body:7", 5)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-24-1982", 4131)],
-    crossRefs := [("body:7", "yasa-24-1982", Sec.s_yasa_24_1982, "body:31", 30)] }
+    crossRefs := [("body:1", "yasa-24-1982", Sec.s_yasa_24_1982, "body:43", 42), ("body:7", "yasa-24-1982", Sec.s_yasa_24_1982, "body:31", 30), ("body:7", "yasa-24-1982", Sec.s_yasa_24_1982, "body:50", 49)] }
 
 theorem d_tuzuk_goturu_usulde_vergilendirme_esas_ve_kistaslari_tuzugu_internal_faults : internalFaults d_tuzuk_goturu_usulde_vergilendirme_esas_ve_kistaslari_tuzugu = [] := by decide
 theorem d_tuzuk_goturu_usulde_vergilendirme_esas_ve_kistaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_goturu_usulde_vergilendirme_esas_ve_kistaslari_tuzugu = [] := by decide
@@ -441,7 +449,7 @@ def d_tuzuk_guvenlik_kuvvetleri_komutanligi_muvazzaf_subay_astsubay_ayli : Instr
     internalRefs := [("body:10", "body:6", 5), ("body:10", "body:6", 5), ("body:10", "body:6", 5), ("body:34", "body:31", 30)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-15-1979", 3896)],
-    crossRefs := [("body:29", "yasa-29-1983", Sec.s_yasa_29_1983, "body:8", 7), ("baslangic", "yasa-15-1979", Sec.s_yasa_15_1979, "body:76", 81)] }
+    crossRefs := [("body:26", "yasa-15-1979", Sec.s_yasa_15_1979, "body:51", 52), ("body:29", "yasa-29-1983", Sec.s_yasa_29_1983, "body:8", 7), ("baslangic", "yasa-15-1979", Sec.s_yasa_15_1979, "body:76", 81)] }
 
 theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_muvazzaf_subay_astsubay_ayli_internal_faults : internalFaults d_tuzuk_guvenlik_kuvvetleri_komutanligi_muvazzaf_subay_astsubay_ayli = [] := by decide
 theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_muvazzaf_subay_astsubay_ayli_external_faults : externalFaults docIndex d_tuzuk_guvenlik_kuvvetleri_komutanligi_muvazzaf_subay_astsubay_ayli = [] := by decide
@@ -473,7 +481,7 @@ def d_tuzuk_hal_hakem_heyeti_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-9-2023", 4823)],
-    crossRefs := [("baslangic", "yasa-9-2023", Sec.s_yasa_9_2023, "body:18", 17)] }
+    crossRefs := [("body:2", "yasa-9-2023", Sec.s_yasa_9_2023, "body:5", 4), ("body:2", "yasa-9-2023", Sec.s_yasa_9_2023, "body:6", 5), ("body:2", "yasa-9-2023", Sec.s_yasa_9_2023, "body:18", 17), ("baslangic", "yasa-9-2023", Sec.s_yasa_9_2023, "body:18", 17)] }
 
 theorem d_tuzuk_hal_hakem_heyeti_tuzugu_internal_faults : internalFaults d_tuzuk_hal_hakem_heyeti_tuzugu = [] := by decide
 theorem d_tuzuk_hal_hakem_heyeti_tuzugu_external_faults : externalFaults docIndex d_tuzuk_hal_hakem_heyeti_tuzugu = [] := by decide
@@ -524,13 +532,15 @@ def d_tuzuk_ihracati_tesvik_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1983", 3834)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
 
 theorem d_tuzuk_ihracati_tesvik_tuzugu_internal_faults : internalFaults d_tuzuk_ihracati_tesvik_tuzugu = [] := by decide
 theorem d_tuzuk_ihracati_tesvik_tuzugu_external_faults : externalFaults docIndex d_tuzuk_ihracati_tesvik_tuzugu = [] := by decide
 theorem d_tuzuk_ihracati_tesvik_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_ihracati_tesvik_tuzugu = [] := by decide
 theorem d_tuzuk_ihracati_tesvik_tuzugu_numbering : orderFaults d_tuzuk_ihracati_tesvik_tuzugu = [] := by decide
 theorem d_tuzuk_ihracati_tesvik_tuzugu_repealed_refs : repealedRefs d_tuzuk_ihracati_tesvik_tuzugu = [] := by decide
+theorem d_tuzuk_ihracati_tesvik_tuzugu_cross_faults : crossFaults d_tuzuk_ihracati_tesvik_tuzugu = [] := by decide
+theorem d_tuzuk_ihracati_tesvik_tuzugu_cross_repealed : crossRepealed d_tuzuk_ihracati_tesvik_tuzugu = [] := by decide
 
 /-- İKAMET İZİNLERİ VE VİZELER TÜZÜĞÜ -/
 def d_tuzuk_ikamet_izinleri_ve_vizeler_tuzugu : Instr :=
@@ -539,7 +549,7 @@ def d_tuzuk_ikamet_izinleri_ve_vizeler_tuzugu : Instr :=
     internalRefs := [("body:7", "body:9", 8), ("body:12", "body:14", 13), ("body:20", "body:7", 6), ("body:28", "body:14", 13), ("body:31", "body:12", 11)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-105", 4844)],
-    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 19)] }
+    crossRefs := [("body:6", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:6", 5), ("body:31", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:6", 5), ("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 19)] }
 
 theorem d_tuzuk_ikamet_izinleri_ve_vizeler_tuzugu_internal_faults : internalFaults d_tuzuk_ikamet_izinleri_ve_vizeler_tuzugu = [] := by decide
 theorem d_tuzuk_ikamet_izinleri_ve_vizeler_tuzugu_external_faults : externalFaults docIndex d_tuzuk_ikamet_izinleri_ve_vizeler_tuzugu = [] := by decide
@@ -573,7 +583,7 @@ def d_tuzuk_insaat_muhendisleri_odasi_uygulamaci_uyelik_tuzugu : Instr :=
     internalRefs := [("body:6", "body:5", 4), ("body:7", "body:6", 5), ("body:11", "body:6", 5), ("body:11", "body:8", 7), ("body:13", "body:10", 9), ("body:15", "body:10", 9), ("body:15", "body:9", 8), ("body:15", "body:7", 6), ("body:15", "body:11", 10), ("body:15", "body:13", 12), ("body:15", "body:9", 8), ("body:15", "body:12", 11)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-21-2005", 4066)],
-    crossRefs := [("baslangic", "yasa-21-2005", Sec.s_yasa_21_2005, "body:18", 17)] }
+    crossRefs := [("body:2", "yasa-21-2005", Sec.s_yasa_21_2005, "body:35", 34), ("body:2", "yasa-21-2005", Sec.s_yasa_21_2005, "body:35", 34), ("body:2", "yasa-21-2005", Sec.s_yasa_21_2005, "body:17", 16), ("body:5", "yasa-21-2005", Sec.s_yasa_21_2005, "body:24", 23), ("body:9", "yasa-21-2005", Sec.s_yasa_21_2005, "body:24", 23), ("body:14", "yasa-21-2005", Sec.s_yasa_21_2005, "body:35", 34), ("body:15", "yasa-21-2005", Sec.s_yasa_21_2005, "body:35", 34), ("body:15", "yasa-21-2005", Sec.s_yasa_21_2005, "body:24", 23), ("baslangic", "yasa-21-2005", Sec.s_yasa_21_2005, "body:18", 17)] }
 
 theorem d_tuzuk_insaat_muhendisleri_odasi_uygulamaci_uyelik_tuzugu_internal_faults : internalFaults d_tuzuk_insaat_muhendisleri_odasi_uygulamaci_uyelik_tuzugu = [] := by decide
 theorem d_tuzuk_insaat_muhendisleri_odasi_uygulamaci_uyelik_tuzugu_external_faults : externalFaults docIndex d_tuzuk_insaat_muhendisleri_odasi_uygulamaci_uyelik_tuzugu = [] := by decide
@@ -622,13 +632,15 @@ def d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1983", 3834)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:20", 17)] }
 
 theorem d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu_internal_faults : internalFaults d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu = [] := by decide
 theorem d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu_external_faults : externalFaults docIndex d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu = [] := by decide
 theorem d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu = [] := by decide
 theorem d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu_numbering : orderFaults d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu = [] := by decide
 theorem d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu_repealed_refs : repealedRefs d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu = [] := by decide
+theorem d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu_cross_faults : crossFaults d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu = [] := by decide
+theorem d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu_cross_repealed : crossRepealed d_tuzuk_ithalatci_ve_ihracatci_belgeleri_harclar_tuzugu = [] := by decide
 
 /-- İTHALATI VE İHRACATI (DÜZENLEME VE DENETİM) TÜZÜĞÜ -/
 def d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu : Instr :=
@@ -637,13 +649,15 @@ def d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1983", 3834)],
-    crossRefs := [] }
+    crossRefs := [("body:4", "yasa-12-1983", Sec.s_yasa_12_1983, "body:5", 4)] }
 
 theorem d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu_internal_faults : internalFaults d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu = [] := by decide
 theorem d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu_external_faults : externalFaults docIndex d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu = [] := by decide
 theorem d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu = [] := by decide
 theorem d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu_numbering : orderFaults d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu = [] := by decide
 theorem d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu_repealed_refs : repealedRefs d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu = [] := by decide
+theorem d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu_cross_faults : crossFaults d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu = [] := by decide
+theorem d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu_cross_repealed : crossRepealed d_tuzuk_ithalati_ve_ihracati_duzenleme_ve_denetim_tuzugu = [] := by decide
 
 /-- İTHALATTA KUR UYGULANMASI TÜZÜĞÜ -/
 def d_tuzuk_ithalatta_kur_uygulanmasi_tuzugu : Instr :=
@@ -669,7 +683,7 @@ def d_tuzuk_kalfalik_ve_ustalik_sinavlarinin_esas_ve_usulleri_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-28-1988", 4218)],
-    crossRefs := [("baslangic", "yasa-28-1988", Sec.s_yasa_28_1988, "body:13", 12)] }
+    crossRefs := [("body:5", "yasa-28-1988", Sec.s_yasa_28_1988, "body:27", 26), ("body:18", "yasa-28-1988", Sec.s_yasa_28_1988, "body:43", 41), ("baslangic", "yasa-28-1988", Sec.s_yasa_28_1988, "body:13", 12)] }
 
 theorem d_tuzuk_kalfalik_ve_ustalik_sinavlarinin_esas_ve_usulleri_tuzugu_internal_faults : internalFaults d_tuzuk_kalfalik_ve_ustalik_sinavlarinin_esas_ve_usulleri_tuzugu = [] := by decide
 theorem d_tuzuk_kalfalik_ve_ustalik_sinavlarinin_esas_ve_usulleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_kalfalik_ve_ustalik_sinavlarinin_esas_ve_usulleri_tuzugu = [] := by decide
@@ -686,7 +700,7 @@ def d_tuzuk_kamu_gorevlileri_performans_degerlendirme_tuzugu : Instr :=
     internalRefs := [("body:8", "body:9", 8), ("body:15", "body:13", 12)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4758)],
-    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:96", 97)] }
+    crossRefs := [("body:8", "yasa-7-1979", Sec.s_yasa_7_1979, "body:96", 97), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:96", 97)] }
 
 theorem d_tuzuk_kamu_gorevlileri_performans_degerlendirme_tuzugu_internal_faults : internalFaults d_tuzuk_kamu_gorevlileri_performans_degerlendirme_tuzugu = [] := by decide
 theorem d_tuzuk_kamu_gorevlileri_performans_degerlendirme_tuzugu_external_faults : externalFaults docIndex d_tuzuk_kamu_gorevlileri_performans_degerlendirme_tuzugu = [] := by decide
@@ -720,7 +734,7 @@ def d_tuzuk_kapali_mevsimde_dogada_kopek_gezdirme_ile_ilgili_kurallar_ve : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-8-2009", 4794)],
-    crossRefs := [("body:6", "yasa-8-2009", Sec.s_yasa_8_2009, "body:6", 5), ("baslangic", "yasa-8-2009", Sec.s_yasa_8_2009, "body:6", 5)] }
+    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:4", 3), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:27", 27), ("body:6", "yasa-8-2009", Sec.s_yasa_8_2009, "body:6", 5), ("baslangic", "yasa-8-2009", Sec.s_yasa_8_2009, "body:6", 5)] }
 
 theorem d_tuzuk_kapali_mevsimde_dogada_kopek_gezdirme_ile_ilgili_kurallar_ve_internal_faults : internalFaults d_tuzuk_kapali_mevsimde_dogada_kopek_gezdirme_ile_ilgili_kurallar_ve = [] := by decide
 theorem d_tuzuk_kapali_mevsimde_dogada_kopek_gezdirme_ile_ilgili_kurallar_ve_external_faults : externalFaults docIndex d_tuzuk_kapali_mevsimde_dogada_kopek_gezdirme_ile_ilgili_kurallar_ve = [] := by decide
@@ -887,7 +901,7 @@ def d_tuzuk_kiymetli_metaller_ve_kiymetli_taslarin_ithal_ve_ihracinin_us : Instr
     internalRefs := [("body:22", "body:6", 5)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-38-1997", 4426)],
-    crossRefs := [("baslangic", "yasa-38-1997", Sec.s_yasa_38_1997, "body:14", 13)] }
+    crossRefs := [("body:9", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:10", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:11", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:13", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:18", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:19", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("body:25", "yasa-38-1997", Sec.s_yasa_38_1997, "body:15", 16), ("baslangic", "yasa-38-1997", Sec.s_yasa_38_1997, "body:14", 13)] }
 
 theorem d_tuzuk_kiymetli_metaller_ve_kiymetli_taslarin_ithal_ve_ihracinin_us_internal_faults : internalFaults d_tuzuk_kiymetli_metaller_ve_kiymetli_taslarin_ithal_ve_ihracinin_us = [] := by decide
 theorem d_tuzuk_kiymetli_metaller_ve_kiymetli_taslarin_ithal_ve_ihracinin_us_external_faults : externalFaults docIndex d_tuzuk_kiymetli_metaller_ve_kiymetli_taslarin_ithal_ve_ihracinin_us = [] := by decide
@@ -987,7 +1001,7 @@ def d_tuzuk_mal_ve_hizmetlerin_etiket_tarife_ve_fiyat_listeleri_tuzugu : Instr :
     internalRefs := [("body:6", "body:9", 8), ("body:7", "body:15", 14), ("body:15", "body:7", 6), ("body:15", "body:8", 7), ("body:19", "body:7", 6), ("body:19", "body:7", 6)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-40-2003", 4469)],
-    crossRefs := [("body:7", "yasa-27-1977", Sec.s_yasa_27_1977, "body:116", 117), ("baslangic", "yasa-40-2003", Sec.s_yasa_40_2003, "body:19", 21)] }
+    crossRefs := [("body:7", "yasa-27-1977", Sec.s_yasa_27_1977, "body:116", 117), ("body:16", "yasa-40-2003", Sec.s_yasa_40_2003, "body:19", 21), ("baslangic", "yasa-40-2003", Sec.s_yasa_40_2003, "body:19", 21)] }
 
 theorem d_tuzuk_mal_ve_hizmetlerin_etiket_tarife_ve_fiyat_listeleri_tuzugu_internal_faults : internalFaults d_tuzuk_mal_ve_hizmetlerin_etiket_tarife_ve_fiyat_listeleri_tuzugu = [] := by decide
 theorem d_tuzuk_mal_ve_hizmetlerin_etiket_tarife_ve_fiyat_listeleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_mal_ve_hizmetlerin_etiket_tarife_ve_fiyat_listeleri_tuzugu = [] := by decide
@@ -1004,7 +1018,7 @@ def d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-8-2009", 4794)],
-    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:7", 6), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:28", 28)] }
+    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:7", 6), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:28", 28), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:20", 19), ("body:3", "yasa-8-2009", Sec.s_yasa_8_2009, "body:9", 8)] }
 
 theorem d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin_internal_faults : internalFaults d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin = [] := by decide
 theorem d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin_external_faults : externalFaults docIndex d_tuzuk_merkezi_av_komisyonu_butcesi_ve_butcenin_kullanimina_iliskin = [] := by decide
@@ -1021,7 +1035,7 @@ def d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-8-2009", 4794)],
-    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:7", 6)] }
+    crossRefs := [("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:7", 6), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:4", 3), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:6", 5), ("body:2", "yasa-8-2009", Sec.s_yasa_8_2009, "body:20", 19)] }
 
 theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_merkezi_av_komisyonu_usul_ve_calisma_esaslari_tuzugu = [] := by decide
@@ -1138,7 +1152,7 @@ def d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu : Instr :=
     internalRefs := [("body:2", "body:6", 5), ("body:6", "body:5", 4), ("body:11", "body:7", 6)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1983", 3834)],
-    crossRefs := [("body:6", "yasa-21-1974", Sec.s_yasa_21_1974, "body:53", 31)] }
+    crossRefs := [("body:6", "yasa-21-1974", Sec.s_yasa_21_1974, "body:53", 31), ("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
 
 theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_internal_faults : internalFaults d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [] := by decide
 theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_external_faults : externalFaults docIndex d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [] := by decide
@@ -1270,7 +1284,7 @@ def d_tuzuk_organik_urunlerin_etiketlenmesi_tuzugu : Instr :=
     internalRefs := [("body:5", "body:8", 7), ("body:7", "body:5", 4), ("body:7", "body:5", 4), ("body:7", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-20-2018", 4041)],
-    crossRefs := [("baslangic", "yasa-20-2018", Sec.s_yasa_20_2018, "body:40", 39)] }
+    crossRefs := [("body:2", "yasa-20-2018", Sec.s_yasa_20_2018, "body:13", 12), ("body:2", "yasa-20-2018", Sec.s_yasa_20_2018, "body:13", 12), ("body:5", "yasa-20-2018", Sec.s_yasa_20_2018, "body:4", 3), ("body:7", "yasa-20-2018", Sec.s_yasa_20_2018, "body:21", 20), ("body:8", "yasa-20-2018", Sec.s_yasa_20_2018, "body:20", 19), ("body:8", "yasa-20-2018", Sec.s_yasa_20_2018, "body:23", 22), ("baslangic", "yasa-20-2018", Sec.s_yasa_20_2018, "body:40", 39)] }
 
 theorem d_tuzuk_organik_urunlerin_etiketlenmesi_tuzugu_internal_faults : internalFaults d_tuzuk_organik_urunlerin_etiketlenmesi_tuzugu = [] := by decide
 theorem d_tuzuk_organik_urunlerin_etiketlenmesi_tuzugu_external_faults : externalFaults docIndex d_tuzuk_organik_urunlerin_etiketlenmesi_tuzugu = [] := by decide
