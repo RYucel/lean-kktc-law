@@ -23,7 +23,7 @@ jobs:
   l4:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: L4 CLI'yi indir
         run: |
           curl -sfLo l4.vsix "https://github.com/legalese/l4-ide/releases/download/${L4_RELEASE}/${L4_VSIX}"
@@ -53,7 +53,7 @@ jobs:
           done
           cat out/*.coverage.txt | grep -v '^Info' | head -80
           exit $status
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: l4-out
           path: out/
