@@ -187,16 +187,34 @@ def citation_index(scope, by_id, faults) -> tuple[dict, dict]:
                 broken[(d.id, tgt)] += 1
     for entry in cites.values():
         entry["articles"] = dict(sorted(entry["articles"].items(), key=lambda kv: (int(re.match(r"body:(\d+)", kv[0]).group(1)) if re.match(r"body:(\d+)", kv[0]) else 0, kv[0])))
+    # dayanak bağları: tüzük -> altında yapıldığı yasa (madde atfından ayrı bir bağ türü)
+    parents: dict[str, str] = {}
+    for d in scope:
+        p = getattr(d, "parent_law", None)
+        if d.type == "tuzuk" and p and p in by_id and p != d.id:
+            parents[d.id] = p
     deg_in: Counter = Counter()
     deg_out: Counter = Counter()
     bin_: Counter = Counter()
+    sub: Counter = Counter()
     for (a, b), n in edges.items():
         deg_out[a] += n
         deg_in[b] += n
         bin_[b] += broken[(a, b)]
-    nodes = [{"id": i, "title": by_id[i].title, "type": by_id[i].type, "in": deg_in[i], "out": deg_out[i], "broken_in": bin_[i]}
-             for i in sorted(set(deg_in) | set(deg_out))]
-    graph = {"nodes": nodes, "edges": [{"source": a, "target": b, "count": n, "broken": broken[(a, b)]} for (a, b), n in sorted(edges.items())]}
+    for t, p in parents.items():
+        sub[p] += 1
+    ids = set(deg_in) | set(deg_out) | set(parents) | set(parents.values())
+    nodes = []
+    for i in sorted(ids):
+        n = {"id": i, "title": by_id[i].title, "type": by_id[i].type, "in": deg_in[i], "out": deg_out[i], "broken_in": bin_[i]}
+        if i in parents:
+            n["parent"] = parents[i]
+        if sub[i]:
+            n["regs"] = sub[i]   # bu yasa altında yapılmış tüzük sayısı
+        nodes.append(n)
+    graph = {"nodes": nodes,
+             "edges": [{"source": a, "target": b, "count": n, "broken": broken[(a, b)]} for (a, b), n in sorted(edges.items())]
+             + [{"source": t, "target": p, "count": 1, "broken": 0, "kind": "dayanak"} for t, p in sorted(parents.items())]}
     return dict(sorted(cites.items())), graph
 
 

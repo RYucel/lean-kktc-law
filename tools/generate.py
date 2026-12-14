@@ -317,7 +317,14 @@ def run(args: argparse.Namespace) -> dict:
         m = re.match(r"yasa-fasil-(\d+)$", d.id)
         if m:
             numbers.setdefault(f"Fasıl {int(m.group(1))}", d.id)
-    resolver = names.Resolver(all_docs, numbers)
+    short: dict[str, list[str]] = {}
+    for d in all_docs:
+        if d.type == "yasa" and not d.duplicate_of:
+            head = " ".join(r[0] for r in conn.execute("SELECT text FROM chunks WHERE doc_id = ? ORDER BY ord LIMIT 3", (d.id,)))
+            ns = names.short_names(head)
+            if ns:
+                short[d.id] = ns
+    resolver = names.Resolver(all_docs, numbers, short)
     bases = amendment_bases(all_docs)
     doc_type = {d.id: d.type for d in all_docs}
 

@@ -171,15 +171,17 @@ AG = r"""<!DOCTYPE html>
 </style></head>
 <body>__NAV__<main>
 <h1>Atıf ağı</h1>
-<p class="mut">Bir yasa seç: solda ona atıf yapanlar, sağda onun atıf yaptıkları. Kırmızı çizgi kırık ya da mülga maddeye giden atıf. Bir düğüme tıklayınca o belge merkeze geçer.</p>
+<p class="mut">Genel harita yasaları gösterir; her tüzük, altında yapıldığı (dayandığı) yasanın içinde sayılır ve onun atıfları o yasaya eklenir. Bir yasa seçince solda ona atıf yapanlar ve altında yapılan tüzükler, sağda onun atıf yaptıkları görünür. Bir düğüme tıklayınca o belge merkeze geçer.</p>
 <div class="row">
   <input id="law" list="laws" placeholder="Yasa adı ya da kimliği" size="46"><datalist id="laws"></datalist>
-  <button id="top">Genel harita (en çok atıf alan 40)</button>
+  <button id="top">Genel harita</button>
+  <select id="topn"><option value="60">60 yasa</option><option value="150" selected>150 yasa</option><option value="300">300 yasa</option><option value="0">tüm yasalar</option></select>
 </div>
-<div class="legend mut"><span>● yasa</span><span style="color:#7b68ee">● tüzük</span><span style="color:#c0892b">● Anayasa</span><span style="color:var(--bad)">— kırık bağ</span></div>
+<div class="legend mut"><span style="color:var(--acc)">● yasa</span><span style="color:#7b68ee">● tüzük</span><span style="color:#c0892b">● Anayasa</span><span>— madde atfı</span><span style="color:#7b68ee">┄ dayanak (tüzük → yasa)</span><span style="color:var(--bad)">— kırık bağ</span></div>
 <svg id="g"></svg>
 <p class="mut" id="info"></p>
-<p class="mut">Kaynak: <a href="results/graph.json">graph.json</a>. Çizgi kalınlığı atıf sayısı. Yalnız belgeye bağlanabilmiş atıflar gösterilir.</p>
+<p class="mut" id="totals"></p>
+<p class="mut">Kaynak: <a href="results/graph.json">graph.json</a>. Çizgi kalınlığı atıf sayısı. Madde atıfları yalnız belgeye bağlanabilenlerdir ("X Yasasının 12. maddesi"); maddesiz ad anmaları ve bağlanamayan adlar ağda yok.</p>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>__COMMON__
@@ -195,52 +197,85 @@ fetch("results/graph.json").then(r => r.json()).then(G => {
     svg.call(d3.zoom().scaleExtent([0.3, 4]).on("zoom", e => g.attr("transform", e.transform)));
     const maxC = d3.max(links, l => l.count) || 1;
     const sim = d3.forceSimulation(nodes)
-      .force("link", d3.forceLink(links).id(d => d.id).distance(120).strength(0.4))
-      .force("charge", d3.forceManyBody().strength(-260))
+      .force("link", d3.forceLink(links).id(d => d.id).distance(nodes.length > 80 ? 70 : 120).strength(nodes.length > 80 ? 0.15 : 0.4))
+      .force("charge", d3.forceManyBody().strength(nodes.length > 80 ? -90 : -260))
       .force("y", d3.forceY(H / 2).strength(0.08))
       .force("x", d3.forceX(d => d.side === "in" ? W() * 0.2 : d.side === "out" ? W() * 0.8 : W() / 2).strength(d => d.side ? 0.25 : 0.05))
-      .force("collide", d3.forceCollide(18));
+      .force("collide", d3.forceCollide(d => 6 + Math.min(14, Math.sqrt(d.size ?? d.in ?? 1))));
     const link = g.append("g").selectAll("line").data(links).join("line")
-      .attr("stroke", d => d.broken ? "var(--bad)" : "var(--mut)").attr("stroke-opacity", d => d.broken ? 0.9 : 0.45)
-      .attr("stroke-width", d => 1 + 4 * Math.sqrt(d.count / maxC));
-    link.append("title").text(d => `${d.count} atıf${d.broken ? `, ${d.broken} kırık/mülga` : ""}`);
+      .attr("stroke", d => d.broken ? "var(--bad)" : d.kind === "dayanak" ? "#7b68ee" : "var(--mut)")
+      .attr("stroke-opacity", d => d.broken ? 0.9 : d.kind === "dayanak" ? 0.6 : 0.45)
+      .attr("stroke-dasharray", d => d.kind === "dayanak" ? "4 3" : null)
+      .attr("stroke-width", d => d.kind === "dayanak" ? 1 + 2 * Math.sqrt(d.count / maxC) : 1 + 4 * Math.sqrt(d.count / maxC));
+    link.append("title").text(d => d.kind === "dayanak" ? `${d.count} tüzük bu yasaya dayanıyor` : `${d.count} atıf${d.broken ? `, ${d.broken} kırık/mülga` : ""}`);
     const nd = g.append("g").selectAll("g").data(nodes).join("g").style("cursor", "pointer")
       .call(d3.drag().on("start", (e, d) => { if (!e.active) sim.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
         .on("drag", (e, d) => { d.fx = e.x; d.fy = e.y; }).on("end", (e, d) => { if (!e.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }))
-      .on("click", (e, d) => ego(d.id));
-    nd.append("circle").attr("r", d => d.id === center ? 12 : 5 + Math.min(10, Math.sqrt(d.in || 1)))
+      .on("click", (e, d) => { if (!d.group) ego(d.id); });
+    nd.append("circle").attr("r", d => d.id === center ? 12 : 4 + Math.min(14, Math.sqrt(d.size ?? d.in ?? 1)))
       .attr("fill", d => color(d.type)).attr("stroke", d => d.broken_in ? "var(--bad)" : "none").attr("stroke-width", 2);
     // kalabalıkta yalnız merkez ve en çok atıf alan 12 düğüm etiketlenir; diğerleri üzerine gelince
     const labelled = new Set(nodes.length <= 20 ? nodes.map(d => d.id)
-      : [center, ...[...nodes].sort((a, b) => (b.in || 0) - (a.in || 0)).slice(0, 12).map(d => d.id)]);
+      : [center, ...[...nodes].sort((a, b) => (b.size ?? b.in ?? 0) - (a.size ?? a.in ?? 0)).slice(0, 15).map(d => d.id)]);
     nd.append("text").attr("dx", 12).attr("dy", 4).attr("opacity", d => labelled.has(d.id) ? 1 : 0)
       .text(d => d.title.length > 42 ? d.title.slice(0, 40) + "…" : d.title);
     nd.on("mouseenter", function () { d3.select(this).select("text").attr("opacity", 1); })
       .on("mouseleave", function (e, d) { if (!labelled.has(d.id)) d3.select(this).select("text").attr("opacity", 0); });
-    nd.append("title").text(d => `${d.title}\n${d.id}\n${d.in} gelen, ${d.out} giden atıf${d.broken_in ? `, ${d.broken_in} kırık gelen` : ""}`);
+    nd.append("title").text(d => d.group ? d.title : `${d.title}\n${d.id}\n${d.in} gelen, ${d.out} giden atıf${d.regs ? `, ${d.regs} tüzük dayanıyor` : ""}${d.broken_in ? `, ${d.broken_in} kırık gelen` : ""}`);
     sim.on("tick", () => {
       link.attr("x1", d => d.source.x).attr("y1", d => d.source.y).attr("x2", d => d.target.x).attr("y2", d => d.target.y);
       nd.attr("transform", d => `translate(${d.x},${d.y})`);
     });
   }
+  const LAW = t => t === "yasa" || t === "anayasa";
+  const atif = G.edges.filter(e => e.kind !== "dayanak"), dayanak = G.edges.filter(e => e.kind === "dayanak");
+  const nLaws = G.nodes.filter(n => LAW(n.type)).length, nRegs = G.nodes.filter(n => n.type === "tuzuk").length;
+  document.getElementById("totals").textContent = `Ağın tamamı: ${nLaws} yasa, ${nRegs} tüzük; ${atif.reduce((a, e) => a + e.count, 0).toLocaleString("tr-TR")} madde atfı, ${dayanak.length.toLocaleString("tr-TR")} dayanak bağı.`;
   function ego(id) {
     const c = node.get(id); if (!c) return;
-    const inE = G.edges.filter(e => e.target === id), outE = G.edges.filter(e => e.source === id);
+    const inE = atif.filter(e => e.target === id), outE = atif.filter(e => e.source === id);
+    const regs = dayanak.filter(e => e.target === id), mine = dayanak.filter(e => e.source === id);
     const ns = new Map([[id, { ...c }]]);
     inE.forEach(e => ns.set(e.source, { ...node.get(e.source), side: "in" }));
     outE.forEach(e => { if (!ns.has(e.target)) ns.set(e.target, { ...node.get(e.target), side: "out" }); });
-    const links = [...inE, ...outE].map(e => ({ ...e }));
+    mine.forEach(e => { if (!ns.has(e.target)) ns.set(e.target, { ...node.get(e.target), side: "out" }); });
+    const links = [...inE, ...outE, ...mine].map(e => ({ ...e }));
+    // altında yapılan tüzükler: azsa tek tek, çoksa tek bir küme düğümü
+    const shown = regs.filter(e => !ns.has(e.source));
+    if (shown.length <= 40) {
+      shown.forEach(e => ns.set(e.source, { ...node.get(e.source), side: "in" }));
+      links.push(...shown.map(e => ({ ...e })));
+    } else {
+      const gid = "__regs__";
+      ns.set(gid, { id: gid, group: true, type: "tuzuk", side: "in", size: 60, title: `${shown.length} tüzük bu yasaya dayanıyor (tek tek görmek için listeden seçin)` });
+      links.push({ source: gid, target: id, count: shown.length, broken: 0, kind: "dayanak" });
+    }
     draw([...ns.values()], links, id);
     const br = inE.reduce((a, e) => a + e.broken, 0);
-    document.getElementById("info").textContent = `${c.title}: ${inE.length} belge atıf yapıyor (${c.in} atıf${br ? `, ${br} kırık/mülga` : ""}), ${outE.length} belgeye atıf yapıyor.`;
+    document.getElementById("info").textContent = `${c.title}: ${inE.length} belge madde atfı yapıyor (${c.in} atıf${br ? `, ${br} kırık/mülga` : ""}), ${regs.length} tüzük bu yasaya dayanıyor; kendisi ${outE.length} belgeye atıf yapıyor.`;
     document.getElementById("law").value = `${c.title} · ${id}`;
   }
   function overview() {
-    const top = new Set(byIn.slice(0, 40).map(n => n.id));
-    const links = G.edges.filter(e => top.has(e.source) && top.has(e.target)).map(e => ({ ...e }));
-    draw([...top].map(id => ({ ...node.get(id) })), links, null);
-    document.getElementById("info").textContent = "En çok atıf alan 40 belge ve aralarındaki atıflar.";
+    // tüzükler dayandıkları yasaya katlanır: tüzükten çıkan atıf, o yasanın atfı sayılır
+    const up = id => { const n = node.get(id); return n && n.type === "tuzuk" ? n.parent : id; };
+    const agg = new Map(), broken = new Map();
+    for (const e of atif) {
+      const a = up(e.source), b = up(e.target);
+      if (!a || !b || a === b || !LAW(node.get(a)?.type) || !LAW(node.get(b)?.type)) continue;
+      const k = a + "\u0000" + b;
+      agg.set(k, (agg.get(k) || 0) + e.count); broken.set(k, (broken.get(k) || 0) + e.broken);
+    }
+    const score = new Map();
+    for (const n of G.nodes) if (LAW(n.type)) score.set(n.id, (n.regs || 0) + n.in);
+    for (const [k, v] of agg) { const [a, b] = k.split("\u0000"); score.set(a, score.get(a) + v); score.set(b, score.get(b) + v); }
+    const N = +document.getElementById("topn").value || score.size;
+    const top = new Set([...score.entries()].filter(([, v]) => v > 0).sort((x, y) => y[1] - x[1]).slice(0, N).map(([k]) => k));
+    const links = [];
+    for (const [k, v] of agg) { const [a, b] = k.split("\u0000"); if (top.has(a) && top.has(b)) links.push({ source: a, target: b, count: v, broken: broken.get(k) }); }
+    draw([...top].map(id => ({ ...node.get(id), size: (node.get(id).regs || 0) + node.get(id).in })), links, null);
+    document.getElementById("info").textContent = `${top.size} yasa ve aralarındaki ${links.length} bağ (${links.reduce((a, l) => a + l.count, 0).toLocaleString("tr-TR")} atıf). Düğüm büyüklüğü: dayanan tüzük sayısı + gelen atıf.`;
   }
+  document.getElementById("topn").addEventListener("change", overview);
   document.getElementById("law").addEventListener("change", e => { const m = e.target.value.match(/·\s*(\S+)$/); if (m) ego(m[1]); });
   document.getElementById("top").addEventListener("click", overview);
   const q = new URLSearchParams(location.search).get("doc");

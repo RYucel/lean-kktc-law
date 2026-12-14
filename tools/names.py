@@ -70,9 +70,33 @@ def _same(a: str, b: str) -> bool:
     return len(short) >= 4 and long_.startswith(short)
 
 
+# "Kısa İsim 1. Bu Yasa, “1976 Mahkemeler Yasası” olarak isimlendirilir." Atıflar çoğu zaman
+# resmî başlığı değil bu kısa adı kullanır: 9/1976'nın başlığı "Kıbrıs Türk Federe Devletinde
+# Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu…", atıflarda ise "Mahkemeler Yasası".
+SHORT_NAME = re.compile(
+    r"Bu\s+(?:Yasa|Kanun)\s*,?\s*[“\"'‘]?\s*(?P<name>[^.;:]{3,160}?)\s+(?:Yasası|YASASI|Kanunu|KANUNU)\s*[”\"'’]?\s*,?\s+"
+    r"(?:olarak|diye)\s+(?:isimlendiril|adlandırıl|anıl)\w*")
+
+
+def short_names(text: str) -> list[str]:
+    """Belgenin başındaki 'Kısa İsim' maddesinden kısa ad(lar); değişiklik yasaları hariç."""
+    out = []
+    for m in SHORT_NAME.finditer(text[:6000]):
+        n = re.sub(r"\s+", " ", m.group("name")).strip(" “”\"'‘’,")
+        n = re.sub(r"^\d{4}\s*,?\s*", "", n)   # "1976 Mahkemeler" -> "Mahkemeler"
+        f = extract.fold(n)
+        if len(n) < 2 or "değişiklik" in f or "degisiklik" in f:
+            continue
+        out.append(n)
+        break
+    return out
+
+
 class Resolver:
-    def __init__(self, docs, numbers: dict[str, str]):
-        """docs: generate.Doc listesi (yasa + anayasa); numbers: 'N/YYYY' ve 'Fasıl N' -> kimlik."""
+    def __init__(self, docs, numbers: dict[str, str], short: dict[str, list[str]] | None = None):
+        """docs: generate.Doc listesi (yasa + anayasa); numbers: 'N/YYYY' ve 'Fasıl N' -> kimlik;
+        short: belge kimliği -> metindeki kısa ad(lar). Kısa ad, başka bir yasanın başlık
+        anahtarıyla çakışıyorsa başlık kazanır."""
         cand: dict[str, list] = {}
         for d in docs:
             if d.type not in ("yasa",) or d.duplicate_of:
@@ -80,9 +104,21 @@ class Resolver:
             if "değişiklik" in extract.fold(d.title) or "degisiklik" in extract.fold(d.title):
                 continue
             k = key(d.title)
-            if len(k) < 3:
+            if len(k) < 2:  # "İş Yasası" -> "iş"
                 continue
             cand.setdefault(k, []).append(d)
+        alias: dict[str, list] = {}
+        by_doc = {d.id: d for d in docs}
+        for did, ns in (short or {}).items():
+            d = by_doc.get(did)
+            if d is None or d.type != "yasa" or d.duplicate_of:
+                continue
+            for n in ns:
+                k = key(n)
+                if len(k) >= 2 and k not in cand:
+                    alias.setdefault(k, []).append(d)
+        cand.update(alias)
+        self.short_keys = set(alias)
         self.by_key: dict[str, str] = {}
         for k, ds in cand.items():
             ds.sort(key=lambda d: (d.source != "gov", -(d.year or 0), d.id))
