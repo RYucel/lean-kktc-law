@@ -21,21 +21,29 @@ import extract
 ORD = extract.ORD
 # "<ad> Yasası'nın / Yasasının / Kanununun 12'nci [A] madde"
 NAMED = re.compile(
-    r"(?P<phrase>[^\n.;:]{2,110}?)\s+(?P<kind>Yasa|YASA|Kanun|KANUN)(?:s[ıi]|S[Iİ]|u|U)?\s*['’`´]?\s*(?:n[ıiu]n|N[IİU]N)\s+"
+    r"(?P<phrase>[^\n.;:]{2,200}?)\s+(?P<kind>Yasa|YASA|Kanun|KANUN)(?P<poss>s[ıi]|S[Iİ]|u|U)?\s*['’`´]?\s*(?:n[ıiu]n|N[IİU]N)\s+"
     r"(?P<num>\d{1,3})" + ORD + r"\s*(?P<suf>[A-Z])?\s*(?:\(\d+\)\s*)?[Mm]adde"
 )
 ANAYASA = re.compile(r"(?P<pre>\b[\w’']+\s+)?Anayasa(?:s[ıi])?\s*['’`´]?\s*n[ıi]n\s+(?P<num>\d{1,3})" + ORD + r"\s*(?P<suf>[A-Z])?\s*[Mm]adde")
 FASIL = re.compile(r"\b(?:Fasıl|FASIL|Bölüm|BÖLÜM)\s*(\d{1,3})\b")
-SELF = re.compile(r"(?:^|\W)(?:bu|işbu|esas|aynı|anılan|sözü\s+edilen|yukarıdaki)\s*$", re.I)
+SELF = re.compile(r"(?:^|\W)(?:bu|işbu|esas|aynı|anılan|sözü\s+edilen|yukarıdaki)(?:\s*\(\s*değişiklik\s*\))?\s*$", re.I)
+# Adsız "Yasa'nın 15'inci maddesi": tüzükte Tefsir maddesindeki "Yasa" (dayanak yasa),
+# değişiklik yasasında esas yasa. Ad olsaydı "X Yasası'nın" (iyelik eki) olurdu; ekin
+# yokluğu ve önceki sözcüğün ad gibi görünmemesi (küçük harf, liste imi, noktalama) adsızdır.
+_BARE_PREV = re.compile(r"(?:^|\s)(?:\(?[\w]{1,2}\)|\(\d+\)|[“\"]?[a-zçğıöşü][\w’'-]*|\S*[,”\"’'%-]|%?\d[\d.,]*)\s*$")
 NUMBERED = re.compile(r"\d{1,3}\s*/\s*\d{4}\s+[Ss]ayılı")
 _DROP = re.compile(r"\b\d{1,3}\s*/\s*\d{4}\b|\bsayılı\b|\b(?:fasıl|bölüm)\s*\d+\b|\b(?:yasası|yasa|kanunu|kanun)\b")
 
 
+_ASCII = str.maketrans("çğıöşü", "cgiosu")
+
+
 def _stems(k: str) -> list[str]:
-    """Kaba kök: çoğul (-lar/-ler) ve sık ekler atılır; 'harçlar' ~ 'harç'."""
+    """Kaba kök: çoğul (-lar/-ler) ve sık ekler atılır; 'harçlar' ~ 'harç'. Türkçe harfler
+    ASCII'ye indirilir ('ihrac' ~ 'ihraç')."""
     out = []
-    for w in k.split():
-        for suf in ("larının", "lerinin", "ların", "lerin", "ları", "leri", "lar", "ler"):
+    for w in k.translate(_ASCII).split():
+        for suf in ("larinin", "lerinin", "larin", "lerin", "lari", "leri", "lar", "ler"):
             if len(w) > len(suf) + 2 and w.endswith(suf):
                 w = w[: -len(suf)]
                 break
@@ -133,6 +141,10 @@ class Resolver:
         self.anayasa_by_pre = {k: v for k, v in {"1960": "anayasa-1960-anayasasi", "cumhuriyet": "anayasa-1960-anayasasi",
                                                   "ktfd": "anayasa-ktfd-anayasasi", "devleti": "anayasa-ktfd-anayasasi"}.items() if v in ids}
         self.stems = {k: _stems(k) for k in self.keys}
+        # boşluksuz anahtar: "DIŞTİCARET (DÜZENLEME VE DENETİM)" ~ "Dış Ticaret (Düzenleme ve Denetim)"
+        self.compact: dict[str, str] = {}
+        for k in self.keys:
+            self.compact.setdefault(k.replace(" ", "").translate(_ASCII), k)
 
     def resolve(self, phrase: str) -> tuple[str | None, str]:
         """İfadenin sonundaki yasa adını belgeye bağla. (kimlik|None, ad)."""
@@ -158,6 +170,11 @@ class Resolver:
         best = self._fuzzy(k)
         if best:
             return self.by_key[best], best
+        words = k.split()
+        for i in range(max(0, len(words) - 14), len(words) - 1):
+            c = self.compact.get("".join(words[i:]).translate(_ASCII))
+            if c:
+                return self.by_key[c], c
         return None, k[-60:]
 
     def _fuzzy(self, k: str, min_words: int = 2) -> str | None:
@@ -171,9 +188,11 @@ class Resolver:
             if n < min_words or len(words) < n:
                 continue
             tail = words[-n:]
-            if tail[-1] != cs[-1] or tail[0] != cs[0]:
+            if not (_same(tail[-1], cs[-1]) and _same(tail[0], cs[0])):
                 continue
             score = sum(1 for a, b in zip(tail, cs) if _same(a, b)) / n
+            if score < 0.85 and sorted(tail) == sorted(cs):
+                score = 0.9   # aynı sözcükler, farklı sıra: "Araçlar Yol ve Trafik" ~ "Araçlar ve Yol Trafik"
             if score >= 0.85 and score > best_score:
                 best, best_score = cand, score
         return best
@@ -185,6 +204,10 @@ def find_named_refs(site: str, text: str, resolver: Resolver, self_id: str) -> l
         phrase = m.group("phrase")
         if SELF.search(phrase) or NUMBERED.search(phrase[-40:]):
             continue  # iç atıf ("bu Yasanın") ya da numaralı biçim (extract.py yakalar)
+        if not m.group("poss") and _BARE_PREV.search(phrase):
+            n, suf = int(m.group("num")), (m.group("suf") or "")
+            out.append(NamedRef(site, None, "", f"body:{n}{suf}", n, m.start("kind"), m.end(), "adsiz_yasanin_N_maddesi"))
+            continue
         target, name = resolver.resolve(phrase)
         if target == self_id:
             continue

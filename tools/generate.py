@@ -373,6 +373,7 @@ def run(args: argparse.Namespace) -> dict:
     parent_unchecked: list[dict] = []  # dayanağı aranamayan tüzükler (metin okunamıyor)
     out_of_scope: list[dict] = []   # kataloğda olmayan yasaya numaralı atıf
     unresolved: Counter = Counter()  # belgeye bağlanamayan yasa adları
+    bare_unresolved: Counter = Counter()  # adsız "Yasa'nın N'inci maddesi", dayanağı/esası bilinmeyen
 
     def add_cross(d: Doc, site: str, target: str, key: str, meta: dict) -> None:
         if (d.id, site, f"{target}#{key}") in ignore_keys:
@@ -455,6 +456,14 @@ def run(args: argparse.Namespace) -> dict:
         for site, txt in p.site_texts.items():
             for nr in names.find_named_refs(site, txt, resolver, d.id):
                 snip = extract.snippet(txt, nr.start, nr.end)
+                if nr.pattern == "adsiz_yasanin_N_maddesi":
+                    # "Yasa'nın 15'inci maddesi": tüzükte dayanak yasa, değişiklik yasasında esas yasa
+                    tgt = d.parent_law if d.type == "tuzuk" else bases.get(d.id) if d.type == "yasa" else None
+                    if tgt and tgt != d.id and tgt in by_id:
+                        add_cross(d, site, tgt, nr.article, {"name": "Yasa (adsız)", "pattern": nr.pattern, "snippet": snip})
+                    else:
+                        bare_unresolved[d.type] += 1
+                    continue
                 if not nr.target_doc:
                     if len(nr.name.split()) >= 2:
                         unresolved[nr.name] += 1
@@ -516,6 +525,7 @@ def run(args: argparse.Namespace) -> dict:
     counts["totals"]["sections_recovered"] = sum(sec.recovered for d in scope for sec in d.parsed.sections)
     counts["totals"]["cross_unchecked"] = len(unchecked)
     counts["totals"]["unresolved_names"] = sum(unresolved.values())
+    counts["totals"]["bare_refs_unresolved"] = sum(bare_unresolved.values())
     source = {
         "input_sha256": input_sha,
         "input_file": input_path.name,
