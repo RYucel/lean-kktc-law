@@ -132,6 +132,17 @@ def prompt(q: dict, ev: dict, catalog: dict[str, str] | None = None) -> str:
         parts.append("Hedef belgede madde başı adayları (otomatik arama):\n" + "\n".join(f"- «{h}»" for h in hits))
     elif q["code"] != "parent_missing":
         parts.append("Hedef belgede bu madde için madde başı adayı otomatik aramada bulunamadı.")
+    ol = ev.get("outline") or {}
+    if ol and q["code"] != "parent_missing":
+        want = (q.get("target") or "").split("#")[-1].replace("body:", "")
+        toc = ol["toc"]
+        listed = "var" if want in toc else "YOK"
+        where = "içindekiler listesinde" if ol.get("source", "içindekiler") == "içindekiler" else "gövdesinde satır başında sıralı olarak"
+        parts.append(f"Hedef belgenin resmî metninin {where} {ol['count']} madde numarası bulundu, en büyük numara {ol['max']}: "
+                     f"{', '.join(toc[:120])}{' …' if len(toc) > 120 else ''}. Aranan madde ({want}) bu listede {listed}. "
+                     "Listede olup madde başı aramada bulunamayan madde genellikle bölme ya da metin çıkarma hatasıdır; "
+                     "numarası listedeki en büyük numaradan büyük olan madde resmî metinde büyük olasılıkla yoktur (gerçek hata). "
+                     "Liste otomatik çıkarıldı; harfli maddeler ('5.A.' gibi) atlanmış olabilir.")
     if q["code"] == "parent_missing":
         parts.append(f"Resmî belgenin başı: «{ev.get('head', '')}»")
         if catalog:

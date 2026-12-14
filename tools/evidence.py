@@ -220,6 +220,36 @@ def heading_hits(text: str, article: str, limit: int = 6) -> list[str]:
     return out
 
 
+_TOC = re.compile(r"(?:^|\s)(?:Madde|MADDE)\s*:?\s*(\d{1,3})\s*([A-Z])?\s*[.:\-]?(?=\s)")
+
+
+_BODY = re.compile(r"^[ \t]*(\d{1,3})[ \t]?([A-Z])?[ \t]*[.\-]?[ \t]*(?:$|\(\d|\(\w\)|[A-ZÇĞİÖŞÜ“\"])", re.M)
+
+
+def outline(text: str) -> dict:
+    """Resmî metnin madde numaraları: hedef maddenin yokluğunu göstermek için ('1–29; aranan
+    53 yok'). Önce içindekiler listesi; yoksa gövdede satır başındaki sıralı madde numaraları."""
+    t = norm(text)
+    seen, arts = set(), []
+    for m in _TOC.finditer(t[: max(4000, len(t) // 3)]):
+        k = m.group(1) + (m.group(2) or "")
+        if k not in seen:
+            seen.add(k)
+            arts.append(k)
+    source = "içindekiler"
+    if len(arts) < 3:
+        arts, last, source = [], 0, "gövde"
+        for m in _BODY.finditer(text):
+            n, k = int(m.group(1)), m.group(1) + (m.group(2) or "")
+            if last < n <= last + 5 or (n == last and m.group(2) and k not in arts):
+                arts.append(k)
+                last = n
+    if len(arts) < 3:
+        return {}
+    nums = [int(re.match(r"\d+", a).group()) for a in arts]
+    return {"toc": arts[:400], "max": max(nums), "count": len(arts), "source": source}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("queue")
@@ -252,6 +282,7 @@ def main() -> None:
                     else:
                         target_text = ""
                 rec["heading_hits"] = heading_hits(target_text, article)
+                rec["outline"] = outline(target_text)
             except Exception as e:  # noqa: BLE001 - bir belge düşerse diğerleri sürer
                 rec["error"] = str(e)[:300]
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
