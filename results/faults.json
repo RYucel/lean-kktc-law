@@ -34,8 +34,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef alınan 25. madde resmî metin dizininde «Madde 25. Yasanın tümü veya bir kısmının uygulanması.» olarak açıkça yer almaktadır. Araç maddeyi ayıramadığı için internal_missing bulgusu vermiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 25. madde resmî metin dizininde «Madde 25. Yasanın tümü veya bir kısmının uygulanması.» olarak açıkça yer almaktadır. Aracın maddeyi tespit edememesi bölme hatasından kaynaklanmaktadır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -83,8 +83,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef belge olan yasa-fasil-282'ye ait metin alıntısı sunulmadığı için 39. maddenin varlığı veya eksikliği doğrulanamamaktadır. Atıf metinde «...Taşınmaz Ma1 (Tasarruf, Kayıt ve Kıymet Takdiri) Yasasının 39. maddesinde öngörüldüğü biçimde...» şeklinde yer almaktadır."
+    "date": "2026-12-14",
+    "note": "Hedef belge olan Fasıl 282'ye ait metin alıntıları verilmediği için 39. maddenin varlığı veya durumu «yasa-fasil-282» metni üzerinden doğrulanamamaktadır; alıntılar karar vermek için yetersizdir."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -166,8 +166,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 25B maddesi resmî metinde «Disiplin Suç ve Cezaları 41/2016 25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının niteliğine göre» ifadesiyle mevcut olmasına rağmen araç maddeyi ayrıştıramamıştır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 25B maddesi resmî metinde «25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının niteliğine göre aşağıdaki cezaları verebilir:» başlığıyla bulunmaktadır; ancak araç bu maddeyi sistemde ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -241,8 +241,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan madde resmî metinde «25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının niteliğine göre...» şeklinde mevcut olmasına rağmen, araç bu maddeyi ayıramadığı için hata tespit etmiştir."
+    "date": "2026-12-14",
+    "note": "Resmî metinde «25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının niteliğine göre...» şeklinde 25B maddesi mevcuttur. Aracın maddeyi bölüp tespit edememesinden kaynaklanan bir bölme hatası bulunmaktadır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -372,11 +372,11 @@
     "note": "Hedefin resmî metninde madde var ama mülga: «8. 27/2011 sayılı (Değişiklik) Yasasıyla yürürlükten kaldırılmıştır.» Bölücü ayırmamış; doğru bulgu cross_repealed olurdu (15/1962 kaldırılmış maddeye atıf yapıyor)."
    },
    {
-    "verdict": "cikarici_hatasi",
+    "verdict": "gercek_hata",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef alınan 17/1981 sayılı Yasada 8. madde «8. 27/2011 sayılı (Değişiklik) Yasasıyla yürürlükten kaldırılmıştır.» metniyle yer almaktadır. Aracın maddeyi bulamayıp cross_missing bulgusu üretmesi çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Hedef yasada atıf yapılan 8. madde «8. 27/2011 sayılı (Değişiklik) Yasasıyla yürürlükten kaldırılmıştır.» ifadesiyle mülga durumdadır. Metindeki atıf çözülememekte/geçersiz bir maddeye dayanmaktadır."
    }
   ],
   "verdict": "anlasmazlik"
@@ -539,8 +539,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Sunulan alıntılarda «bu Yasanın 62B maddesi kuralları çerçevesinde» atfı yer almaktadır; ancak resmî metinde 62B maddesinin gerçekten bulunup bulunmadığı veya bölme hatasından mı kaynaklandığı verilen alıntılardan doğrulanamamaktadır."
+    "date": "2026-12-14",
+    "note": "Atıf metninde «bu Yasanın 62B maddesi kuralları çerçevesinde» ifadesi yer almaktadır; ancak resmî metinde 62B maddesinin var olup olmadığını veya bölme hatası yapılıp yapılmadığını doğrulamak için yeterli alıntı sunulmamıştır."
    }
   ],
   "verdict": "belirsiz"
@@ -662,8 +662,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Alıntıda «Bu Yasanın 62B maddesi kurallarına göre» ifadesiyle atıf yapıldığı görülmektedir; ancak belgede 62B maddesinin bulunup bulunmadığını veya bölme hatası olup olmadığını teyit edecek yeterli alıntı sunulmamıştır."
+    "date": "2026-12-14",
+    "note": "Sunulan alıntılarda 62B maddesinin resmî metinde mevcut olup olmadığını (bölme hatası mı yoksa gerçek metin eksikliği mi olduğunu) belirlemek için yeterli metin kesiti bulunmamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -928,8 +928,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 37A maddesi resmî metinde «İdari Para Cezaları 31/2012 37 A. (1) Bu Yasanın 8'inci maddesinin...» şeklinde mevcuttur. Aracın maddeyi tespit edip ayıramamasından kaynaklanan bir bölme hatasıdır."
+    "date": "2026-12-14",
+    "note": "Resmî metinde hedef madde «37 A. (1) Bu Yasanın» şeklinde bulunmaktadır. Araç bu maddeyi doğru şekilde ayıramadığı için internal_missing bulgusu üretmiştir, dolayısıyla bu bir bölme hatasıdır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1041,6 +1041,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-14",
     "note": "Resmî metinde içindekilerde «Madde 20. Kiralanacak Yerin Üzerindeki Mevcut Yapılar» var."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-14",
+    "note": "Resmî metinde «Madde 20. Kiralanacak Yerin Üzerindeki Mevcut Yapılar» başlığı altında 20'nci madde bulunmaktadır. Aracın metni maddelere doğru şekilde bölememesinden kaynaklanan bir hatadır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1129,8 +1136,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef belgede «Borçların Önceliği 38. (1) Müflisin malının dağıtımında...» ifadesiyle 38. maddenin var olduğu görülmektedir. Araç hedef belgedeki maddeyi ayıramadığı için hatalı bildirim yapmıştır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan Fasıl 5'in 38'inci maddesi resmî metinde «Borçların Önceliği 38. (1) Müflisin malının dağıtımında...» şeklinde açıkça bulunmaktadır. Çıkarıcı araç maddeyi ayrıştıramadığı için hatalı tespitte bulunmuştur."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1204,8 +1211,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef madde resmî metinde «Madde 43 A. Derece Değişikliğinde ve Sınıf Değiştirmede Aylık» şeklinde yer almaktadır; ancak araç maddeyi ayrı bir bölüm olarak bölememiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 43A maddesi resmî metinde «Madde 43 A. Derece Değişikliğinde ve Sınıf Değiştirmede Aylık» şeklinde mevcut olmasına rağmen araç maddeyi ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1320,8 +1327,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 4. madde resmî metinde «4. (1) Bakanlar Kurulu...» ve madde dizininde «Madde 4: İzin Kurulunun Oluşumu.» şeklinde mevcuttur. Aracın maddeyi ayıramaması nedeniyle hatalı bulgu üretilmiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 4'üncü madde resmî metinde «İzin Kurulunun Oluşumu 14/2014 4. (1) Bakanlar Kurulu...» şeklinde mevcuttur; ancak otomatik denetim aracı maddeyi bölemediği için internal_missing tespiti yapmıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1531,8 +1538,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan Motorlu Araçlarla Yolcu ve Eşya Taşıması (Denetim) Yasası'nın 4. maddesi hedef belgede «Madde 4: İzin Kurulunun Oluşumu» ve «4. (1)» şeklinde mevcuttur; ancak denetim aracı maddeyi bölüp tespit edememiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan Motorlu Araçlarla Yolcu ve Eşya Taşıması (Denetim) Yasası (50/2000) içinde 4'üncü madde («Madde 4: İzin Kurulunun Oluşumu» ve «4. (1)») yer almaktadır, fakat araç maddeyi doğru ayrıştıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1572,8 +1579,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 5'inci maddenin resmî metinde var olup olmadığını doğrulamak için sunulan alıntılar yetersizdir («Hedef belgede bu madde için madde başı adayı otomatik aramada bulunamadı.»). Bu nedenle kesin bir karar verilememektedir."
+    "date": "2026-12-14",
+    "note": "Resmî metin alıntılarında 5'inci maddenin bulunup bulunmadığına ilişkin bilgi yer almamaktadır. Metin bağlamında «Bu Yasanın 5'inci maddesinin» atfı görülmekte ancak alıntılar yalnızca 49. ve 50. maddeleri kapsadığı için durum doğrulanamamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -1613,8 +1620,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Sunulan resmî metin alıntılarında 11'inci maddenin varlığını veya yapısını doğrulayacak bir madde başı / dizin parçası yer almamaktadır. «Bu Yasanın 11'inci maddesinin» atfı mevcut olsa da verilen alıntılar karara varmak için yetersizdir."
+    "date": "2026-12-14",
+    "note": "Sunulan resmî alıntılarda yalnızca 50'nci maddedeki «Bu Yasanın 11'inci maddesinin (1)'inci ve (4)'üncü fıkralarının» ifadesi yer almakta olup, 11'inci maddenin metinde bulunup bulunmadığını doğrulamak için yeterli alıntı sunulmamıştır."
    }
   ],
   "verdict": "belirsiz"
@@ -1736,8 +1743,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Alıntılarda yalnızca atfın yapıldığı «(5) Bu Yasanın 5'inci maddesinin (1)'inci fıkrasının kurallarına» ifadesi yer almakta, 5'inci maddenin resmî metinde var olup olmadığını doğrulayacak bir kesit bulunmamaktadır. Yalnızca verilen alıntılara dayanarak karar verilemediğinden durum belirsizdir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 5'inci maddenin resmî metinde gerçekten bulunup bulunmadığını veya bölme hatasından mı kaynaklandığını doğrulamak için sunulan alıntılar yetersizdir."
    }
   ],
   "verdict": "belirsiz"
@@ -1861,6 +1868,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-14",
     "note": "Resmî metinde «Madde 2: Tefsir» ve gövdede «Tefsir 2. Bu Yasada …» var."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 2'nci madde resmî metinde «Tefsir 2. Bu Yasada metin başka türlü gerektirmedikçe;» şeklinde ve madde dizininde «Madde 2: Tefsir» olarak yer almaktadır. Aracın maddeyi bölememesinden kaynaklı bir hatadır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1900,8 +1914,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 112B maddesi resmî metinde «112B. 15 Temmuz 1974 Öncesi Kıbrıs'ta Kayıtlı Şirketlerin Tescili» başlığıyla bulunmaktadır. Aracın maddeyi ayıramamasından kaynaklanan bir bölme hatası mevcuttur."
+    "date": "2026-12-14",
+    "note": "Resmî metinde «112B. 15 Temmuz 1974 Öncesi Kıbrıs'ta Kayıtlı Şirketlerin Tescili» maddesi bulunmaktadır. Araç bu maddeyi ayıramadığı için hatalı olarak iç atıf eksik bulgusu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2132,8 +2146,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metinde atıf yapılan 3. madde «Suçlar 3. Her kim - (a)...» şeklinde mevcut olduğu halde araç maddeyi ayıramamıştır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 3. madde resmî metinde «Suçlar 3. Her kim - (a) bir avukata...» şeklinde mevcuttur; ancak otomatik denetim aracı maddeyi ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2173,8 +2187,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 42. madde resmî metinde «Bazı hallerde sınırsız vasiyet serbestisi 4. 10/1971 42.» şeklinde mevcuttur; ancak araç bu maddeyi yapısal olarak bölememiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 42. madde resmî metinde «Bazı hallerde sınırsız vasiyet serbestisi 4. 10/1971 42. 41. maddede vasiyet edilebilen kısımlar» şeklinde mevcuttur, ancak araç maddeyi ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2214,8 +2228,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metinde 26. madde «24.ve 25. maddelerin bazı hallerde uygulanmayacağı 26. 24.ve25. maddelerin içerdiği hiçbir kural» şeklinde mevcuttur. Araç 26. maddeyi ayıramadığı için bulgu üretmiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 26. madde resmî metinde «24.ve 25. maddelerin bazı hallerde uygulanmayacağı 26.» şeklinde mevcuttur; ancak araç madde başlığını ve numarasını doğru ayıramadığı için bulgu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2255,8 +2269,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 26. madde resmî metinde «24.ve 25. maddelerin bazı hallerde uygulanmayacağı 26.» şeklinde mevcuttur; ancak araç bu madde başlığını tespit edip belgeyi doğru bölememiştir."
+    "date": "2026-12-14",
+    "note": "Resmî metinde 26. madde «24.ve 25. maddelerin bazı hallerde uygulanmayacağı 26. 24.ve25. maddelerin içerdiği...» ifadesiyle mevcuttur. Araç maddeyi ayıramadığı için hatalı bulgu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2378,8 +2392,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metin dizininde «73 A. Çeklerin Banka Tarafından Ödenmesi» maddesinin yer aldığı görülmektedir. Aracın hedef maddeyi metinden ayıramamasından kaynaklanan bir bölme hatasıdır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 73A maddesi resmî metinde «73 A. Çeklerin Banka Tarafından Ödenmesi» şeklinde mevcut olup araç maddeyi doğru ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2419,8 +2433,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef 91A maddesi resmî metindeki madde dizininde «91A. Maaş veya Ödeneklerin Yükümlü Kılınması» olarak yer almaktadır. Araç maddeyi ayırma aşamasında tespit edememiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 91A maddesi resmî metin içeriğinde «91A. Maaş veya Ödeneklerin Yükümlü Kılınması» başlığıyla yer almaktadır. Araç bu maddeyi ayıramadığı için hatalı bulgu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2487,8 +2501,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 21. madde resmî metinde «21. (1) Bu Yasa veya başka herhangi bir yasa veya tüzük gereğince yapılmış bir kayıt...» şeklinde mevcuttur. Aracın maddeyi tespit edemediği anlaşılmaktadır."
+    "date": "2026-12-14",
+    "note": "Resmî metinde 21. madde «21. (1) Bu Yasa veya başka herhangi bir yasa veya tüzük gereğince yapılmış bir kayıt» ifadesiyle açıkça yer almaktadır. Araç maddeyi ayıramadığı için internal_beyond hatası vermiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2528,8 +2542,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Alıntıda yalnızca «... 5 B. Bu Yasanın 5A maddesindeki ...» kısmı yer almakta olup, 5A maddesinin resmî metinde var olup olmadığını veya bölme hatası yapılıp yapılmadığını doğrulamak için verilen alıntılar yetersizdir."
+    "date": "2026-12-14",
+    "note": "Alıntıda 5B maddesi «5A maddesindeki kurallara uygun olarak» ifadesiyle atıfta bulunmaktadır; ancak sunulan alıntılardan 5A maddesinin resmî metinde bulunup bulunmadığı doğrulanamamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -2577,8 +2591,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Metindeki «Bölüm 31 Eski Eserler Yasasının 11.maddesine yollama yapmaktadır» ifadesi mülga Fasıl 31'e aittir; 60/94 sayılı Yasa için muadil maddenin 10. madde olduğu açıkça yazmaktadır. Araç metindeki açıklamayı yanlış okuyarak 60/94 sayılı Yasa'nın 11. maddesine atıf yapıldığını varsaymıştır."
+    "date": "2026-12-14",
+    "note": "Metindeki «yerine 60/94 sayılı Yasa ve bu yasanın muadil maddesi 10.madde konmuştur» ifadesinden anlaşılacağı üzere, metinde 60/94 sayılı Yasa'nın 10. maddesi kastedilmektedir. Araç açıklamayı yanlış okuyarak 11. maddeye atıf çıkarımı yapmıştır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -2660,8 +2674,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın (41/2012) 15'inci maddesi resmî metinde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» başlığı altında mevcuttur. Aracın hedef maddeyi tespit edememesi bölme hatasından kaynaklanmaktadır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın 15'inci maddesi resmî metinde «15. (1) Bakanlık bu Yasanın...» şeklinde mevcut olmasına rağmen araç tarafından doğru bölünemediği için bulunamamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2709,8 +2723,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan yasa-60-1994 belgesinden alıntı sunulmadığı için 8. maddenin resmî metinde var olup olmadığı veya ayrıştırılamadığı doğrulanamamaktadır. «Eski Eserler Yasası'nın 8(1) maddesi» atfı için sunulan alıntılar karar vermeye yetmemektedir."
+    "date": "2026-12-14",
+    "note": "Metinde «474 Eski Eserler Yasası'nın 8(1) maddesi» atfı yer almaktadır. Ancak hedef belge olan yasa-60-1994 metninden alıntı verilmediği için 8. maddenin gerçekte var olup olmadığı veya bir bölme/OCR hatası bulunup bulunmadığı doğrulanamamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -2808,14 +2822,14 @@
     "note": "Taranmış resmî PDF (Tesseract): «Başkan Adaylarında 19. 20. 21. …»; 19. madde var, kenar düzeni bölünmemiş."
    },
    {
-    "verdict": "bolme_hatasi",
+    "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef madde resmî metinde «19.» olarak madde başı adaylarında açıkça görülmektedir. Aracın metni maddelerine doğru ayıramaması nedeniyle bu atıf hatalı bir şekilde internal_beyond olarak tespit edilmiştir."
+    "date": "2026-12-14",
+    "note": "Atfın yapıldığı metin alıntısı «BEDEN EĞİTİMİ VE SPOR YASASI (...) Altında Tüzük» başlığı altındaki başka bir mevzuata aittir. Araç, Resmi Gazete'deki farklı bir tüzük metnini bu belgeye dahil ederek yanlış iç atıf tespiti yapmıştır."
    }
   ],
-  "verdict": "bolme_hatasi"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "f214c9d95927",
@@ -2886,8 +2900,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 52. madde resmî metin alıntısında «... 50. sı. 52. 326 Verilen lisanslar ...» şeklinde açıkça görülmektedir. Araç maddeleri doğru bölüp ayıramadığı için bulgu hatalıdır."
+    "date": "2026-12-14",
+    "note": "Hedef 52. madde resmî metinde «... 52. 326 Verilen lisanslar ...» şeklinde yer almaktadır; ancak araç maddeyi ayrıştıramadığı için maddeden büyük atıf hatası vermiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -2927,8 +2941,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 59'uncu madde resmî metin adaylarında «Yönetmelikler 59.» şeklinde yer almaktadır. Ancak araç tüzük maddelerini doğru ayıramadığı için maddeye erişememiş ve hatalı uyarı vermiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 59'uncu madde resmî metinde «Yönetmelikler 59.» şeklinde bulunmaktadır; ancak araç maddeyi tespit edip ayıramadığı için internal_beyond hatası vermiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3005,6 +3019,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-14",
     "note": "Hedef 20/2018'in resmî metninde içindekilerde «Madde 20. Organik Üretimde Kullanımı Zorunlu İşaretler» ve gövdede «Organik Üretimde 20.» var. Madde bölücü ayırmamış."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-14",
+    "note": "Hedef Yasa (20/2018) metninde 20. madde «Madde 20. Organik Üretimde Kullanımı Zorunlu İşaretler» başlığıyla yer almaktadır. Araç hedef belgedeki maddeyi ayıramadığı için yanlış bulgu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3044,8 +3065,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Tüzüğün dayanağı başlıkta «KAMU GdREVLtLBJU Y ASASI (7 I 1919 Sayih Yasa) Madde 131 (2) tahtmda TtizUk Bakanlar Kurulu, Karnu Gorevlileri Yasas1'mn 131. mad.cl . r 2). f ikrasmm verdigi yetkiye dayanarak» şeklinde açıkça belirtilmiştir. Aracın dayanak yasayı tespit edememesi çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Resmî metnin başında dayanak yasa «KAMU GdREVLtLBJU Y ASASI ... Karnu Gorevlileri Yasas1'mn 131. mad.cl . r 2). f ikrasmm verdigi yetkiye dayanarak» ifadesiyle açıkça belirtilmiştir. Aracın dayanak yasayı bulamaması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -3112,8 +3133,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Metin bir tüzük olmayıp, Kıbrıs Türk Eczacılar Birliği Yönetim Kurulu'nun Tüzük maddesine dayanarak yayımladığı «...düzenleyen aşağıdaki bildiriyi yapar» ifadesinden görüleceği üzere bir bildiridir. Aracın belgeyi tüzük sanarak dayanak araması çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Belge yeni bir tüzük değil, «Madde 20 Altıoda Bildiı-i Kıbrı Türk Eczacılar Birliği Yönetim Kurulu» tarafından yayımlanan bir bildiridir. Aracın belgeyi tüzük kabul edip dayanak yasa araması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -3370,8 +3391,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 23. madde resmî metinde «23 . (1) Kolostrum ve çiğ sütün kalite kriterleri» şeklinde mevcuttur, ancak otomatik araç maddeyi doğru ayıramadığı için bu hatayı vermiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 23. madde resmî metinde «23 . (1) Kolostrum ve çiğ sütün kalite kriterleri;» şeklinde mevcuttur. Aracın belgeyi maddelerine doğru şekilde ayıramamasından kaynaklanan bir bölme hatası bulunmaktadır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3445,8 +3466,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Sunulan alıntılarda «bu Tüzüğün 6'ncı maddesinde» atfı görülmekle birlikte, Tüzüğün 6. maddesinin resmî metinde bulunup bulunmadığını doğrulamaya yetecek madde listesi veya metin parçası sağlanmadığından karar verilememektedir."
+    "date": "2026-12-14",
+    "note": "Alıntıda «bu Tüzüğün 6'ncı maddesinde» ifadesiyle yapılan bir iç atıf yer almaktadır; ancak sunulan metin parçaları 6. maddenin belgede var olup olmadığını doğrulamak için yeterli değildir."
    }
   ],
   "verdict": "belirsiz"
@@ -3517,11 +3538,11 @@
     "note": "Resmî başlıkta dayanak açık: «FAKTORİNG YASASI (52/2007 Sayılı Yasa) Madde 7 (2) ve 17 Altında Yapılan Tüzük»; 52/2007 API kataloğunda yok."
    },
    {
-    "verdict": "kulliyat_eksik",
+    "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Dayanak yasa resmî metin başlığında «FAKTORİNG YASASI (52/2007 Sayılı Yasa)» olarak açıkça belirtilmiştir. Ancak 52/2007 sayılı Yasa katalogda yer almadığı için dayanak eşleşmemiştir, bu durum bir külliyat eksikliğidir."
+    "date": "2026-12-11",
+    "note": "Tüzüğün dayanağı olan Yasa, resmî metnin başında «FAKTORİNG YASASI (52/2007 Sayılı Yasa) Madde 7 (2) ve 17 Altında Yapılan Tüzük» ifadesiyle açıkça belirtilmiştir. Otomatik denetim aracı dayanak yasayı tespit edememiştir."
    }
   ],
   "verdict": "anlasmazlik"
@@ -3561,8 +3582,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Tüzüğün dayanağı başlıkta «DOĞUM VE ÖLÜMLERİN KAYDI İLE İLGİLİ KANUNLARI TADİL EDEN VE BİRLEŞTİREN KANUN (2/1975...» olarak açıkça belirtilmiş ve 2/1975 sayılı Yasa katalogda mevcuttur. Aracın dayanak yasayı eşleştirememesi çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Resmî metinde dayanak yasa «DOĞUM VE ÖLÜMLERİN KAYDI İLE İLGİLİ KANUNLARI TADİL EDEN VE BİRLEŞTİREN KANUN (...) Madde 43 A ve 45 Altında Yapılan Tüzük» ifadesiyle açıkça belirtilmiştir. Aracın bunu tespit edememiş olması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -3731,8 +3752,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî metnin başında dayanak yasa «Tarımsal İlaçlar Yasasının (64/1987...» şeklinde açıkça belirtilmiştir ve 64/1987 sayılı yasa katalogda mevcuttur. Aracın dayanağı tespit edemeyip parent_missing uyarısı vermesi çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Resmî metnin başında dayanak yasa açıkça yer almaktadır: «Tarımsal İlaçlar Yasasının (64/1987, 28/1989 ve 82/2007 Sayılı Yasalar) 39. Maddenin L fıkrası Altında Tüzük». Otomatik araç dayanağı tespit edememiştir."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -3833,8 +3854,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan Kıbrıs Türk Tabipleri Birliği Yasası'nda hedef madde «25 B. Onur Kurulu, Birlik üyelerinin...» şeklinde mevcuttur; ancak araç maddeyi ayrıştıramamıştır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan madde hedef resmî metinde «25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının niteliğine göre aşağıdaki cezaları verebilir:» şeklinde bulunmaktadır. Araç maddeyi ayıramadığı için bulgu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3882,8 +3903,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 25B maddesi hedef resmî metinde «25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının niteliğine göre» şeklinde mevcuttur. Denetim aracı maddeyi ayrıştıramadığı için atfı eksik olarak değerlendirmiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan «25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının niteliğine göre aşağıdaki cezaları verebilir» maddesi hedef resmî metinde yer almaktadır; ancak araç maddeyi sistemde doğru ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3931,8 +3952,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan «25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının niteliğine göre...» maddesi resmî metinde yer almaktadır, ancak araç tarafından madde bölümlemesi yapılamamıştır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi resmî metinde «25 B. Onur Kurulu, Birlik üyelerinin eylem ve davranışlarının» şeklinde mevcuttur; ancak çıkarıcı aracı maddeyi ayıramadığı için bulgu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3975,6 +3996,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-14",
     "note": "Resmî Tüzük metni «bu Yasanın 54'üncü maddenin (1)'inci fıkrası» diyor; 20/2018 Organik Tarım Yasası 42 maddedir, resmî metinde 54. madde yok. Bağlam (müteşebbis grubu kriterleri, Tüzüğün 55. maddesi de 'bu tüzüğün 54'üncü maddesi' diyor) Tüzüğün kendi 54. maddesinin kastedildiğini gösteriyor: metinde 'Yasa'/'Tüzük' yazım hatası."
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-14",
+    "note": "Atıf yapılan yasa-20-2018 belgesine ait metin alıntıları sunulmadığı için 54'üncü maddenin resmî metinde var olup olmadığı veya araç tarafından bölme hatası yapılıp yapılmadığı («Hedef belgede bu madde için madde başı adayı otomatik aramada bulunamadı») belirlenememektedir."
    }
   ],
   "verdict": "gercek_hata"
@@ -4014,8 +4042,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Metin bir tüzük olmayıp «ECZACILlK VE ZEHİRLER TÜZÜĞÜ (1946, CİLT U Sayfa 378) Madde 20 Altında Bildiri» başlıklı bir bildiridir. Aracın tüzük olmayan belge için dayanak yasa araması çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Metin yeni bir tüzük değil, «ECZACILlK VE ZEHİRLER TÜZÜĞÜ ... Madde 20 Altında Bildiri» başlığından anlaşılacağı üzere Tüzük maddesi uyarınca yayımlanmış bir bildiridir. Belge tüzük olmadığı halde araç tüzük muamelesi yapıp dayanak yasa aradığı için çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4164,8 +4192,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî metinde dayanak yasa «Fasıl 2 Avukatlar Yasası'nın 14 A maddesinin verdiği yetkiyi kullanarak aşağıdaki Tüzüğü yapar» şeklinde açıkça belirtilmiştir ve Fasıl 2 katalogda mevcuttur. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Tüzüğün dayanağı metnin başında «Fasıl 2 Avukatlar Yasası'nın 14 A maddesinin verdiği yetkiyi kullanarak aşağıdaki Tüzüğü yapar.» ifadesiyle açıkça belirtilmiştir. Araç dayanak yasayı tespit edememiştir."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4205,8 +4233,8 @@
     "verdict": "ocr_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî metin okunamayacak kadar bozuk ve font kodlama/OCR hatası içeriyor («983 Sayı : 413 -, %b' # \\ b- ' ' b b b'.T_E_b-...»), bu nedenle karar verilemiyor."
+    "date": "2026-12-11",
+    "note": "Resmî metin alıntısı «983 Sayı : 413 -, %b' # \\ b- ' ' b b b'.T_E_b...» şeklinde okunamayacak derecede ciddi OCR ve font kodlama hatası içerdiğinden değerlendirme yapılamamaktadır."
    }
   ],
   "verdict": "ocr_hatasi"
@@ -4257,8 +4285,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef belge olan yasa-2-1980 metninden alıntı sunulmadığı için 27A maddesinin gerçekte var olup olmadığı veya bir bölme hatası bulunup bulunmadığı doğrulanamamaktadır; verilen alıntılar karar için yetersizdir."
+    "date": "2026-12-14",
+    "note": "Kaynak metinde «Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin» atfı net bir şekilde yer almaktadır; ancak hedef belgeye (yasa-2-1980) ait metin alıntıları verilmediği için 27A maddesinin gerçekte bulunup bulunmadığı veya bir bölme hatası olup olmadığı doğrulanamamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -4363,8 +4391,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Alıntılarda 10. maddenin resmî metinde var olup olmadığını veya belgenin madde yapısını doğrulayacak yeterli metin parçası bulunmamaktadır («bu Tüzüğün 10 'uncu maddesinde»)."
+    "date": "2026-12-14",
+    "note": "Metinde «bu Tüzüğün 10 'uncu maddesinde» ifadesiyle atıf yapılmıştır. Ancak verilen alıntı yalnızca 2. ve 3. maddeleri kapsadığı için 10. maddenin belgenin devamında yer alıp almadığı sunulan kesitlerden tespit edilememektedir."
    }
   ],
   "verdict": "belirsiz"
@@ -4404,8 +4432,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî metinde dayanak yasa «BAKANLIKLAR.iN KURULUŞ İLKELERİ YASASI (57/ 1977...)» olarak açıkça belirtilmiştir ve 57/1977 sayılı ana yasa katalogda mevcuttur. Aracın dayanağı tespit edememesi çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Tüzüğün dayanak yasası resmî metin başlığında «BAKANLIKLAR.iN KURULUŞ İLKELERİ YASASI (...) Madde 4 Altında Tüzük» ifadesiyle açıkça belirtilmiştir. Araç dayanağı eşleştiremediği için çıkarıcı hatası oluşmuştur."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4516,8 +4544,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Tüzüğün dayanak yasası resmî metin başlığında «DiJiTAL DONUSUM VE ELEKTRONiK DEVLET KURUMU YASASI (76/2023 Say1h Yasa)» olarak açıkça yer almakta ve 76/2023 sayılı Yasa katalogda bulunmaktadır. Aracın bunu tespit edememesi çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Resmî metnin girişinde dayanak yasa «DiJiTAL DONUSUM VE ELEKTRONiK DEVLET KURUMU YASASI (76/2023 Say1h Yasa) Madde 43'lincii Altmda Yapilan Tliziik» olarak açıkça belirtilmiştir. Aracın dayanak yasayı bulamaması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4659,14 +4687,14 @@
     "note": "Resmî başlıkta dayanak açık: «AVUKATLAR YASASI (Fasıl 2, 42/1961, …) Baro Konseyi, Avukatlar Yasasının 24'üncü maddesi»; Fasıl 2 külliyatta var (yasa-fasil-2), eşleştirilememiş."
    },
    {
-    "verdict": "kulliyat_eksik",
+    "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî metinde dayanak yasa «AVUKATLAR YASASI (Fası l 2...» olarak açıkça belirtilmiştir. Ancak ilgili yasa (Fasıl 2 / 42/1961 vb.) veritabanı/API kataloğunda yer almadığı için dayanak eşleştirilememiştir; bu durum külliyat eksikliğinden kaynaklanmaktadır."
+    "date": "2026-12-11",
+    "note": "Resmî metinde dayanak yasa «AVUKATLAR YASASI (Fası l 2,42/ 1961...)» ve «Avukatlar Yasasınııı 24'üncü maddesinin verdiği yetkiyi kullanarak» şeklinde açıkça belirtilmiştir. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
    }
   ],
-  "verdict": "anlasmazlik"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "91c6fbdc025a",
@@ -4774,8 +4802,8 @@
     "verdict": "ocr_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî belgenin başındaki metin ciddi font kodlaması/OCR bozukluğu içermekte («1301 6D\\Õ $5$ù7,50$»), metin düzgün okunamadığı için dayanak yasa tespiti yapılamamaktadır."
+    "date": "2026-12-11",
+    "note": "Resmî metnin başında yer alan karakterler «1301 6D\\Õ       $5$ù7,50$  *(/øù7ø50(» şeklinde font kodlaması ve OCR hatası içerdiği için sağlıklı değerlendirme yapılamamaktadır."
    }
   ],
   "verdict": "ocr_hatasi"
@@ -4866,14 +4894,14 @@
     "note": "Resmî başlıkta dayanak açık: «YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI … 5'inci, 8'inci ve 21'inci Maddeler Altında Tüzük»; numarasız, adla eşleştirilememiş."
    },
    {
-    "verdict": "kulliyat_eksik",
+    "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Dayanak yasa metinde «YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI» olarak açıkça belirtilmiştir. Ancak ilgili yasa (19/2016, 2/2018) katalogda yer almadığı için sorun külliyat eksikliğidir."
+    "date": "2026-12-11",
+    "note": "Tüzüğün dayanağı metnin başında «YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI» olarak açıkça belirtilmiştir. Aracın dayanak yasayı tespit edememiş olması çıkarıcı hatasıdır."
    }
   ],
-  "verdict": "anlasmazlik"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "1f67a29bb3e8",
@@ -4918,8 +4946,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf «Su Ürünleri Yasası'nın 32A maddesinin» şeklinde yapılmıştır ancak verilen alıntılarda 27/2000 sayılı Yasa metninden kesit bulunmadığından 32A maddesinin gerçekte var olup olmadığı veya araç hatası olup olmadığı doğrulanamamaktadır."
+    "date": "2026-12-14",
+    "note": "Hedef belge olan 27/2000 sayılı Yasa metninden alıntı sunulmadığı için 32A maddesinin resmî metinde bulunup bulunmadığı doğrulanamamaktadır. «Su 52/2020 Ürünleri Yasası'nın 32A maddesinin» atfına ilişkin sunulan alıntılar karar vermek için yetersizdir."
    }
   ],
   "verdict": "belirsiz"
@@ -4959,8 +4987,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Tüzüğün dayanağı resmî başlıkta «BELEDiYELER Y ASASI (51 /1995... Say,h Yasalar) Madde 89 ve 133 Altmda Yap,lan Tiiziik» şeklinde açıkça belirtilmiştir ve 51/1995 sayılı Yasa katalogda mevcuttur. Aracın dayanağı tespit edememesi çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Tüzüğün dayanak yasası olan Belediyeler Yasası metnin başlığında ve giriş kısmında «BELEDiYELER Y ASASI (51 /1995... Madde 89 ve 133 Altmda Yap,lan Tiiziik» ifadesiyle açıkça belirtilmiştir."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5079,11 +5107,11 @@
     "note": "Resmî başlıkta dayanak açık: «GENEL MUHASEBE YASASI (17/1999 Sayılı Yasa) Madde 20 Altında Yapılan Tüzük»; 17/1999 API kataloğunda yok."
    },
    {
-    "verdict": "kulliyat_eksik",
+    "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Tüzüğün dayanak aldığı Genel Muhasebe Yasası (17/1999 Sayılı Yasa) metin başlığında «GENEL MUHASEBE YASASI (17/1999 Sayılı Yasa) Madde 20 Altında Yapılan Tüzük» ifadesiyle açıkça belirtilmiştir. Ancak bu yasa katalogda yer almamaktadır."
+    "date": "2026-12-11",
+    "note": "Resmî metnin başında tüzüğün dayanağı «GENEL MUHASEBE YASASI (17/1999 Sayılı Yasa) Madde 20 Altında Yapılan Tüzük» şeklinde açıkça yazmaktadır. Aracın dayanak yasayı eşleştirememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "anlasmazlik"
@@ -5274,8 +5302,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef Yasa (41/2012) metninde 15. madde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin (1)'inci fıkrasının (A) bendi uyarınca» şeklinde mevcut olup araç maddeyi bölüp tespit edememiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın 15. maddesi hedef belgede «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde mevcuttur. Aracın maddeyi bölememesinden kaynaklanan yanlış bir bulgudur."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -5323,8 +5351,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef belgede (yasa-41-2012) 15. madde «Madde 15. Eradikasyon Kapsamında İtlaf ve İmha Edilenlerin Finansmanı» başlığı ve «15. (1) Bakanlık...» metniyle açıkça mevcuttur. Aracın maddeyi ayıramamasından kaynaklı yanlış bulgu üretilmiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın (41/2012) 15'inci maddesi hedef belgede «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde mevcuttur. Aracın hedef maddeyi ayıramadığı görülmektedir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -5405,8 +5433,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Alıntılarda Tüzüğün toplam madde sayısı veya 30. maddenin varlığına dair yeterli bilgi bulunmadığından «Bu Tüzüğün 30'uncu maddesinin» atfının gerçek bir hata mı yoksa araç hatası mı olduğu belirlenememektedir."
+    "date": "2026-12-14",
+    "note": "Sunulan alıntılarda Tüzüğün toplam madde sayısı veya 30'uncu maddenin bulunup bulunmadığı doğrulanamadığından verilen metin parçaları karar vermek için yetersizdir."
    }
   ],
   "verdict": "belirsiz"
@@ -5454,8 +5482,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef Yasa-41-2012'nin resmî metninde 15'inci madde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde mevcuttur; ancak araç maddeyi ayrıştıramadığı için atıf çözülememiştir."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın 15'inci maddesi resmî metinde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin» başlığı altında yer almaktadır; ancak araç maddeyi ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -5503,8 +5531,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef Yasanın 15'inci maddesi resmî metinde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin (1)'inci fıkrasının (A) bendi uyarınca» şeklinde yer almaktadır; araç maddeyi ayıramamıştır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan Hayvan Sağlığı Yasası'nın 15'inci maddesi resmî metinde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde mevcut olmasına rağmen çıkarıcı araç maddeyi ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -5579,8 +5607,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef Yasa (41/2012) metninde 15. madde «15. (1) Bakanlık bu Yasanın» ve «Madde 15. Eradikasyon Kapsamında İtlaf ve İmha Edilenlerin Finansmanı» şeklinde açıkça yer almaktadır; ancak denetim aracı bu maddeyi bölüp tespit edememiştir."
+    "date": "2026-12-14",
+    "note": "Hedef Hayvan Sağlığı Yasası'nda 15. madde «15. (1) Bakanlık bu Yasanın 13'üncü maddesinin...» şeklinde resmî metinde mevcuttur. Aracın hedef maddeyi bulamaması bölme hatasından kaynaklanmaktadır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -5701,8 +5729,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef belge olan «yasa-fasil-307» metninden alıntı verilmediği için, 3.A maddesinin bu yasada gerçekten bulunup bulunmadığı veya bir bölme hatası olup olmadığı verilen alıntılardan doğrulanamamaktadır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3.A maddesinin» ifadesine karşılık hedef belgeden (yasa-fasil-307) bir metin alıntısı verilmediği için 3A maddesinin mevcudiyeti doğrulanamamaktadır. Alıntılar karar vermek için yetersizdir."
    }
   ],
   "verdict": "belirsiz"
@@ -5742,8 +5770,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Tüzüğün dayanağı metinde «Avukatlar Yasasının 24 'üncü maddesi gereğince kendine Fasıl 2 verilen yetkiye istinaden» şeklinde açıkça yazmaktadır ve Fasıl 2 (Avukatlar Yasası) katalogda mevcuttur. Araç dayanağı tespit edememiştir."
+    "date": "2026-12-11",
+    "note": "Dayanak yasa metnin başında «Avukatlar Yasasının 24 'üncü maddesi gereğince kendine Fasıl 2 verilen yetkiye istinaden» ifadeleriyle açıkça belirtilmiştir. Aracın dayanağı tespit edememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5858,8 +5886,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 14. madde resmî metinde «... 14. (1) İdare tarafından hazırlanan şariname ve ekleri, jüri ön İlanı ...» şeklinde mevcuttur. Aracın maddeyi tespit edememesi bölme hatasından kaynaklanmaktadır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 14. madde resmî metin alıntılarında «14. (1) İdare tarafından hazırlanan şariname ve ekleri, jüri ön İlanı...» şeklinde bulunmaktadır. Hedef madde mevcut olduğundan araç bölme hatası yapmıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -5899,8 +5927,8 @@
     "verdict": "bolme_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf yapılan 14'üncü madde resmî metinde «14. (1) İdare tarafından hazırlanan şariname ve ekleri» şeklinde bulunmasına rağmen araç maddeyi ayıramamıştır."
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 14. madde resmî metin alıntılarında «14. (1) İdare tarafından hazırlanan şariname ve ekleri» şeklinde açıkça görülmektedir. Araç metni bölme/ayırma hatası nedeniyle hedef maddeyi bulamamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -5975,8 +6003,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef belge olan Fasıl 307'ye ait metin alıntısı verilmediği için 3A maddesinin gerçekten var olup olmadığı veya bir bölme hatası bulunup bulunmadığı tespit edilememektedir. «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin...» atfı için sunulan alıntılar yetersizdir."
+    "date": "2026-12-14",
+    "note": "Tüzük metninde «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin verdiği yetkiyi kullanarak» ifadesiyle atıf mevcuttur. Ancak hedef belgeye (yasa-fasil-307) ait metin alıntısı sunulmadığı için 3A maddesinin varlığı doğrulanamamakta ve kesin karar verilememektedir."
    }
   ],
   "verdict": "belirsiz"
@@ -6179,8 +6207,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Dayanak yasa resmî metin başlığında «BAKANLIKLARIN KURULU$ iLKELERi Y ASASI» (57/1977) olarak açıkça yer almaktadır ve 57/1977 sayılı Yasa katalogda bulunmaktadır. Aracın dayanağı eşleştirememesi çıkarıcı hatasıdır."
+    "date": "2026-12-11",
+    "note": "Resmî metnin başında dayanak yasa «BAKANLIKLARIN KURULU$ iLKELERi Y ASASI ... Madde 4 Altmda Tiiziik» şeklinde açıkça belirtilmiştir. Aracın dayanak yasayı tespit edememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -6228,8 +6256,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Hedef belge olan «yasa-fasil-307» metninden alıntı verilmediği için 3A maddesinin hedef belgede var olup olmadığı doğrulanamamaktadır. Verilen alıntılar karar için yetersizdir."
+    "date": "2026-12-14",
+    "note": "Hedef belge olan Fasıl 307'ye ait resmî metin alıntıları sunulmadığı için 3A maddesinin hedef belgede bulunup bulunmadığı veya bir bölme hatası olup olmadığı doğrulanamamaktadır."
    }
   ],
   "verdict": "belirsiz"
@@ -6313,6 +6341,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-11",
     "note": "1973 tarihli tüzük: «Anayasanın 188'inci maddesinin 3(b) fıkrası» 1960 Anayasası'nı gösterir (KKTC Anayasası 1985'te yapıldı); ad çözücü KKTC Anayasası'na bağlamış."
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-14",
+    "note": "1972 tarihli Nizamnamede geçen «Anayasanın 188'inci maddesinin 3(b) fıkrası» atfı 1960 Kıbrıs Cumhuriyeti Anayasası'na aittir. Araç bu atfı yanlışlıkla 1985 KKTC Anayasası ile eşleştirmiştir."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -6432,11 +6467,11 @@
     "note": "Resmî başlıkta dayanak açık: «FİNANSAL KİRALAMA YASASI (45/2007) Madde 17(2) altında Tüzük»; 45/2007 API kataloğunda yok."
    },
    {
-    "verdict": "kulliyat_eksik",
+    "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Tüzüğün dayanağı metinde «45/2007 sayılı “Finansal Kiralama Yasası”» olarak açıkça belirtilmiştir. Ancak bu yasa mevzuat kataloğunda bulunmadığından karar külliyat eksikliğidir."
+    "date": "2026-12-11",
+    "note": "Tüzüğün dayanak yasası resmî metnin başında açıkça «45/2007 sayılı “Finansal Kiralama Yasası”nın 17(2) maddesi tahtında» şeklinde belirtilmiştir. Aracın bunu tespit edememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "anlasmazlik"
@@ -6559,8 +6594,8 @@
     "verdict": "belirsiz",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Alıntılanan metinlerde dayanak gösterilen Fasıl 307 sayılı Yasa'nın içeriğine ilişkin herhangi bir alıntı bulunmadığı için «...3A maddesinin verdiği yetkiyi kullanarak...» atfının resmî metinde karşılığının bulunup bulunmadığı doğrulanamamaktadır."
+    "date": "2026-12-14",
+    "note": "Hedef yasa olan Fasıl 307'ye ilişkin metin alıntısı sunulmadığı için 3A maddesinin varlığı veya bölme hatası olup olmadığı doğrulanamamaktadır. «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin» atfı için sunulan alıntılar karar vermeye yetersizdir."
    }
   ],
   "verdict": "belirsiz"
@@ -6603,6 +6638,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-14",
     "note": "Atıf resmî metinde var: «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca». Fasıl 114'ün resmî birleştirilmiş metninde 40A başlığı bulunamadı (40'tan 41'e geçiyor). Madde kaldırılmış ya da birleştirilmiş metne işlenmemiş olabilir; değişiklik yasalarına bakılmadan karar verilemez."
+   },
+   {
+    "verdict": "belirsiz",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-14",
+    "note": "Hedef belge olan Fasıl 114'ten (yasa-fasil-114) 40A maddesinin varlığına veya yokluğuna ilişkin hiçbir alıntı sunulmadığı için alıntılar karar vermek için yetersizdir."
    }
   ],
   "verdict": "belirsiz"
@@ -6639,14 +6681,14 @@
     "note": "Resmî başlıkta dayanak açık: «4/2009 Sayılı Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonu Kararnamesi'nin 6 ncı maddesi»; dayanak bir kararname ve külliyatta yok."
    },
    {
-    "verdict": "kulliyat_eksik",
+    "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Tüzüğün dayanağı metin girişinde «4/2009 Sayılı Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonu Kararnamesi'nin 6 ncı maddesinin kendisine vermiş olduğu yelkiye dayanarak» ifadesiyle açıkça belirtilmiştir. Ancak 4/2009 sayılı mevzuat API kataloğunda yer almamaktadır."
+    "date": "2026-12-11",
+    "note": "Resmî metnin giriş kısmında dayanak «4/2009 Sayılı Tasarruf o Mevduatı (...) Fonu Karamamesi'nin 6 ncı maddesinin kendisine vermiş olduğu yelkiye dayanarak» ifadesiyle açıkça belirtilmiş olup aracın tüzük dayanağını tespit edememesi çıkarıcı hatasıdır."
    }
   ],
-  "verdict": "kulliyat_eksik"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "0030b88ae44b",
@@ -6807,6 +6849,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-14",
     "note": "Resmî metinde «Yetişmiş Uçuculara … 86. Güvenlik Kuvvetlerindeki yetişmiş uçucular …» maddesi var. Bölücü ayırmamış."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-14",
+    "note": "Resmî metin alıntılarında «86. Güvenlik Kuvvetlerindeki yetişmiş uçucular…» ifadesiyle 86'ncı maddenin mevcut olduğu görülmektedir. Aracın belgeyi maddelerine doğru şekilde ayıramamasından kaynaklanan bir bölme hatası mevcuttur."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -6936,6 +6985,13 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-14",
     "note": "Resmî metinde «Uyulacak 6- Yarı Bağımsız Hayata Geçiş Evine yerleştirilen kişi …» var: '6-' biçimli madde başı bölünmemiş."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "agent": "gemini",
+    "model": "gemini-3.5-flash",
+    "date": "2026-12-14",
+    "note": "Atıf yapılan 6. madde resmî metinde «6- Yarı Bağımsız Hayata Geçiş Evine yerleştirilen kişi;» başlığıyla mevcuttur. Aracın bu maddeyi ayıramayarak internal_beyond bulgusu üretmesi bölme hatasıdır."
    }
   ],
   "verdict": "bolme_hatasi"
