@@ -28,6 +28,14 @@ hatası mı olduğunu ölçmek için (PRD FR-6).
 | `kulliyat_eksik` | Atıf yapılan yasa API kataloğunda yok (yürürlükten kalkmış ya da veri eksik); metin hatası değil |
 | `belirsiz` | Kaynakla karar verilemiyor |
 
+`bolme_hatasi` kararına isteğe bağlı `cause` alanı eklenebilir; düzeltmenin hangi
+adımda yapılacağını ayırır ve `results/precision.json`'da `causes` altında sayılır:
+
+| `cause` | Anlamı | Düzeltilecek yer |
+|---|---|---|
+| `metin_eksik` | Madde resmî metinde var, çıkarılmış metinde hiç yok | API metin çıkarma |
+| `bolunmemis` | Madde çıkarılmış metinde var, ayrı madde yapılmamış | API madde bölücü |
+
 3. Farklı model ailesinden ikinci bir ajan aynı kuyruğu **diğerinin kararlarını
    görmeden** işler. Kanıt için Actions › **evidence** (resmî dosyaları okur,
    `evidence` dalına yazar), Gemini ya da DeepSeek ile ikinci karar için Actions ›

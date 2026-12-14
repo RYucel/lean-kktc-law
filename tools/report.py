@@ -202,6 +202,12 @@ def citation_index(scope, by_id, faults) -> tuple[dict, dict]:
 
 # ---------------------------------------------------------------- kararlar
 
+# Kararın alt nedeni (isteğe bağlı). bolme_hatasi'nde işi kimin kapatacağını ayırır:
+# metin_eksik = madde metni çıkarılmış metinde hiç yok (metin çıkarma);
+# bolunmemis  = madde metinde var ama ayrı madde olarak bölünmemiş (bölücü).
+CAUSES = {"bolme_hatasi": ("metin_eksik", "bolunmemis")}
+
+
 def load_verdicts(folder: Path) -> dict[str, list[dict]]:
     out: dict[str, list[dict]] = defaultdict(list)
     if not folder.exists():
@@ -214,6 +220,8 @@ def load_verdicts(folder: Path) -> dict[str, list[dict]]:
             v = json.loads(line)
             if v.get("verdict") not in VERDICTS:
                 raise SystemExit(f"{path}:{n}: geçersiz karar {v.get('verdict')!r}; şunlardan biri olmalı: {', '.join(VERDICTS)}")
+            if v.get("cause") is not None and (v["verdict"] not in CAUSES or v["cause"] not in CAUSES[v["verdict"]]):
+                raise SystemExit(f"{path}:{n}: geçersiz neden {v.get('cause')!r} ({v['verdict']})")
             v["file"] = path.name
             out[v["fault_id"]].append(v)
     return out
@@ -227,7 +235,7 @@ def attach_verdicts(faults: list[dict], verdicts: dict[str, list[dict]]) -> None
         for v in vs:
             latest[(v.get("agent"), v.get("model"))] = v
         vs = list(latest.values())
-        f["verdicts"] = [{k: v.get(k) for k in ("verdict", "agent", "model", "date", "note")} for v in vs]
+        f["verdicts"] = [{k: v.get(k) for k in ("verdict", "cause", "agent", "model", "date", "note")} for v in vs]
         kinds = {v["verdict"] for v in vs if v["verdict"] != "belirsiz"}
         f["verdict"] = None if not vs else (kinds.pop() if len(kinds) == 1 else ("belirsiz" if not kinds else "anlasmazlik"))
 
@@ -252,8 +260,19 @@ def precision(faults: list[dict]) -> dict:
             "precision_high": round((c["gercek_hata"] + c["belirsiz"]) / n, 3) if n else None,
             "precision": round(c["gercek_hata"] / decided, 3) if decided and not c["belirsiz"] else None,
             "cross_model": cross_model(fs),
+            "causes": causes(judged),
         }
     return out
+
+
+def causes(fs: list[dict]) -> dict:
+    """Son kararın alt nedenleri: {'bolme_hatasi': {'metin_eksik': n, 'bolunmemis': m, None: k}}."""
+    out: dict[str, Counter] = defaultdict(Counter)
+    for f in fs:
+        if f["verdict"] in CAUSES:
+            cs = {v.get("cause") for v in f.get("verdicts") or [] if v["verdict"] == f["verdict"] and v.get("cause")}
+            out[f["verdict"]][cs.pop() if len(cs) == 1 else ("belirsiz" if cs else "yok")] += 1
+    return {k: dict(sorted(c.items())) for k, c in out.items()}
 
 
 def model_family(model: str | None) -> str | None:
