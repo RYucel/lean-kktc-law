@@ -42,27 +42,56 @@ CACHE = Path(tempfile.gettempdir()) / "kktc-evidence"
 _contexts: dict[str, ssl.SSLContext] = {}
 
 
+def _cert_aia(pem: str) -> str | None:
+    out = subprocess.run(["openssl", "x509", "-noout", "-ext", "authorityInfoAccess"], input=pem,
+                         capture_output=True, text=True, check=False).stdout
+    u = re.search(r"CA Issuers - URI:(\S+)", out)
+    return u.group(1) if u else None
+
+
+def _to_pem(data: bytes) -> str:
+    if b"BEGIN CERTIFICATE" in data:
+        return data.decode(errors="replace")
+    for form in ("DER",):
+        pem = subprocess.run(["openssl", "x509", "-inform", form], input=data, capture_output=True, check=False).stdout
+        if b"BEGIN CERTIFICATE" in pem:
+            return pem.decode()
+    # PKCS#7 (.p7c) paketi
+    pem = subprocess.run(["openssl", "pkcs7", "-inform", "DER", "-print_certs"], input=data, capture_output=True, check=False).stdout
+    return pem.decode() if b"BEGIN CERTIFICATE" in pem else ""
+
+
 def _aia_context(host: str) -> ssl.SSLContext | None:
     """Sunucu ara sertifikasını göndermiyorsa (mevzuat.gov.ct.tr) tarayıcıların yaptığını
-    yapar: sunucu sertifikasındaki AIA 'CA Issuers' adresinden ara sertifikayı indirir ve
-    sistem güven listesine ekler. Doğrulama kapanmaz; zincir tamamlanır."""
-    leaf = run(["openssl", "s_client", "-connect", f"{host}:443", "-servername", host], timeout=60, stdin="")
-    m = re.search(r"-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----", leaf, re.S)
-    if not m:
+    yapar: sertifikadaki AIA 'CA Issuers' adresinden vereni indirir; o da sistemde güvenilir
+    bir köke bağlanmıyorsa onun AIA'sını izler (en çok 4 düzey). İndirilenler yalnızca ara
+    sertifika olarak eklenir; doğrulama kapanmaz, köke yine sistem güven listesi karar verir."""
+    leaf = run(["openssl", "s_client", "-connect", f"{host}:443", "-servername", host, "-showcerts"], timeout=60, stdin="")
+    certs = re.findall(r"-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----", leaf, re.S)
+    if not certs:
+        print(f"AIA: {host} sertifikası alınamadı", flush=True)
         return None
-    aia = subprocess.run(["openssl", "x509", "-noout", "-ext", "authorityInfoAccess"], input=m.group(0),
-                         capture_output=True, text=True, check=False).stdout
-    u = re.search(r"CA Issuers - URI:(\S+)", aia)
-    if not u:
-        return None
-    der = urllib.request.urlopen(urllib.request.Request(u.group(1), headers={"User-Agent": UA}), timeout=60).read()
-    pem = subprocess.run(["openssl", "x509", "-inform", "DER" if not der.startswith(b"-----") else "PEM"], input=der,
-                         capture_output=True, check=False).stdout.decode()
-    if "BEGIN CERTIFICATE" not in pem:
-        return None
-    ctx = ssl.create_default_context()
-    ctx.load_verify_locations(cadata=pem)
-    return ctx
+    chain: list[str] = []
+    cur = certs[-1]
+    for _ in range(4):
+        url = _cert_aia(cur)
+        if not url:
+            break
+        pem = _to_pem(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60).read())
+        if not pem:
+            break
+        chain.append(pem)
+        cur = re.findall(r"-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----", pem, re.S)[0]
+        ctx = ssl.create_default_context()
+        ctx.load_verify_locations(cadata="\n".join(chain))
+        try:
+            with ctx.wrap_socket(__import__("socket").create_connection((host, 443), timeout=30), server_hostname=host):
+                print(f"AIA: {host} zinciri {len(chain)} ara sertifikayla tamamlandı", flush=True)
+                return ctx
+        except ssl.SSLCertVerificationError:
+            continue
+    print(f"AIA: {host} zinciri tamamlanamadı ({len(chain)} ara sertifika)", flush=True)
+    return None
 
 
 def fetch(url: str) -> bytes:
