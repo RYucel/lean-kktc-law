@@ -21,6 +21,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -29,6 +30,9 @@ PROVIDERS = {
     "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "GEMINI_API_KEY",
                "gemini-3.5-flash", 7.0),  # ücretsiz katmanın dakikalık sınırı için
     "deepseek": ("https://api.deepseek.com/chat/completions", "DEEPSEEK_API_KEY", "deepseek-v4-pro", 0.0),
+    # build.nvidia.com ücretsiz uç (OpenAI uyumlu); modeli --model ile değiştirilebilir
+    "nvidia": ("https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY",
+               "moonshotai/kimi-k3.1-pro", 2.0),
 }
 VERDICTS = ("gercek_hata", "cikarici_hatasi", "bolme_hatasi", "ocr_hatasi", "kulliyat_eksik", "belirsiz")
 
@@ -138,24 +142,43 @@ def prompt(q: dict, ev: dict, catalog: dict[str, str] | None = None) -> str:
     return "\n".join(parts)
 
 
+def _parse(content: str) -> dict:
+    """Yanıttaki JSON nesnesi; bazı modeller ```json çiti ya da <think> bloğu ekler."""
+    content = re.sub(r"<think>.*?</think>", "", content or "", flags=re.S)
+    try:
+        return json.loads(content)
+    except json.JSONDecodeError:
+        m = re.search(r"\{.*\}", content, re.S)
+        if not m:
+            raise
+        return json.loads(m.group(0))
+
+
 def ask(url: str, model: str, key: str, user: str) -> dict:
-    body = json.dumps({
+    payload = {
         "model": model,
         "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
         "response_format": {"type": "json_object"},
         "temperature": 0,
         "max_tokens": 8000,  # düşünme kipi varsayılan; akıl yürütme de bu sınıra dahil
-    }).encode()
-    req = urllib.request.Request(url, data=body, headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+    }
     last = None
     for i in range(4):
+        req = urllib.request.Request(url, data=json.dumps(payload).encode(),
+                                     headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=300) as r:
                 data = json.loads(r.read())
-            out = json.loads(data["choices"][0]["message"]["content"])
+            out = _parse(data["choices"][0]["message"]["content"])
             if out.get("verdict") not in VERDICTS:
                 raise ValueError(f"geçersiz karar: {out.get('verdict')}")
             return {"verdict": out["verdict"], "note": str(out.get("note", ""))[:400], "usage": data.get("usage", {})}
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code == 400 and "response_format" in payload:
+                payload.pop("response_format")  # JSON kipini desteklemeyen uç: istemdeki biçim yeter
+                continue
+            time.sleep(20 * (i + 1))
         except Exception as e:  # noqa: BLE001 - ağ/biçim hatası (429 dahil) yeniden denenir
             last = e
             time.sleep(20 * (i + 1))

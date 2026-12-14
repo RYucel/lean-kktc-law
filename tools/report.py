@@ -296,7 +296,7 @@ def causes(fs: list[dict]) -> dict:
 def model_family(model: str | None) -> str | None:
     """Kural tabanlı ön karar ('tools/triage.py@…') model sayılmaz."""
     m = (model or "").lower()
-    for fam in ("claude", "deepseek", "gpt", "gemini", "qwen", "llama", "mistral"):
+    for fam in ("claude", "deepseek", "gpt", "gemini", "qwen", "llama", "mistral", "kimi", "glm", "minimax", "nemotron", "step", "inkling"):
         if m.startswith(fam) or f"/{fam}" in m:
             return fam
     return None

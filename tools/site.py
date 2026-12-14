@@ -79,7 +79,7 @@ Promise.all(["counts","precision","source","faults"].map(n => fetch(`results/${n
     sel.insertAdjacentHTML("beforeend", `<option>${code}</option>`);
   }
   const LABEL = {gercek_hata:"gerçek hata", cikarici_hatasi:"çıkarıcı hatası", bolme_hatasi:"bölme hatası", ocr_hatasi:"OCR hatası", kulliyat_eksik:"külliyat eksik", belirsiz:"belirsiz", anlasmazlik:"modeller anlaşamadı"};
-  const MODEL = m => /^claude/.test(m) ? "Claude" : /^gemini/.test(m) ? "Gemini" : /^deepseek/.test(m) ? "DeepSeek" : null;
+  const MODEL = m => !m || /triage/.test(m) ? null : /^claude/.test(m) ? "Claude" : /^gemini/.test(m) ? "Gemini" : /^deepseek/.test(m) ? "DeepSeek" : /kimi/.test(m) ? "Kimi" : m.split("/").pop();
   const real = faults.filter(f => f.verdict === "gercek_hata");
   document.getElementById("real").innerHTML = real.length ? real.map(f => `<div class="real">
     <a href="${esc(f.source_url)}"><b>${esc(f.title)}</b></a> <code class="mut">${esc(f.doc)} · ${esc(f.site)} → ${esc(f.target || "dayanak")}</code>
