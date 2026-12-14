@@ -5,7 +5,7 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `408a7a02c27b5de2…`, API derlemesi 2026-12-14T06:20:17Z
-- Generator: `8f5393725e`, 61 shard
+- Generator: `e08220c82e`, 61 shard
 - Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53454, iç atıf: 5265, dış atıf: 347, dayanak atfı: 812
 - Maddelere bölünemeyen belge: 255; atlanan: metin_yok 236, mukerrer_belge 92
 
