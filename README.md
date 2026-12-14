@@ -3,8 +3,20 @@
 KKTC mevzuatının (Anayasa, yasalar, tüzükler) yapısal modeli, Lean 4'te. Her
 belge için madde listesi ve atıflar Lean değeri olarak üretilir; kırık atıf,
 mükerrer ya da geriye giden madde numarası, mülga maddeye atıf ve dayanak
-yasası bulunamayan tüzük gibi bulgular Lean çekirdeğinde `by decide` ile
-kanıtlanmış teoremler olarak yayımlanır.
+yasası bulunamayan tüzük gibi **aday bulgular** Lean çekirdeğinde `by decide`
+ile denetlenir.
+
+**Lean'in kanıtladığı şey dardır:** "bu atıf, *bizim çıkardığımız* madde
+listesinde yok". Atfın ne anlama geldiğini, metnin hukuken doğru ya da yanlış
+olduğunu kanıtlamaz. Bir bulgu ancak resmî metne karşı doğrulanınca hata sayılır.
+
+**Ölçülen durum (14 Aralık 2026):** 178 aday bulgunun hepsi en az bir kez
+resmî PDF/DOC'a karşı (API'den bağımsız okunarak) incelendi. Doğrulanan gerçek
+metin hatası **5**; 66'sı bizim madde bölme hatamız, 38'i çıkarıcı hatamız, 12'si
+OCR, 50'si belirsiz, 7'sinde iki model ayrışıyor. Başlangıçtaki 587 adayın çoğu
+bizim hatamızdı; düzeltmeler [`CORRECTIONS.md`](CORRECTIONS.md)'de. Kararlar iki
+model ailesince bağımsız verilir (Claude ve Gemini; uyum 70 bulgunun 63'ünde).
+**Hiçbir bulgu hukukçu tarafından onaylanmadı.**
 
 - **Sonuçlar:** [`results/faults.md`](results/faults.md), makine okunur [`results/faults.json`](results/faults.json), site: GitHub Pages
 - **Girdi:** [kktc-mevzuat-api](https://github.com/RYucel/kktc-mevzuat-api) `lean-input` release'i (resmî kaynaklardan derlenmiş metinler)
@@ -50,7 +62,8 @@ yıl düzeyindedir; maddelerin gün gün sürümleri elimizde yok.
 [`l4/`](l4/) klasöründe Kamu Görevlileri Yasası'nın izin maddeleri (m.106, 108, 109)
 [L4](https://legalese.com/l4) ile çalıştırılabilir kural olarak yazıldı. Lean iskeleti denetler,
 L4 maddenin ne söylediğini hesaplar. Kodlama sırasında m.106(2)'de tam iki yıllık hizmetin
-düzenlenmediği görüldü; ayrıntı [`l4/README.md`](l4/README.md)'de.
+düzenlenmediği görüldü; ayrıntı [`l4/README.md`](l4/README.md)'de. Bu bizim
+okumamızdır; **hukukçu onayı bekliyor**.
 
 Kurallar Google Cloud Run'da salt okunur bir API ve MCP sunucusu olarak çalışıyor
 ([`deploy/`](deploy/)):
