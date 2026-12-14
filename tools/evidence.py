@@ -210,7 +210,8 @@ def heading_hits(text: str, article: str, limit: int = 6) -> list[str]:
         return []
     n, suf = m.group(1), m.group(2)
     suf_re = rf"[ \t]*{suf}" if suf else ""
-    pat = re.compile(rf"(?:(?<=\s)|^)(?:Madde|MADDE)?[ \t]*{n}{suf_re}[ \t]*[.\-–:)](?![\d])", re.M)
+    # '59.', '59 A.', '67 A (1)' (noktasız, hemen ardından fıkra numarası)
+    pat = re.compile(rf"(?:(?<=\s)|^)(?:Madde|MADDE)?[ \t]*{n}{suf_re}(?:[ \t]*[.\-–:)](?![\d])|\s+(?=\(1\)))", re.M)
     t = norm(text)
     out = []
     for h in pat.finditer(t):
