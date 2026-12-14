@@ -3,7 +3,7 @@
  "input_file": "lean-input.db.gz",
  "api_built_at": "2026-12-14T06:20:17Z",
  "api_commit": "c00318a88e950f75fec4171968590bb3eb620ab4",
- "generator_commit": "5f97130248b8c1aa389f7ae164252c4479296dbc",
+ "generator_commit": "c8da56613b34d5b001af2de58652be49380bfb93",
  "types": [
   "anayasa",
   "yasa",

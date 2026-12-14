@@ -75,9 +75,9 @@
   "faults": 54,
   "judged": 54,
   "verdicts": {
-   "anlasmazlik": 5,
+   "anlasmazlik": 6,
    "belirsiz": 2,
-   "cikarici_hatasi": 37,
+   "cikarici_hatasi": 36,
    "gercek_hata": 1,
    "ocr_hatasi": 9
   },
@@ -86,8 +86,8 @@
   "precision": null,
   "cross_model": {
    "both": 23,
-   "agree": 19,
-   "agreement": 0.826
+   "agree": 17,
+   "agreement": 0.739
   }
  }
 }
