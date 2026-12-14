@@ -3115,8 +3115,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metnin başında dayanak yasa «KAMU GdREVLtLBJU Y ASASI ... Karnu Gorevlileri Yasas1'mn 131. mad.cl . r 2). f ikrasmm verdigi yetkiye dayanarak» ifadesiyle açıkça belirtilmiştir. Aracın dayanak yasayı bulamaması çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanağı başlıkta «KAMU GdREVLtLBJU Y ASASI (7 I 1919 Sayih Yasa) Madde 131 (2) tahtmda TtizUk Bakanlar Kurulu, Karnu Gorevlileri Yasas1'mn 131. mad.cl . r 2). f ikrasmm verdigi yetkiye dayanarak» şeklinde açıkça belirtilmiştir. Aracın dayanak yasayı tespit edememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -3183,8 +3183,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Belge yeni bir tüzük değil, «Madde 20 Altıoda Bildiı-i Kıbrı Türk Eczacılar Birliği Yönetim Kurulu» tarafından yayımlanan bir bildiridir. Aracın belgeyi tüzük kabul edip dayanak yasa araması çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Metin bir tüzük olmayıp, Kıbrıs Türk Eczacılar Birliği Yönetim Kurulu'nun Tüzük maddesine dayanarak yayımladığı «...düzenleyen aşağıdaki bildiriyi yapar» ifadesinden görüleceği üzere bir bildiridir. Aracın belgeyi tüzük sanarak dayanak araması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -3588,11 +3588,11 @@
     "note": "Resmî başlıkta dayanak açık: «FAKTORİNG YASASI (52/2007 Sayılı Yasa) Madde 7 (2) ve 17 Altında Yapılan Tüzük»; 52/2007 API kataloğunda yok."
    },
    {
-    "verdict": "cikarici_hatasi",
+    "verdict": "kulliyat_eksik",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Tüzüğün dayanağı olan Yasa, resmî metnin başında «FAKTORİNG YASASI (52/2007 Sayılı Yasa) Madde 7 (2) ve 17 Altında Yapılan Tüzük» ifadesiyle açıkça belirtilmiştir. Otomatik denetim aracı dayanak yasayı tespit edememiştir."
+    "date": "2026-12-14",
+    "note": "Dayanak yasa resmî metin başlığında «FAKTORİNG YASASI (52/2007 Sayılı Yasa)» olarak açıkça belirtilmiştir. Ancak 52/2007 sayılı Yasa katalogda yer almadığı için dayanak eşleşmemiştir, bu durum bir külliyat eksikliğidir."
    }
   ],
   "verdict": "anlasmazlik"
@@ -3632,8 +3632,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metinde dayanak yasa «DOĞUM VE ÖLÜMLERİN KAYDI İLE İLGİLİ KANUNLARI TADİL EDEN VE BİRLEŞTİREN KANUN (...) Madde 43 A ve 45 Altında Yapılan Tüzük» ifadesiyle açıkça belirtilmiştir. Aracın bunu tespit edememiş olması çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanağı başlıkta «DOĞUM VE ÖLÜMLERİN KAYDI İLE İLGİLİ KANUNLARI TADİL EDEN VE BİRLEŞTİREN KANUN (2/1975...» olarak açıkça belirtilmiş ve 2/1975 sayılı Yasa katalogda mevcuttur. Aracın dayanak yasayı eşleştirememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -3802,8 +3802,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metnin başında dayanak yasa açıkça yer almaktadır: «Tarımsal İlaçlar Yasasının (64/1987, 28/1989 ve 82/2007 Sayılı Yasalar) 39. Maddenin L fıkrası Altında Tüzük». Otomatik araç dayanağı tespit edememiştir."
+    "date": "2026-12-14",
+    "note": "Resmî metnin başında dayanak yasa «Tarımsal İlaçlar Yasasının (64/1987...» şeklinde açıkça belirtilmiştir ve 64/1987 sayılı yasa katalogda mevcuttur. Aracın dayanağı tespit edemeyip parent_missing uyarısı vermesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4085,8 +4085,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Metin yeni bir tüzük değil, «ECZACILlK VE ZEHİRLER TÜZÜĞÜ ... Madde 20 Altında Bildiri» başlığından anlaşılacağı üzere Tüzük maddesi uyarınca yayımlanmış bir bildiridir. Belge tüzük olmadığı halde araç tüzük muamelesi yapıp dayanak yasa aradığı için çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Metin bir tüzük olmayıp «ECZACILlK VE ZEHİRLER TÜZÜĞÜ (1946, CİLT U Sayfa 378) Madde 20 Altında Bildiri» başlıklı bir bildiridir. Aracın tüzük olmayan belge için dayanak yasa araması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4235,8 +4235,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Tüzüğün dayanağı metnin başında «Fasıl 2 Avukatlar Yasası'nın 14 A maddesinin verdiği yetkiyi kullanarak aşağıdaki Tüzüğü yapar.» ifadesiyle açıkça belirtilmiştir. Araç dayanak yasayı tespit edememiştir."
+    "date": "2026-12-14",
+    "note": "Resmî metinde dayanak yasa «Fasıl 2 Avukatlar Yasası'nın 14 A maddesinin verdiği yetkiyi kullanarak aşağıdaki Tüzüğü yapar» şeklinde açıkça belirtilmiştir ve Fasıl 2 katalogda mevcuttur. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4276,8 +4276,8 @@
     "verdict": "ocr_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metin alıntısı «983 Sayı : 413 -, %b' # \\ b- ' ' b b b'.T_E_b...» şeklinde okunamayacak derecede ciddi OCR ve font kodlama hatası içerdiğinden değerlendirme yapılamamaktadır."
+    "date": "2026-12-14",
+    "note": "Resmî metin okunamayacak kadar bozuk ve font kodlama/OCR hatası içeriyor («983 Sayı : 413 -, %b' # \\ b- ' ' b b b'.T_E_b-...»), bu nedenle karar verilemiyor."
    }
   ],
   "verdict": "ocr_hatasi"
@@ -4475,8 +4475,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Tüzüğün dayanak yasası resmî metin başlığında «BAKANLIKLAR.iN KURULUŞ İLKELERİ YASASI (...) Madde 4 Altında Tüzük» ifadesiyle açıkça belirtilmiştir. Araç dayanağı eşleştiremediği için çıkarıcı hatası oluşmuştur."
+    "date": "2026-12-14",
+    "note": "Resmî metinde dayanak yasa «BAKANLIKLAR.iN KURULUŞ İLKELERİ YASASI (57/ 1977...)» olarak açıkça belirtilmiştir ve 57/1977 sayılı ana yasa katalogda mevcuttur. Aracın dayanağı tespit edememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4587,8 +4587,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metnin girişinde dayanak yasa «DiJiTAL DONUSUM VE ELEKTRONiK DEVLET KURUMU YASASI (76/2023 Say1h Yasa) Madde 43'lincii Altmda Yapilan Tliziik» olarak açıkça belirtilmiştir. Aracın dayanak yasayı bulamaması çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanak yasası resmî metin başlığında «DiJiTAL DONUSUM VE ELEKTRONiK DEVLET KURUMU YASASI (76/2023 Say1h Yasa)» olarak açıkça yer almakta ve 76/2023 sayılı Yasa katalogda bulunmaktadır. Aracın bunu tespit edememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -4730,14 +4730,14 @@
     "note": "Resmî başlıkta dayanak açık: «AVUKATLAR YASASI (Fasıl 2, 42/1961, …) Baro Konseyi, Avukatlar Yasasının 24'üncü maddesi»; Fasıl 2 külliyatta var (yasa-fasil-2), eşleştirilememiş."
    },
    {
-    "verdict": "cikarici_hatasi",
+    "verdict": "kulliyat_eksik",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metinde dayanak yasa «AVUKATLAR YASASI (Fası l 2,42/ 1961...)» ve «Avukatlar Yasasınııı 24'üncü maddesinin verdiği yetkiyi kullanarak» şeklinde açıkça belirtilmiştir. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Resmî metinde dayanak yasa «AVUKATLAR YASASI (Fası l 2...» olarak açıkça belirtilmiştir. Ancak ilgili yasa (Fasıl 2 / 42/1961 vb.) veritabanı/API kataloğunda yer almadığı için dayanak eşleştirilememiştir; bu durum külliyat eksikliğinden kaynaklanmaktadır."
    }
   ],
-  "verdict": "cikarici_hatasi"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "91c6fbdc025a",
@@ -4845,8 +4845,8 @@
     "verdict": "ocr_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metnin başında yer alan karakterler «1301 6D\\Õ       $5$ù7,50$  *(/øù7ø50(» şeklinde font kodlaması ve OCR hatası içerdiği için sağlıklı değerlendirme yapılamamaktadır."
+    "date": "2026-12-14",
+    "note": "Resmî belgenin başındaki metin ciddi font kodlaması/OCR bozukluğu içermekte («1301 6D\\Õ $5$ù7,50$»), metin düzgün okunamadığı için dayanak yasa tespiti yapılamamaktadır."
    }
   ],
   "verdict": "ocr_hatasi"
@@ -4937,14 +4937,14 @@
     "note": "Resmî başlıkta dayanak açık: «YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI … 5'inci, 8'inci ve 21'inci Maddeler Altında Tüzük»; numarasız, adla eşleştirilememiş."
    },
    {
-    "verdict": "cikarici_hatasi",
+    "verdict": "kulliyat_eksik",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Tüzüğün dayanağı metnin başında «YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI» olarak açıkça belirtilmiştir. Aracın dayanak yasayı tespit edememiş olması çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Dayanak yasa metinde «YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI» olarak açıkça belirtilmiştir. Ancak ilgili yasa (19/2016, 2/2018) katalogda yer almadığı için sorun külliyat eksikliğidir."
    }
   ],
-  "verdict": "cikarici_hatasi"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "1f67a29bb3e8",
@@ -5030,8 +5030,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Tüzüğün dayanak yasası olan Belediyeler Yasası metnin başlığında ve giriş kısmında «BELEDiYELER Y ASASI (51 /1995... Madde 89 ve 133 Altmda Yap,lan Tiiziik» ifadesiyle açıkça belirtilmiştir."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanağı resmî başlıkta «BELEDiYELER Y ASASI (51 /1995... Say,h Yasalar) Madde 89 ve 133 Altmda Yap,lan Tiiziik» şeklinde açıkça belirtilmiştir ve 51/1995 sayılı Yasa katalogda mevcuttur. Aracın dayanağı tespit edememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5071,8 +5071,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Tüzüğün dayanak yasası resmî metnin başında «BELEDiYELER YASASI (51/1995... Madde 95 ve 133 Altmda Yaptlan Tiiziik» ifadesiyle açıkça yer almaktadır."
+    "date": "2026-12-14",
+    "note": "Resmî metnin başında dayanak yasa «BELEDiYELER YASASI (51/1995 ... Madde 95 ve 133 Altmda Yaptlan Tiiziik» ifadesiyle açıkça yer almaktadır ve 51/1995 sayılı yasa katalogda mevcuttur. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5112,8 +5112,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Tüzüğün dayanak yasası resmî metnin başında «ÖZÜRLÜLERİ KORUMA, REHABİLİTE VE İSTİHDAM YASASI 64/1993 ve 51/1994 Madde 6 (7) (G) Altında Yapılan Tüzük» ifadesiyle açıkça belirtilmiştir. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Resmî belgenin başlığında «ÖZÜRLÜLERİ KORUMA, REHABİLİTE VE İSTİHDAM YASASI 64/1993» dayanak olarak açıkça belirtilmiştir ve 64/1993 sayılı yasa katalogda mevcuttur. Aracın dayanak yasayı tespit edememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -5150,11 +5150,11 @@
     "note": "Resmî başlıkta dayanak açık: «GENEL MUHASEBE YASASI (17/1999 Sayılı Yasa) Madde 20 Altında Yapılan Tüzük»; 17/1999 API kataloğunda yok."
    },
    {
-    "verdict": "cikarici_hatasi",
+    "verdict": "kulliyat_eksik",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metnin başında tüzüğün dayanağı «GENEL MUHASEBE YASASI (17/1999 Sayılı Yasa) Madde 20 Altında Yapılan Tüzük» şeklinde açıkça yazmaktadır. Aracın dayanak yasayı eşleştirememesi çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanak aldığı Genel Muhasebe Yasası (17/1999 Sayılı Yasa) metin başlığında «GENEL MUHASEBE YASASI (17/1999 Sayılı Yasa) Madde 20 Altında Yapılan Tüzük» ifadesiyle açıkça belirtilmiştir. Ancak bu yasa katalogda yer almamaktadır."
    }
   ],
   "verdict": "anlasmazlik"
@@ -5813,8 +5813,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Dayanak yasa metnin başında «Avukatlar Yasasının 24 'üncü maddesi gereğince kendine Fasıl 2 verilen yetkiye istinaden» ifadeleriyle açıkça belirtilmiştir. Aracın dayanağı tespit edememesi çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanağı metinde «Avukatlar Yasasının 24 'üncü maddesi gereğince kendine Fasıl 2 verilen yetkiye istinaden» şeklinde açıkça yazmaktadır ve Fasıl 2 (Avukatlar Yasası) katalogda mevcuttur. Araç dayanağı tespit edememiştir."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -6182,8 +6182,8 @@
     "verdict": "gercek_hata",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Resmî metnin girişinde Tüzüğün dayanağı olan Yasa belirtilmemiş, metin doğrudan «18 Şubat, 2021 Sayı : 81 (161) Kısa İsim 1.» ifadesiyle başlamıştır. Dayanak resmî metinde de yer almadığından bulgu gerçek bir hatadır."
+    "date": "2026-12-14",
+    "note": "Resmî metin alıntısında tüzüğün dayanağı olan herhangi bir Yasa belirtilmeden doğrudan «Kısa İsim 1.» ile başlandığı için dayanak metinde gerçekten yer almamaktadır."
    }
   ],
   "verdict": "gercek_hata"
@@ -6250,8 +6250,8 @@
     "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metnin başında dayanak yasa «BAKANLIKLARIN KURULU$ iLKELERi Y ASASI ... Madde 4 Altmda Tiiziik» şeklinde açıkça belirtilmiştir. Aracın dayanak yasayı tespit edememesi çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Dayanak yasa resmî metin başlığında «BAKANLIKLARIN KURULU$ iLKELERi Y ASASI» (57/1977) olarak açıkça yer almaktadır ve 57/1977 sayılı Yasa katalogda bulunmaktadır. Aracın dayanağı eşleştirememesi çıkarıcı hatasıdır."
    }
   ],
   "verdict": "cikarici_hatasi"
@@ -6337,14 +6337,14 @@
     "note": "API'deki resmî dosya başka bir belge: başlık Telekomünikasyon Hizmetleri Ücretleri Tüzüğü (859) ama pdf_url'deki dosya «Sayı : 858 … ZORLA MAL İKTİSABI YASASI … Kamulaştırma İhbarı». Katalog yanlış dosyaya bağlı."
    },
    {
-    "verdict": "ocr_hatasi",
+    "verdict": "cikarici_hatasi",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Resmî metin alıntısında yoğun OCR ve karakter kodlama hataları («Kamula~hrma ihban», «ta§mmaz», «i9i§leri Bakanhg1'na») yer almakta ve Tüzük başlığı/metni alıntıda bulunmamaktadır. Bu nedenle sağlıklı bir değerlendirme yapılamamaktadır."
+    "date": "2026-12-14",
+    "note": "Resmî metin başındaki «1962 ZORLA MAL iKTiSABI YASASI (15/62 Say1h Yasa) Madde 4 Geregince Kamula~hrma ihban» ifadesinden belgenin tüzük değil kamulaştırma ihbarı olduğu anlaşılmaktadır. Belge aslında tüzük olmadığı için araç hatasıdır."
    }
   ],
-  "verdict": "anlasmazlik"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "45e59b7a00cd",
@@ -6503,11 +6503,11 @@
     "note": "Resmî başlıkta dayanak açık: «FİNANSAL KİRALAMA YASASI (45/2007) Madde 17(2) altında Tüzük»; 45/2007 API kataloğunda yok."
    },
    {
-    "verdict": "cikarici_hatasi",
+    "verdict": "kulliyat_eksik",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Tüzüğün dayanak yasası resmî metnin başında açıkça «45/2007 sayılı “Finansal Kiralama Yasası”nın 17(2) maddesi tahtında» şeklinde belirtilmiştir. Aracın bunu tespit edememesi çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanağı metinde «45/2007 sayılı “Finansal Kiralama Yasası”» olarak açıkça belirtilmiştir. Ancak bu yasa mevzuat kataloğunda bulunmadığından karar külliyat eksikliğidir."
    }
   ],
   "verdict": "anlasmazlik"
@@ -6544,11 +6544,11 @@
     "note": "Resmî başlıkta dayanak açık: «FAKTORİNG YASASI (52/2007) Madde 16(2) altında Tüzük»; 52/2007 katalogda yok."
    },
    {
-    "verdict": "cikarici_hatasi",
+    "verdict": "kulliyat_eksik",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Resmî metinde dayanak yasa «FAKTORİNG YASASI (52/2007) Madde 16(2) altında Tüzük» ve «52/2007 sayılı Faktoring Yasası'nın 16(2) maddesi tahtında» ifadeleriyle açıkça belirtilmiştir. Aracın dayanağı bulamaması çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanağı metinde «52/2007 sayılı Faktoring Yasası'nın 16(2) maddesi tahtında» şeklinde açıkça belirtilmiştir. Dayanak yasanın (52/2007) katalogda yer almaması külliyat eksikliğinden kaynaklanmaktadır."
    }
   ],
   "verdict": "anlasmazlik"
@@ -6710,14 +6710,14 @@
     "note": "Resmî başlıkta dayanak açık: «4/2009 Sayılı Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonu Kararnamesi'nin 6 ncı maddesi»; dayanak bir kararname ve külliyatta yok."
    },
    {
-    "verdict": "cikarici_hatasi",
+    "verdict": "kulliyat_eksik",
     "agent": "gemini",
     "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metnin giriş kısmında dayanak «4/2009 Sayılı Tasarruf o Mevduatı (...) Fonu Karamamesi'nin 6 ncı maddesinin kendisine vermiş olduğu yelkiye dayanarak» ifadesiyle açıkça belirtilmiş olup aracın tüzük dayanağını tespit edememesi çıkarıcı hatasıdır."
+    "date": "2026-12-14",
+    "note": "Tüzüğün dayanağı metin girişinde «4/2009 Sayılı Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonu Kararnamesi'nin 6 ncı maddesinin kendisine vermiş olduğu yelkiye dayanarak» ifadesiyle açıkça belirtilmiştir. Ancak 4/2009 sayılı mevzuat API kataloğunda yer almamaktadır."
    }
   ],
-  "verdict": "anlasmazlik"
+  "verdict": "kulliyat_eksik"
  },
  {
   "id": "0030b88ae44b",

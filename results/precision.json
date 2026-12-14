@@ -91,8 +91,9 @@
   "verdicts": {
    "anlasmazlik": 6,
    "belirsiz": 4,
-   "cikarici_hatasi": 34,
+   "cikarici_hatasi": 33,
    "gercek_hata": 1,
+   "kulliyat_eksik": 1,
    "ocr_hatasi": 9
   },
   "precision_low": 0.019,
@@ -100,8 +101,8 @@
   "precision": null,
   "cross_model": {
    "both": 23,
-   "agree": 17,
-   "agreement": 0.739
+   "agree": 21,
+   "agreement": 0.913
   }
  }
 }
