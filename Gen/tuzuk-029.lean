@@ -106,12 +106,14 @@ def d_tuzuk_631_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_631_2009_internal_faults : internalFaults d_tuzuk_631_2009 = [] := by decide
 theorem d_tuzuk_631_2009_external_faults : externalFaults docIndex d_tuzuk_631_2009 = [] := by decide
 theorem d_tuzuk_631_2009_numbering : orderFaults d_tuzuk_631_2009 = [] := by decide
 theorem d_tuzuk_631_2009_repealed_refs : repealedRefs d_tuzuk_631_2009 = [] := by decide
+theorem d_tuzuk_631_2009_cross_faults : crossFaults d_tuzuk_631_2009 = [] := by decide
+theorem d_tuzuk_631_2009_cross_repealed : crossRepealed d_tuzuk_631_2009 = [] := by decide
 
 /-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
 def d_tuzuk_631_2023 : Instr :=
@@ -742,12 +744,14 @@ def d_tuzuk_646_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_646_2022_internal_faults : internalFaults d_tuzuk_646_2022 = [] := by decide
 theorem d_tuzuk_646_2022_external_faults : externalFaults docIndex d_tuzuk_646_2022 = [] := by decide
 theorem d_tuzuk_646_2022_numbering : orderFaults d_tuzuk_646_2022 = [] := by decide
 theorem d_tuzuk_646_2022_repealed_refs : repealedRefs d_tuzuk_646_2022 = [] := by decide
+theorem d_tuzuk_646_2022_cross_faults : crossFaults d_tuzuk_646_2022 = [] := by decide
+theorem d_tuzuk_646_2022_cross_repealed : crossRepealed d_tuzuk_646_2022 = [] := by decide
 
 /-- 1992 İş (İşgücü Planlama ve Geliştirme Merkezi) (Değişiklik) Tüzüğü -/
 def d_tuzuk_647_2002 : Instr :=
@@ -756,7 +760,7 @@ def d_tuzuk_647_2002 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-22-1992", 4087)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:60", 60)] }
+    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:60", 60), ("body:2", "yasa-22-1992", Sec.s_yasa_22_1992, "body:5", 4)] }
 
 theorem d_tuzuk_647_2002_internal_faults : internalFaults d_tuzuk_647_2002 = [] := by decide
 theorem d_tuzuk_647_2002_external_faults : externalFaults docIndex d_tuzuk_647_2002 = [] := by decide
@@ -870,12 +874,14 @@ def d_tuzuk_649_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_649_2022_internal_faults : internalFaults d_tuzuk_649_2022 = [] := by decide
 theorem d_tuzuk_649_2022_external_faults : externalFaults docIndex d_tuzuk_649_2022 = [] := by decide
 theorem d_tuzuk_649_2022_numbering : orderFaults d_tuzuk_649_2022 = [] := by decide
 theorem d_tuzuk_649_2022_repealed_refs : repealedRefs d_tuzuk_649_2022 = [] := by decide
+theorem d_tuzuk_649_2022_cross_faults : crossFaults d_tuzuk_649_2022 = [] := by decide
+theorem d_tuzuk_649_2022_cross_repealed : crossRepealed d_tuzuk_649_2022 = [] := by decide
 
 /-- Telsiz Telgraf (Değişiklik) Tüzüğü -/
 def d_tuzuk_65_2016 : Instr :=
@@ -900,7 +906,7 @@ def d_tuzuk_65_2017 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-23-1976", 4107)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
+    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4), ("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
 
 theorem d_tuzuk_65_2017_internal_faults : internalFaults d_tuzuk_65_2017 = [] := by decide
 theorem d_tuzuk_65_2017_external_faults : externalFaults docIndex d_tuzuk_65_2017 = [] := by decide
@@ -1088,12 +1094,14 @@ def d_tuzuk_653_2017 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_653_2017_internal_faults : internalFaults d_tuzuk_653_2017 = [] := by decide
 theorem d_tuzuk_653_2017_external_faults : externalFaults docIndex d_tuzuk_653_2017 = [] := by decide
 theorem d_tuzuk_653_2017_numbering : orderFaults d_tuzuk_653_2017 = [] := by decide
 theorem d_tuzuk_653_2017_repealed_refs : repealedRefs d_tuzuk_653_2017 = [] := by decide
+theorem d_tuzuk_653_2017_cross_faults : crossFaults d_tuzuk_653_2017 = [] := by decide
+theorem d_tuzuk_653_2017_cross_repealed : crossRepealed d_tuzuk_653_2017 = [] := by decide
 
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü -/
 def d_tuzuk_653_2019 : Instr :=
@@ -1195,12 +1203,14 @@ def d_tuzuk_655_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_655_2019_internal_faults : internalFaults d_tuzuk_655_2019 = [] := by decide
 theorem d_tuzuk_655_2019_external_faults : externalFaults docIndex d_tuzuk_655_2019 = [] := by decide
 theorem d_tuzuk_655_2019_numbering : orderFaults d_tuzuk_655_2019 = [] := by decide
 theorem d_tuzuk_655_2019_repealed_refs : repealedRefs d_tuzuk_655_2019 = [] := by decide
+theorem d_tuzuk_655_2019_cross_faults : crossFaults d_tuzuk_655_2019 = [] := by decide
+theorem d_tuzuk_655_2019_cross_repealed : crossRepealed d_tuzuk_655_2019 = [] := by decide
 
 /-- Şartlı Tahliye (Değişiklik) Tüzüğü -/
 def d_tuzuk_655_2026 : Instr :=

@@ -92,12 +92,14 @@ def d_yasa_1_1998 : Instr :=
     internalRefs := [("body:10", "body:6", 5), ("body:10", "body:35", 31), ("body:10", "body:26", 23), ("body:11", "body:10", 8), ("body:14", "body:13", 11), ("body:17", "body:6", 5), ("body:17", "body:6", 5), ("body:19", "body:18", 16), ("body:19", "body:18", 16), ("body:23", "body:22", 20), ("body:26", "body:18", 16), ("body:30", "body:24", 22), ("body:30", "body:26", 23), ("body:37", "body:30", 26), ("body:46", "body:45", 41), ("body:52", "body:10", 8), ("body:52", "body:35", 31), ("body:52", "body:10", 8), ("body:52", "body:10", 8), ("body:52", "body:35", 31)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-9-1976", Sec.s_yasa_9_1976, "body:32", 31)] }
 
 theorem d_yasa_1_1998_internal_faults : internalFaults d_yasa_1_1998 = [] := by decide
 theorem d_yasa_1_1998_external_faults : externalFaults docIndex d_yasa_1_1998 = [] := by decide
 theorem d_yasa_1_1998_numbering : orderFaults d_yasa_1_1998 = [] := by decide
 theorem d_yasa_1_1998_repealed_refs : repealedRefs d_yasa_1_1998 = [] := by decide
+theorem d_yasa_1_1998_cross_faults : crossFaults d_yasa_1_1998 = [] := by decide
+theorem d_yasa_1_1998_cross_repealed : crossRepealed d_yasa_1_1998 = [] := by decide
 
 /-- Euro nun Hukuki Araçlara Etkisi Yasası -/
 def d_yasa_1_2002 : Instr :=

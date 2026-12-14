@@ -1066,7 +1066,7 @@ def d_yasa_fasil_2 : Instr :=
     internalRefs := [("body:2", "body:11", 13), ("body:2", "body:5", 6), ("body:4", "body:17", 20), ("body:19", "body:24", 27), ("body:23", "body:19", 22)],
     externalRefs := [("body:12", "yasa-9-1976", 4817)],
     parentRefs := [],
-    crossRefs := [("body:12", "yasa-9-1976", Sec.s_yasa_9_1976, "body:85", 85), ("body:18", "yasa-33-1998", Sec.s_yasa_33_1998, "body:3", 2)] }
+    crossRefs := [("body:12", "yasa-9-1976", Sec.s_yasa_9_1976, "body:85", 85), ("body:4B", "yasa-9-1976", Sec.s_yasa_9_1976, "body:2", 1), ("body:18", "yasa-33-1998", Sec.s_yasa_33_1998, "body:3", 2)] }
 
 theorem d_yasa_fasil_2_internal_faults : internalFaults d_yasa_fasil_2 = [] := by decide
 theorem d_yasa_fasil_2_external_faults : externalFaults docIndex d_yasa_fasil_2 = [] := by decide

@@ -65,12 +65,14 @@ def d_tuzuk_717_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_717_2023_internal_faults : internalFaults d_tuzuk_717_2023 = [] := by decide
 theorem d_tuzuk_717_2023_external_faults : externalFaults docIndex d_tuzuk_717_2023 = [] := by decide
 theorem d_tuzuk_717_2023_numbering : orderFaults d_tuzuk_717_2023 = [] := by decide
 theorem d_tuzuk_717_2023_repealed_refs : repealedRefs d_tuzuk_717_2023 = [] := by decide
+theorem d_tuzuk_717_2023_cross_faults : crossFaults d_tuzuk_717_2023 = [] := by decide
+theorem d_tuzuk_717_2023_cross_repealed : crossRepealed d_tuzuk_717_2023 = [] := by decide
 
 /-- Cezaevleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_718_2005 : Instr :=
@@ -405,12 +407,14 @@ def d_tuzuk_721_2006_ilga_935_2007 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_721_2006_ilga_935_2007_internal_faults : internalFaults d_tuzuk_721_2006_ilga_935_2007 = [] := by decide
 theorem d_tuzuk_721_2006_ilga_935_2007_external_faults : externalFaults docIndex d_tuzuk_721_2006_ilga_935_2007 = [] := by decide
 theorem d_tuzuk_721_2006_ilga_935_2007_numbering : orderFaults d_tuzuk_721_2006_ilga_935_2007 = [] := by decide
 theorem d_tuzuk_721_2006_ilga_935_2007_repealed_refs : repealedRefs d_tuzuk_721_2006_ilga_935_2007 = [] := by decide
+theorem d_tuzuk_721_2006_ilga_935_2007_cross_faults : crossFaults d_tuzuk_721_2006_ilga_935_2007 = [] := by decide
+theorem d_tuzuk_721_2006_ilga_935_2007_cross_repealed : crossRepealed d_tuzuk_721_2006_ilga_935_2007 = [] := by decide
 
 /-- Havaalanları (Yer Hizmetleri ve Terminal Hizmetleri) (Değişiklik) Tüzüğü -/
 def d_tuzuk_721_2008 : Instr :=
@@ -587,12 +591,14 @@ def d_tuzuk_723_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_723_2018_internal_faults : internalFaults d_tuzuk_723_2018 = [] := by decide
 theorem d_tuzuk_723_2018_external_faults : externalFaults docIndex d_tuzuk_723_2018 = [] := by decide
 theorem d_tuzuk_723_2018_numbering : orderFaults d_tuzuk_723_2018 = [] := by decide
 theorem d_tuzuk_723_2018_repealed_refs : repealedRefs d_tuzuk_723_2018 = [] := by decide
+theorem d_tuzuk_723_2018_cross_faults : crossFaults d_tuzuk_723_2018 = [] := by decide
+theorem d_tuzuk_723_2018_cross_repealed : crossRepealed d_tuzuk_723_2018 = [] := by decide
 
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü -/
 def d_tuzuk_723_2024 : Instr :=
@@ -697,7 +703,7 @@ def d_tuzuk_726_2012 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
+    crossRefs := [("baslangic", "yasa-9-1976", Sec.s_yasa_9_1976, "body:81", 81), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
 
 theorem d_tuzuk_726_2012_internal_faults : internalFaults d_tuzuk_726_2012 = [] := by decide
 theorem d_tuzuk_726_2012_external_faults : externalFaults docIndex d_tuzuk_726_2012 = [] := by decide
@@ -855,12 +861,14 @@ def d_tuzuk_729_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-64-1987", Sec.s_yasa_64_1987, "body:39", 38)] }
 
 theorem d_tuzuk_729_2006_internal_faults : internalFaults d_tuzuk_729_2006 = [] := by decide
 theorem d_tuzuk_729_2006_external_faults : externalFaults docIndex d_tuzuk_729_2006 = [] := by decide
 theorem d_tuzuk_729_2006_numbering : orderFaults d_tuzuk_729_2006 = [] := by decide
 theorem d_tuzuk_729_2006_repealed_refs : repealedRefs d_tuzuk_729_2006 = [] := by decide
+theorem d_tuzuk_729_2006_cross_faults : crossFaults d_tuzuk_729_2006 = [] := by decide
+theorem d_tuzuk_729_2006_cross_repealed : crossRepealed d_tuzuk_729_2006 = [] := by decide
 
 /-- 2000 Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
 def d_tuzuk_729_2015 : Instr :=
@@ -930,7 +938,7 @@ def d_tuzuk_73_2020 : Instr :=
     internalRefs := [("body:7", "body:5", 4), ("body:8", "body:5", 4), ("body:8", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-35-2008", 4398)],
-    crossRefs := [("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 24), ("body:8", "yasa-35-2008", Sec.s_yasa_35_2008, "body:46", 45), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:34", 33)] }
+    crossRefs := [("body:2", "yasa-22-1992", Sec.s_yasa_22_1992, "body:62", 62), ("body:2", "yasa-35-2008", Sec.s_yasa_35_2008, "body:25", 24), ("body:8", "yasa-35-2008", Sec.s_yasa_35_2008, "body:46", 45), ("baslangic", "yasa-35-2008", Sec.s_yasa_35_2008, "body:34", 33)] }
 
 theorem d_tuzuk_73_2020_internal_faults : internalFaults d_tuzuk_73_2020 = [] := by decide
 theorem d_tuzuk_73_2020_external_faults : externalFaults docIndex d_tuzuk_73_2020 = [] := by decide
@@ -1160,12 +1168,14 @@ def d_tuzuk_734_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_734_2009_internal_faults : internalFaults d_tuzuk_734_2009 = [] := by decide
 theorem d_tuzuk_734_2009_external_faults : externalFaults docIndex d_tuzuk_734_2009 = [] := by decide
 theorem d_tuzuk_734_2009_numbering : orderFaults d_tuzuk_734_2009 = [] := by decide
 theorem d_tuzuk_734_2009_repealed_refs : repealedRefs d_tuzuk_734_2009 = [] := by decide
+theorem d_tuzuk_734_2009_cross_faults : crossFaults d_tuzuk_734_2009 = [] := by decide
+theorem d_tuzuk_734_2009_cross_repealed : crossRepealed d_tuzuk_734_2009 = [] := by decide
 
 /-- Yurttaşlık Tüzüğü -/
 def d_tuzuk_734_2010 : Instr :=

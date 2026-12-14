@@ -554,7 +554,7 @@ def d_yasa_15_2013 : Instr :=
     internalRefs := [("body:45", "body:24", 23), ("body:45", "body:45", 44), ("ek", "body:13", 12)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:26", "yasa-53-1977", Sec.s_yasa_53_1977, "body:6", 5), ("body:26", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5)] }
+    crossRefs := [("body:26", "yasa-53-1977", Sec.s_yasa_53_1977, "body:6", 5), ("body:26", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("body:26", "yasa-53-1977", Sec.s_yasa_53_1977, "body:6", 5)] }
 
 theorem d_yasa_15_2013_internal_faults : internalFaults d_yasa_15_2013 = [] := by decide
 theorem d_yasa_15_2013_external_faults : externalFaults docIndex d_yasa_15_2013 = [] := by decide

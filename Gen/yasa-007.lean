@@ -986,12 +986,14 @@ def d_yasa_34_1981 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:9", "yasa-3-1972", Sec.s_yasa_3_1972, "body:18", 12)] }
 
 theorem d_yasa_34_1981_internal_faults : internalFaults d_yasa_34_1981 = [] := by decide
 theorem d_yasa_34_1981_external_faults : externalFaults docIndex d_yasa_34_1981 = [] := by decide
 theorem d_yasa_34_1981_numbering : orderFaults d_yasa_34_1981 = [] := by decide
 theorem d_yasa_34_1981_repealed_refs : repealedRefs d_yasa_34_1981 = [] := by decide
+theorem d_yasa_34_1981_cross_faults : crossFaults d_yasa_34_1981 = [] := by decide
+theorem d_yasa_34_1981_cross_repealed : crossRepealed d_yasa_34_1981 = [] := by decide
 
 /-- Güvenlik Kuvvetleri Mahkemesi İle Güvenlik Kuvvetleri Yargıtayının Kuruluşu Ve Yargılama Usulü Yasası -/
 def d_yasa_34_1983 : Instr :=
@@ -1000,7 +1002,7 @@ def d_yasa_34_1983 : Instr :=
     internalRefs := [("body:52", "body:19", 18), ("body:53", "body:17", 16), ("body:53", "body:18", 17)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-13-1979", Sec.s_yasa_13_1979, "body:64", 63), ("body:2", "yasa-51-1984", Sec.s_yasa_51_1984, "body:2", 1), ("body:2", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:97", 96), ("body:2", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:127", 126), ("body:36", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:92", 93)] }
+    crossRefs := [("body:2", "yasa-13-1979", Sec.s_yasa_13_1979, "body:64", 63), ("body:2", "yasa-51-1984", Sec.s_yasa_51_1984, "body:2", 1), ("body:2", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:97", 96), ("body:2", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:127", 126), ("body:36", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:92", 93), ("body:44", "yasa-9-1976", Sec.s_yasa_9_1976, "body:37", 36)] }
 
 theorem d_yasa_34_1983_internal_faults : internalFaults d_yasa_34_1983 = [] := by decide
 theorem d_yasa_34_1983_external_faults : externalFaults docIndex d_yasa_34_1983 = [] := by decide

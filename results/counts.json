@@ -15,15 +15,15 @@
   "internal_refs": 5267,
   "external_refs": 347,
   "parent_refs": 815,
-  "faults": 118,
+  "faults": 122,
   "index_size": 5052,
-  "cross_refs": 3981,
+  "cross_refs": 4294,
   "sections_recovered": 21,
-  "cross_unchecked": 377,
-  "unresolved_names": 1575
+  "cross_unchecked": 376,
+  "unresolved_names": 1264
  },
  "faults_by_code": {
-  "cross_missing": 22,
+  "cross_missing": 26,
   "internal_beyond": 11,
   "internal_missing": 41,
   "internal_no_sections": 3,
@@ -33,9 +33,9 @@
   "atif_tarihinde_yoktu": 2,
   "ayni_yil": 2,
   "degisiklikle_kaldirildi": 2,
-  "metinde_gomulu": 1,
-  "sonradan_degisti": 7,
-  "tarihce_yok": 8
+  "metinde_gomulu": 2,
+  "sonradan_degisti": 9,
+  "tarihce_yok": 9
  },
  "skipped": {
   "metin_yok": 236,

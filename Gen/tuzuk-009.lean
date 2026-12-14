@@ -33,12 +33,14 @@ def d_tuzuk_205_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_205_2018_internal_faults : internalFaults d_tuzuk_205_2018 = [] := by decide
 theorem d_tuzuk_205_2018_external_faults : externalFaults docIndex d_tuzuk_205_2018 = [] := by decide
 theorem d_tuzuk_205_2018_numbering : orderFaults d_tuzuk_205_2018 = [] := by decide
 theorem d_tuzuk_205_2018_repealed_refs : repealedRefs d_tuzuk_205_2018 = [] := by decide
+theorem d_tuzuk_205_2018_cross_faults : crossFaults d_tuzuk_205_2018 = [] := by decide
+theorem d_tuzuk_205_2018_cross_repealed : crossRepealed d_tuzuk_205_2018 = [] := by decide
 
 /-- Üstlenilen Risklere İlişkin (Değişiklik) Tebliği -/
 def d_tuzuk_205_2025 : Instr :=
@@ -949,12 +951,14 @@ def d_tuzuk_219_2014 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_219_2014_internal_faults : internalFaults d_tuzuk_219_2014 = [] := by decide
 theorem d_tuzuk_219_2014_external_faults : externalFaults docIndex d_tuzuk_219_2014 = [] := by decide
 theorem d_tuzuk_219_2014_numbering : orderFaults d_tuzuk_219_2014 = [] := by decide
 theorem d_tuzuk_219_2014_repealed_refs : repealedRefs d_tuzuk_219_2014 = [] := by decide
+theorem d_tuzuk_219_2014_cross_faults : crossFaults d_tuzuk_219_2014 = [] := by decide
+theorem d_tuzuk_219_2014_cross_repealed : crossRepealed d_tuzuk_219_2014 = [] := by decide
 
 /-- Banka Kartları ve Kredi Kartları Yasası -/
 def d_tuzuk_219_2020 : Instr :=

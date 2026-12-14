@@ -136,12 +136,14 @@ def d_tuzuk_479_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-22-1978", Sec.s_yasa_22_1978, "body:5", 4)] }
 
 theorem d_tuzuk_479_2021_internal_faults : internalFaults d_tuzuk_479_2021 = [] := by decide
 theorem d_tuzuk_479_2021_external_faults : externalFaults docIndex d_tuzuk_479_2021 = [] := by decide
 theorem d_tuzuk_479_2021_numbering : orderFaults d_tuzuk_479_2021 = [] := by decide
 theorem d_tuzuk_479_2021_repealed_refs : repealedRefs d_tuzuk_479_2021 = [] := by decide
+theorem d_tuzuk_479_2021_cross_faults : crossFaults d_tuzuk_479_2021 = [] := by decide
+theorem d_tuzuk_479_2021_cross_repealed : crossRepealed d_tuzuk_479_2021 = [] := by decide
 
 /-- Pasaport ve Seyahat Belgesi Harçları (Değişiklik) Tüzüğü -/
 def d_tuzuk_479_2024 : Instr :=
@@ -570,13 +572,15 @@ def d_tuzuk_485_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-50-1995", 4591)],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-50-1995", Sec.s_yasa_50_1995, "body:20", 19), ("baslangic", "yasa-50-1995", Sec.s_yasa_50_1995, "body:11", 10)] }
 
 theorem d_tuzuk_485_2024_internal_faults : internalFaults d_tuzuk_485_2024 = [] := by decide
 theorem d_tuzuk_485_2024_external_faults : externalFaults docIndex d_tuzuk_485_2024 = [] := by decide
 theorem d_tuzuk_485_2024_parent_faults : parentFaults docIndex d_tuzuk_485_2024 = [] := by decide
 theorem d_tuzuk_485_2024_numbering : orderFaults d_tuzuk_485_2024 = [] := by decide
 theorem d_tuzuk_485_2024_repealed_refs : repealedRefs d_tuzuk_485_2024 = [] := by decide
+theorem d_tuzuk_485_2024_cross_faults : crossFaults d_tuzuk_485_2024 = [] := by decide
+theorem d_tuzuk_485_2024_cross_repealed : crossRepealed d_tuzuk_485_2024 = [] := by decide
 
 /-- 2011 Yeniboğaziçi Belediyesi Sağlık Resmi Tüzüğü -/
 def d_tuzuk_486_2011 : Instr :=
@@ -770,12 +774,14 @@ def d_tuzuk_488_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_488_2025_internal_faults : internalFaults d_tuzuk_488_2025 = [] := by decide
 theorem d_tuzuk_488_2025_external_faults : externalFaults docIndex d_tuzuk_488_2025 = [] := by decide
 theorem d_tuzuk_488_2025_numbering : orderFaults d_tuzuk_488_2025 = [] := by decide
 theorem d_tuzuk_488_2025_repealed_refs : repealedRefs d_tuzuk_488_2025 = [] := by decide
+theorem d_tuzuk_488_2025_cross_faults : crossFaults d_tuzuk_488_2025 = [] := by decide
+theorem d_tuzuk_488_2025_cross_repealed : crossRepealed d_tuzuk_488_2025 = [] := by decide
 
 /-- Gönendere Yeni Dere Göleti Sulama Bölgesi Tüzüğü -/
 def d_tuzuk_489_2006 : Instr :=

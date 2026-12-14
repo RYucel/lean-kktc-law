@@ -5,7 +5,7 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `0ac2ff37bed4b614…`, API derlemesi 2026-12-14T09:13:21Z
-- Generator: `514f336702`, 61 shard
+- Generator: `c6fd864e02`, 61 shard
 - Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53812, iç atıf: 5267, dış atıf: 347, dayanak atfı: 815
 - Maddelere bölünemeyen belge: 256; atlanan: metin_yok 236, mukerrer_belge 92
 
@@ -16,7 +16,7 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 22 | 22 | %14–55 |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 26 | 22 | %14–55 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 11 | 11 | %9–27 |
 | `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 41 | 41 | %2–42 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
@@ -33,9 +33,9 @@ koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
 | `atif_tarihinde_yoktu` | Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu | 2 |
 | `ayni_yil` | Değişiklik atıfla aynı yılda; sıra bilinemiyor | 2 |
 | `degisiklikle_kaldirildi` | Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı | 2 |
-| `metinde_gomulu` | Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı | 1 |
-| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 7 |
-| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 8 |
+| `metinde_gomulu` | Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı | 2 |
+| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 9 |
+| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 9 |
 
 Komşu madde notuna göre en olası bağ koparan değişiklikler:
 

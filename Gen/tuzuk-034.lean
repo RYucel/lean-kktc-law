@@ -141,7 +141,7 @@ def d_tuzuk_737_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-56-1983", Sec.s_yasa_56_1983, "body:3", 0)] }
+    crossRefs := [("body:2", "yasa-56-1983", Sec.s_yasa_56_1983, "body:3", 0), ("baslangic", "yasa-3-1972", Sec.s_yasa_3_1972, "body:4", 3)] }
 
 theorem d_tuzuk_737_2009_internal_faults : internalFaults d_tuzuk_737_2009 = [] := by decide
 theorem d_tuzuk_737_2009_external_faults : externalFaults docIndex d_tuzuk_737_2009 = [] := by decide
@@ -296,12 +296,14 @@ def d_tuzuk_74_2007 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_74_2007_internal_faults : internalFaults d_tuzuk_74_2007 = [] := by decide
 theorem d_tuzuk_74_2007_external_faults : externalFaults docIndex d_tuzuk_74_2007 = [] := by decide
 theorem d_tuzuk_74_2007_numbering : orderFaults d_tuzuk_74_2007 = [] := by decide
 theorem d_tuzuk_74_2007_repealed_refs : repealedRefs d_tuzuk_74_2007 = [] := by decide
+theorem d_tuzuk_74_2007_cross_faults : crossFaults d_tuzuk_74_2007 = [] := by decide
+theorem d_tuzuk_74_2007_cross_repealed : crossRepealed d_tuzuk_74_2007 = [] := by decide
 
 /-- Yabancıların Çalışma İzinleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_74_2008 : Instr :=
@@ -437,12 +439,14 @@ def d_tuzuk_740_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_740_2015_internal_faults : internalFaults d_tuzuk_740_2015 = [] := by decide
 theorem d_tuzuk_740_2015_external_faults : externalFaults docIndex d_tuzuk_740_2015 = [] := by decide
 theorem d_tuzuk_740_2015_numbering : orderFaults d_tuzuk_740_2015 = [] := by decide
 theorem d_tuzuk_740_2015_repealed_refs : repealedRefs d_tuzuk_740_2015 = [] := by decide
+theorem d_tuzuk_740_2015_cross_faults : crossFaults d_tuzuk_740_2015 = [] := by decide
+theorem d_tuzuk_740_2015_cross_repealed : crossRepealed d_tuzuk_740_2015 = [] := by decide
 
 /-- Diplomatik Pasaport (Değişiklik) Tüzüğü -/
 def d_tuzuk_740_2016 : Instr :=
@@ -745,12 +749,14 @@ def d_tuzuk_746_2010 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_746_2010_internal_faults : internalFaults d_tuzuk_746_2010 = [] := by decide
 theorem d_tuzuk_746_2010_external_faults : externalFaults docIndex d_tuzuk_746_2010 = [] := by decide
 theorem d_tuzuk_746_2010_numbering : orderFaults d_tuzuk_746_2010 = [] := by decide
 theorem d_tuzuk_746_2010_repealed_refs : repealedRefs d_tuzuk_746_2010 = [] := by decide
+theorem d_tuzuk_746_2010_cross_faults : crossFaults d_tuzuk_746_2010 = [] := by decide
+theorem d_tuzuk_746_2010_cross_repealed : crossRepealed d_tuzuk_746_2010 = [] := by decide
 
 /-- İskan Komitesinin Çalışma Usul ve Esasları Tüzüğü -/
 def d_tuzuk_746_2014 : Instr :=

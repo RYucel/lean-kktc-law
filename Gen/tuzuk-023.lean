@@ -184,13 +184,15 @@ def d_tuzuk_5_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-65-2005", 4738)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-65-2005", Sec.s_yasa_65_2005, "body:44", 43)] }
 
 theorem d_tuzuk_5_2015_internal_faults : internalFaults d_tuzuk_5_2015 = [] := by decide
 theorem d_tuzuk_5_2015_external_faults : externalFaults docIndex d_tuzuk_5_2015 = [] := by decide
 theorem d_tuzuk_5_2015_parent_faults : parentFaults docIndex d_tuzuk_5_2015 = [] := by decide
 theorem d_tuzuk_5_2015_numbering : orderFaults d_tuzuk_5_2015 = [] := by decide
 theorem d_tuzuk_5_2015_repealed_refs : repealedRefs d_tuzuk_5_2015 = [] := by decide
+theorem d_tuzuk_5_2015_cross_faults : crossFaults d_tuzuk_5_2015 = [] := by decide
+theorem d_tuzuk_5_2015_cross_repealed : crossRepealed d_tuzuk_5_2015 = [] := by decide
 
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü -/
 def d_tuzuk_5_2020 : Instr :=
@@ -443,12 +445,14 @@ def d_tuzuk_501_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_501_2025_internal_faults : internalFaults d_tuzuk_501_2025 = [] := by decide
 theorem d_tuzuk_501_2025_external_faults : externalFaults docIndex d_tuzuk_501_2025 = [] := by decide
 theorem d_tuzuk_501_2025_numbering : orderFaults d_tuzuk_501_2025 = [] := by decide
 theorem d_tuzuk_501_2025_repealed_refs : repealedRefs d_tuzuk_501_2025 = [] := by decide
+theorem d_tuzuk_501_2025_cross_faults : crossFaults d_tuzuk_501_2025 = [] := by decide
+theorem d_tuzuk_501_2025_cross_repealed : crossRepealed d_tuzuk_501_2025 = [] := by decide
 
 /-- Sağlık Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü -/
 def d_tuzuk_502_2016 : Instr :=

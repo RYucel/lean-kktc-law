@@ -635,12 +635,14 @@ def d_tuzuk_686_2011 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_686_2011_internal_faults : internalFaults d_tuzuk_686_2011 = [] := by decide
 theorem d_tuzuk_686_2011_external_faults : externalFaults docIndex d_tuzuk_686_2011 = [] := by decide
 theorem d_tuzuk_686_2011_numbering : orderFaults d_tuzuk_686_2011 = [] := by decide
 theorem d_tuzuk_686_2011_repealed_refs : repealedRefs d_tuzuk_686_2011 = [] := by decide
+theorem d_tuzuk_686_2011_cross_faults : crossFaults d_tuzuk_686_2011 = [] := by decide
+theorem d_tuzuk_686_2011_cross_repealed : crossRepealed d_tuzuk_686_2011 = [] := by decide
 
 /-- Harita Dairesi Harçlar ve Ücretler Tüzüğü -/
 def d_tuzuk_686_2019 : Instr :=
@@ -878,12 +880,14 @@ def d_tuzuk_69_2017 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_69_2017_internal_faults : internalFaults d_tuzuk_69_2017 = [] := by decide
 theorem d_tuzuk_69_2017_external_faults : externalFaults docIndex d_tuzuk_69_2017 = [] := by decide
 theorem d_tuzuk_69_2017_numbering : orderFaults d_tuzuk_69_2017 = [] := by decide
 theorem d_tuzuk_69_2017_repealed_refs : repealedRefs d_tuzuk_69_2017 = [] := by decide
+theorem d_tuzuk_69_2017_cross_faults : crossFaults d_tuzuk_69_2017 = [] := by decide
+theorem d_tuzuk_69_2017_cross_repealed : crossRepealed d_tuzuk_69_2017 = [] := by decide
 
 /-- Konsolosluk Harçları (Değişiklik) Tüzüğü -/
 def d_tuzuk_69_2023 : Instr :=
@@ -1111,12 +1115,14 @@ def d_tuzuk_695_2011 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-64-1987", Sec.s_yasa_64_1987, "body:39", 38)] }
 
 theorem d_tuzuk_695_2011_internal_faults : internalFaults d_tuzuk_695_2011 = [] := by decide
 theorem d_tuzuk_695_2011_external_faults : externalFaults docIndex d_tuzuk_695_2011 = [] := by decide
 theorem d_tuzuk_695_2011_numbering : orderFaults d_tuzuk_695_2011 = [] := by decide
 theorem d_tuzuk_695_2011_repealed_refs : repealedRefs d_tuzuk_695_2011 = [] := by decide
+theorem d_tuzuk_695_2011_cross_faults : crossFaults d_tuzuk_695_2011 = [] := by decide
+theorem d_tuzuk_695_2011_cross_repealed : crossRepealed d_tuzuk_695_2011 = [] := by decide
 
 /-- D Sınıfı Akaryakıtın Nakliyesi, İthali, Depolamasının Düzenlenmesi, Muhafaza Edilmesi, Satışı ve Gaz Tüplerinin Denetlenmesi Tüzüğü -/
 def d_tuzuk_695_2012 : Instr :=

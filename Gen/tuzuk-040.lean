@@ -123,12 +123,14 @@ def d_tuzuk_901_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_901_2025_internal_faults : internalFaults d_tuzuk_901_2025 = [] := by decide
 theorem d_tuzuk_901_2025_external_faults : externalFaults docIndex d_tuzuk_901_2025 = [] := by decide
 theorem d_tuzuk_901_2025_numbering : orderFaults d_tuzuk_901_2025 = [] := by decide
 theorem d_tuzuk_901_2025_repealed_refs : repealedRefs d_tuzuk_901_2025 = [] := by decide
+theorem d_tuzuk_901_2025_cross_faults : crossFaults d_tuzuk_901_2025 = [] := by decide
+theorem d_tuzuk_901_2025_cross_repealed : crossRepealed d_tuzuk_901_2025 = [] := by decide
 
 /-- Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_902_2009 : Instr :=
@@ -300,12 +302,14 @@ def d_tuzuk_91_1997 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:5", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
 
 theorem d_tuzuk_91_1997_internal_faults : internalFaults d_tuzuk_91_1997 = [] := by decide
 theorem d_tuzuk_91_1997_external_faults : externalFaults docIndex d_tuzuk_91_1997 = [] := by decide
 theorem d_tuzuk_91_1997_numbering : orderFaults d_tuzuk_91_1997 = [] := by decide
 theorem d_tuzuk_91_1997_repealed_refs : repealedRefs d_tuzuk_91_1997 = [] := by decide
+theorem d_tuzuk_91_1997_cross_faults : crossFaults d_tuzuk_91_1997 = [] := by decide
+theorem d_tuzuk_91_1997_cross_repealed : crossRepealed d_tuzuk_91_1997 = [] := by decide
 
 /-- Yabancıların Çalışma İzinleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_91_2014 : Instr :=
@@ -421,7 +425,7 @@ def d_tuzuk_911_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:8", "yasa-34-1993", Sec.s_yasa_34_1993, "body:8", 7)] }
+    crossRefs := [("body:8", "yasa-34-1993", Sec.s_yasa_34_1993, "body:8", 7), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_911_2022_internal_faults : internalFaults d_tuzuk_911_2022 = [] := by decide
 theorem d_tuzuk_911_2022_external_faults : externalFaults docIndex d_tuzuk_911_2022 = [] := by decide
@@ -545,12 +549,14 @@ def d_tuzuk_916_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_916_2008_internal_faults : internalFaults d_tuzuk_916_2008 = [] := by decide
 theorem d_tuzuk_916_2008_external_faults : externalFaults docIndex d_tuzuk_916_2008 = [] := by decide
 theorem d_tuzuk_916_2008_numbering : orderFaults d_tuzuk_916_2008 = [] := by decide
 theorem d_tuzuk_916_2008_repealed_refs : repealedRefs d_tuzuk_916_2008 = [] := by decide
+theorem d_tuzuk_916_2008_cross_faults : crossFaults d_tuzuk_916_2008 = [] := by decide
+theorem d_tuzuk_916_2008_cross_repealed : crossRepealed d_tuzuk_916_2008 = [] := by decide
 
 /-- Motorlu Araçlarla Yolcu ve Eşya Taşıması Harçları (Değişiklik Tüzüğü) -/
 def d_tuzuk_917_2008 : Instr :=
@@ -575,7 +581,7 @@ def d_tuzuk_917_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
+    crossRefs := [("baslangic", "yasa-9-1976", Sec.s_yasa_9_1976, "body:81", 81), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
 
 theorem d_tuzuk_917_2009_internal_faults : internalFaults d_tuzuk_917_2009 = [] := by decide
 theorem d_tuzuk_917_2009_external_faults : externalFaults docIndex d_tuzuk_917_2009 = [] := by decide
@@ -711,12 +717,14 @@ def d_tuzuk_92_1997 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
 
 theorem d_tuzuk_92_1997_internal_faults : internalFaults d_tuzuk_92_1997 = [] := by decide
 theorem d_tuzuk_92_1997_external_faults : externalFaults docIndex d_tuzuk_92_1997 = [] := by decide
 theorem d_tuzuk_92_1997_numbering : orderFaults d_tuzuk_92_1997 = [] := by decide
 theorem d_tuzuk_92_1997_repealed_refs : repealedRefs d_tuzuk_92_1997 = [] := by decide
+theorem d_tuzuk_92_1997_cross_faults : crossFaults d_tuzuk_92_1997 = [] := by decide
+theorem d_tuzuk_92_1997_cross_repealed : crossRepealed d_tuzuk_92_1997 = [] := by decide
 
 /-- Gece Kulübü ve Benzeri Eğlence Yerleri Komisyonunun Çalışma usulü esasları ile Gece Kulüplerinin Sınıflandırılması Tüzüğü -/
 def d_tuzuk_92_2000 : Instr :=
@@ -1032,12 +1040,14 @@ def d_tuzuk_925_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-64-1987", Sec.s_yasa_64_1987, "body:39", 38)] }
 
 theorem d_tuzuk_925_2008_internal_faults : internalFaults d_tuzuk_925_2008 = [] := by decide
 theorem d_tuzuk_925_2008_external_faults : externalFaults docIndex d_tuzuk_925_2008 = [] := by decide
 theorem d_tuzuk_925_2008_numbering : orderFaults d_tuzuk_925_2008 = [] := by decide
 theorem d_tuzuk_925_2008_repealed_refs : repealedRefs d_tuzuk_925_2008 = [] := by decide
+theorem d_tuzuk_925_2008_cross_faults : crossFaults d_tuzuk_925_2008 = [] := by decide
+theorem d_tuzuk_925_2008_cross_repealed : crossRepealed d_tuzuk_925_2008 = [] := by decide
 
 /-- 2025 Fiyat İstikrar Fonu, ( Akaryakıt, Tarımsal Ürün ve Tüketim Maddeleri) ( Fona Yatİrılacak Miktarlar) (Değişiklik) Emirnamesi -/
 def d_tuzuk_926 : Instr :=
@@ -1176,12 +1186,14 @@ def d_tuzuk_93_2010 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_93_2010_internal_faults : internalFaults d_tuzuk_93_2010 = [] := by decide
 theorem d_tuzuk_93_2010_external_faults : externalFaults docIndex d_tuzuk_93_2010 = [] := by decide
 theorem d_tuzuk_93_2010_numbering : orderFaults d_tuzuk_93_2010 = [] := by decide
 theorem d_tuzuk_93_2010_repealed_refs : repealedRefs d_tuzuk_93_2010 = [] := by decide
+theorem d_tuzuk_93_2010_cross_faults : crossFaults d_tuzuk_93_2010 = [] := by decide
+theorem d_tuzuk_93_2010_cross_repealed : crossRepealed d_tuzuk_93_2010 = [] := by decide
 
 /-- Amatör, Sportif Su Ürünleri Avcılığı (Değişiklik) Tüzüğü -/
 def d_tuzuk_93_2013 : Instr :=

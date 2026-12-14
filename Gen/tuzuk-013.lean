@@ -288,12 +288,14 @@ def d_tuzuk_292_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:4", "yasa-21-1974", Sec.s_yasa_21_1974, "body:53", 31)] }
 
 theorem d_tuzuk_292_2021_internal_faults : internalFaults d_tuzuk_292_2021 = [] := by decide
 theorem d_tuzuk_292_2021_external_faults : externalFaults docIndex d_tuzuk_292_2021 = [] := by decide
 theorem d_tuzuk_292_2021_numbering : orderFaults d_tuzuk_292_2021 = [] := by decide
 theorem d_tuzuk_292_2021_repealed_refs : repealedRefs d_tuzuk_292_2021 = [] := by decide
+theorem d_tuzuk_292_2021_cross_faults : crossFaults d_tuzuk_292_2021 = [("body:4", "yasa-21-1974", "body:53")] := by decide
+theorem d_tuzuk_292_2021_cross_repealed : crossRepealed d_tuzuk_292_2021 = [] := by decide
 
 /-- 2007 Şehit Aileleri ve Malullere Yardım (Değişiklik) Tüzüğü -/
 def d_tuzuk_293_2007 : Instr :=
@@ -426,12 +428,14 @@ def d_tuzuk_294_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_294_2021_internal_faults : internalFaults d_tuzuk_294_2021 = [] := by decide
 theorem d_tuzuk_294_2021_external_faults : externalFaults docIndex d_tuzuk_294_2021 = [] := by decide
 theorem d_tuzuk_294_2021_numbering : orderFaults d_tuzuk_294_2021 = [] := by decide
 theorem d_tuzuk_294_2021_repealed_refs : repealedRefs d_tuzuk_294_2021 = [] := by decide
+theorem d_tuzuk_294_2021_cross_faults : crossFaults d_tuzuk_294_2021 = [] := by decide
+theorem d_tuzuk_294_2021_cross_repealed : crossRepealed d_tuzuk_294_2021 = [] := by decide
 
 /-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No.3) Tüzüğü -/
 def d_tuzuk_294_2024 : Instr :=
@@ -649,7 +653,7 @@ def d_tuzuk_296_2017 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-21-1974", 4058)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_296_2017_internal_faults : internalFaults d_tuzuk_296_2017 = [] := by decide
 theorem d_tuzuk_296_2017_external_faults : externalFaults docIndex d_tuzuk_296_2017 = [] := by decide
@@ -1062,12 +1066,14 @@ def d_tuzuk_302_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_302_2022_internal_faults : internalFaults d_tuzuk_302_2022 = [] := by decide
 theorem d_tuzuk_302_2022_external_faults : externalFaults docIndex d_tuzuk_302_2022 = [] := by decide
 theorem d_tuzuk_302_2022_numbering : orderFaults d_tuzuk_302_2022 = [] := by decide
 theorem d_tuzuk_302_2022_repealed_refs : repealedRefs d_tuzuk_302_2022 = [] := by decide
+theorem d_tuzuk_302_2022_cross_faults : crossFaults d_tuzuk_302_2022 = [] := by decide
+theorem d_tuzuk_302_2022_cross_repealed : crossRepealed d_tuzuk_302_2022 = [] := by decide
 
 /-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_302_2023 : Instr :=
@@ -1076,12 +1082,14 @@ def d_tuzuk_302_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_302_2023_internal_faults : internalFaults d_tuzuk_302_2023 = [] := by decide
 theorem d_tuzuk_302_2023_external_faults : externalFaults docIndex d_tuzuk_302_2023 = [] := by decide
 theorem d_tuzuk_302_2023_numbering : orderFaults d_tuzuk_302_2023 = [] := by decide
 theorem d_tuzuk_302_2023_repealed_refs : repealedRefs d_tuzuk_302_2023 = [] := by decide
+theorem d_tuzuk_302_2023_cross_faults : crossFaults d_tuzuk_302_2023 = [] := by decide
+theorem d_tuzuk_302_2023_cross_repealed : crossRepealed d_tuzuk_302_2023 = [] := by decide
 
 /-- Motorlu Taşıt Araçları, Yaş Sınırlandırılması (Değişiklik) Tüzüğü -/
 def d_tuzuk_303_2010 : Instr :=

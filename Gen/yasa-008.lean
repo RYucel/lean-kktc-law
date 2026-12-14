@@ -192,12 +192,14 @@ def d_yasa_35_2008 : Instr :=
     internalRefs := [("body:2", "body:25", 24), ("body:8", "body:9", 8), ("body:14", "body:11", 10), ("body:14", "body:8", 7), ("body:14", "body:10", 9), ("body:15", "body:7", 6), ("body:15", "body:8", 7), ("body:15", "body:8", 7), ("body:15", "body:16", 15), ("body:22", "body:8", 7), ("body:26", "body:25", 24), ("body:45", "body:34", 33), ("body:45", "body:6", 5), ("body:45", "body:6", 5), ("body:45", "body:7", 6), ("body:45", "body:10", 9), ("body:45", "body:6", 5), ("body:45", "body:6", 5), ("body:45", "body:7", 6), ("body:45", "body:8", 7), ("body:45", "body:44", 43), ("body:46", "body:10", 9), ("body:46", "body:6", 5), ("body:46", "body:6", 5), ("body:46", "body:7", 6), ("body:46", "body:34", 33), ("body:46", "body:37", 36)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:47", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
 
 theorem d_yasa_35_2008_internal_faults : internalFaults d_yasa_35_2008 = [] := by decide
 theorem d_yasa_35_2008_external_faults : externalFaults docIndex d_yasa_35_2008 = [] := by decide
 theorem d_yasa_35_2008_numbering : orderFaults d_yasa_35_2008 = [] := by decide
 theorem d_yasa_35_2008_repealed_refs : repealedRefs d_yasa_35_2008 = [] := by decide
+theorem d_yasa_35_2008_cross_faults : crossFaults d_yasa_35_2008 = [] := by decide
+theorem d_yasa_35_2008_cross_repealed : crossRepealed d_yasa_35_2008 = [] := by decide
 
 /-- 35/2010 SAYILI KAT MÜLKİYETİ VE KAT İRTİFAKI YASASI -/
 def d_yasa_35_2010 : Instr :=
@@ -206,7 +208,7 @@ def d_yasa_35_2010 : Instr :=
     internalRefs := [("body:2", "body:43", 42), ("body:2", "body:29", 28), ("body:2", "body:15", 14), ("body:5", "body:46", 45), ("body:12", "body:14", 13), ("body:14", "body:30", 29), ("body:15", "body:14", 13), ("body:16", "body:14", 13), ("body:19", "body:37", 36), ("body:24", "body:22", 21), ("body:24", "body:22", 21), ("body:27", "body:35", 34), ("body:30", "body:35", 34), ("body:35", "body:34", 33), ("body:36", "body:31", 30), ("body:38", "body:34", 33), ("body:39", "body:22", 21), ("body:39", "body:22", 21), ("body:40", "body:36", 35), ("body:46", "body:26", 25), ("body:46", "body:16", 15), ("body:46", "body:15", 14), ("body:49", "body:5", 4)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:10", 9), ("body:2", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1)] }
+    crossRefs := [("body:2", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:10", 9), ("body:2", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:35", "yasa-9-1976", Sec.s_yasa_9_1976, "body:50", 49)] }
 
 theorem d_yasa_35_2010_internal_faults : internalFaults d_yasa_35_2010 = [] := by decide
 theorem d_yasa_35_2010_external_faults : externalFaults docIndex d_yasa_35_2010 = [] := by decide
@@ -648,7 +650,7 @@ def d_yasa_38_2009 : Instr :=
     internalRefs := [("body:34", "body:38", 37), ("body:39", "body:35", 34)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
+    crossRefs := [("body:2", "yasa-65-2005", Sec.s_yasa_65_2005, "body:7", 6), ("body:35", "yasa-17-1986", Sec.s_yasa_17_1986, "body:62A", 60), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
 
 theorem d_yasa_38_2009_internal_faults : internalFaults d_yasa_38_2009 = [] := by decide
 theorem d_yasa_38_2009_external_faults : externalFaults docIndex d_yasa_38_2009 = [] := by decide
@@ -1044,7 +1046,7 @@ def d_yasa_4_1988 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5)] }
+    crossRefs := [("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5), ("body:16", "yasa-53-1977", Sec.s_yasa_53_1977, "body:6", 5)] }
 
 theorem d_yasa_4_1988_internal_faults : internalFaults d_yasa_4_1988 = [] := by decide
 theorem d_yasa_4_1988_external_faults : externalFaults docIndex d_yasa_4_1988 = [] := by decide

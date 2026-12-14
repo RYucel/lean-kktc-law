@@ -103,13 +103,15 @@ def d_tuzuk_992_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-50-1995", 4591)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-50-1995", Sec.s_yasa_50_1995, "body:11", 10)] }
 
 theorem d_tuzuk_992_2019_internal_faults : internalFaults d_tuzuk_992_2019 = [] := by decide
 theorem d_tuzuk_992_2019_external_faults : externalFaults docIndex d_tuzuk_992_2019 = [] := by decide
 theorem d_tuzuk_992_2019_parent_faults : parentFaults docIndex d_tuzuk_992_2019 = [] := by decide
 theorem d_tuzuk_992_2019_numbering : orderFaults d_tuzuk_992_2019 = [] := by decide
 theorem d_tuzuk_992_2019_repealed_refs : repealedRefs d_tuzuk_992_2019 = [] := by decide
+theorem d_tuzuk_992_2019_cross_faults : crossFaults d_tuzuk_992_2019 = [] := by decide
+theorem d_tuzuk_992_2019_cross_repealed : crossRepealed d_tuzuk_992_2019 = [] := by decide
 
 /-- Derin Deniz Deşarj Yapan Tesislere Yönelik İdari ve Teknik Usuller Yönetmeliği -/
 def d_tuzuk_992_2022 : Instr :=
@@ -374,7 +376,7 @@ def d_tuzuk_asansorler_denetim_tuzugu : Instr :=
     internalRefs := [("body:6", "body:8", 6), ("body:8", "body:7", 5), ("body:8", "body:44", 43), ("body:9", "body:44", 43), ("body:9", "body:7", 5), ("body:9", "body:44", 43), ("body:9", "body:16", 14), ("body:9", "body:7", 5), ("body:9", "body:44", 43), ("body:9", "body:16", 14), ("body:9", "body:5", 3), ("body:12", "body:44", 43), ("body:30", "body:38", 36), ("body:46", "body:16", 14), ("body:46", "body:44", 43), ("body:47", "body:16", 14), ("body:47", "body:44", 43)],
     externalRefs := [("body:44", "yasa-22-1992", 4087), ("body:44", "yasa-22-1992", 4087)],
     parentRefs := [("baslik", "yasa-22-1992", 4087)],
-    crossRefs := [("body:44", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:44", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72)] }
+    crossRefs := [("body:44", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:44", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:6", "yasa-22-1992", Sec.s_yasa_22_1992, "body:60", 60), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
 
 theorem d_tuzuk_asansorler_denetim_tuzugu_internal_faults : internalFaults d_tuzuk_asansorler_denetim_tuzugu = [] := by decide
 theorem d_tuzuk_asansorler_denetim_tuzugu_external_faults : externalFaults docIndex d_tuzuk_asansorler_denetim_tuzugu = [] := by decide
@@ -960,7 +962,7 @@ def d_tuzuk_burs_tuzugu : Instr :=
     internalRefs := [("body:2", "body:11", 10), ("body:2", "body:24", 23), ("body:2", "body:5", 4), ("body:2", "body:10", 9), ("body:2", "body:5", 4), ("body:6", "body:5", 4), ("body:6", "body:5", 4), ("body:6", "body:8", 7), ("body:7", "body:5", 4), ("body:8", "body:6", 5), ("body:10", "body:5", 4), ("body:13", "body:23", 22), ("body:29", "body:5", 4), ("body:30", "body:5", 4), ("body:30", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1990", 3835)],
-    crossRefs := [("baslangic", "yasa-12-1990", Sec.s_yasa_12_1990, "body:12", 11)] }
+    crossRefs := [("body:2", "yasa-65-2005", Sec.s_yasa_65_2005, "body:7", 6), ("baslangic", "yasa-12-1990", Sec.s_yasa_12_1990, "body:12", 11)] }
 
 theorem d_tuzuk_burs_tuzugu_internal_faults : internalFaults d_tuzuk_burs_tuzugu = [] := by decide
 theorem d_tuzuk_burs_tuzugu_external_faults : externalFaults docIndex d_tuzuk_burs_tuzugu = [] := by decide

@@ -840,12 +840,14 @@ def d_tuzuk_55_2017 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-64-1987", Sec.s_yasa_64_1987, "body:39", 38)] }
 
 theorem d_tuzuk_55_2017_internal_faults : internalFaults d_tuzuk_55_2017 = [] := by decide
 theorem d_tuzuk_55_2017_external_faults : externalFaults docIndex d_tuzuk_55_2017 = [] := by decide
 theorem d_tuzuk_55_2017_numbering : orderFaults d_tuzuk_55_2017 = [] := by decide
 theorem d_tuzuk_55_2017_repealed_refs : repealedRefs d_tuzuk_55_2017 = [] := by decide
+theorem d_tuzuk_55_2017_cross_faults : crossFaults d_tuzuk_55_2017 = [] := by decide
+theorem d_tuzuk_55_2017_cross_repealed : crossRepealed d_tuzuk_55_2017 = [] := by decide
 
 /-- Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
 def d_tuzuk_550_2007 : Instr :=
@@ -1078,7 +1080,7 @@ def d_tuzuk_553_2009 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-21-1974", 4058)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_553_2009_internal_faults : internalFaults d_tuzuk_553_2009 = [] := by decide
 theorem d_tuzuk_553_2009_external_faults : externalFaults docIndex d_tuzuk_553_2009 = [] := by decide
@@ -1183,7 +1185,7 @@ def d_tuzuk_555_2020 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-21-1974", 4058)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:6", 6)] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:6", 6), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:6", 6)] }
 
 theorem d_tuzuk_555_2020_internal_faults : internalFaults d_tuzuk_555_2020 = [] := by decide
 theorem d_tuzuk_555_2020_external_faults : externalFaults docIndex d_tuzuk_555_2020 = [] := by decide

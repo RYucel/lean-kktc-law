@@ -628,7 +628,7 @@ def d_tuzuk_184_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("ek", "yasa-44-1996", Sec.s_yasa_44_1996, "body:10", 9), ("ek", "yasa-44-1996", Sec.s_yasa_44_1996, "body:10", 9)] }
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("ek", "yasa-44-1996", Sec.s_yasa_44_1996, "body:10", 9), ("ek", "yasa-44-1996", Sec.s_yasa_44_1996, "body:10", 9)] }
 
 theorem d_tuzuk_184_2018_internal_faults : internalFaults d_tuzuk_184_2018 = [] := by decide
 theorem d_tuzuk_184_2018_external_faults : externalFaults docIndex d_tuzuk_184_2018 = [] := by decide
@@ -703,12 +703,14 @@ def d_tuzuk_185_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_185_2018_internal_faults : internalFaults d_tuzuk_185_2018 = [] := by decide
 theorem d_tuzuk_185_2018_external_faults : externalFaults docIndex d_tuzuk_185_2018 = [] := by decide
 theorem d_tuzuk_185_2018_numbering : orderFaults d_tuzuk_185_2018 = [] := by decide
 theorem d_tuzuk_185_2018_repealed_refs : repealedRefs d_tuzuk_185_2018 = [] := by decide
+theorem d_tuzuk_185_2018_cross_faults : crossFaults d_tuzuk_185_2018 = [] := by decide
+theorem d_tuzuk_185_2018_cross_repealed : crossRepealed d_tuzuk_185_2018 = [] := by decide
 
 /-- Patentalar (Değişiklik) Tüzüğü -/
 def d_tuzuk_185_2025 : Instr :=

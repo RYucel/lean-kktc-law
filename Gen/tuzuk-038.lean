@@ -134,12 +134,14 @@ def d_tuzuk_85_2014 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-64-1987", Sec.s_yasa_64_1987, "body:39", 38)] }
 
 theorem d_tuzuk_85_2014_internal_faults : internalFaults d_tuzuk_85_2014 = [] := by decide
 theorem d_tuzuk_85_2014_external_faults : externalFaults docIndex d_tuzuk_85_2014 = [] := by decide
 theorem d_tuzuk_85_2014_numbering : orderFaults d_tuzuk_85_2014 = [] := by decide
 theorem d_tuzuk_85_2014_repealed_refs : repealedRefs d_tuzuk_85_2014 = [] := by decide
+theorem d_tuzuk_85_2014_cross_faults : crossFaults d_tuzuk_85_2014 = [] := by decide
+theorem d_tuzuk_85_2014_cross_repealed : crossRepealed d_tuzuk_85_2014 = [] := by decide
 
 /-- Esentepe Belediyesi Temizlik ve Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü -/
 def d_tuzuk_85_2015 : Instr :=
@@ -768,12 +770,14 @@ def d_tuzuk_86_2013 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-29-1976", Sec.s_yasa_29_1976, "body:5", 4)] }
 
 theorem d_tuzuk_86_2013_internal_faults : internalFaults d_tuzuk_86_2013 = [] := by decide
 theorem d_tuzuk_86_2013_external_faults : externalFaults docIndex d_tuzuk_86_2013 = [] := by decide
 theorem d_tuzuk_86_2013_numbering : orderFaults d_tuzuk_86_2013 = [] := by decide
 theorem d_tuzuk_86_2013_repealed_refs : repealedRefs d_tuzuk_86_2013 = [] := by decide
+theorem d_tuzuk_86_2013_cross_faults : crossFaults d_tuzuk_86_2013 = [] := by decide
+theorem d_tuzuk_86_2013_cross_repealed : crossRepealed d_tuzuk_86_2013 = [] := by decide
 
 /-- Tarımsal Ürünler (İhraç) (Değişiklik) Tüzüğü -/
 def d_tuzuk_86_2014 : Instr :=
@@ -931,12 +935,14 @@ def d_tuzuk_861_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-64-1987", Sec.s_yasa_64_1987, "body:39", 38)] }
 
 theorem d_tuzuk_861_2009_internal_faults : internalFaults d_tuzuk_861_2009 = [] := by decide
 theorem d_tuzuk_861_2009_external_faults : externalFaults docIndex d_tuzuk_861_2009 = [] := by decide
 theorem d_tuzuk_861_2009_numbering : orderFaults d_tuzuk_861_2009 = [] := by decide
 theorem d_tuzuk_861_2009_repealed_refs : repealedRefs d_tuzuk_861_2009 = [] := by decide
+theorem d_tuzuk_861_2009_cross_faults : crossFaults d_tuzuk_861_2009 = [] := by decide
+theorem d_tuzuk_861_2009_cross_repealed : crossRepealed d_tuzuk_861_2009 = [] := by decide
 
 /-- Gümrük Vergileri Tarife (Mafiyet) (Değişiklik) Tüzüğü -/
 def d_tuzuk_861_2026 : Instr :=

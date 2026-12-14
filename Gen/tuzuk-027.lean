@@ -141,12 +141,14 @@ def d_tuzuk_584_2012 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-3-1972", Sec.s_yasa_3_1972, "body:4", 3)] }
 
 theorem d_tuzuk_584_2012_internal_faults : internalFaults d_tuzuk_584_2012 = [] := by decide
 theorem d_tuzuk_584_2012_external_faults : externalFaults docIndex d_tuzuk_584_2012 = [] := by decide
 theorem d_tuzuk_584_2012_numbering : orderFaults d_tuzuk_584_2012 = [] := by decide
 theorem d_tuzuk_584_2012_repealed_refs : repealedRefs d_tuzuk_584_2012 = [] := by decide
+theorem d_tuzuk_584_2012_cross_faults : crossFaults d_tuzuk_584_2012 = [] := by decide
+theorem d_tuzuk_584_2012_cross_repealed : crossRepealed d_tuzuk_584_2012 = [] := by decide
 
 /-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No 9) Tüzüğü -/
 def d_tuzuk_584_2026 : Instr :=
@@ -525,12 +527,14 @@ def d_tuzuk_588_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_588_2022_internal_faults : internalFaults d_tuzuk_588_2022 = [] := by decide
 theorem d_tuzuk_588_2022_external_faults : externalFaults docIndex d_tuzuk_588_2022 = [] := by decide
 theorem d_tuzuk_588_2022_numbering : orderFaults d_tuzuk_588_2022 = [] := by decide
 theorem d_tuzuk_588_2022_repealed_refs : repealedRefs d_tuzuk_588_2022 = [] := by decide
+theorem d_tuzuk_588_2022_cross_faults : crossFaults d_tuzuk_588_2022 = [] := by decide
+theorem d_tuzuk_588_2022_cross_repealed : crossRepealed d_tuzuk_588_2022 = [] := by decide
 
 /-- Ypım İşleri İhalelerinde Uygulanacak Esaslar ve Usuller (Değişiklik) Tüzüğü -/
 def d_tuzuk_588_2023 : Instr :=
@@ -722,12 +726,14 @@ def d_tuzuk_590_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_590_2022_internal_faults : internalFaults d_tuzuk_590_2022 = [] := by decide
 theorem d_tuzuk_590_2022_external_faults : externalFaults docIndex d_tuzuk_590_2022 = [] := by decide
 theorem d_tuzuk_590_2022_numbering : orderFaults d_tuzuk_590_2022 = [] := by decide
 theorem d_tuzuk_590_2022_repealed_refs : repealedRefs d_tuzuk_590_2022 = [] := by decide
+theorem d_tuzuk_590_2022_cross_faults : crossFaults d_tuzuk_590_2022 = [] := by decide
+theorem d_tuzuk_590_2022_cross_repealed : crossRepealed d_tuzuk_590_2022 = [] := by decide
 
 /-- Lefkoşa Türk Belediyesi İçme Suyu (Değişiklik) Tüzüğü -/
 def d_tuzuk_591_2008 : Instr :=
@@ -750,12 +756,14 @@ def d_tuzuk_591_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_591_2009_internal_faults : internalFaults d_tuzuk_591_2009 = [] := by decide
 theorem d_tuzuk_591_2009_external_faults : externalFaults docIndex d_tuzuk_591_2009 = [] := by decide
 theorem d_tuzuk_591_2009_numbering : orderFaults d_tuzuk_591_2009 = [] := by decide
 theorem d_tuzuk_591_2009_repealed_refs : repealedRefs d_tuzuk_591_2009 = [] := by decide
+theorem d_tuzuk_591_2009_cross_faults : crossFaults d_tuzuk_591_2009 = [] := by decide
+theorem d_tuzuk_591_2009_cross_repealed : crossRepealed d_tuzuk_591_2009 = [] := by decide
 
 /-- KKTC Üniversite Sporları Federasyonu Tüzüğü -/
 def d_tuzuk_592_2006 : Instr :=
@@ -906,12 +914,14 @@ def d_tuzuk_596_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-45-1992", Sec.s_yasa_45_1992, "body:34", 33)] }
 
 theorem d_tuzuk_596_2009_internal_faults : internalFaults d_tuzuk_596_2009 = [] := by decide
 theorem d_tuzuk_596_2009_external_faults : externalFaults docIndex d_tuzuk_596_2009 = [] := by decide
 theorem d_tuzuk_596_2009_numbering : orderFaults d_tuzuk_596_2009 = [] := by decide
 theorem d_tuzuk_596_2009_repealed_refs : repealedRefs d_tuzuk_596_2009 = [] := by decide
+theorem d_tuzuk_596_2009_cross_faults : crossFaults d_tuzuk_596_2009 = [] := by decide
+theorem d_tuzuk_596_2009_cross_repealed : crossRepealed d_tuzuk_596_2009 = [] := by decide
 
 /-- 2005 Serbest Liman ve Bölge Resmi Tarife Ücretleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_597_2005 : Instr :=

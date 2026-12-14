@@ -30,13 +30,15 @@ def d_tuzuk_1094_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-50-1995", 4591)],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-50-1995", Sec.s_yasa_50_1995, "body:20", 19), ("baslangic", "yasa-50-1995", Sec.s_yasa_50_1995, "body:11", 10)] }
 
 theorem d_tuzuk_1094_2018_internal_faults : internalFaults d_tuzuk_1094_2018 = [] := by decide
 theorem d_tuzuk_1094_2018_external_faults : externalFaults docIndex d_tuzuk_1094_2018 = [] := by decide
 theorem d_tuzuk_1094_2018_parent_faults : parentFaults docIndex d_tuzuk_1094_2018 = [] := by decide
 theorem d_tuzuk_1094_2018_numbering : orderFaults d_tuzuk_1094_2018 = [] := by decide
 theorem d_tuzuk_1094_2018_repealed_refs : repealedRefs d_tuzuk_1094_2018 = [] := by decide
+theorem d_tuzuk_1094_2018_cross_faults : crossFaults d_tuzuk_1094_2018 = [] := by decide
+theorem d_tuzuk_1094_2018_cross_repealed : crossRepealed d_tuzuk_1094_2018 = [] := by decide
 
 /-- Cezaevi (Değişiklik) Tüzüğü -/
 def d_tuzuk_1094_2024 : Instr :=
@@ -1137,12 +1139,14 @@ def d_tuzuk_117_2010 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_117_2010_internal_faults : internalFaults d_tuzuk_117_2010 = [] := by decide
 theorem d_tuzuk_117_2010_external_faults : externalFaults docIndex d_tuzuk_117_2010 = [] := by decide
 theorem d_tuzuk_117_2010_numbering : orderFaults d_tuzuk_117_2010 = [] := by decide
 theorem d_tuzuk_117_2010_repealed_refs : repealedRefs d_tuzuk_117_2010 = [] := by decide
+theorem d_tuzuk_117_2010_cross_faults : crossFaults d_tuzuk_117_2010 = [] := by decide
+theorem d_tuzuk_117_2010_cross_repealed : crossRepealed d_tuzuk_117_2010 = [] := by decide
 
 /-- Yayın Yüksek Kurulu IPTV Lisans ve Yayın İzni Tüzüğü -/
 def d_tuzuk_117_2011 : Instr :=

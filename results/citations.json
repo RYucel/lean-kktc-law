@@ -7605,6 +7605,39 @@
    ]
   }
  },
+ "yasa-17-1986": {
+  "title": "Kuzey Kıbrıs Türk Cumhuriyeti Milli Eğitim Yasası",
+  "type": "yasa",
+  "sections": 72,
+  "articles": {
+   "body:62A": [
+    {
+     "doc": "yasa-38-2009",
+     "title": "İstanbul Teknik Üniversitesi İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri (Kuruluş, Görev, Çalışma ve Denetleme) Yasası",
+     "type": "yasa",
+     "site": "body:35",
+     "status": "ok",
+     "snippet": "erilebilir. (6) Bu madde amaçları bakımından, bu Yasa ve Protokolde taşınmaz mallara ilişkin düzenlenmeyen hususlarda Milli Eğitim Yasasının 62A maddesi kuralları uygulanır. [17/1986; 1"
+    },
+    {
+     "doc": "yasa-60-2003",
+     "title": "Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu (Kuruluş,Görev,Çalışma ve Denetleme) Yasası",
+     "type": "yasa",
+     "site": "body:35",
+     "status": "ok",
+     "snippet": "iği kullanımına tahsis edilir. (2) Ekli Cetvelde belirtilen araziler; Milli Eğitim Yasasının 62A maddesine uygun olarak Orta Doğu Teknik"
+    },
+    {
+     "doc": "yasa-60-2003",
+     "title": "Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu (Kuruluş,Görev,Çalışma ve Denetleme) Yasası",
+     "type": "yasa",
+     "site": "body:35",
+     "status": "ok",
+     "snippet": "ve (3)’üncü fıkralardaki amaçlar bakımından; bu Yasa ve Protokolde taşınmaz mallara ilişkin düzenlenmeyen hususlarda Milli Eğitim Yasasının 62A maddesi kuralları uygulanır. (5) Süre bi"
+    }
+   ]
+  }
+ },
  "yasa-18-1978": {
   "title": "Sayıştay Yasası",
   "type": "yasa",
@@ -10133,15 +10166,471 @@
   "articles": {
    "body:4A": [
     {
+     "doc": "tuzuk-1024-2020",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri için Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe Ekli Kısım I ve Kısım II'nin Değiştirilmesi 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-1024-2020",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri için Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 15/2017 ve 63/2017) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-1081-2018",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe Ekli Kısım I ve Kısım II’nin Değiştirilmesi 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-1081-2018",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 15/2017 ve 63/2017) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-118-2010",
+     "title": "Motorlu Araçlar Kayıt ev Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım II’nin değiştirilmesi | 2. Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesi uyarınca, söz konusu Yasanın 5’i"
+    },
+    {
+     "doc": "tuzuk-149-2009",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım II’nin değiştirilmesi | 2. Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesi uyarınca, söz konusu Yasanın 5’i"
+    },
+    {
+     "doc": "tuzuk-149-2009",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "05, 40/2008, 48/2008) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesi ile Gelir Bütçesinde Yer Alan Ha"
+    },
+    {
+     "doc": "tuzuk-184-2018",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II'nin değiştirilmesi 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-184-2018",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 15/2017 ve 63/2017) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-238-2025",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Yasası",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Yürürlüğe Giriş 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetk"
+    },
+    {
+     "doc": "tuzuk-238-2025",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Yasası",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 ve 63/2017) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-265-2005",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ",45/97,41/99,65/2002) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 4 A Maddesinin kendisine verniş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-43-2015",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II’nin değiştirilmesi 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-43-2015",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "09, 22/2010, 07/2011) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-45-2017",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II’nin değiştirilmesi 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-45-2017",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "14, 43/2014, 35/2015) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-451-2010",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçaları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "2. Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin uyarınca, söz konusu Yasanın"
+    },
+    {
+     "doc": "tuzuk-476-2024",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Tüzüğe Ekli Kısım I ve Kısım II'nin Değiştirilmesi Yürürlüğe Giriş 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine veımiş olduğu yetk"
+    },
+    {
+     "doc": "tuzuk-476-2024",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "5/2017 ve 63/2017) Madde 4 A Altında Yapıl an Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-52-2016",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II’nin değiştirilmesi 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-52-2016",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "3/2014, 35/2015) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1974 Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
      "doc": "tuzuk-553-2009",
      "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasası’nın 4A maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-553-2009",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I’in değiştirilmesi 2. Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin verdiği yetkiye dayanarak, sö"
+    },
+    {
+     "doc": "tuzuk-553-2009",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2008) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasası’nın 4A maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-631-2009",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım II'nin değiştirilmesi 2. Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesi uyarınca, söz konusu Yasanın 5'i"
+    },
+    {
+     "doc": "tuzuk-686-2011",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II'nin değiştirilmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-686-2011",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 22/2010, 07/2011) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-705-2012",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II'nin değiştirilmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-705-2012",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 22/2010, 07/2011) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-71-2023",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri için Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Tüzüğe Ekli Kısım I ve Kısım II'nin Değiştirilmesi Yürürlüğe Giriş 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetk"
+    },
+    {
+     "doc": "tuzuk-71-2023",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri için Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 ve 63/2017) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-721-2006-ilga-935-2007",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Harçların Yeniden Belirlenmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-721-2006-ilga-935-2007",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "E YOL TRAFİK YASASI Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-746-2010",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II’nin değiştirilmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-746-2010",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 84/2009, 22/2010) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-756-2005",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçları Yeniden Belirlenmesi Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Harçların Yeniden Belirlenmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-756-2005",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçları Yeniden Belirlenmesi Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "E YOL TRAFİK YASASI Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-76-2014",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II’nin değiştirilmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-76-2014",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 22/2010, 07/2011) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-785-2005",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Harçların Yeniden Belirlenmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-785-2005",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "E YOL TRAFİK YASASI Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-90-2016",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Esas Tüzüğe ekli Kısım I ve Kısım II’nin değiştirilmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4A maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-90-2016",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 43/2014, 35/2015) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-935-2007",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Belirlenmesi Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Harçların Yeniden Belirlenmesi | 2. Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-935-2007",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Belirlenmesi Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ",01/2005,48/2005: ) Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-97-2010",
+     "title": "Motorlu Araçlar Kayıt ev Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "II'nin değiştirilmesi 2. Motorlu Araçlar ve Yol Trafik Yasasının 4 A maddesi uyarınca, söz konusu Yasanın 5'i"
     }
    ],
    "body:5": [
+    {
+     "doc": "tuzuk-10-2010",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "8, 46/2009, 84/2009) Madde 5(1) altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-1060-2025",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (!)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-117-2010",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4, 01/2005, 48/2005] Madde 5(1) altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-124-2020",
+     "title": "Motorlu Araçlar Yol ve Trafik Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-128-2021",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-13-2020",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-145-2021",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-149-2013",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "011 Sayılı Yasalar) Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-149-2016",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2005, 48/2005] Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1974 Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-149-2019",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-156-2014",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2014 Sayılı Yasalar) Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu,-Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-156-2020",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
     {
      "doc": "tuzuk-170-2006",
      "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
@@ -10149,6 +10638,134 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "e 21/1974 sayılı yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-170-2006",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "tirilmiş şekliyle 21/1974 sayılı yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-171-2006",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "nci Maddenin (1)'inci Fıkrası Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-177-2012",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "04, 1/2005, 48/2005] Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-185-2018",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 ve 63/2017) Madde 5(1) Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının verdiği y"
+    },
+    {
+     "doc": "tuzuk-201-2013",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2011 Sayılı Yasalar) Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-205-2018",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-219-2014",
+     "title": "Motorlu Araçlara Özel Seçilmiş Normal Kayıt Sıra Numaralı Plaka Verilmesi (Esas ve Usulleri) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ılı Yasalar) Madde 5 (1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1974 Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin 1’inci fıkrasının verdiği yet"
+    },
+    {
+     "doc": "tuzuk-225-2014",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "014 Sayılı Yasalar) Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-226-2020",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik Yasası",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-227-2008",
+     "title": "2008 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ı: 227 MOTORLU ARAÇLAR VE YOL TRAFİK YASASI (21/1974) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5. Maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-227-2020",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik Yasası",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-261-2017",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:15A",
+     "status": "ok",
+     "snippet": "i talep etmek zorundadır. (5)Bu madde kurallarına aykırı davranan gerçek veya tüzel kişiler hakkında Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (2)'nci fıkrası kuralları uyg"
+    },
+    {
+     "doc": "tuzuk-261-2017",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-27-2012",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2011 Sayılı Yasalar) Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-276-2011",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "04, 1/2005, 48/2005] Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-294-2021",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2014, 43/2014, 35/2015] Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
     },
     {
      "doc": "tuzuk-296-2017",
@@ -10159,12 +10776,500 @@
      "snippet": "Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasası’nın 5(1) maddesinin kendisine verdiği yetkiye kul"
     },
     {
+     "doc": "tuzuk-296-2017",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Yasa) Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasası’nın 5(1) maddesinin kendisine verdiği yetkiye kul"
+    },
+    {
+     "doc": "tuzuk-302-2022",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5' inci maddesinin (!)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-302-2023",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-317-2017",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2005, 48/2005] Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-32-2019",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "5] Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1974 Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-331-2005",
+     "title": "Motorlu Araçlara Özel Tahsisli Plaka Verilmesi Esas ve Usülleri ( Değişiklik ) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ve 65/2002 Sayılı Yasalar) Madde 5 (1) Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-341-2019",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu. Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-365-2010",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "8, 46/2009, 84/2009) Madde 5(1) altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-374-2017",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-391-2015",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "014 Sayılı Yasalar) Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-404-2025",
+     "title": "Motorlu Araçlara Özel Tahsisli Plaka Verilmesi Esas ve Usulleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (l)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-414-2020",
+     "title": "1974 Motorlu Araçlar Yol ve Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-415-2009",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "'inci Maddenin (1)'inci Fıkrası Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-424-2012",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2011 Sayılı Yasalar) Maddc 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-424-2013",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4, 01/2005, 48/2005] Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (I)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-437-2011",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4, 01/2005, 48/2005] Madde 5(1) altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-450-2018",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-450-2019",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-488-2025",
+     "title": "Motorlu Araçlara özel seçilmiş normal kayıt sıra numaralı plaka verilmesi (Esas ve Usulleri) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ılı Yasalar) Madde 5 (1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1974 Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (l)'inci fıkrasının verdiği y"
+    },
+    {
+     "doc": "tuzuk-501-2025",
+     "title": "Motorlu Araçlara Özel Tahsisli Plaka Verilmesi (Esas ve Usulleri) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (l)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-525-2009",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "5, 40/2008, 48/2008) Madde 5(1) altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-53-2016",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "7/2011, 15/2014, 43/2014, 35/2015) Madde 5(1) Tahtında Yapılan Tüzük Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5. maddesinin (1).fıkrasının verdiği yetkiy"
+    },
+    {
+     "doc": "tuzuk-535-2023",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (l)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-557-2020",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "63/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-588-2022",
+     "title": "Motorlu Araçlara Özel Tahsisli Plaka Verilmesi Esas ve Usulleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-590-2022",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-591-2009",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "48/2008, 46/2009) Madde 5(1) altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-625-2007",
+     "title": "2007 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "MOTORLU ARAÇLAR VE YOL TRAFİK YASASI (21/1974) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5. Maddesinin (1)'nci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-646-2022",
+     "title": "1974 Motorlu Araçlar Yol ve Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-649-2022",
+     "title": "Şoför Okulları ile ilgili Esas ve Kıstaslar Düzenleme ve Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının (P) bendi"
+    },
+    {
+     "doc": "tuzuk-653-2017",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-655-2019",
+     "title": "Motorlu Araçlar ve Yol Trafik 1974(Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-656-2026",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2026 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (!)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-662-2017",
+     "title": "Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ayılı Yasalar) Madde 5 (1) (P)Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fikrasının (P) bendi"
+    },
+    {
+     "doc": "tuzuk-69-2017",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2015 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-717-2023",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5 'inci maddesinin (1 )'inci fıkrasının kendisin"
+    },
+    {
+     "doc": "tuzuk-723-2018",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-734-2009",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "48/2008, 46/2009) Madde 5(1) altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-74-2007",
+     "title": "2007 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "YASASI Madde 5 (1) altında yapılan Tüzük [21/1974] Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-740-2015",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15 Sayılı Yasalar) Madde 5(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-756-2019",
+     "title": "Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının (P) bendi"
+    },
+    {
+     "doc": "tuzuk-805-2016",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2015 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-836-2019",
+     "title": "Şoför Okulları ile İlgili, Esas ve Kıstasları Düzenleme (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının (P) bendi"
+    },
+    {
+     "doc": "tuzuk-837-2022",
+     "title": "Motorlu Araçlar Yol ve Trafik Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-839-2018",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5 inci maddesinin (1)'inci fikrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-840-2022",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-840-2022",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-841-2022",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-901-2025",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrı s Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası ' nın 5'inci maddesinin (l)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-911-2022",
+     "title": "1974 Motorlu Araçlar Yol ve Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1 )' inci fıkrasının kendisi"
+    },
+    {
+     "doc": "tuzuk-916-2008",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik Tüzüğü)",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "1997, 41/1999, 65/2002, 19/2004, 01/2005, 48/2005, 40/2008, 48/2008) Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5. maddesinin (1).fıkrasının verdiği yetkiy"
+    },
+    {
+     "doc": "tuzuk-93-2010",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "U ARAÇLAR VE YOL TRAFİK YASASI (21/1974 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5. maddesinin (1) ́inci fikrasının kendisin"
+    },
+    {
+     "doc": "tuzuk-931-2026",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2026 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin ( 1)' inci fıkrasının kendisi"
+    },
+    {
+     "doc": "tuzuk-937-2018",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fikrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-956-2008",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik Tüzüğü)",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ci Maddesinin (1)'inci fıkrası altında yapılan Tüzük. Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrası'nın kendisin"
+    },
+    {
      "doc": "tuzuk-956-2020",
      "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "14, 35/2015, 63/2017) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasasının 5. Maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-956-2020",
+     "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 15/2014, 43/2014, 35/2015, 63/2017) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasasının 5. Maddesinin (1)'inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-957-2020",
+     "title": "Şoför Okulları ile ilgili Esas ve Kıstasları Düzenleme Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:10",
+     "status": "ok",
+     "snippet": "Suçlar ve Cezalar 10. Bu Tüzükte belirtilen kurallara uymayan herhangi bir kişi Motorlu Araçlar ve Yol Trafik Yasasının 5'inci maddesinin (2)'nci fıkrasında belirlenen"
+    },
+    {
+     "doc": "tuzuk-957-2020",
+     "title": "Şoför Okulları ile ilgili Esas ve Kıstasları Düzenleme Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ayılı Yasalar) Madde 5 (1) (P) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fikrasının (P)bendin"
+    },
+    {
+     "doc": "tuzuk-958-2020",
+     "title": "Ehliyet Sınav ve Sürüş Ehliyet Müfettişleri ile İlgili Usul ve Kurallar Tüzüğünün Yürürlükten Kaldırılmasına İlişkin Tüzük",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-959-2020",
+     "title": "Sürüş Eğitim İzni ve Sürüş Ehliyetleri Sağlık Tüzüğünün Yürürlükten Kaldırılmasına İlişkin Tüzük",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-965-2019",
+     "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2017 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası'nın 5'inci maddesinin (1)'inci fıkrasının kendisine"
     }
    ],
    "body:6": [
@@ -10177,12 +11282,77 @@
      "snippet": "ŞİKLİK) YASASININ 6. MADDESİ TAHTINDA BİLDİRİ Değiştirilmiş şekli ile 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasasının 6’ıncı Maddesinin 2’nci fıkrası kuralları uyarı"
     },
     {
+     "doc": "tuzuk-343-2019",
+     "title": "Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "YOL TRAFİK (DEĞİŞİKLİK) YASASININ 6. MADDESİ TAHTINDA BİLDİRİ Değiştirilmiş şekli ile 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasasının 6’ıncı Maddesinin 2’nci fıkrası kuralları uyarı"
+    },
+    {
      "doc": "tuzuk-555-2020",
      "title": "21/1974 Sayılı Motorlu Araçlar ve Yol Trafik (Değişiklik) Yasasının 6 ıncı Maddesi Tahtında Hız Sınırının Sınırlanması Hakkında Bildiri",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "ŞİKLİK) YASASININ 6. MADDESİ TAHTINDA BİLDİRİ Değiştirilmiş şekli ile 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasasının 6'ıncı Maddesinin 2'nci fıkrası kuralları uyarı"
+    },
+    {
+     "doc": "tuzuk-555-2020",
+     "title": "21/1974 Sayılı Motorlu Araçlar ve Yol Trafik (Değişiklik) Yasasının 6 ıncı Maddesi Tahtında Hız Sınırının Sınırlanması Hakkında Bildiri",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "YOL TRAFİK (DEĞİŞİKLİK) YASASININ 6. MADDESİ TAHTINDA BİLDİRİ Değiştirilmiş şekli ile 21/1974 sayılı Motorlu Araçlar ve Yol Trafik Yasasının 6'ıncı Maddesinin 2'nci fıkrası kuralları uyarı"
+    }
+   ],
+   "body:7": [
+    {
+     "doc": "yasa-43-1991",
+     "title": "Yol Ve Trafik Suçlarının Davasız Halli Ve Ceza Puanı Yasası",
+     "type": "yasa",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "e ceza puanı birlikte uygulanır. [66/2007; 51/2014; 22/2017; 16/2025] (A) Motorlu Araçlar ve Yol Trafik Yasasının 7’nci maddesinin (1)’inci fıkrası uyarınca, bi"
+    }
+   ],
+   "body:53": [
+    {
+     "doc": "tuzuk-292-2021",
+     "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "kirik",
+     "snippet": "tarihten sonra en geç bir yıl içerisinde başvuruda bulunması gerekir. (4) Motorlu Araçlar ve Yol Trafik Yasası'nın 53'üncü madde kapsamındaki sol direksiyon araçla",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "15/2025",
+      "8/2026"
+     ],
+     "cited_year": 2021
+    },
+    {
+     "doc": "tuzuk-876-2021",
+     "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "kirik",
+     "snippet": "ihten itibaren en geç bir yıl içerisinde başvuruda bulunması koşuldur. 21/1974 (4) Motorlu Araçlar ve Yol Trafik Yasasının 53'üncü madde 12/1975 kapsamındaki sol direksiyo",
+     "history_class": "sonradan_degisti",
+     "candidate_acts": [
+      "15/2025",
+      "8/2026"
+     ],
+     "cited_year": 2021
+    },
+    {
+     "doc": "tuzuk-motorlu-tasit-araclari-yas-sinirlandirilmasi-tuzugu",
+     "title": "MOTORLU TAŞIT ARAÇLARI YAŞ SINIRLANDIRILMASI TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "kirik",
+     "snippet": "ihten itibaren en geç bir yıl içerisinde başvuruda bulunması koşuldur. 21/1974 12/1975 42/1975 (4) Motorlu Araçlar ve Yol Trafik Yasasının 53'üncü madde kapsamındaki sol direksiyon araçla",
+     "history_class": "tarihce_yok"
     }
    ]
   }
@@ -10545,6 +11715,39 @@
    ]
   }
  },
+ "yasa-22-1978": {
+  "title": "RlıhtımHarçları Yasası",
+  "type": "yasa",
+  "sections": 10,
+  "articles": {
+   "body:5": [
+    {
+     "doc": "tuzuk-176-2019",
+     "title": "2019 Rıhtım Harçlarının Oranları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2, 30/1995 ve 10/2002 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Rıhtım Harçları Yasası’nın 5’inci maddesinin (1)’inci fıkrasının (B) bendi"
+    },
+    {
+     "doc": "tuzuk-479-2021",
+     "title": "Rıhtım Harçlarının Oranları (2021) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2, 30/1995 ve 10/2002 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Rıhtım Harçları Yasası’nın 5’inci maddesinin (1)’inci fıkrasının (B) bendi"
+    },
+    {
+     "doc": "tuzuk-607-2022",
+     "title": "2022 Rıhtım Harçlarının Oranları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "30/1995 ve 10/2002 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Rıhtım Harçları Yasası’nın 5’inci maddesinin (1)’inci fıkrasının (B) bendi"
+    }
+   ]
+  }
+ },
  "yasa-22-1984": {
   "title": "GEÇİCİ PERSONELİN KADROLANMASI (ÖZEL KURALLAR) YASASI",
   "type": "yasa",
@@ -10583,6 +11786,44 @@
   "type": "yasa",
   "sections": 76,
   "articles": {
+   "body:2": [
+    {
+     "doc": "yasa-73-2007",
+     "title": "Sosyal Güvenlik Yasası",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "a veya toptan ödeme yapılmasına hak kazanan eş ve çocuklarını anlatır. 22/1992 “Hizmet Akdi”, İş Yasasının 2’nci maddesinde tanımlanan iş sözleşmesini 30"
+    }
+   ],
+   "body:5": [
+    {
+     "doc": "tuzuk-319-2003",
+     "title": "1992 İş (İşgücü Planlama ve Geliştirme Merkezi) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "addeye göre kesilen disiplin cezalarından elde edilecek gelirler. Ancak, İş Yasası 9A maddesinde belirtilen Devlet kuruluşları İş Yasasının 5'inci maddesi uyarınca işyeri tescili, 6'ıncı"
+    },
+    {
+     "doc": "tuzuk-647-2002",
+     "title": "1992 İş (İşgücü Planlama ve Geliştirme Merkezi) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "addeye göre kesilen disiplin cezalarından elde edilecek gelirler. Ancak, İş Yasası 9A maddesinde belirtilen Devlet kuruluşları İş Yasasının 5'inci maddesi uyarınca işyeri tescili, 6'ıncı"
+    }
+   ],
+   "body:6": [
+    {
+     "doc": "tuzuk-563-2002",
+     "title": "Genç Kişilerin İstihdamı Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "ığının resmi sağlık raporu ile belgelenmesi zorunludur. (4) Bu maddede sözü edilen hizmet akdi düzenlenirken her genç kişi için İş Yasası’nın 6’ncı Maddesi uyarınca 3 nüsha işçi kartı temi"
+    }
+   ],
    "body:11": [
     {
      "doc": "tuzuk-563-2002",
@@ -10593,7 +11834,35 @@
      "snippet": "”, Çalışma Dairesi’ni anlatır. “Deneme Süresi” Değiştirilmiş şekliyle 22/1992 sayılı İş Yasası’nın 11’inci maddesinde belirtilen deneme süresini an"
     }
    ],
+   "body:15": [
+    {
+     "doc": "yasa-73-2007",
+     "title": "Sosyal Güvenlik Yasası",
+     "type": "yasa",
+     "site": "body:41",
+     "status": "ok",
+     "snippet": "hizmet akdini, İş Engelleyen Yasasının 14’üncü maddesi kurallarına dayanmaksızın Haller feshetmesi halinde, 22/1992 (2) İşine, İş Yasasının 15’inci maddesi kurallarına uygun olarak 30/1993"
+    }
+   ],
+   "body:35": [
+    {
+     "doc": "yasa-51-1995",
+     "title": "51/1995 SAYILI BELEDİYELER YASASI",
+     "type": "yasa",
+     "site": "body:97",
+     "status": "ok",
+     "snippet": "linceye kadar inşaat çalışmaları durdurularak inşaat alanı mühürlenir. Ayrıca Belediyeler, İş Yasasının 35’inci maddesi uyarınca Bakanlar Kurulunun iş y"
+    }
+   ],
    "body:37": [
+    {
+     "doc": "tuzuk-155-2014",
+     "title": "Genç Kişilerin İstihdamı (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "15/2004 ve 50/2010 sayılı Yasalar) 37'nci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu İş Yasası'nın 37'inci maddesinin kendisine verdiği yetkiye day"
+    },
     {
      "doc": "tuzuk-563-2002",
      "title": "Genç Kişilerin İstihdamı Tüzüğü",
@@ -10609,9 +11878,25 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "ahminde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 22/1992 Sayılı İş Yasası'nın 37. maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-898-2009",
+     "title": "Genç Kişilerin İstihdamı (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2002 ve 15/2004 sayılı Yasalar) 37'nci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu İş Yasası'nın 37'nci maddesinin kendisine verdiği yetkiye day"
     }
    ],
    "body:55": [
+    {
+     "doc": "tuzuk-15-2010",
+     "title": "Basınçlı Kaplar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "1/2002 ve 15/2004 sayılı Yasalar) 55'inci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu İş Yasası'nın 55'inci maddesinin kendisine verdiği yetkiye day"
+    },
     {
      "doc": "tuzuk-163-2006",
      "title": "İş (Kaldırma Cihazları ve Aksamları Denetim) (Değişiklik) Tüzüğü",
@@ -10693,6 +11978,14 @@
      "snippet": "ahdinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 22/1992 Sayılı İş Yasası'nın 55'nci maddesinin kendisine verdiği yetkiyi kul"
     },
     {
+     "doc": "tuzuk-193-2015",
+     "title": "Basınçlı Kaplar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İş Yasası'nın 55'inci maddesinin kendisine verdiği yetkiye day"
+    },
+    {
      "doc": "tuzuk-199-2004",
      "title": "İş (Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -10717,6 +12010,54 @@
      "snippet": "Tahdinde yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 22/1992 Sayılı İş Yasası'nın 55. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
+     "doc": "tuzuk-239-1994",
+     "title": "İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "/1992 ve 30/1993 Sayılı Yasalar) 55. Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, değiştirilmiş halindeki İş Yasası'nın 55'inci maddesi uyarınca, Bakanlıkca hazırlanan"
+    },
+    {
+     "doc": "tuzuk-275-1997",
+     "title": "İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "I (22/1992 ve 30/1993 Sayılı Yasalar) 55. Madde Altında Yapılan Tüzük Çalışma ve İskan Bakanlığı İş Yasası'nın 55. maddesi uyarınca Bakanlar Kurulu Onayı i"
+    },
+    {
+     "doc": "tuzuk-276-1997",
+     "title": "İş (Kaldırma Cihazları ve Aksamları Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "(22/1992 ve 30/1993 Sayılı Yasalar) 55. Madde Altında Yapılan Tüzük Çalışma ve İskan Bakanlığı İş Yasası'nın 55. maddesi uyarınca Bakanlar Kurulu Onayı i"
+    },
+    {
+     "doc": "tuzuk-277-1997",
+     "title": "İş (Asansörler Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "I (22/1992 ve 30/1993 Sayılı Yasalar) 55. Madde Altında Yapılan Tüzük Çalışma ve İskan Bakanlığı İş Yasası'nın 55. maddesi uyarınca Bakanlar Kurulu Onayı i"
+    },
+    {
+     "doc": "tuzuk-280-1993",
+     "title": "1993 İş (Asansörler Denetim) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "280 İŞ YASASI (22/1992 Sayılı Yasa) 55. Madde Tahtinde Yapılan Tüzük Çalışma ve Sağlık Bakanlığı, İş Yasasının 55. Maddesi uyarınca Bakanlar Kurulu onayı i"
+    },
+    {
+     "doc": "tuzuk-283-1992",
+     "title": "1992 İş ( Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "283 İŞ YASASI (22/1992 Sayılı Yasa) 55. madde tahtinde yapılan Tüzük Çalışma ve Sağlık Bakanlığı, İş Yasası'nın 55. maddesi uyarınca Bakanlar Kurulu onayı i"
+    },
+    {
      "doc": "tuzuk-338-2015",
      "title": "Basınçlı Kaplar Denetim (DeğişiklikNo:2) Tüzüğü",
      "type": "tuzuk",
@@ -10733,12 +12074,44 @@
      "snippet": "Sayı : 341 22/1992 Sayılı İş Yasası (55. Madde Altında Yapılan Tüzük) 2000 İş (F"
     },
     {
+     "doc": "tuzuk-341-2000",
+     "title": "İş (Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ka ve İşyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü Çalışma, İskan ve Sosyal Güvenlik Bakanlığı, İş Yasası’nın 55. Maddesi uyarınca Bakanlar Kurulu onayıyl"
+    },
+    {
      "doc": "tuzuk-388-1995",
      "title": "İş (Asansörler Denetim) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 22/1992 sayılı İş Yasası'nın 55'nci maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-388-2025",
+     "title": "Binaların Yangından Korunmasına İlişkin Usul ve Esaslar Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:62",
+     "status": "ok",
+     "snippet": "Asansörlerin 62. (1) Asansör sistemleri, İş Yasası'nın 55. maddesi altında çıkarılan Özellikleri As"
+    },
+    {
+     "doc": "tuzuk-389-1996",
+     "title": "İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "22/1992 ve 30/1993 Sayılı Yasalar) 55. Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Çalışma ve Sosyal Güvenlik Bakanlığı, İş Yasasının 55. maddesi uyarınca, Bakanlar Kurulu onayı"
+    },
+    {
+     "doc": "tuzuk-390-1996",
+     "title": "İş (Kaldırma Cihazları ve Aksamları Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2/1992 ve 30/1993 Sayılı Yasalar) 55. Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Çalışma ve Sosyal Güvenlik Bakanlığı, İş Yasasının 55. maddesi uyarınca, Bakanlar Kurulu onayı"
     },
     {
      "doc": "tuzuk-391-1995",
@@ -10779,6 +12152,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "Tahdinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 22/1992 Sayılı İş Yasası’nın 55. maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-407-1994",
+     "title": "İş ( Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ı Yasalar) 55. Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Çalışma ve Sosyal Güvenlik Bakanlığı, değiştirilmiş halindeki İş Yasası'nın 55. Maddesi uyarınca, Kuzey Kıbrıs Türk Cumh"
     },
     {
      "doc": "tuzuk-422-2000",
@@ -10861,6 +12242,30 @@
      "snippet": "Tahdinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 22/1992 Sayılı İş Yasası’nın 55. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
+     "doc": "tuzuk-527-1992",
+     "title": "1992 İş (Kaldırma Cihazları ve Aksamları Denetim) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "527 İŞ YASASI (22/1992 Sayılı Yasa) 55. Madde Tahtinde Yapılan Tüzük Çalışma ve Sağlık Bakanlığı, İş Yasası'nın 55. maddesi uyarınca Bakanlar Kurulu onayı i"
+    },
+    {
+     "doc": "tuzuk-527-1992",
+     "title": "1992 İş (Kaldırma Cihazları ve Aksamları Denetim) Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "528 İŞ YASASI (22/1992 Sayılı Yasa) 55. Madde Tahtında Yapılan Tüzük Çalışma ve Sağlık Bakanlığı, İş Yasası'nın 55. maddesi uyarınca, Bakaniar Kurulu onayı"
+    },
+    {
+     "doc": "tuzuk-528-1992",
+     "title": "1992 İş (Basınçlı Kaplar Denetim) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "528 İŞ YASASI (22/1992 Sayılı Yasa) 55. Madde Tahtında Yapılan Tüzük Çalışma ve Sağlık Bakanlığı, İş Yasası'nın 55. maddesi uyarınca, Bakaniar Kurulu onayı"
+    },
+    {
      "doc": "tuzuk-532-2012",
      "title": "Basınçlı Kaplar Denetim (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -10883,6 +12288,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "30/1993, 25/2000 sayılı Değişiklik Yasaları ile değiştirilmiş şekilde 22/1992 sayılı İş Yasası'nın 55'inci maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-763-2002",
+     "title": "Genç Kişilerin İstihdamı (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "2/1992, 30/1993, 25/2000, 51/2002) 55. Madde Tahminde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İş Yasası'nın 55. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-765-2002",
@@ -11131,6 +12544,62 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "Tahinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 22/1992 Sayılı İş Yasası'nın 55. maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-895-2009",
+     "title": "Kaldırma Cihazları ve Aksamları Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "2002 ve 15/2004 sayılı Yasalar) 55'inci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu İş Yasası'nın 55'inci maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-896-2009",
+     "title": "Asansörler Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2002 ve 15/2004 sayılı Yasalar) 55'inci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu İş Yasası'nın 55'inci maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-897-2009",
+     "title": "Basınçlı Kaplar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2002 ve 15/2004 sayılı Yasalar) 55'inci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu İş Yasası'nın 55'inci maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-91-1997",
+     "title": "İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 22/1992 Sayılı İş Yasası'nın 55. maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-92-1997",
+     "title": "İş (Kaldırma Cihazları ve Aksamları Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 22/1992 Sayılı İş Yasası'nın 55. maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-asansorler-denetim-tuzugu",
+     "title": "ASANSÖRLER DENETİM TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "50/2010, 23/2015 ve 1/2026 Sayılı Yasalar) 55’inci madde altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İş Yasası’nın 55’inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "yasa-35-2008",
+     "title": "35/2008 SAYILI İŞ SAĞLIĞI VE GÜVENLİĞİ YASASI",
+     "type": "yasa",
+     "site": "body:47",
+     "status": "ok",
+     "snippet": "yerlerinde İşçi Sağlığı ve İş Güvenliği Tüzüğü yürürlükten kaldırılır. (2) İş Yasasının 55’inci maddesi kuralları uyarınca çıkarılan İnş"
     }
    ],
    "body:59": [
@@ -11153,12 +12622,44 @@
    ],
    "body:60": [
     {
+     "doc": "tuzuk-280-1993",
+     "title": "1993 İş (Asansörler Denetim) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "ak bu hıza geçmesini sağlayan veya asansörü durduran düzeni anlatır. “İşgücü Plânlama ve Geliştirme Merkezi”, İş Yasası'nın 60. maddesinin (3), fıkrası uyarınca çıkarıl"
+    },
+    {
+     "doc": "tuzuk-284-1992",
+     "title": "1992 İş (İşgücü Planlama ve Geliştirme Merkezi) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "Amaç | 3. Bu Tüzüğün amacı, İş Yasası'nın 60. maddesinin (3). fıkrasında belirtilen ge"
+    },
+    {
+     "doc": "tuzuk-284-1992",
+     "title": "1992 İş (İşgücü Planlama ve Geliştirme Merkezi) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "22/1992 Sayılı Yasa) 60. maddenin (3). fıkrası tahtinde yapılan Tüzük Çalışma ve Sağlık Bakanlığı, İş Yasası'nın 60. maddesinin (3). fıkrası uyarınca, Bakanl"
+    },
+    {
      "doc": "tuzuk-319-2003",
      "title": "1992 İş (İşgücü Planlama ve Geliştirme Merkezi) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "0/1993, 25/2000 sayılı Değişiklik Yasaları ile değiştirilmiş şekliyle 22/1992 sayılı İş Yasa'sının 60'ıncı madde (4)'üncü fıkrasının kendine verdiğ"
+    },
+    {
+     "doc": "tuzuk-532-2012",
+     "title": "Basınçlı Kaplar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "İşgücü Planlama ve Geliştirme Merkezi hesabına peşinen yatırılmalıdır. İdari harcın miktarı Daire tarafından İş Yasasının 60’ıncı maddesinin (2)’nci fıkrası uyarınca beli"
     },
     {
      "doc": "tuzuk-639-2013",
@@ -11175,9 +12676,83 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "30/1993, 25/2000 sayılı Değişiklik Yasaları ile değiştirilmiş şekilde 22/1992 sayılı İş Yasası'nın 60'ıncı madde (4)'üncü fıkrasının kendine verdiğ"
+    },
+    {
+     "doc": "tuzuk-700-2001",
+     "title": "İş (Asansörler Denetim) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "nsör en üst durakta iken kabin döşeme seviyesi arasındaki mesafedir. \"İşgücü Planlama ve Geliştirme Merkezi\", İş Yasası'nın 60. Maddesinin (3).fikrası uyarınca çıkarıla"
+    },
+    {
+     "doc": "tuzuk-asansorler-denetim-tuzugu",
+     "title": "ASANSÖRLER DENETİM TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "ok",
+     "snippet": "sansör en üst durakta iken kabin döşeme seviyesi arasındaki mesafedir. “İşgücü Planlama ve Geliştirme Merkezi”, İş Yasası’nın 60. Maddesinin (3).fıkrası uyarınca çıkarıla"
+    },
+    {
+     "doc": "yasa-44-2007",
+     "title": "Basın İş Yasası",
+     "type": "yasa",
+     "site": "body:28",
+     "status": "ok",
+     "snippet": "n fazla olamaz. (6) İşveren, işlenen disiplin suçlarına karşılık yapılan ücret kesintilerinin kaydını tutmak ve bu kesintileri İş Yasasının 60’ncı maddesinde belirtilen gelirlerin topland"
+    },
+    {
+     "doc": "yasa-44-2007",
+     "title": "Basın İş Yasası",
+     "type": "yasa",
+     "site": "body:58",
+     "status": "ok",
+     "snippet": "etsiz olarak verilir. (3) Daire tarafından yukarıdaki (2)’nci fıkra kuralları uyarınca alınan ücretlerden elde edilen gelirler İş Yasasının 60’ıncı maddesinde belirtilen gelirlerin topland"
+    }
+   ],
+   "body:62": [
+    {
+     "doc": "tuzuk-675-2019",
+     "title": "İşyerlerinde Risk Değerlendirmesi Esasları Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "ve/veya organ kaybına neden olabilecek olan tehlikeyi anlatır. “Müfettiş”, Çalışma Dairesinin tayini müfettişlerini anlatır ve İş Yasası’nın 62’nci maddesi ve İş Sağlığı ve Güvenliği Yasas"
+    },
+    {
+     "doc": "tuzuk-73-2020",
+     "title": "İşin Kısmen veya Tamamen Durdurulmasına İlişkin Hususlar Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "tesisatı anlatır. \"Müdür\", Çalışma Dairesi Müdürü'nü anlatır. \"Müfettiş\", Çalışma Dairesinin tayini müfettişlerini anlatır ve İş Yasası'nın 62'nci maddesi ve İş Sağlığı ve Güvenliği Yasas"
+    },
+    {
+     "doc": "tuzuk-774-2023",
+     "title": "İş Sağlığı ve Güvenliği Hizmeti Veren Kişilerin Sertifikalandırılması ve Kuruluşların Yetkilendirilmesi Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:9",
+     "status": "ok",
+     "snippet": "ertifika veya inşaat Sertifikası iptal olur. Bu fıkranın birinci paragrafında belirtilen müfettişlik süresinin hesaplanmasında, iş Yasası'nın 62'nci maddesi ve İş Sağlığı ve Güvenliği Yasas"
+    },
+    {
+     "doc": "tuzuk-885-2024",
+     "title": "İnşaat İşlerinde İş Sağlığı ve Güvenliği Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "avlu gibi sair eklentiler ve araçlar da işyeri sayılır. 22/1992 \"Müfettiş\", Çalışma Dairesi'nin tayinli müfettişini anlatır ve iş Yasası'nın 62'nci maddesi ve İş 30/1993 Sağlığı ve Güvenli"
     }
    ],
    "body:72": [
+    {
+     "doc": "tuzuk-407-1994",
+     "title": "İş ( Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:32",
+     "status": "ok",
+     "snippet": "tirilir. 54. (1) \"Bu Tüzükte öngörülen yükümlülükleri yerine getirmeyen veya ona aykırı hareket edenler değiştirilmiş halindeki İş Yasasının 72 (13) maddesine göre bir suç işlemiş olurlar v"
+    },
     {
      "doc": "tuzuk-422-2000",
      "title": "İş (Asansörler Denetim) (Değişiklik) Tüzüğü",
@@ -11372,12 +12947,52 @@
      "snippet": "YASAL YETKİ DEVRİ)YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
+     "doc": "tuzuk-10-2011",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "DAİRESİ (YASAL YETKİ DEVRİ)YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-101-2016",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SAL YETKİ DEVRİ ) YASASI (23/1976 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-105-2015",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SAL YETKİ DEVRİ ) YASASI (23/1976 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-121-2013",
+     "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "AL YETKİ DEVRİ ) YASASI (23/1976 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
      "doc": "tuzuk-144-2009",
      "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası'nın 5'inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-144-2009",
+     "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "DAİRESİ (YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası'nın 5'inci maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
      "doc": "tuzuk-368-2013",
@@ -11388,12 +13003,36 @@
      "snippet": "(YASAL YETKİ DEVRİ)YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
+     "doc": "tuzuk-368-2013",
+     "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "DAİRESİ (YASAL YETKİ DEVRİ)YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-419-2015",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "AL YETKİ DEVRİ ) YASASI (23/1976 Sayılı Yasa). Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
      "doc": "tuzuk-424-2014",
      "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "ASAL YETKİ DEVRİ)YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-424-2014",
+     "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "AİRESİ (YASAL YETKİ DEVRİ)YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
      "doc": "tuzuk-434-2017",
@@ -11412,12 +13051,36 @@
      "snippet": "YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
+     "doc": "tuzuk-436-2010",
+     "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "DAİRESİ (YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-448-2011",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "YETKİ DEVRİ) YASASI (23/1976 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1976 Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
      "doc": "tuzuk-473-2016",
      "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "(YASAL YETKİ DEVRİ)YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-473-2016",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "DAİRESİ (YASAL YETKİ DEVRİ)YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
      "doc": "tuzuk-475-2009",
@@ -11428,7 +13091,31 @@
      "snippet": "YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
+     "doc": "tuzuk-475-2009",
+     "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "DAİRESİ (YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
      "doc": "tuzuk-61-2012",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-61-2012",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "İRESİ (YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-65-2017",
      "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
@@ -11441,7 +13128,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "SAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+     "snippet": "İRESİ (YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
      "doc": "tuzuk-891-2009",
@@ -11450,6 +13137,30 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "SAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası'nın 5'inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-891-2009",
+     "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "İRESİ (YASAL YETKİ DEVRİ) YASASI (23/1976 SAYILI YASA) KKTC Bakanlar Kurulu, 23/1976 sayılı Limanlar Dairesi (Yasal Yetki Devri) Yasası'nın 5'inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-9-2014",
+     "title": "2008 Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "L YETKİ DEVRİ ) YASASI (23/1976 Sayılı Yasa) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-fazla-mesai-ucretleri-tarifesi-limanlar-dairesi",
+     "title": "FAZLA MESAİ ÜCRETLERİ TARİFESİ (LİMANLAR DAİRESİ)",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SAL YETKİ DEVRİ) YASASI (23/1976 Sayılı Yasa) Madde 5 Altında İlan Limanlar Dairesi (Yasal Yetki Devri) Yasası’nın 5’inci maddesi altında Kuzey Kıbrıs Türk Cumhur"
     }
    ]
   }
@@ -12890,6 +14601,32 @@
      "status": "ok",
      "snippet": "sa\" ifadesi, 26 Mart 1984 tarihli ve 1717 sayılı Kanunla kabul edilen 26/1984 sayılı Fuarlar Yasağı Kanunu'nun 3. maddesini ifade eder."
     }
+   ],
+   "body:5": [
+    {
+     "doc": "tuzuk-199-2006",
+     "title": "Yurt İçi Fuar Düzenleme (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "RLAR YASASI (26/1984 Sayılı Yasa) 5’inci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fuarlar Yasası’nın 5’inci maddesinin kendisine vermiş olduğu yetki"
+    },
+    {
+     "doc": "tuzuk-248-2014",
+     "title": "Yurt İçi Fuar Düzenleme (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "RLAR YASASI (26/1984 Sayılı Yasa) 5’inci Madde Altında Yapılan Tüzük. Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Fuarlar Yasası’nın 5’inci maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-94-2010",
+     "title": "Yurt İçi Fuar Düzenleme (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "LAR YASASI (26/1984 Sayılı Yasa) 5'inci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Fuarlar Yasası'nın 5'inci maddesinin kendisine vermiş olduğu yetki"
+    }
    ]
   }
  },
@@ -13068,6 +14805,23 @@
      "site": "body:4",
      "status": "ok",
      "snippet": "ve satımı veya arsa parselasyonu ile uğraşan gerçek veya tüzel kişilerin emtia türündeki taşınmaz malların değerlemesi, Vergi Usul Yasasının 183’üncü maddesinin (1)’ inci fıkrası ve 184’üncü"
+    }
+   ]
+  }
+ },
+ "yasa-27-1987": {
+  "title": "1963-1974 Döneminde YapılanTaşınmaz Mal Satış Ve Devir İşlemlerini Düzenleyen Yasa",
+  "type": "yasa",
+  "sections": 8,
+  "articles": {
+   "body:4": [
+    {
+     "doc": "yasa-7-1980",
+     "title": "Yabancıdan Satın Alınan Taşınmaz Malların Kaydı Yasası",
+     "type": "yasa",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "eden Yasa kurallarına aykırı olarak satılan taşınmaz mallar ile 1963-1974 Döneminde yapılan Taşınmaz Mal Satış ve Devir İşlemleri Yasasının 4. maddesinin (2). fıkrası kurallarına göre"
     }
    ]
   }
@@ -13736,6 +15490,39 @@
    ]
   }
  },
+ "yasa-29-1976": {
+  "title": "Kıbrıs Türk Federe Devleti Güvenlik Kuvvetlerinin Kuruluşu, Görev Ve Yetkileri Yasası",
+  "type": "yasa",
+  "sections": 7,
+  "articles": {
+   "body:5": [
+    {
+     "doc": "tuzuk-52-2020",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Devleti Güvenlik Kuvvetleri Komutanlığı Sağlık Yeteneği (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "dde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1976 Güvenlik Kuvvetlerinin Kuruluş, Görev ve Yetkileri Yasası'nın 5'inci maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-566-2011",
+     "title": "KKTC Devleti Güvenlik Kuvvetleri Komutanlığı Sağlık Yeteneği (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Yasa) 5'inci Madde Altında Yapılan Tüzük Güvenlik Kuvvetleri Komutanlığı, 1976 Güvenlik Kuvvetlerinin Kuruluş, Görev ve Yetkileri Yasası'nın 5'inci maddesi uyarınca Bakanlar Kurulu tarafın"
+    },
+    {
+     "doc": "tuzuk-86-2013",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Devleti Güvenlik Kuvvetleri Komutanlığı Sağlık Yeteneği (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "yılı Yasa) Madde 5 Altında Yapılan Tüzük Güvenlik Kuvvetleri Komutanlığı, 1976 Güvenlik Kuvvetlerinin Kuruluş, Görev ve Yetkileri Yasası'nın 5'inci maddesi uyarınca Bakanlar Kurulu tarafın"
+    }
+   ]
+  }
+ },
  "yasa-29-1983": {
   "title": "Askeri Suç Ve Cezalar Yasası",
   "type": "yasa",
@@ -13749,6 +15536,67 @@
      "site": "body:29",
      "status": "ok",
      "snippet": "29. (1) Muvazzaf Subay ve Astsubaylar, Askeri Suç ve Cezalar Yasasının 8’nci maddesinin 2 ve 3’ncü fıkraları uyarınca"
+    }
+   ]
+  }
+ },
+ "yasa-3-1972": {
+  "title": "Sivil Savunma Kuralı",
+  "type": "yasa",
+  "sections": 15,
+  "articles": {
+   "body:3": [
+    {
+     "doc": "yasa-2-1980",
+     "title": "Sivil Savunma Teşkilatı Personel Yasası",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "r hakkında bu Yasada öngörülen özel kurallar uygulanır. (2) Sivil Savunma Teşkilatı Başkanı ve Başkan Yardımcısı ile Sivil Savunma Yasası’nın 3. maddesinin (3). fıkrasında belirtilen ki"
+    }
+   ],
+   "body:4": [
+    {
+     "doc": "tuzuk-521-2005",
+     "title": "Sivil Savunma Teşkilat, Donatım ve Tedbirler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Sayı : 521 SİVİL SAVUNMA YASASI (3/1972, 35/1976, 15/1991, 33/1995) Sivil Savunma Yasası'nın 4'üncü maddesinin verdiği yetkiyi kullanarak, K"
+    },
+    {
+     "doc": "tuzuk-524-2020",
+     "title": "Sivil Savunma Teşkilat, Donatım ve Tedbirler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "76, 15/1991 ve 33/1995 Sayılı Yasalar) Madde 4 Altında Yapılan Tüzük Sivil Savunma Komitesi, değiştirilmiş halindeki Sivil Savunma Yasası’nın 4’üncü maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-584-2012",
+     "title": "Sivil Savunma Teşkilat, Donatım ve Tedbirler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SAVUNMA YASASI (3/1972, 35/1976, 15/1991 ve 33/1995 Sayılı Yasalar) Sivil Savunma Komitesi, Sivil Savunma Yasası'nın 4'üncü maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-737-2009",
+     "title": "Sivil Savunma Araç ve Malzeme Seferberlik (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "6, 15/1991 ve 33/1995 Sayılı Yasalar) Madde 4 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Sivil Savunma Yasasının 4'üncü maddesinin kendisine verdiği yetkiye day"
+    }
+   ],
+   "body:18": [
+    {
+     "doc": "yasa-34-1981",
+     "title": "34/1981 SAYILI BÖLGE KORUMA BİRLİKLERİ YASASI",
+     "type": "yasa",
+     "site": "body:9",
+     "status": "ok",
+     "snippet": "27/1985 27/1988 32/1988 6/1990 53/1990] Bu madde amaçları bakımından: \"Sivil Savunma Teşkilâtı Üniteleri\", Sivil Savunma Yasasının 18'inci maddesinde ona verilen anlamı anlatır. \""
     }
    ]
   }
@@ -15059,6 +16907,33 @@
    ]
   }
  },
+ "yasa-34-1975": {
+  "title": "34/1975 SAYILI BALIKÇI GEMİLERİ (TESCİL, SATIŞ VE DEVİR İPOTEK) YASASI",
+  "type": "yasa",
+  "sections": 20,
+  "articles": {
+   "body:2": [
+    {
+     "doc": "tuzuk-784-2008",
+     "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "rleri bulunan kıyı yapılarının yer aldığı alanı anlatır. \"Balıkçı Gemisi\", 1975 Balıkçı Gemileri (Tescil, Satış, Devir ve İpotek) Yasası'nın 2'nci maddesinde tefsiri yapılan, Deniz Ticare"
+    }
+   ],
+   "body:19": [
+    {
+     "doc": "tuzuk-408-2014",
+     "title": "Balıkçı Gemileri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Maddesi Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 1975 Balıkçı Gemileri (Tescil, Satış, Devir ve İpotek) Yasası’nın 19’uncu maddesinin kendisine verdiği yetkiye day"
+    }
+   ]
+  }
+ },
  "yasa-34-1983": {
   "title": "Güvenlik Kuvvetleri Mahkemesi İle Güvenlik Kuvvetleri Yargıtayının Kuruluşu Ve Yargılama Usulü Yasası",
   "type": "yasa",
@@ -16039,6 +17914,31 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "ılı Yasa) Madde 7 (1) ve 14 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Metroloji (Ölçü ve Ölçü Aletleri) Yasası’nın 7’inci maddesinin (1)’inci fıkrasının ve 14’ünc"
+    }
+   ]
+  }
+ },
+ "yasa-35-1985": {
+  "title": "Kuzey Kıbrıs Türk Cumhuriyeti Yüksek Adliye Kurulu Yasası",
+  "type": "yasa",
+  "sections": 16,
+  "articles": {
+   "body:8": [
+    {
+     "doc": "yasa-9-1976",
+     "title": "Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa",
+     "type": "yasa",
+     "site": "body:11",
+     "status": "ok",
+     "snippet": "herhangi bir ceza vermeyebilir. (K) Disiplin yargılaması sonrası Yüksek Adliye Kurulunca verilecek kararlar, Yüksek Adliye Kurulu Yasasının 8’inci maddesinin (1)’inci fıkrasında düzenlenm"
+    },
+    {
+     "doc": "yasa-9-1976",
+     "title": "Kıbrıs Türk Federe Devletinde Yargı Yetkisi Kullanan Bağımsız Mahkemelerin Kuruluşu, İşleyişi, Görev Ve Yetkileri Ve Yargıçların Nitelikleri, Atanmaları, Hakları, Ödevleri Ve Diğer Hususlar İle İlgili Yasa",
+     "type": "yasa",
+     "site": "body:87",
+     "status": "ok",
+     "snippet": "herhangi bir ceza vermeyebilir. (K) Disiplin yargılaması sonrası Yüksek Adliye Kurulunca verilecek kararlar, Yüksek Adliye Kurulu Yasasının 8’inci maddesinin (1)’inci fıkrasında düzenlenm"
     }
    ]
   }
@@ -18441,6 +20341,23 @@
    ]
   }
  },
+ "yasa-41-2011": {
+  "title": "Türk Ajansı Kıbrıs (Kuruluş Görev ve Çalışma Esasları) Yasası",
+  "type": "yasa",
+  "sections": 63,
+  "articles": {
+   "body:8": [
+    {
+     "doc": "tuzuk-757-2019",
+     "title": "TAK Sınav (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Türk Ajansı – Kıbrıs (TAK) (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 8’inci maddesinin (2)’nci fıkrası ile 59’uncu m"
+    }
+   ]
+  }
+ },
  "yasa-41-2012": {
   "title": "Hayvan Sağlığı Yasası",
   "type": "yasa",
@@ -19186,6 +21103,30 @@
      "snippet": "e 34(1) Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 45/1992 sayılı Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Yasası’nın 34’üncü maddesinin (1)’inci fıkrasının kendisine"
     },
     {
+     "doc": "tuzuk-392-2013",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Krediler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "34(1) Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 45/1992 sayılı Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Yasası’nın 34’üncü maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-399-2017",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Krediler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ") Madde 34.(1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Yasası’nın 34’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-453-2017",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Krediler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ") Madde 34 (1) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Yasası’nın 34’üncü maddesinin (1)’inci fıkrasının kendisine"
+    },
+    {
      "doc": "tuzuk-576-2005",
      "title": "KKTC Kalkınma Bankası Krediler (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -19200,6 +21141,22 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, 45/1992 sayılı Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Yasası'nın 34'üncü maddesinin (1)'inci fikrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-58-2009",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Krediler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti, Bakanlar Kurulu, 45/1992 sayılı Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Yasası'nın 34'üncü maddesinin (1)'inci fikrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-596-2009",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Krediler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 45/1992 sayılı Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Yasası’nın 34. (1) maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
      "doc": "tuzuk-782-2005",
@@ -20392,6 +22349,14 @@
   "articles": {
    "body:3": [
     {
+     "doc": "tuzuk-1013-2023",
+     "title": "Milli Günleri Kutlama ve Anma Günü Törenleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "3 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kuzey Kıbrıs Türk Cumhuriyeti Resmi Tatil ve Anına Günleri Yasası'nın 3'üncü maddesinin kendisine verdiği yetkiye day"
+    },
+    {
      "doc": "tuzuk-286-2021",
      "title": "Milli Günleri Kutlama ve Anma Günleri Tüzüğü",
      "type": "tuzuk",
@@ -20774,6 +22739,113 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "tında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Genel Ortaöğretim Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 13'üncü maddesinin (l)'inci fıkrasının ve Meslek"
+    }
+   ]
+  }
+ },
+ "yasa-50-1995": {
+  "title": "Taşınmaz Mal Vergileri Yasası",
+  "type": "yasa",
+  "sections": 34,
+  "articles": {
+   "body:11": [
+    {
+     "doc": "tuzuk-102-2023",
+     "title": "2023 Taşınmaz Mal Vergisi Vergi Miktarları Vergi Oranları (Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "SASI (50/1995, 15/2006, 39/2006, 42/2007 ve 18/2008 Sayılı Yasalar) Bakanlar Kurulu, Taşınmaz Mal Vergisi Yasası’nın 11’inci maddesinin (2)’nci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-102-2023",
+     "title": "2023 Taşınmaz Mal Vergisi Vergi Miktarları Vergi Oranları (Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SASI (50/1995, 15/2006, 39/2006, 42/2007 ve 18/2008 Sayılı Yasalar) Bakanlar Kurulu, Taşınmaz Mal Vergisi Yasası’nın 11’inci maddesinin (2)’nci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-1094-2018",
+     "title": "Taşınmaz Mal Vergisi, Vergi Miktarları ve Vergi Oranları Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "YASASI (50/1995, 15/2006, 39/2006, 42/2007 ve 18/2008 Sayılı Yasalar) Bakanlar Kurulu, Taşınmaz Mal Vergisi Yasası’nın 11’inci maddesinin (2)’nci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-139-2023",
+     "title": "2023 Taşınmaz Mal Vergisi Vergi Miktarları ve Vergi Oranları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 15/2006, 39/2006, 42/2007, 18/2008 ve 2/2021 Sayılı Yasalar) Kuzey Kıbns Türk Cumlmıiyeti Bakanlar Kurulu, Taşınmaz Mal Vergisi Yasası ' nın 11 ' inci maddesinin (2)'nci fılaasının kendisine"
+    },
+    {
+     "doc": "tuzuk-306-2018",
+     "title": "2018 Taşınmaz Mal Vergisi Vergi Miktarları ve Vergi Oranları Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "YASASI (50/1995, 15/2006, 39/2006, 42/2007 ve 18/2008 Sayılı Yasalar) Bakanlar Kurulu, Taşınmaz Mal Vergisi Yasası'nın 11'nci maddesinin (2)'nci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-485-2024",
+     "title": "2024 Taşınmaz Mal Vergisi Vergi Miktarları ve Oranları (Değşiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Z MAL VERGİSİ YASASI (50/1995, 15/2006, 39/2006, 42/2007, 18/2008 ve 2/2021 Sayılı Yasalar) Bakanlar Kurulu, Taşınmaz Mal Vergisi Yasası'nın 11 'inci maddesinin (2)'nci fıkrasının kendisine"
+    },
+    {
+     "doc": "tuzuk-992-2019",
+     "title": "2020 Taşınmaz Mal Vergisi, Vergi Miktarları ve Vergi Oranları Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "6, 42/2007 ve 18/2008 Sayılı Yasalar) Madde 11 Alında Yapılan Tüzük Bakanlar Kurulu, Taşınmaz Mal Vergisi Yasası'nın 11'inci maddesinin (2)'nci fıkrasının kendisine"
+    }
+   ],
+   "body:20": [
+    {
+     "doc": "tuzuk-102-2023",
+     "title": "2023 Taşınmaz Mal Vergisi Vergi Miktarları Vergi Oranları (Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "2. Taşınmaz Mal Vergisi Yasanın 20’nci maddesine ekli Cetveller kaldırılmak ve"
+    },
+    {
+     "doc": "tuzuk-102-2023",
+     "title": "2023 Taşınmaz Mal Vergisi Vergi Miktarları Vergi Oranları (Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "Cetvellerin Değiştirilmesi 50/1995 15/2006 39/2006 42/2007 18/2008 2. Taşınmaz Mal Vergisi Yasanın 20’nci maddesine ekli Cetveller kaldırılmak ve"
+    },
+    {
+     "doc": "tuzuk-1094-2018",
+     "title": "Taşınmaz Mal Vergisi, Vergi Miktarları ve Vergi Oranları Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Yasanın 20’nci Maddesine EkliCetvellerin Değiştirilmesi | 2. Taşınmaz Mal Vergisi Yasanın 20’nci maddesine ekli Cetveller kaldırılmak ve"
+    },
+    {
+     "doc": "tuzuk-139-2023",
+     "title": "2023 Taşınmaz Mal Vergisi Vergi Miktarları ve Vergi Oranları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "Yasanm 2. Taşınmaz Mal Vergisi Yasası ' nın 20'nci maddesine ekli Cetveller 20 ' nci ka l d"
+    },
+    {
+     "doc": "tuzuk-485-2024",
+     "title": "2024 Taşınmaz Mal Vergisi Vergi Miktarları ve Oranları (Değşiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "2. Taşınmaz Mal Vergisi Yasanın 20'nci maddesine ekli Cetveller kaldırılmak ve"
     }
    ]
   }
@@ -21680,6 +23752,26 @@
   "type": "yasa",
   "sections": 100,
   "articles": {
+   "body:2": [
+    {
+     "doc": "tuzuk-969-2024",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "fa : 1176 RESMİ GAZETE 20 Kasım, 2024 Sayı : 204 ATAMA KARARNAMESİ Üst Kademe Yöneticileri Yasasının 2. Maddesinin (2.) fıkrası kapsamına giren"
+    }
+   ],
+   "body:3": [
+    {
+     "doc": "tuzuk-969-2024",
+     "title": "Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Çarşamba Sayfa : 1175 il il Sayı : 203 GÖREVDEN ALINMA KARARNAMESİ Üst Kademe Yöneticileri Yasasının 3. Maddesinin (2.) Fıkrası uyarınca 17/01/2"
+    }
+   ],
    "body:6": [
     {
      "doc": "yasa-15-2013",
@@ -21688,6 +23780,58 @@
      "site": "body:26",
      "status": "ok",
      "snippet": "98 21/1999 19/2001 23/2005 22/2006 66/2006 75/2007 8/2010 (4) Üst Kademe Yöneticiliği Yapan Kamu Görevlilerinin Atanması Hakkında Yasanın 6’ncı maddesinin (10)’uncu fıkrası uyarınca, D"
+    },
+    {
+     "doc": "yasa-15-2013",
+     "title": "15/2013 SAYILI DIŞİŞLERİ DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI",
+     "type": "yasa",
+     "site": "body:26",
+     "status": "ok",
+     "snippet": "lci atanmak suretiyle Misyon Şefi atanabilir. Hizmet dışından üçlü kararnameyle göreve alınan bu kişilerin Üst Kademe Yöneticileri Yasasının 6’ncı maddesinin (10)’uncu fıkrasında belirlen"
+    },
+    {
+     "doc": "yasa-19-1986",
+     "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
+     "type": "yasa",
+     "site": "body:18",
+     "status": "ok",
+     "snippet": "karşılığını fiilen çekmiş olması koşuldur. Lise veya dengi bir orta öğretim kurumundan mezun olanlar için Üst Kademe Yöneticileri Yasasının 6'ncı maddesinde öngörülen kuralların uygulanm"
+    },
+    {
+     "doc": "yasa-23-1989",
+     "title": "Eski Eserler Ve Müzeler Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
+     "type": "yasa",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "'in karşılığını fiilen çekmiş olması koşuldur. Lise veya dengi orta öğretim kurumundan mezun olanlar için Üst Kademe Yöneticileri Yasasının 6'ncı maddesinde öngörülen kuralların uygulanm"
+    },
+    {
+     "doc": "yasa-4-1988",
+     "title": "Gençlik Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
+     "type": "yasa",
+     "site": "body:16",
+     "status": "ok",
+     "snippet": "karşılığını fiilen çekmiş olması koşuldur. Lise veya dengi bir orta öğretim kurumundan mezun olanlar için Üst Kademe Yöneticileri Yasasının 6'ncı maddesinde öngörülen kuralların uygulanm"
+    },
+    {
+     "doc": "yasa-65-1987",
+     "title": "Spor Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
+     "type": "yasa",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "5'in karşılığını fiilen çekmiş olması koşuldur. Lise veya dengi orta öğretim kurumundan mezun olanlar için Üst Kademe Yöneticileri Yasasının 6'ncı maddesinde öngörülen kuralların uygulanm"
+    }
+   ],
+   "body:9": [
+    {
+     "doc": "yasa-61-2026",
+     "title": "61/2026 SAYILI KAMUDA GÖREV YAPAN GEÇİCİ PERSONELE İLİŞKİN YASA",
+     "type": "yasa",
+     "site": "body:28",
+     "status": "kirik",
+     "snippet": "ici Personelin, Özel Kalem Müdürlüğü ve Başbakanlık Denetleme Kurulu Üyeliğine, Üst Kademe Yöneticileri Yasasının 9’uncu maddesi uyarınca kadro dışından atanıp d",
+     "history_class": "metinde_gomulu",
+     "cited_year": 2026
     }
    ]
   }
@@ -22357,6 +24501,23 @@
    ]
   }
  },
+ "yasa-57-1962": {
+  "title": "Mala Yapılan Hasar İçin Tazminat Alınmasına Dair Yasa",
+  "type": "yasa",
+  "sections": 20,
+  "articles": {
+   "body:11": [
+    {
+     "doc": "yasa-fasil-287",
+     "title": "Destebanlar Yasası",
+     "type": "yasa",
+     "site": "body:39",
+     "status": "ok",
+     "snippet": "irdat etmesini emreden bir müzekkere çıkarır. 57/1962 (2) Bu gibi her müzekkere, Mala Yapılan Hasar için Tazminat 50/1988 Alınması Yasasının 11’inci maddesi uyarınca Kaymakam tarafından çık"
+    }
+   ]
+  }
+ },
  "yasa-57-1977": {
   "title": "Bakanlıkların Kuruluş İlkeleri Yasası",
   "type": "yasa",
@@ -22580,6 +24741,23 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "2009, 54/2011 ve 26/2016 Sayılı Yasalar) Madde 7 (3) Tahtında Tüzük Bakanlar Kurulu, Bakanlıkların Kuruluş İlkeleri Yasası’nın 7(3) maddesinin verdiği yetkiye istinaden aşa"
+    }
+   ]
+  }
+ },
+ "yasa-57-1987": {
+  "title": "Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası Teşkilat Yasası",
+  "type": "yasa",
+  "sections": 97,
+  "articles": {
+   "body:11": [
+    {
+     "doc": "yasa-45-1992",
+     "title": "Kuzey Kırbıs Türk Cumhuriyeti Kalkınma Bankası Yasası",
+     "type": "yasa",
+     "site": "body:28",
+     "status": "ok",
+     "snippet": "rme koşulu aranmaz. (Ç) Bu madde amaçları bakımından, “kadro fazlası”; Kuzey Kıbrıs Türk Cumhuriyeti Kalkınma Bankası Teşkilât Yasasının 11’inci maddesinin (2)’nci fıkra ve 12’nci madde"
     }
    ]
   }
@@ -24887,6 +27065,159 @@
    ]
   }
  },
+ "yasa-64-1987": {
+  "title": "Tarımsal İlaçların Denetimi Hakkında Yasa",
+  "type": "yasa",
+  "sections": 41,
+  "articles": {
+   "body:39": [
+    {
+     "doc": "tuzuk-1034-2020",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SASI (64/1987, 28/1989, 82/2007 Sayılı Yasa) Madde 39 Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-1091-2018",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik)Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SASI (64/1987, 28/1989, 82/2007 Sayılı Yasa) Madde 39 Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası’nın 39’uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-193-2018",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "(64/1987, 28/1989, 82/2007 Sayılı Yasa) 39’uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası’nın 39’uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-326-2013",
+     "title": "Tarım İlaçlarının Kullanımının Denetim Altına Alınması ve İzlenmesi Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "asalar) 39. Maddenin L fıkrası Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, değiştirilmiş halinde Tarımsal İlaçlar Yasasının 39. Maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-448-2013",
+     "title": "Tarım İlaçlarının Kullanımının Denetim Altına Alınması ve İzlenmesi Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "28/1989 ve 82/2007 Sayılı Yasalar) Madde 39 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tarımsal İlaçlar Yasasının 39’uncu maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-55-2017",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "(64/1987, 28/1989, 82/2007 Sayılı Yasa) 39’uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası’nın 39’uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-62-2016",
+     "title": "Tarımsal İlaçlar Yasası",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4/1987, 28/1989, 82/2007 Sayılı Yasa) 39'uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-695-2011",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4/1987, 28/1989, 82/2007 Sayılı Yasa) 39'uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-714-2012",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4/1987, 28/1989, 82/2007 Sayılı Yasa) 39'uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-729-2006",
+     "title": "2007 Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ÇLAR YASASI (64/1987, 28/1989 Sayılı Yasa) 39. Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası’nın 39. Maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-755-2010",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4/1987, 28/1989, 82/2007 Sayılı Yasa) 39'uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-763-2005",
+     "title": "2006 Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ÇLAR YASASI (64/1987, 28/1989 Sayılı Yasa) 39. Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası’nın 39. Maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-80-2023",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "I (64/1987, 28/1989, 82/2007 Sayılı Yasa) Madde 39 Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-85-2014",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4/1987, 28/1989, 82/2007 Sayılı Yasa) 39'uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-861-2009",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4/1987, 28/1989, 82/2007 Sayılı Yasa) 39'uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-925-2008",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik Tüzüğü)",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "87, 28/1989 ve 82/2007 Sayılı Yasalar) 39'uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-945-2007",
+     "title": "2008 Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "YASASI (64/1987, 28/1989 Sayılı Yasa) 39'uncu Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası'nın 39'uncu maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-989-2019",
+     "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "SI (64/1987, 28/1989, 82/2007 Sayılı Yasa) Madde 39 Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tarımsal İlaçlar Yasası’nın 39’uncu maddesinin verdiği yetkiye dayanarak aşa"
+    }
+   ]
+  }
+ },
  "yasa-64-1993": {
   "title": "64/1993 SAYILI ENGELLİLERİ KORUMA REHABİLİTE VE İSTİHDAM YASASI",
   "type": "yasa",
@@ -24909,6 +27240,40 @@
   "type": "yasa",
   "sections": 48,
   "articles": {
+   "body:7": [
+    {
+     "doc": "tuzuk-138-2017",
+     "title": "Burs Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "riyeti ile Türkiye Cumhuriyeti dışındaki denizaşırı ülkeleri anlatır. \"YÖDAK\", Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasası'nın 7'nci maddesi uyarınca oluşturulan Yükseköğret"
+    },
+    {
+     "doc": "tuzuk-330-2015",
+     "title": "Yödak Etik Koordinasyon Kurulu Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "üzere Yükseköğretim Kurumlarında kurulu olan Etik Kurulları anlatır. “YÖDAK”, Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasası’nın 7’inci maddesi uyarınca oluşturulan Yükseköğret"
+    },
+    {
+     "doc": "tuzuk-burs-tuzugu",
+     "title": "BURS TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "tim hareketidir. \"Yaz Ayları\" Temmuz, Ağustos, Eylül aylarını anlatır. \"YÖDAK\", Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasası'nın 7'nci maddesi uyarınca oluşturulan Yükseköğret"
+    },
+    {
+     "doc": "yasa-38-2009",
+     "title": "İstanbul Teknik Üniversitesi İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri (Kuruluş, Görev, Çalışma ve Denetleme) Yasası",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "i ve beceri kazandırma amacı güden bir eğitim-öğretim türünü anlatır. “YÖDAK”, Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasasının 7’nci maddesi uyarınca oluşturulan Yükseköğret"
+    }
+   ],
    "body:12": [
     {
      "doc": "tuzuk-836-2007",
@@ -24917,6 +27282,34 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "Sayılı Yasa) Madde 12(2) altında yapılan Tüzük KKTC Bakanlar Kurulu, 65/2005 sayılı Yükseköğretim Yasası'nın 12(2) maddesi uyarınca aşağıdaki Tüzüğü onayla"
+    }
+   ],
+   "body:20": [
+    {
+     "doc": "tuzuk-122-2013",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Kurumları Öğretim Üyeliğine Yükseltilme ve Atanma Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "M YASASI Madde 20 Altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasası’nın 20’nci maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "yasa-60-2000",
+     "title": "60/2000 SAYILI ATATÜRK ÖĞRETMEN AKADEMİSİ KURULUŞ YASASI",
+     "type": "yasa",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "n Yetiştirme Temel Alanı programlarından birinde doktora yapmış olmak. (2) Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasasının 20’nci maddesinin (3)’üncü fıkrasının (A) ve (B"
+    }
+   ],
+   "body:44": [
+    {
+     "doc": "tuzuk-5-2015",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Yurtdışı Yükseköğretim Diplomaları Denklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "salar) Madde 44 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasası’nın 44’üncü maddesinin kendisine verdiği yetkiye day"
     }
    ]
   }
@@ -30219,6 +32612,282 @@
   "type": "yasa",
   "sections": 88,
   "articles": {
+   "body:2": [
+    {
+     "doc": "yasa-73-2007",
+     "title": "Sosyal Güvenlik Yasası",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "günlük, haftalık veya aylık olarak elde ettikleri kazançları anlatır. 9/1976 “Yargıç”, Mahkemeler Yasasının 2’nci maddesinde tanımlanan yargıcı 3/1978 anl"
+    },
+    {
+     "doc": "yasa-fasil-2",
+     "title": "BÖLÜM 2 AVUKATLAR YASASI",
+     "type": "yasa",
+     "site": "body:4B",
+     "status": "ok",
+     "snippet": "huzuruna çıkamaz. 4.9/1973 (5) Bu madde bakımından : 9/1976 “Ceza İşlemi”, “Hukuk İşlemi” ve “Mahkeme” terimleri, 1976 Mahkemeler Yasasının 2’nci maddesinde onlara verilen anlamları taşı"
+    }
+   ],
+   "body:24": [
+    {
+     "doc": "tuzuk-453",
+     "title": "Hukuk Muhakemeleri Usulü Tüzüğü (Birleştirilmiş)",
+     "type": "tuzuk",
+     "site": "body:66",
+     "status": "ok",
+     "snippet": "ARGI YETKİSİ ALANI DIŞINDAKİ YERLERDE YAPILACAK TEBLİĞLER I. 11, 1 1. 1976 Mahkemeler Yasası’nın 24. maddesi kurallarına bağlı kalınması koşu"
+    }
+   ],
+   "body:32": [
+    {
+     "doc": "yasa-1-1998",
+     "title": "1/1998 SAYILI AİLE (EVLENME VE BOŞANMA) YASASI",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "e Mahkemesi Yargıcı tarafından atanan herhangi bir kişiyi de kapsar. “Mahkeme”, 1976 Mahkemeler Yasasının 32’nci maddesi uyarınca kurulan ve 1976 Mahkeme"
+    },
+    {
+     "doc": "yasa-22-2021",
+     "title": "22/2021 SAYILI EVLİLİK DIŞINDA DOĞAN ÇOCUKLAR YASASI",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "6 24/1986 2/1988 5/1988 15/1988 67/1991 8/1995 15/1995 38/1995 6/1997 42/2000 2/2002 43/2005 51/2008 15/2009 “Mahkeme”, Mahkemeler Yasasının 32’nci maddesi uyarınca kurulan Aile Mahkemeler"
+    }
+   ],
+   "body:37": [
+    {
+     "doc": "yasa-34-1983",
+     "title": "Güvenlik Kuvvetleri Mahkemesi İle Güvenlik Kuvvetleri Yargıtayının Kuruluşu Ve Yargılama Usulü Yasası",
+     "type": "yasa",
+     "site": "body:44",
+     "status": "ok",
+     "snippet": "lişkin istinafları karara bağlamada, davanın yeniden görülmek üzere başka bir mahkemeye iletilmesi dışındaki konularda, Mahkemeler Yasasının 37. maddesinin (3). fıkrasında Yargıtay olar"
+    }
+   ],
+   "body:38": [
+    {
+     "doc": "yasa-fasil-224",
+     "title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
+     "type": "yasa",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "Taşınmaz maldan 4. Mahkemeler Yasasının 38. Maddesinin içerdiği kurallara hak v.s ‘n"
+    }
+   ],
+   "body:42": [
+    {
+     "doc": "tuzuk-613-2005",
+     "title": "2005 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:35",
+     "status": "ok",
+     "snippet": "kadar Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası Yasasının 25. Maddesi uyarınca değiştirilmiş şekli ile Mahkemeler Yasasının 42. maddesi için saptanıp yürürlüğe konulan"
+    },
+    {
+     "doc": "yasa-29-2013",
+     "title": "Borç İlişkilerinden Kaynaklanıp Tahsili Geciken ve/veya Tahsil Edilemez Hale Gelen Borçların Yapılandırılması Yasası",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "e işleri ile uğraşan banka harici gerçek veya tüzel kişileri anlatır. “Yasal Faiz”, Mahkemeler Yasasının 42’nci maddesinin (3)’üncü fıkrası çerçevesinde"
+    }
+   ],
+   "body:50": [
+    {
+     "doc": "yasa-35-2010",
+     "title": "35/2010 SAYILI KAT MÜLKİYETİ VE KAT İRTİFAKI YASASI",
+     "type": "yasa",
+     "site": "body:35",
+     "status": "ok",
+     "snippet": "8/1995 15/1995 38/1995 6/1997 42/2000 2/2002 43/2005 51/2008 15/2009 (4) Mahkeme emrine uymayanlar hakkında Mahkemeler Yasasının 50’nci maddesi kuralları uygulanır Yöneticinin"
+    }
+   ],
+   "body:58": [
+    {
+     "doc": "tuzuk-453",
+     "title": "Hukuk Muhakemeleri Usulü Tüzüğü (Birleştirilmiş)",
+     "type": "tuzuk",
+     "site": "body:66",
+     "status": "ok",
+     "snippet": "(d) Mukayyit yemin edecek kişinin kimlik bilgilerini gördükten ve uygun görüntüyü sağladıktan sonra kişiye 9/76 Sayılı Mahkemeler Yasası’nın 58’inci maddesine uygun olarak yemin edebilmesi"
+    }
+   ],
+   "body:67A": [
+    {
+     "doc": "tuzuk-195-2025",
+     "title": "Sözleşmeli Raportörlerin Çalışma Düzeni ve Görev Koşullarına İlişkin Kurallar Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "MELER YASASI (9/1976 sayılı Yasa) Madde 67/A Altında Yapılan Tüzük Yüksek Mahkeme, 1976 Mahkemeler Yasası'nın 67A maddesinin verdiği yetkiyi kullanarak aş"
+    }
+   ],
+   "body:81": [
+    {
+     "doc": "tuzuk-14-2026",
+     "title": "2026 Hukuk Muhakemeleri Usulü (Değişiklik No. 2) Tüzüğü",
+     "type": "tuzuk",
+     "site": "metin",
+     "status": "ok",
+     "snippet": "USULÜ (DEĞİŞİKLİK NO.2) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 81’inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-313-2020",
+     "title": "Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "EMELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 81’inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-315-2007",
+     "title": "2007 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "01 R.G.Ek III A.E. 613 18.10.2005 Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü Maddesi ile 1976 Mahkemeler Yasası’nın 81’inci maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-32-2025",
+     "title": "Avukat Ücretleri EK B KISIM 1",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesi ile 1976 Mahkemeler Yasası'nın 81 'inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-344-2026",
+     "title": "Mahkeme Kayıt Kalemleri (Oluşumu ve Kamu Görevlilerinin Görev Yetki ve Sorumlulukları) Tüzüğü (Birleştirilmiş)",
+     "type": "tuzuk",
+     "site": "metin",
+     "status": "ok",
+     "snippet": "Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesinin (2)’nci fıkrasının (ç) bendi ile 1976 Mahkemeler Yasası’nın 81’inci maddesinin verdiği yetkiye dayanarak aşa"
+    },
+    {
+     "doc": "tuzuk-404-2009",
+     "title": "Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "EMELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü Maddesi ile 1976 Mahkemeler Yasasının 81.maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-435-2009",
+     "title": "Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Rİ USULÜ (DEĞİŞİKLİK NO:2) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü Maddesi ile 1976 Mahkemeler Yasası’nın 81’inci maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-521-2011",
+     "title": "2011 Mahkeme Harçlar (Değişiklik No:2) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "(DEĞİŞİKLİK NO:2) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 9/76 sayılı Mahkemeler Yasası’nın 81’inci maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-522-2011",
+     "title": "2011 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "EMELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 81. maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-581-2014",
+     "title": "Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "MELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 81. maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-61-2011",
+     "title": "2011 Mahkeme Harçlar (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "KEME HARÇLAR (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesi ile 1976 Mahkemeler Yasasının 81. maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-613-2005",
+     "title": "2005 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "MELERİ USULÜ (DEĞİŞIKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü Maddesi ile 1976 Mahkemeler Yasası'nın 81'inci maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-624-2017",
+     "title": "2017 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "metin",
+     "status": "ok",
+     "snippet": "MELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’inci maddesi ile 1976 Mahkemeler Yasası’nın 81. maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-67-2015",
+     "title": "Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "MELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 81’inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-670-2018",
+     "title": "2018 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "MELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 81. maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-676-2014",
+     "title": "Hukuk Muhakemeleri Usulü Tüzüğü (Değişiklik No:2) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "İ USULÜ (DEĞİŞIKLİK No:2) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesi ile 1976 Mahkemeler Yasası'nın 81'inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-726-2012",
+     "title": "Mahkeme Harçlar (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "RÇLAR (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesi ile 9/76 sayılı Mahkemeler Yasası'nın 81'inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-917-2009",
+     "title": "Hukuk Muhakemeri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "İ USULÜ (DEĞİŞIKLIK NO:3) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü Maddesi ile 1976 Mahkemeler Yasası'nın 81'inci maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-957-2008",
+     "title": "Hukuk Muhakemeleri Usulü (Değişiklik Tüzüğü)",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "MELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü Maddesi ile 1976 Mahkemeler Yasasının 81.maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-mahkeme-kayit-kalemleri-olusumu-ve-kamu-gorevlilerinin-gorev",
+     "title": "MAHKEME KAYIT KALEMLERİ (OLUŞUMU VE KAMU GÖREVLİLERİNİN GÖREV, YETKİ VE SORUMLULUKLARI) TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "keme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154. maddesinin (2). fıkrasının (ç) bendi ve 1976 Mahkemeler Yasası’nın 81. maddesi uyarınca verilen yetkiyi kullana"
+    }
+   ],
    "body:85": [
     {
      "doc": "yasa-fasil-2",
@@ -31205,6 +33874,33 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "02, 3/2005 ve 90/2007 sayılı Yasalar) 26. Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Alkollü İçkiler Satış Yasası’nın 26’ncı maddesinin kendisine verdiği yetkiyi kul"
+    }
+   ]
+  }
+ },
+ "yasa-fasil-148": {
+  "title": "Haksız Fiiler Yasası",
+  "type": "yasa",
+  "sections": 68,
+  "articles": {
+   "body:24": [
+    {
+     "doc": "tuzuk-453",
+     "title": "Hukuk Muhakemeleri Usulü Tüzüğü (Birleştirilmiş)",
+     "type": "tuzuk",
+     "site": "body:66",
+     "status": "ok",
+     "snippet": ". 22, 6 7. Davalının davadan önce ödeme teklifinde bulunduğunu ileri süren bir savunmanın yapıldığı veya Fasıl 148, Haksız Fiiller Yasası’nın 24. maddesinde öngörüldüğü şekilde bir savun"
+    }
+   ],
+   "body:66": [
+    {
+     "doc": "tuzuk-453",
+     "title": "Hukuk Muhakemeleri Usulü Tüzüğü (Birleştirilmiş)",
+     "type": "tuzuk",
+     "site": "body:66",
+     "status": "ok",
+     "snippet": "ilgili Nizamlar R.G. 1935 1, n.1 1. Gazetede neşren hakaret konusunda açılan bir davayı kazanan davacı, Fasıl 148, Haksız Fiiller Yasası’nın 66. maddesi uyarınca bir emir elde etmek ist"
     }
    ]
   }

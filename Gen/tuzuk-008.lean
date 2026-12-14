@@ -46,7 +46,7 @@ def d_tuzuk_193_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:8", "yasa-18-2012", Sec.s_yasa_18_2012, "body:28", 27)] }
+    crossRefs := [("body:8", "yasa-18-2012", Sec.s_yasa_18_2012, "body:28", 27), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
 
 theorem d_tuzuk_193_2015_internal_faults : internalFaults d_tuzuk_193_2015 = [] := by decide
 theorem d_tuzuk_193_2015_external_faults : externalFaults docIndex d_tuzuk_193_2015 = [] := by decide
@@ -78,12 +78,14 @@ def d_tuzuk_193_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-64-1987", Sec.s_yasa_64_1987, "body:39", 38)] }
 
 theorem d_tuzuk_193_2018_internal_faults : internalFaults d_tuzuk_193_2018 = [] := by decide
 theorem d_tuzuk_193_2018_external_faults : externalFaults docIndex d_tuzuk_193_2018 = [] := by decide
 theorem d_tuzuk_193_2018_numbering : orderFaults d_tuzuk_193_2018 = [] := by decide
 theorem d_tuzuk_193_2018_repealed_refs : repealedRefs d_tuzuk_193_2018 = [] := by decide
+theorem d_tuzuk_193_2018_cross_faults : crossFaults d_tuzuk_193_2018 = [] := by decide
+theorem d_tuzuk_193_2018_cross_repealed : crossRepealed d_tuzuk_193_2018 = [] := by decide
 
 /-- Meteoroloji Özel Hizmet Ücretleri Emirnamesi -/
 def d_tuzuk_193_2024 : Instr :=
@@ -222,13 +224,15 @@ def d_tuzuk_195_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-9-1976", 4817)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-9-1976", Sec.s_yasa_9_1976, "body:67A", 67)] }
 
 theorem d_tuzuk_195_2025_internal_faults : internalFaults d_tuzuk_195_2025 = [] := by decide
 theorem d_tuzuk_195_2025_external_faults : externalFaults docIndex d_tuzuk_195_2025 = [] := by decide
 theorem d_tuzuk_195_2025_parent_faults : parentFaults docIndex d_tuzuk_195_2025 = [] := by decide
 theorem d_tuzuk_195_2025_numbering : orderFaults d_tuzuk_195_2025 = [] := by decide
 theorem d_tuzuk_195_2025_repealed_refs : repealedRefs d_tuzuk_195_2025 = [] := by decide
+theorem d_tuzuk_195_2025_cross_faults : crossFaults d_tuzuk_195_2025 = [] := by decide
+theorem d_tuzuk_195_2025_cross_repealed : crossRepealed d_tuzuk_195_2025 = [] := by decide
 
 /-- Yatırımların Teşviki ve Yönlendirilmesine İlişkin ( Değişiklik ) Tüzüğü -/
 def d_tuzuk_196_2005 : Instr :=
@@ -588,12 +592,14 @@ def d_tuzuk_199_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-26-1984", Sec.s_yasa_26_1984, "body:5", 4)] }
 
 theorem d_tuzuk_199_2006_internal_faults : internalFaults d_tuzuk_199_2006 = [] := by decide
 theorem d_tuzuk_199_2006_external_faults : externalFaults docIndex d_tuzuk_199_2006 = [] := by decide
 theorem d_tuzuk_199_2006_numbering : orderFaults d_tuzuk_199_2006 = [] := by decide
 theorem d_tuzuk_199_2006_repealed_refs : repealedRefs d_tuzuk_199_2006 = [] := by decide
+theorem d_tuzuk_199_2006_cross_faults : crossFaults d_tuzuk_199_2006 = [] := by decide
+theorem d_tuzuk_199_2006_cross_repealed : crossRepealed d_tuzuk_199_2006 = [] := by decide
 
 /-- Yabancılar ve Muhaceret (Değişiklik) Tüzüğü -/
 def d_tuzuk_199_2018 : Instr :=
@@ -982,12 +988,14 @@ def d_tuzuk_201_2013 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_201_2013_internal_faults : internalFaults d_tuzuk_201_2013 = [] := by decide
 theorem d_tuzuk_201_2013_external_faults : externalFaults docIndex d_tuzuk_201_2013 = [] := by decide
 theorem d_tuzuk_201_2013_numbering : orderFaults d_tuzuk_201_2013 = [] := by decide
 theorem d_tuzuk_201_2013_repealed_refs : repealedRefs d_tuzuk_201_2013 = [] := by decide
+theorem d_tuzuk_201_2013_cross_faults : crossFaults d_tuzuk_201_2013 = [] := by decide
+theorem d_tuzuk_201_2013_cross_repealed : crossRepealed d_tuzuk_201_2013 = [] := by decide
 
 /-- Yollar ve Binalar (Değişiklik) Tüzüğü -/
 def d_tuzuk_201_2018 : Instr :=

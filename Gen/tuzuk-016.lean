@@ -601,12 +601,14 @@ def d_tuzuk_365_2010 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_365_2010_internal_faults : internalFaults d_tuzuk_365_2010 = [] := by decide
 theorem d_tuzuk_365_2010_external_faults : externalFaults docIndex d_tuzuk_365_2010 = [] := by decide
 theorem d_tuzuk_365_2010_numbering : orderFaults d_tuzuk_365_2010 = [] := by decide
 theorem d_tuzuk_365_2010_repealed_refs : repealedRefs d_tuzuk_365_2010 = [] := by decide
+theorem d_tuzuk_365_2010_cross_faults : crossFaults d_tuzuk_365_2010 = [] := by decide
+theorem d_tuzuk_365_2010_cross_repealed : crossRepealed d_tuzuk_365_2010 = [] := by decide
 
 /-- Dışişleri Dairesi Personelinin Misyonlarda Görevlendirilmelerine İlişkin Usul ve Esaslar Tüzüğü -/
 def d_tuzuk_365_2016 : Instr :=
@@ -723,7 +725,7 @@ def d_tuzuk_368_2013 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-23-1976", 4107)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
+    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4), ("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
 
 theorem d_tuzuk_368_2013_internal_faults : internalFaults d_tuzuk_368_2013 = [] := by decide
 theorem d_tuzuk_368_2013_external_faults : externalFaults docIndex d_tuzuk_368_2013 = [] := by decide
@@ -1069,12 +1071,14 @@ def d_tuzuk_374_2017 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_374_2017_internal_faults : internalFaults d_tuzuk_374_2017 = [] := by decide
 theorem d_tuzuk_374_2017_external_faults : externalFaults docIndex d_tuzuk_374_2017 = [] := by decide
 theorem d_tuzuk_374_2017_numbering : orderFaults d_tuzuk_374_2017 = [] := by decide
 theorem d_tuzuk_374_2017_repealed_refs : repealedRefs d_tuzuk_374_2017 = [] := by decide
+theorem d_tuzuk_374_2017_cross_faults : crossFaults d_tuzuk_374_2017 = [] := by decide
+theorem d_tuzuk_374_2017_cross_repealed : crossRepealed d_tuzuk_374_2017 = [] := by decide
 
 /-- Serbest Liman ve Bölge Arazi ve İşyeri (Değişiklik) Tüzüğü -/
 def d_tuzuk_375_2005 : Instr :=

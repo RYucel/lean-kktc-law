@@ -243,12 +243,14 @@ def d_tuzuk_248_2014 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-26-1984", Sec.s_yasa_26_1984, "body:5", 4)] }
 
 theorem d_tuzuk_248_2014_internal_faults : internalFaults d_tuzuk_248_2014 = [] := by decide
 theorem d_tuzuk_248_2014_external_faults : externalFaults docIndex d_tuzuk_248_2014 = [] := by decide
 theorem d_tuzuk_248_2014_numbering : orderFaults d_tuzuk_248_2014 = [] := by decide
 theorem d_tuzuk_248_2014_repealed_refs : repealedRefs d_tuzuk_248_2014 = [] := by decide
+theorem d_tuzuk_248_2014_cross_faults : crossFaults d_tuzuk_248_2014 = [] := by decide
+theorem d_tuzuk_248_2014_cross_repealed : crossRepealed d_tuzuk_248_2014 = [] := by decide
 
 /-- Gümrük Vergileri Tarife (Muafiyet) (Değişiklik) Tüzüğü -/
 def d_tuzuk_248_2016 : Instr :=
@@ -855,12 +857,14 @@ def d_tuzuk_261_2017 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:15A", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_261_2017_internal_faults : internalFaults d_tuzuk_261_2017 = [] := by decide
 theorem d_tuzuk_261_2017_external_faults : externalFaults docIndex d_tuzuk_261_2017 = [] := by decide
 theorem d_tuzuk_261_2017_numbering : orderFaults d_tuzuk_261_2017 = [] := by decide
 theorem d_tuzuk_261_2017_repealed_refs : repealedRefs d_tuzuk_261_2017 = [] := by decide
+theorem d_tuzuk_261_2017_cross_faults : crossFaults d_tuzuk_261_2017 = [] := by decide
+theorem d_tuzuk_261_2017_cross_repealed : crossRepealed d_tuzuk_261_2017 = [] := by decide
 
 /-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik) Tüzüğü -/
 def d_tuzuk_261_2020 : Instr :=
@@ -1057,12 +1061,14 @@ def d_tuzuk_265_2005 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_265_2005_internal_faults : internalFaults d_tuzuk_265_2005 = [] := by decide
 theorem d_tuzuk_265_2005_external_faults : externalFaults docIndex d_tuzuk_265_2005 = [] := by decide
 theorem d_tuzuk_265_2005_numbering : orderFaults d_tuzuk_265_2005 = [] := by decide
 theorem d_tuzuk_265_2005_repealed_refs : repealedRefs d_tuzuk_265_2005 = [] := by decide
+theorem d_tuzuk_265_2005_cross_faults : crossFaults d_tuzuk_265_2005 = [] := by decide
+theorem d_tuzuk_265_2005_cross_repealed : crossRepealed d_tuzuk_265_2005 = [] := by decide
 
 /-- Milli Günleri Kutlama ve Anma Törenleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_265_2011 : Instr :=

@@ -294,12 +294,14 @@ def d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
 
 theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_internal_faults : internalFaults d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
 theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_external_faults : externalFaults docIndex d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
 theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_numbering : orderFaults d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
 theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_repealed_refs : repealedRefs d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
+theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_cross_faults : crossFaults d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
+theorem d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi_cross_repealed : crossRepealed d_tuzuk_fazla_mesai_ucretleri_tarifesi_limanlar_dairesi = [] := by decide
 
 /-- GAZİLİK KARTI İLE GAZİ YAKINI KARTINA İLİŞKİN TÜZÜK -/
 def d_tuzuk_gazilik_karti_ile_gazi_yakini_kartina_iliskin_tuzuk : Instr :=
@@ -968,7 +970,7 @@ def d_tuzuk_mahkeme_kayit_kalemleri_olusumu_ve_kamu_gorevlilerinin_gorev : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-3-1978", 4264)],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
+    crossRefs := [("baslangic", "yasa-9-1976", Sec.s_yasa_9_1976, "body:81", 81), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
 
 theorem d_tuzuk_mahkeme_kayit_kalemleri_olusumu_ve_kamu_gorevlilerinin_gorev_internal_faults : internalFaults d_tuzuk_mahkeme_kayit_kalemleri_olusumu_ve_kamu_gorevlilerinin_gorev = [] := by decide
 theorem d_tuzuk_mahkeme_kayit_kalemleri_olusumu_ve_kamu_gorevlilerinin_gorev_external_faults : externalFaults docIndex d_tuzuk_mahkeme_kayit_kalemleri_olusumu_ve_kamu_gorevlilerinin_gorev = [] := by decide
@@ -1136,13 +1138,15 @@ def d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu : Instr :=
     internalRefs := [("body:2", "body:6", 5), ("body:6", "body:5", 4), ("body:11", "body:7", 6)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1983", 3834)],
-    crossRefs := [] }
+    crossRefs := [("body:6", "yasa-21-1974", Sec.s_yasa_21_1974, "body:53", 31)] }
 
 theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_internal_faults : internalFaults d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [] := by decide
 theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_external_faults : externalFaults docIndex d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [] := by decide
 theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [] := by decide
 theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_numbering : orderFaults d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [] := by decide
 theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_repealed_refs : repealedRefs d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [] := by decide
+theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_cross_faults : crossFaults d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [("body:6", "yasa-21-1974", "body:53")] := by decide
+theorem d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_cross_repealed : crossRepealed d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu = [] := by decide
 
 /-- MOTORLU TAŞIT EGZOZ EMİSYON KONTROLÜ TÜZÜĞÜ -/
 def d_tuzuk_motorlu_tasit_egzoz_emisyon_kontrolu_tuzugu : Instr :=

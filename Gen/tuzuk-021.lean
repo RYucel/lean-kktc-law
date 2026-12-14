@@ -907,7 +907,7 @@ def d_tuzuk_473_2016 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-23-1976", 4107)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
+    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4), ("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
 
 theorem d_tuzuk_473_2016_internal_faults : internalFaults d_tuzuk_473_2016 = [] := by decide
 theorem d_tuzuk_473_2016_external_faults : externalFaults docIndex d_tuzuk_473_2016 = [] := by decide
@@ -1048,7 +1048,7 @@ def d_tuzuk_475_2009 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-23-1976", 4107)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
+    crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4), ("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
 
 theorem d_tuzuk_475_2009_internal_faults : internalFaults d_tuzuk_475_2009 = [] := by decide
 theorem d_tuzuk_475_2009_external_faults : externalFaults docIndex d_tuzuk_475_2009 = [] := by decide
@@ -1185,12 +1185,14 @@ def d_tuzuk_476_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_476_2024_internal_faults : internalFaults d_tuzuk_476_2024 = [] := by decide
 theorem d_tuzuk_476_2024_external_faults : externalFaults docIndex d_tuzuk_476_2024 = [] := by decide
 theorem d_tuzuk_476_2024_numbering : orderFaults d_tuzuk_476_2024 = [] := by decide
 theorem d_tuzuk_476_2024_repealed_refs : repealedRefs d_tuzuk_476_2024 = [] := by decide
+theorem d_tuzuk_476_2024_cross_faults : crossFaults d_tuzuk_476_2024 = [] := by decide
+theorem d_tuzuk_476_2024_cross_repealed : crossRepealed d_tuzuk_476_2024 = [] := by decide
 
 /-- Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü -/
 def d_tuzuk_477_2008 : Instr :=
