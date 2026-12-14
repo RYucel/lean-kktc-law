@@ -385,13 +385,13 @@ def d_tuzuk_316_2005 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-16-1976", Sec.s_yasa_16_1976, "body:154", 160)] }
+    crossRefs := [("baslangic", "yasa-16-1976", Sec.s_yasa_16_1976, "body:154", 155)] }
 
 theorem d_tuzuk_316_2005_internal_faults : internalFaults d_tuzuk_316_2005 = [] := by decide
 theorem d_tuzuk_316_2005_external_faults : externalFaults docIndex d_tuzuk_316_2005 = [] := by decide
 theorem d_tuzuk_316_2005_numbering : orderFaults d_tuzuk_316_2005 = [] := by decide
 theorem d_tuzuk_316_2005_repealed_refs : repealedRefs d_tuzuk_316_2005 = [] := by decide
-theorem d_tuzuk_316_2005_cross_faults : crossFaults d_tuzuk_316_2005 = [("baslangic", "yasa-16-1976", "body:154")] := by decide
+theorem d_tuzuk_316_2005_cross_faults : crossFaults d_tuzuk_316_2005 = [] := by decide
 theorem d_tuzuk_316_2005_cross_repealed : crossRepealed d_tuzuk_316_2005 = [] := by decide
 
 /-- 2007 Ceza Muhakemeleri Usulü (Değişiklik) Tüzüğü -/
@@ -649,7 +649,7 @@ def d_tuzuk_32_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 18)] }
+    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 19)] }
 
 theorem d_tuzuk_32_2009_internal_faults : internalFaults d_tuzuk_32_2009 = [] := by decide
 theorem d_tuzuk_32_2009_external_faults : externalFaults docIndex d_tuzuk_32_2009 = [] := by decide
@@ -1051,7 +1051,7 @@ def d_tuzuk_329_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-25-1985", Sec.s_yasa_25_1985, "body:103", 105)] }
+    crossRefs := [("baslangic", "yasa-25-1985", Sec.s_yasa_25_1985, "body:103", 108)] }
 
 theorem d_tuzuk_329_2024_internal_faults : internalFaults d_tuzuk_329_2024 = [] := by decide
 theorem d_tuzuk_329_2024_external_faults : externalFaults docIndex d_tuzuk_329_2024 = [] := by decide

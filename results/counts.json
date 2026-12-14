@@ -6,36 +6,36 @@
    "tuzuk": 3556,
    "yasa": 1164
   },
-  "documents_without_sections": 255,
-  "sections": 53454,
+  "documents_without_sections": 256,
+  "sections": 53584,
   "sections_by_status": {
-   "mulga": 39,
-   "yururlukte": 53415
+   "mulga": 40,
+   "yururlukte": 53544
   },
   "internal_refs": 5265,
   "external_refs": 347,
-  "parent_refs": 812,
-  "faults": 176,
+  "parent_refs": 815,
+  "faults": 133,
   "index_size": 5052,
   "cross_refs": 3983,
-  "sections_recovered": 19,
+  "sections_recovered": 21,
   "cross_unchecked": 377,
-  "unresolved_names": 1574
+  "unresolved_names": 1575
  },
  "faults_by_code": {
-  "cross_missing": 41,
+  "cross_missing": 29,
   "internal_beyond": 12,
-  "internal_missing": 66,
+  "internal_missing": 48,
   "internal_no_sections": 3,
-  "parent_missing": 54
+  "parent_missing": 41
  },
  "cross_missing_history": {
-  "atif_tarihinde_yoktu": 12,
+  "atif_tarihinde_yoktu": 8,
   "ayni_yil": 2,
   "degisiklikle_kaldirildi": 2,
-  "hedef_atiftan_yeni": 1,
-  "sonradan_degisti": 14,
-  "tarihce_yok": 10
+  "metinde_gomulu": 1,
+  "sonradan_degisti": 7,
+  "tarihce_yok": 9
  },
  "skipped": {
   "metin_yok": 236,
@@ -46,7 +46,7 @@
   "duplicate_instrument": 92,
   "amended_after": 185,
   "ocr_text": 2733,
-  "parent_unchecked": 23,
+  "parent_unchecked": 20,
   "external_out_of_scope": 33
  }
 }

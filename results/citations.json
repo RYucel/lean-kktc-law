@@ -4449,7 +4449,7 @@
  "tuzuk-cezaevi-tuzugu": {
   "title": "CEZAEVİ TÜZÜĞÜ",
   "type": "tuzuk",
-  "sections": 153,
+  "sections": 154,
   "articles": {
    "body:83": [
     {
@@ -6212,7 +6212,7 @@
  "yasa-13-1976": {
   "title": "Kıbrıs Türk Tabipleri Birliği Yasası",
   "type": "yasa",
-  "sections": 49,
+  "sections": 52,
   "articles": {
    "body:3": [
     {
@@ -6370,30 +6370,24 @@
      "title": "Reçeteler, Laboratuar Tetkik Formları ve Dinlenme Raporları Tüzüğü",
      "type": "tuzuk",
      "site": "body:11",
-     "status": "kirik",
-     "snippet": "eya belgeler açıklanamaz veya ifşa edilemez. (5) Bu madde kurallarına aykırı harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2018
+     "status": "ok",
+     "snippet": "eya belgeler açıklanamaz veya ifşa edilemez. (5) Bu madde kurallarına aykırı harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e"
     },
     {
      "doc": "tuzuk-343-2018",
      "title": "Reçeteler, Laboratuar Tetkik Formları ve Dinlenme Raporları Tüzüğü",
      "type": "tuzuk",
      "site": "body:12",
-     "status": "kirik",
-     "snippet": "dolaylı herhangi bir menfaat amacıyla dinlenme raporu düzenleyemez. Böyle bir harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2018
+     "status": "ok",
+     "snippet": "dolaylı herhangi bir menfaat amacıyla dinlenme raporu düzenleyemez. Böyle bir harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e"
     },
     {
      "doc": "tuzuk-344-2018",
      "title": "Kıbrıs Türk Tabipleri Birliği Reklam İlkeleri Tüzüğü",
      "type": "tuzuk",
      "site": "body:10",
-     "status": "kirik",
-     "snippet": "angi bir duyuru, ilan veya reklam yapamazlar. (6) Bu madde kurallarına aykırı harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2018
+     "status": "ok",
+     "snippet": "angi bir duyuru, ilan veya reklam yapamazlar. (6) Bu madde kurallarına aykırı harekette bulunulması, Kıbrıs Türk Tabipleri Birliği Yasası'nın 25B maddesi gereğince disiplin suçu teşkil e"
     }
    ],
    "body:31": [
@@ -7203,7 +7197,7 @@
  "yasa-16-1976": {
   "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
   "type": "yasa",
-  "sections": 160,
+  "sections": 166,
   "articles": {
    "body:4": [
     {
@@ -7291,108 +7285,48 @@
      "title": "2006 Sosyal Sigortalar (Ödenek Artışı) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "29/2007",
-      "72/2007",
-      "73/2007",
-      "96/2007",
-      "16/2008",
-      "42/2008"
-     ],
-     "cited_year": 2006
+     "status": "ok",
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-20-2015",
      "title": "Sosyal Sigortalar (Ödenek Artışı) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "2/2016",
-      "29/2017",
-      "30/2017",
-      "48/2017",
-      "3/2019",
-      "11/2019"
-     ],
-     "cited_year": 2015
+     "status": "ok",
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-294-2007",
      "title": "2007 Sosyal Sigortalar (Ödenek Artışı) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "e Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "16/2008",
-      "42/2008",
-      "47/2008",
-      "51/2009",
-      "79/2009",
-      "80/2009"
-     ],
-     "cited_year": 2007
+     "status": "ok",
+     "snippet": "e Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-316-2005",
      "title": "2005 Sosyal Sigortalar ( Ödenek Artışı ) ( Değişiklik ) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "8/2006",
-      "11/2006",
-      "62/2006",
-      "67/2006",
-      "69/2006",
-      "29/2007"
-     ],
-     "cited_year": 2005
+     "status": "ok",
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-480-2015",
      "title": "2015 Sosyal Sigortalar (Ödenek Artışı) (Değişiklik No:2) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "2/2016",
-      "29/2017",
-      "30/2017",
-      "48/2017",
-      "3/2019",
-      "11/2019"
-     ],
-     "cited_year": 2015
+     "status": "ok",
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-49-2013",
      "title": "Sosyal Sigortalar (Ödenek Artışı) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "39/2014",
-      "36/2015",
-      "37/2015",
-      "2/2016",
-      "29/2017",
-      "30/2017"
-     ],
-     "cited_year": 2013
+     "status": "ok",
+     "snippet": "de Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Değiştirilmiş şekildeki 1976 Kıbrıs Türk Sosyal Sigortalar Yasası'nın 154'üncü maddesinin kendisine verdiği yetkiyi kul"
     }
    ],
    "body:160": [
@@ -7690,7 +7624,7 @@
  "yasa-18-1978": {
   "title": "Sayıştay Yasası",
   "type": "yasa",
-  "sections": 35,
+  "sections": 36,
   "articles": {
    "body:3": [
     {
@@ -8283,7 +8217,7 @@
      "doc": "yasa-21-1974",
      "title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
      "type": "yasa",
-     "site": "body:28",
+     "site": "body:28A",
      "status": "ok",
      "snippet": "ını cezalı öder. R.G.EkIII A.E.588 14.11.2013 R.G.Ek.III A.E.26 10.01.2014 (2) Muayene harcı ödenmiş motorlu aracın, Çevre Yasasının 31’inci maddesi tahtında çıkarılan Motorlu Taşıt"
     }
@@ -8401,7 +8335,7 @@
      "doc": "tuzuk-1013-2018",
      "title": "Gazimağusa, İskele, Yeniboğaziçi Bölgesi Geçiş Süreci Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:2",
      "status": "ok",
      "snippet": "60'ıncı maddesinde tanımlanan konaklama tesisini anlatır. [723/2012] \"Özel Çevre Koruma Bölgesi\", Çevre Yasası'nın 42'inci maddesi uyarınca ilan edilen alanları an"
     }
@@ -8605,7 +8539,7 @@
  "yasa-19-1963": {
   "title": "Pul Yasası",
   "type": "yasa",
-  "sections": 63,
+  "sections": 65,
   "articles": {
    "body:3": [
     {
@@ -9383,7 +9317,7 @@
  "yasa-2-1980": {
   "title": "Sivil Savunma Teşkilatı Personel Yasası",
   "type": "yasa",
-  "sections": 116,
+  "sections": 117,
   "articles": {
    "body:24": [
     {
@@ -10213,7 +10147,7 @@
  "yasa-21-1974": {
   "title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
   "type": "yasa",
-  "sections": 29,
+  "sections": 31,
   "articles": {
    "body:4A": [
     {
@@ -10274,7 +10208,7 @@
  "yasa-21-1977": {
   "title": "Mal Ve Hizmetler (Düzenleme Ve Denetim) Yasası",
   "type": "yasa",
-  "sections": 22,
+  "sections": 23,
   "articles": {
    "body:3": [
     {
@@ -10772,7 +10706,7 @@
      "doc": "tuzuk-19-1999",
      "title": "İş (Asansörler Denetim) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:9",
+     "site": "body:5",
      "status": "ok",
      "snippet": "ahdinde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 22/1992 Sayılı İş Yasası'nın 55'nci maddesinin kendisine verdiği yetkiyi kul"
     },
@@ -11084,7 +11018,7 @@
      "doc": "tuzuk-858-1999",
      "title": "İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:9",
+     "site": "body:5",
      "status": "ok",
      "snippet": "ahminde yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 22/1992 Sayılı İş Yasası'nın 55. maddesinin kendisine verdiği yetkiyi kul"
     },
@@ -11092,7 +11026,7 @@
      "doc": "tuzuk-858-1999",
      "title": "İş (Basınçlı Kaplar Denetim) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:10",
+     "site": "ek",
      "status": "ok",
      "snippet": "Tahminde Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 22/1992 Sayılı İş Yasası'nın 55. maddesinin kendisine verdiği yetkiye day"
     },
@@ -11988,7 +11922,7 @@
  "yasa-25-1985": {
   "title": "Öğretmenler Yasası",
   "type": "yasa",
-  "sections": 107,
+  "sections": 110,
   "articles": {
    "body:9": [
     {
@@ -13032,7 +12966,7 @@
  "yasa-27-1977": {
   "title": "27/1977 SAYILI VERGİ USUL YASASI",
   "type": "yasa",
-  "sections": 308,
+  "sections": 311,
   "articles": {
    "body:8": [
     {
@@ -15146,7 +15080,7 @@
  "yasa-34-1983": {
   "title": "Güvenlik Kuvvetleri Mahkemesi İle Güvenlik Kuvvetleri Yargıtayının Kuruluşu Ve Yargılama Usulü Yasası",
   "type": "yasa",
-  "sections": 52,
+  "sections": 54,
   "articles": {
    "body:2": [
     {
@@ -18246,7 +18180,7 @@
  "yasa-41-1977": {
   "title": "İskan, Topraklandırma Ve Eşdeğer Mal Yasası",
   "type": "yasa",
-  "sections": 106,
+  "sections": 107,
   "articles": {
    "body:39A": [
     {
@@ -19245,7 +19179,7 @@
  "yasa-45-1988": {
   "title": "45/1988 SAYILI MERKEZİ CEZAEVİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI",
   "type": "yasa",
-  "sections": 24,
+  "sections": 25,
   "articles": {
    "body:9A": [
     {
@@ -19460,7 +19394,7 @@
  "yasa-46-1977": {
   "title": "Su Temini (Özel Tedbirler ) Yasası",
   "type": "yasa",
-  "sections": 10,
+  "sections": 9,
   "articles": {
    "body:3": [
     {
@@ -20399,7 +20333,7 @@
  "yasa-48-1977": {
   "title": "Kamu Alacaklarının Tahsili Usulü Yasası",
   "type": "yasa",
-  "sections": 61,
+  "sections": 63,
   "articles": {
    "body:44": [
     {
@@ -20544,7 +20478,7 @@
  "yasa-5-1976": {
   "title": "Seçim Ve Halkoylaması Yasası",
   "type": "yasa",
-  "sections": 243,
+  "sections": 244,
   "articles": {
    "body:9": [
     {
@@ -20877,7 +20811,7 @@
  "yasa-50-2000": {
   "title": "Motorlu Araçlarla Yolcu Ve Eşya Taşınması (Denetim) Yasası",
   "type": "yasa",
-  "sections": 26,
+  "sections": 27,
   "articles": {
    "body:4": [
     {
@@ -20885,28 +20819,16 @@
      "title": "17/2016 SAYILI TRAFİK DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI",
      "type": "yasa",
      "site": "body:2",
-     "status": "kirik",
-     "snippet": "oluşturulan Trafik ve Ulaştırma Hizmetleri Komisyonunu anlatır. “İzin Kurulu”, Motorlu Araçlarla Yolcu ve Eşya Taşınması (Denetim) Yasasının 4’üncü maddesi uyarınca oluşturulan Kurulu anla",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "57/2017",
-      "26/2023",
-      "10/2025"
-     ],
-     "near_acts": [
-      "57/2017"
-     ],
-     "cited_year": 2016
+     "status": "ok",
+     "snippet": "oluşturulan Trafik ve Ulaştırma Hizmetleri Komisyonunu anlatır. “İzin Kurulu”, Motorlu Araçlarla Yolcu ve Eşya Taşınması (Denetim) Yasasının 4’üncü maddesi uyarınca oluşturulan Kurulu anla"
     },
     {
      "doc": "yasa-60-1990",
      "title": "Yüksek İdare Mahkemesi Yasası",
      "type": "yasa",
      "site": "ek",
-     "status": "kirik",
-     "snippet": "8; 12/1989; 44/1990] (4) Kamu Hizmeti Komisyonunun işlem ve kararları (*) (5) Motorlu Araçlarla Yolcu ve Eşya Taşıması (Denetim) Yasasının 4’üncü maddesi uyarınca oluşturulan İzin Kurulu",
-     "history_class": "hedef_atiftan_yeni",
-     "cited_year": 1990
+     "status": "ok",
+     "snippet": "8; 12/1989; 44/1990] (4) Kamu Hizmeti Komisyonunun işlem ve kararları (*) (5) Motorlu Araçlarla Yolcu ve Eşya Taşıması (Denetim) Yasasının 4’üncü maddesi uyarınca oluşturulan İzin Kurulu"
     }
    ],
    "body:11": [
@@ -21164,7 +21086,7 @@
  "yasa-51-1984": {
   "title": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası",
   "type": "yasa",
-  "sections": 150,
+  "sections": 151,
   "articles": {
    "body:2": [
     {
@@ -21803,7 +21725,7 @@
  "yasa-53-1989": {
   "title": "53/1989 SAYILI HALİ ARAZİLER (İCARLAMA VE YÖNETİM) YASASI",
   "type": "yasa",
-  "sections": 23,
+  "sections": 24,
   "articles": {
    "body:2": [
     {
@@ -22083,9 +22005,9 @@
      "doc": "yasa-60-1994",
      "title": "Eski Eserler Yasası",
      "type": "yasa",
-     "site": "body:17",
+     "site": "body:4",
      "status": "ok",
-     "snippet": "“Planlama Onayı”, İmar Yasası’nın 17. maddesindeki koşullu veya koşulsuz olara"
+     "snippet": "arını anlatır. “Planlama Makamı”, Şehir Planlama Dairesini anlatır. “Planlama Onayı”, İmar Yasası’nın 17. maddesindeki koşullu veya koşulsuz olara"
     }
    ],
    "body:19": [
@@ -22235,7 +22157,7 @@
      "doc": "yasa-60-1994",
      "title": "Eski Eserler Yasası",
      "type": "yasa",
-     "site": "body:17",
+     "site": "body:8",
      "status": "ok",
      "snippet": "rıdaki (1)’inci fıkranın genelliğine bakılmaksızın, kentsel sit alanlarında veya kentsel sit olma özelliğine sahip alanlarda, İmar Yasası’nın 25’inci maddesi uyarınca Planlama Makamı Koruma"
     }
@@ -22245,7 +22167,7 @@
      "doc": "yasa-60-1994",
      "title": "Eski Eserler Yasası",
      "type": "yasa",
-     "site": "body:17",
+     "site": "body:7",
      "status": "ok",
      "snippet": "ntsel sit olma özelliğine sahip alanlarda, yukarıdaki (1)’inci fıkrada belirtildiği şekilde yapılacak saptamaya bağlı olarak, İmar Yasası’nın 26’ncı maddesi uyarınca Planlama Makamı da Müdü"
     }
@@ -23520,22 +23442,22 @@
  "yasa-60-1994": {
   "title": "Eski Eserler Yasası",
   "type": "yasa",
-  "sections": 44,
+  "sections": 53,
   "articles": {
    "body:4": [
     {
      "doc": "tuzuk-1013-2018",
      "title": "Gazimağusa, İskele, Yeniboğaziçi Bölgesi Geçiş Süreci Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:2",
      "status": "ok",
-     "snippet": "“Eski Eser”, Eski Eserler Yasası'nın 4. maddesindeki tanım olan saptanmış ve/vey"
+     "snippet": "kullanımı olarak kabul edilir. “Esas Yasa”, İmar Yasası'nı anlatır. “Eski Eser”, Eski Eserler Yasası'nın 4. maddesindeki tanım olan saptanmış ve/vey"
     },
     {
      "doc": "tuzuk-1013-2018",
      "title": "Gazimağusa, İskele, Yeniboğaziçi Bölgesi Geçiş Süreci Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:2",
      "status": "ok",
      "snippet": "a Onayı”, Esas Yasa’nın 2’inci maddesinde belirtilen tanımı anlatır. “Restorasyon”, Eski Eserler Yasası’nın 4’üncü maddesinde belirtilen tanımı anlatır. “"
     }
@@ -23546,10 +23468,8 @@
      "title": "Başkent Lefkoşa İmar Planı, Girne-Çatalköy İmar Planı, Girne Birinci, İkinci Bölge Kapsamlı Emirnamesi ...Özel İmar Emri",
      "type": "tuzuk",
      "site": "body:4",
-     "status": "kirik",
-     "snippet": "a su arklarına ve/veya dere yataklarına cephesi olan arsalarda, 474 (b) Eski Eserler Yasası'nın 8(1) maddesi uyarınca korunma sınırı çizilere",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2019
+     "status": "ok",
+     "snippet": "a su arklarına ve/veya dere yataklarına cephesi olan arsalarda, 474 (b) Eski Eserler Yasası'nın 8(1) maddesi uyarınca korunma sınırı çizilere"
     }
    ],
    "body:10": [
@@ -23558,8 +23478,9 @@
      "title": "Yollar ve Binalar Düzenleme Yasası",
      "type": "yasa",
      "site": "body:24",
-     "status": "ok",
-     "snippet": "Eski Eserler 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin Yasası veya o Yasayı değiştir"
+     "status": "kirik",
+     "snippet": "Eski Eserler 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin Yasası veya o Yasayı değiştir",
+     "history_class": "metinde_gomulu"
     }
    ],
    "body:11": [
@@ -23568,9 +23489,8 @@
      "title": "Yollar ve Binalar Düzenleme Yasası",
      "type": "yasa",
      "site": "body:27",
-     "status": "kirik",
-     "snippet": "dava yolu ile tahsil edilebilmesi öngörülebilir. 17- Yasanın 24.maddesi, Bölüm 31 Eski Eserler Yasasının 11.maddesine yollama yapmaktadır. Bölüm 31",
-     "history_class": "tarihce_yok"
+     "status": "ok",
+     "snippet": "dava yolu ile tahsil edilebilmesi öngörülebilir. 17- Yasanın 24.maddesi, Bölüm 31 Eski Eserler Yasasının 11.maddesine yollama yapmaktadır. Bölüm 31"
     }
    ]
   }
@@ -30416,7 +30336,7 @@
  "yasa-fasil-105": {
   "title": "Yabancılar ve Muhaceret Yasası",
   "type": "yasa",
-  "sections": 35,
+  "sections": 36,
   "articles": {
    "body:6": [
     {
@@ -30829,7 +30749,7 @@
  "yasa-fasil-113": {
   "title": "Şirketler Yasası",
   "type": "yasa",
-  "sections": 387,
+  "sections": 389,
   "articles": {
    "body:15": [
     {
@@ -30972,7 +30892,7 @@
  "yasa-fasil-114": {
   "title": "BÖLÜM 114 KOOPERATİF ŞİRKETLER YASASI",
   "type": "yasa",
-  "sections": 61,
+  "sections": 64,
   "articles": {
    "body:3": [
     {
@@ -31339,7 +31259,7 @@
  "yasa-fasil-154": {
   "title": "BÖLÜM 154 CEZA YASASI",
   "type": "yasa",
-  "sections": 390,
+  "sections": 391,
   "articles": {
    "body:4": [
     {
@@ -31903,7 +31823,7 @@
  "yasa-fasil-189": {
   "title": "Terekelerin İdaresi Yasası",
   "type": "yasa",
-  "sections": 56,
+  "sections": 57,
   "articles": {
    "body:2": [
     {
@@ -31938,7 +31858,7 @@
  "yasa-fasil-195": {
   "title": "Vasiyetnameler ve Veraset Yasası",
   "type": "yasa",
-  "sections": 54,
+  "sections": 55,
   "articles": {
    "body:47": [
     {
@@ -31955,7 +31875,7 @@
  "yasa-fasil-2": {
   "title": "BÖLÜM 2 AVUKATLAR YASASI",
   "type": "yasa",
-  "sections": 37,
+  "sections": 38,
   "articles": {
    "body:5": [
     {
@@ -32765,7 +32685,7 @@
      "doc": "tuzuk-1013-2018",
      "title": "Gazimağusa, İskele, Yeniboğaziçi Bölgesi Geçiş Süreci Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:2",
      "status": "ok",
      "snippet": "rım”, Esas Yasa’nın 2’inci maddesinde belirtilen tanımı anlatır. “Taşınmaz Mal”, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 2’inci maddesinde belirtilen tanımı anlatır. “"
     },
@@ -34556,9 +34476,9 @@
      "doc": "yasa-46-1977",
      "title": "Su Temini (Özel Tedbirler ) Yasası",
      "type": "yasa",
-     "site": "body:2",
+     "site": "body:1",
      "status": "ok",
-     "snippet": "\"Kuyu\", değiştirilmiş şekliyle Kuyular Yasasının 2. maddesinde belirtilen kuyuları anlatır."
+     "snippet": "ını ve Kaymakamın bu amaçla yetkili kıldığı kamu görevlisini anlatır. \"Kuyu\", değiştirilmiş şekliyle Kuyular Yasasının 2. maddesinde belirtilen kuyuları anlatır."
     }
    ]
   }
@@ -34566,7 +34486,7 @@
  "yasa-fasil-352": {
   "title": "BÖLÜM 352 ÇOCUKLAR YASASI",
   "type": "yasa",
-  "sections": 70,
+  "sections": 72,
   "articles": {
    "body:9": [
     {
@@ -35551,7 +35471,7 @@
  "yasa-fasil-9": {
   "title": "Şahadet Yasası",
   "type": "yasa",
-  "sections": 21,
+  "sections": 22,
   "articles": {
    "body:12": [
     {
@@ -35575,7 +35495,7 @@
      "doc": "tuzuk-1013-2018",
      "title": "Gazimağusa, İskele, Yeniboğaziçi Bölgesi Geçiş Süreci Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:2",
      "status": "ok",
      "snippet": "li yeşil alan ve yollar hariç geriye kalan alan üzerinden hesaplanır. “Tadilat”, Yollar ve Binaları Düzenleme Yasası’nın 2’inci maddesinde belirtilen tanımı anlatır. “"
     },
@@ -35583,7 +35503,7 @@
      "doc": "tuzuk-1013-2018",
      "title": "Gazimağusa, İskele, Yeniboğaziçi Bölgesi Geçiş Süreci Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:2",
      "status": "ok",
      "snippet": "mevcut olan en az bir kamu yoluna bağlanan, kamuya ait yolu anlatır. “Yetkili Makam”, Yollar ve Binalar Düzenleme Yasası’nın 2’nci maddesinde belirtilen tanımı anlatır. F"
     },
@@ -35591,7 +35511,7 @@
      "doc": "tuzuk-1013-2018",
      "title": "Gazimağusa, İskele, Yeniboğaziçi Bölgesi Geçiş Süreci Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:2",
      "status": "ok",
      "snippet": "eme Yasası’nın 2’nci maddesinde belirtilen tanımı anlatır. Fasil 96 “Yol”, Yollar ve Binalar Düzenleme Yasası’nın 2’nci maddesinde belirtilen tanımı anlatır. [1"
     },
@@ -35651,7 +35571,7 @@
      "doc": "tuzuk-1013-2018",
      "title": "Gazimağusa, İskele, Yeniboğaziçi Bölgesi Geçiş Süreci Emirnamesi",
      "type": "tuzuk",
-     "site": "body:4",
+     "site": "body:2",
      "status": "ok",
      "snippet": "ası uyarınca tanımlanan Ön İmar Sınırı içindeki alanı anlatır. 3121 \"Onay Belgesi\", Fasıl 96 Yollar ve Binalar Düzenleme Yasası'nın 10'uncu maddesi altında yetkili makamın inşaatın"
     },
@@ -35667,9 +35587,9 @@
      "doc": "yasa-60-1994",
      "title": "Eski Eserler Yasası",
      "type": "yasa",
-     "site": "body:10",
+     "site": "body:4",
      "status": "ok",
-     "snippet": "“Nihai Onay Belgesi”, Yollar ve Binaları Düzenleme Yasası’nın 10. maddesinde belirtilen “Tasvip Belgesi”ni"
+     "snippet": "r Varlıkları”, bu Yasa’da tanımlanan eski eserleri anlatır. Bölüm 96 “Nihai Onay Belgesi”, Yollar ve Binaları Düzenleme Yasası’nın 10. maddesinde belirtilen “Tasvip Belgesi”ni"
     }
    ],
    "body:17": [

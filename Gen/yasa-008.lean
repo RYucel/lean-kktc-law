@@ -616,7 +616,7 @@ def d_yasa_38_2005 : Instr :=
     internalRefs := [("body:2", "body:7", 6), ("body:15", "body:5", 4), ("body:25", "body:26", 25)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:20", "yasa-fasil-113", Sec.s_yasa_fasil_113, "body:112", 109), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
+    crossRefs := [("body:20", "yasa-fasil-113", Sec.s_yasa_fasil_113, "body:112", 110), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
 
 theorem d_yasa_38_2005_internal_faults : internalFaults d_yasa_38_2005 = [] := by decide
 theorem d_yasa_38_2005_external_faults : externalFaults docIndex d_yasa_38_2005 = [] := by decide

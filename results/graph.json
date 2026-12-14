@@ -14998,7 +14998,7 @@
    "type": "yasa",
    "in": 28,
    "out": 1,
-   "broken_in": 3
+   "broken_in": 0
   },
   {
    "id": "yasa-13-1979",
@@ -15198,7 +15198,7 @@
    "type": "yasa",
    "in": 16,
    "out": 1,
-   "broken_in": 6
+   "broken_in": 0
   },
   {
    "id": "yasa-16-1980",
@@ -17510,7 +17510,7 @@
    "type": "yasa",
    "in": 32,
    "out": 0,
-   "broken_in": 2
+   "broken_in": 0
   },
   {
    "id": "yasa-50-2008",
@@ -17990,7 +17990,7 @@
    "type": "yasa",
    "in": 5,
    "out": 5,
-   "broken_in": 2
+   "broken_in": 1
   },
   {
    "id": "yasa-60-2000",
@@ -19724,7 +19724,7 @@
    "source": "tuzuk-114-2019",
    "target": "yasa-60-1994",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-114-2019",
@@ -20558,7 +20558,7 @@
    "source": "tuzuk-181-2006",
    "target": "yasa-16-1976",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-182-1996",
@@ -20888,7 +20888,7 @@
    "source": "tuzuk-20-2015",
    "target": "yasa-16-1976",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-20-2023",
@@ -22130,7 +22130,7 @@
    "source": "tuzuk-294-2007",
    "target": "yasa-16-1976",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-294-2008",
@@ -22388,7 +22388,7 @@
    "source": "tuzuk-316-2005",
    "target": "yasa-16-1976",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-316-2007",
@@ -22778,7 +22778,7 @@
    "source": "tuzuk-343-2018",
    "target": "yasa-13-1976",
    "count": 8,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-343-2019",
@@ -22814,7 +22814,7 @@
    "source": "tuzuk-344-2018",
    "target": "yasa-13-1976",
    "count": 3,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-344-2023",
@@ -24374,7 +24374,7 @@
    "source": "tuzuk-480-2015",
    "target": "yasa-16-1976",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-480-2021",
@@ -24494,7 +24494,7 @@
    "source": "tuzuk-49-2013",
    "target": "yasa-16-1976",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-49-2015",
@@ -31784,7 +31784,7 @@
    "source": "yasa-17-2016",
    "target": "yasa-50-2000",
    "count": 2,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-17-2018",
@@ -34118,7 +34118,7 @@
    "source": "yasa-60-1990",
    "target": "yasa-50-2000",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-60-1994",

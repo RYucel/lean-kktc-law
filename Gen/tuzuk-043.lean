@@ -257,12 +257,12 @@ def d_tuzuk_adli_eczacilik_tuzugu : Instr :=
     sections := Sec.s_tuzuk_adli_eczacilik_tuzugu,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [("baslik", "yasa-fasil-254", 4930)],
     crossRefs := [("baslangic", "yasa-fasil-254", Sec.s_yasa_fasil_254, "body:9", 9)] }
 
 theorem d_tuzuk_adli_eczacilik_tuzugu_internal_faults : internalFaults d_tuzuk_adli_eczacilik_tuzugu = [] := by decide
 theorem d_tuzuk_adli_eczacilik_tuzugu_external_faults : externalFaults docIndex d_tuzuk_adli_eczacilik_tuzugu = [] := by decide
-theorem d_tuzuk_adli_eczacilik_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_adli_eczacilik_tuzugu = [("baslik", "")] := by decide
+theorem d_tuzuk_adli_eczacilik_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_adli_eczacilik_tuzugu = [] := by decide
 theorem d_tuzuk_adli_eczacilik_tuzugu_numbering : orderFaults d_tuzuk_adli_eczacilik_tuzugu = [] := by decide
 theorem d_tuzuk_adli_eczacilik_tuzugu_repealed_refs : repealedRefs d_tuzuk_adli_eczacilik_tuzugu = [] := by decide
 theorem d_tuzuk_adli_eczacilik_tuzugu_cross_faults : crossFaults d_tuzuk_adli_eczacilik_tuzugu = [] := by decide
@@ -719,7 +719,7 @@ def d_tuzuk_avukat_harclari_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-2", 4907)],
-    crossRefs := [("baslangic", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:6", 6)] }
+    crossRefs := [("baslangic", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:6", 7)] }
 
 theorem d_tuzuk_avukat_harclari_tuzugu_internal_faults : internalFaults d_tuzuk_avukat_harclari_tuzugu = [] := by decide
 theorem d_tuzuk_avukat_harclari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_avukat_harclari_tuzugu = [] := by decide
@@ -735,12 +735,12 @@ def d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu : Instr :=
     sections := Sec.s_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
-    crossRefs := [("baslangic", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:14A", 16)] }
+    parentRefs := [("baslik", "yasa-fasil-2", 4907)],
+    crossRefs := [("baslangic", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:14A", 17)] }
 
 theorem d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu_internal_faults : internalFaults d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu = [] := by decide
 theorem d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu_external_faults : externalFaults docIndex d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu = [] := by decide
-theorem d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu = [("baslik", "")] := by decide
+theorem d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu = [] := by decide
 theorem d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu_numbering : orderFaults d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu = [] := by decide
 theorem d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu_repealed_refs : repealedRefs d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu = [] := by decide
 theorem d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu_cross_faults : crossFaults d_tuzuk_avukat_ve_stajerlerin_kiyafet_tuzugu = [] := by decide
@@ -864,7 +864,7 @@ def d_tuzuk_beyannamelerin_elektronik_ortamda_sunulmasi_zorunlulugu_tuzu : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-27-1977", 4192)],
-    crossRefs := [("baslangic", "yasa-27-1977", Sec.s_yasa_27_1977, "body:167", 162)] }
+    crossRefs := [("baslangic", "yasa-27-1977", Sec.s_yasa_27_1977, "body:167", 163)] }
 
 theorem d_tuzuk_beyannamelerin_elektronik_ortamda_sunulmasi_zorunlulugu_tuzu_internal_faults : internalFaults d_tuzuk_beyannamelerin_elektronik_ortamda_sunulmasi_zorunlulugu_tuzu = [] := by decide
 theorem d_tuzuk_beyannamelerin_elektronik_ortamda_sunulmasi_zorunlulugu_tuzu_external_faults : externalFaults docIndex d_tuzuk_beyannamelerin_elektronik_ortamda_sunulmasi_zorunlulugu_tuzu = [] := by decide
@@ -1060,7 +1060,7 @@ def d_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu : Instr :=
     internalRefs := [("body:8", "body:9", 8), ("body:9", "body:8", 7)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-45-1988", 4530)],
-    crossRefs := [("baslangic", "yasa-45-1988", Sec.s_yasa_45_1988, "body:9A", 10)] }
+    crossRefs := [("baslangic", "yasa-45-1988", Sec.s_yasa_45_1988, "body:9A", 11)] }
 
 theorem d_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu_internal_faults : internalFaults d_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu = [] := by decide
 theorem d_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu_external_faults : externalFaults docIndex d_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu = [] := by decide

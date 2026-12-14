@@ -149,7 +149,7 @@ def d_tuzuk_1098_2018 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 18)] }
+    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 19)] }
 
 theorem d_tuzuk_1098_2018_internal_faults : internalFaults d_tuzuk_1098_2018 = [] := by decide
 theorem d_tuzuk_1098_2018_external_faults : externalFaults docIndex d_tuzuk_1098_2018 = [] := by decide
@@ -910,13 +910,13 @@ def d_tuzuk_114_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "yasa-18-2012", Sec.s_yasa_18_2012, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-18-2012", Sec.s_yasa_18_2012, "body:11", 10), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:2", 1), ("body:3", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:4", "yasa-60-1994", Sec.s_yasa_60_1994, "body:8", 44), ("body:6", "yasa-55-1989", Sec.s_yasa_55_1989, "body:19", 18)] }
+    crossRefs := [("body:3", "yasa-18-2012", Sec.s_yasa_18_2012, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-18-2012", Sec.s_yasa_18_2012, "body:11", 10), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:3", "yasa-55-1989", Sec.s_yasa_55_1989, "body:2", 1), ("body:3", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:2", 1), ("body:3", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:2", 1), ("body:4", "yasa-60-1994", Sec.s_yasa_60_1994, "body:8", 7), ("body:6", "yasa-55-1989", Sec.s_yasa_55_1989, "body:19", 18)] }
 
 theorem d_tuzuk_114_2019_internal_faults : internalFaults d_tuzuk_114_2019 = [] := by decide
 theorem d_tuzuk_114_2019_external_faults : externalFaults docIndex d_tuzuk_114_2019 = [] := by decide
 theorem d_tuzuk_114_2019_numbering : orderFaults d_tuzuk_114_2019 = [] := by decide
 theorem d_tuzuk_114_2019_repealed_refs : repealedRefs d_tuzuk_114_2019 = [] := by decide
-theorem d_tuzuk_114_2019_cross_faults : crossFaults d_tuzuk_114_2019 = [("body:4", "yasa-60-1994", "body:8")] := by decide
+theorem d_tuzuk_114_2019_cross_faults : crossFaults d_tuzuk_114_2019 = [] := by decide
 theorem d_tuzuk_114_2019_cross_repealed : crossRepealed d_tuzuk_114_2019 = [] := by decide
 
 /-- Müze ve Ören Yerlerinin Giriş Ücretleri ve Açık Olduğu Saatler (Değişiklik) Tüzüğü -/
@@ -985,7 +985,7 @@ def d_tuzuk_115_2009 : Instr :=
     sections := Sec.s_tuzuk_115_2009,
     internalRefs := [("body:2", "body:8", 7)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-fasil-105", 4844)],
+    parentRefs := [("baslik", "yasa-fasil-286", 4959)],
     crossRefs := [("body:4", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:117", 115), ("body:6", "yasa-fasil-286", Sec.s_yasa_fasil_286, "body:11", 10), ("body:9", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:117", 115)] }
 
 theorem d_tuzuk_115_2009_internal_faults : internalFaults d_tuzuk_115_2009 = [] := by decide
