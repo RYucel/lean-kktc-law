@@ -1,4 +1,12 @@
-// otomatik-kurallar: queue-2026-12-14-20261214.jsonl için ön karar. 'belirsiz' olanlar resmî PDF ile incelenmeli.
-{"fault_id": "9d186a709eb7", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@a47a2b1080", "date": "2026-12-14", "note": "Bu kod için kural yok."}
-{"fault_id": "7dc8036f0a08", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@a47a2b1080", "date": "2026-12-14", "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "}
-{"fault_id": "584897d97c94", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@a47a2b1080", "date": "2026-12-14", "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: sına veya 7 (yedi) yıla kadar hapis cezasına veya her iki cezaya birden çarptırılabilir. [33/2006] Bilgisayar ve 5 B. Bu Yasanın 5A maddesin"}
+// otomatik-kurallar: queue-2026-12-14-20261215.jsonl için ön karar. 'belirsiz' olanlar resmî PDF ile incelenmeli.
+{"fault_id": "acf3c24659d1", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "2acee39adabe", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "58870b4a4967", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "4ec3688c1ba0", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "9e5bc876278f", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "e9e00ad75e64", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "cc830dc1ee78", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "40c4e5e5f2e9", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "7644c6ebebd3", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "7b65919809a5", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
+{"fault_id": "8a690e31aaed", "verdict": "belirsiz", "agent": "otomatik-kurallar", "model": "tools/triage.py@001d18b38d", "date": "2026-12-14", "note": "Bu kod için kural yok."}
