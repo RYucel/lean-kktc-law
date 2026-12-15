@@ -206,6 +206,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-11",
     "note": "Atıf metinde «bu Yasanın 3'üncü maddesinin (a),(b),(c) ve (d) fıkraları» şeklinde yer almaktadır; ancak sunulan alıntılarda belgede 3. maddenin var olup olmadığını kontrol etmeye yetecek resmi metin parçası bulunmamaktadır."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-15",
+    "note": "Alıntı yalnızca «bu Yasanın 3'üncü maddesinin (a),(b),(c) ve (d) fıkraları» atfını doğruluyor; 3. maddenin resmî metinde var olup olmadığını veya madde başının biçimini göstermiyor. Gerçek hata ile bölme hatası ayırt edilemiyor."
    }
   ],
   "verdict": "belirsiz"
@@ -250,6 +258,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-13",
     "note": "Resmî alıntılarda yalnızca 2. maddedeki «bu Yasanın 11'inci maddesinin hükümleri gereğince» atfı görülmekte olup, belgenin devamında 11. maddenin bulunup bulunmadığını doğrulamak için verilen alıntılar yetersizdir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-15",
+    "note": "Resmî alıntıda «bu Yasanın 11'inci maddesinin hükümleri gereğince» atfı açık; ancak 11. maddenin metni veya madde başı ile belgedeki son maddeyi gösteren alıntı verilmemiş. Maddenin gerçekten yokluğu ile ayıramama hatası ayırt edilemiyor."
    }
   ],
   "verdict": "belirsiz"
@@ -349,9 +365,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-13",
     "note": "Metinde «bu Yasanın 56A maddesindeki» atfı mevcuttur. Aday listesinde görülen «56A.Bilgisayar Operatörü...» ifadesi kadro/hizmet şemasına ait göründüğünden, 56A maddesinin esas metinde bulunup bulunmadığı sunulan alıntılardan kesin olarak anlaşılamamaktadır."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-15",
+    "note": "Resmî metnin sıralı madde listesinde 56A, 56 ile 56B arasında yer alıyor; ayrıca «56A.Bilgisayar Operatörü» madde başı adayı görülüyor. Atıf hedefi mevcut, araç maddeyi ayıramamış."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "79a4ade5cce4",

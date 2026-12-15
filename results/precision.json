@@ -70,14 +70,14 @@
   "faults": 41,
   "judged": 41,
   "verdicts": {
-   "belirsiz": 16,
-   "bolme_hatasi": 21,
+   "belirsiz": 15,
+   "bolme_hatasi": 22,
    "cikarici_hatasi": 2,
    "gercek_hata": 1,
    "ocr_hatasi": 1
   },
   "precision_low": 0.024,
-  "precision_high": 0.415,
+  "precision_high": 0.39,
   "precision": null,
   "cross_model": {
    "both": 16,
@@ -88,7 +88,7 @@
    "bolme_hatasi": {
     "bolunmemis": 7,
     "metin_eksik": 11,
-    "yok": 3
+    "yok": 4
    }
   }
  },
