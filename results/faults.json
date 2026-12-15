@@ -3116,15 +3116,15 @@
   "evidence": "komsu_madde_notu",
   "verdicts": [
    {
-    "verdict": "belirsiz",
-    "cause": null,
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC'ta \"67A\" bulunamadı; 19/2005 adayı (RG arşivi 2006 öncesini listelemiyor) okunamadı."
+    "date": "2026-12-15",
+    "note": "Hedef 51/1984 Polis Örgütü Yasası resmî .doc metninde «38/2011 14/2012 67 A (1) Polis Örgütüne, 8'inci derece ‹Polis Çavuşu› yetiştirilmek üzere…» var: noktasız harfli madde başı bölünmemiş (58870b4a4967 ile aynı madde)."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "bf6a9030870b",
@@ -3468,12 +3468,12 @@
     "note": "Bu kod için kural yok."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var: «Su Ürünleri Yasası'nın 32A maddesinin (6)'ncı fıkrasında». Hedefin elimizdeki resmî kopyasında (mahkemeler.net 27-2000.doc) 32A yok; tüzük 52/2020 değişikliğine dayanıyor, kopya eski olabilir."
+    "date": "2026-12-15",
+    "note": "Resmî 27/2000 Su Ürünleri Yasası içindekiler listesi 1–39, harfli madde yok; 32A yok. Tüzük (2021) kenarında 52/2020 gösteriyor: 32A muhtemelen 52/2020 ile eklendi ve birleştirilmiş metne işlenmedi. Resmî birleştirilmiş metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -3484,7 +3484,7 @@
     "note": "Hedef belge olan 27/2000 sayılı Yasa metninden alıntı sunulmadığı için 32A maddesinin resmî metinde bulunup bulunmadığı doğrulanamamaktadır. «Su 52/2020 Ürünleri Yasası'nın 32A maddesinin» atfına ilişkin sunulan alıntılar karar vermek için yetersizdir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "4ca2790aa78d",
@@ -4056,12 +4056,12 @@
     "note": "Bu kod için kural yok."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var: «Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3.A maddesinin verdiği yetki». Hedefin elimizdeki resmî kopyasında (mahkemeler.net) 3A madde başı bulunamadı; kopya eski olabilir."
+    "date": "2026-12-15",
+    "note": "Resmî Fasıl 307 Telsiz Telgraf (Geçici Hükümler) Yasası metninin içindekiler listesi 1–12, harfli madde yok; 3A yok. Radyo ve Televizyon Ruhsat Harçları Tüzüğü ise «Fasıl 307 sayılı … Yasası'nın 3.A maddesinin verdiği yetkiyi kullanarak» yapılmış; 2008, 2009, 2010 ve 2011 tüzükleri aynı 3A'ya dayanıyor. Ya 3A'yı ekleyen değişiklik birleştirilmiş metne işlenmemiş, ya tüzükler dayanaksız: resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -4072,7 +4072,7 @@
     "note": "Atıf yapılan «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3.A maddesinin» ifadesine karşılık hedef belgeden (yasa-fasil-307) bir metin alıntısı verilmediği için 3A maddesinin mevcudiyeti doğrulanamamaktadır. Alıntılar karar vermek için yetersizdir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "832cb3891add",
@@ -4304,12 +4304,12 @@
     "note": "Bu kod için kural yok."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var: «Yasası'nın 3A maddesinin verdiği yetki». Hedef Fasıl 307'nin resmî kopyasında 3A madde başı bulunamadı; kopya eski olabilir."
+    "date": "2026-12-15",
+    "note": "Resmî Fasıl 307 Telsiz Telgraf (Geçici Hükümler) Yasası metninin içindekiler listesi 1–12, harfli madde yok; 3A yok. Radyo ve Televizyon Ruhsat Harçları Tüzüğü ise «Fasıl 307 sayılı … Yasası'nın 3.A maddesinin verdiği yetkiyi kullanarak» yapılmış; 2008, 2009, 2010 ve 2011 tüzükleri aynı 3A'ya dayanıyor. Ya 3A'yı ekleyen değişiklik birleştirilmiş metne işlenmemiş, ya tüzükler dayanaksız: resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -4320,7 +4320,7 @@
     "note": "Tüzük metninde «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin verdiği yetkiyi kullanarak» ifadesiyle atıf mevcuttur. Ancak hedef belgeye (yasa-fasil-307) ait metin alıntısı sunulmadığı için 3A maddesinin varlığı doğrulanamamakta ve kesin karar verilememektedir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "dd9e1c98375d",
@@ -4572,12 +4572,12 @@
     "note": "Bu kod için kural yok."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var (Tesseract, 'SA' olarak okunmuş = 3A). Hedef Fasıl 307 kopyasında 3A bulunamadı; kopya eski olabilir."
+    "date": "2026-12-15",
+    "note": "Resmî Fasıl 307 Telsiz Telgraf (Geçici Hükümler) Yasası metninin içindekiler listesi 1–12, harfli madde yok; 3A yok. Radyo ve Televizyon Ruhsat Harçları Tüzüğü ise «Fasıl 307 sayılı … Yasası'nın 3.A maddesinin verdiği yetkiyi kullanarak» yapılmış; 2008, 2009, 2010 ve 2011 tüzükleri aynı 3A'ya dayanıyor. Ya 3A'yı ekleyen değişiklik birleştirilmiş metne işlenmemiş, ya tüzükler dayanaksız: resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -4588,7 +4588,7 @@
     "note": "Hedef belge olan Fasıl 307'ye ait resmî metin alıntıları sunulmadığı için 3A maddesinin hedef belgede bulunup bulunmadığı veya bir bölme hatası olup olmadığı doğrulanamamaktadır."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "fb478032da54",
@@ -4778,15 +4778,15 @@
   "evidence": "yalniz_tarih",
   "verdicts": [
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî PDF'te 195. madde bulunamadı."
+    "date": "2026-12-15",
+    "note": "Resmî 7/1979 Kamu Görevlileri Yasası metninin içindekiler listesi 145 başlık, en büyük numara 138; 195. madde yok. Tüzük (2019) «Kamu Görevlileri Yasası'nın 195'inci maddesi tahtında yapılan Vardiya, Rotasyon … Tüzüğü» diyor. Yasa 2023–2025 değişiklikleriyle yeniden düzenlenmiş görünüyor: eskimiş atıf."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "b773d5ddbcd3",
@@ -4986,12 +4986,12 @@
     "note": "Bu kod için kural yok."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var (3A). Hedef Fasıl 307'nin resmî kopyasında 3A madde başı bulunamadı; kopya eski olabilir."
+    "date": "2026-12-15",
+    "note": "Resmî Fasıl 307 Telsiz Telgraf (Geçici Hükümler) Yasası metninin içindekiler listesi 1–12, harfli madde yok; 3A yok. Radyo ve Televizyon Ruhsat Harçları Tüzüğü ise «Fasıl 307 sayılı … Yasası'nın 3.A maddesinin verdiği yetkiyi kullanarak» yapılmış; 2008, 2009, 2010 ve 2011 tüzükleri aynı 3A'ya dayanıyor. Ya 3A'yı ekleyen değişiklik birleştirilmiş metne işlenmemiş, ya tüzükler dayanaksız: resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -5002,7 +5002,7 @@
     "note": "Hedef yasa olan Fasıl 307'ye ilişkin metin alıntısı sunulmadığı için 3A maddesinin varlığı veya bölme hatası olup olmadığı doğrulanamamaktadır. «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin» atfı için sunulan alıntılar karar vermeye yetersizdir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "850e426ef632",
@@ -5038,12 +5038,12 @@
     "note": "Bu kod için kural yok."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Atıf resmî metinde var: «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca». Fasıl 114'ün resmî birleştirilmiş metninde 40A başlığı bulunamadı (40'tan 41'e geçiyor). Madde kaldırılmış ya da birleştirilmiş metne işlenmemiş olabilir; değişiklik yasalarına bakılmadan karar verilemez."
+    "date": "2026-12-15",
+    "note": "Resmî Fasıl 114 Kooperatif Şirketler Yasası içindekiler listesi 1–62 (53A ve 57A dahil); 40A yok. Tüzük (2018) «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca görevleri sona eren komite üyeleri» diyor. 40A ya kaldırılmış ya hiç olmamış; resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -5054,7 +5054,7 @@
     "note": "Hedef belge olan Fasıl 114'ten (yasa-fasil-114) 40A maddesinin varlığına veya yokluğuna ilişkin hiçbir alıntı sunulmadığı için alıntılar karar vermek için yetersizdir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "66072bf4ef02",

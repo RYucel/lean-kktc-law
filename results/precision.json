@@ -4,13 +4,13 @@
   "judged": 30,
   "verdicts": {
    "anlasmazlik": 3,
-   "belirsiz": 9,
-   "bolme_hatasi": 10,
+   "belirsiz": 1,
+   "bolme_hatasi": 11,
    "cikarici_hatasi": 2,
-   "gercek_hata": 6
+   "gercek_hata": 13
   },
-  "precision_low": 0.2,
-  "precision_high": 0.5,
+  "precision_low": 0.433,
+  "precision_high": 0.467,
   "precision": null,
   "cross_model": {
    "both": 9,
@@ -19,7 +19,7 @@
   },
   "causes": {
    "bolme_hatasi": {
-    "bolunmemis": 3,
+    "bolunmemis": 4,
     "metin_eksik": 3,
     "yok": 4
    }
