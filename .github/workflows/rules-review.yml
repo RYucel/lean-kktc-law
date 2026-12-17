@@ -1,0 +1,55 @@
+name: rules-review
+
+# Layer 2 ikinci model okuması: her Lean kuralı maddenin metniyle birlikte farklı bir model
+# ailesine verilir (tools/rules_review.py). Çıktı verifications/rules-<sağlayıcı>-<tarih>.jsonl.
+
+on:
+  workflow_dispatch:
+    inputs:
+      provider:
+        type: choice
+        options: [nvidia, gemini, deepseek]
+        default: nvidia
+      model:
+        description: "Model (boşsa sağlayıcının varsayılanı)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: second-opinion
+  cancel-in-progress: false
+
+env:
+  API_REPO: RYucel/kktc-mevzuat-api
+  INPUT_TAG: lean-input
+  PYTHONIOENCODING: utf-8
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Girdi
+        run: gh release download "$INPUT_TAG" -R "$API_REPO" -p lean-input.db.gz -D build --clobber
+      - name: İkinci model okuması
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: python tools/rules_review.py --db build/lean-input.db.gz --provider "${{ inputs.provider }}" ${{ inputs.model && format('--model {0}', inputs.model) || '' }}
+      - name: Yaz
+        run: |
+          git config user.name kktc-lean-bot
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add verifications/rules-*.jsonl
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Layer 2: kuralların ikinci model okuması (${{ inputs.provider }})"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
