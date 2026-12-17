@@ -30204,7 +30204,7 @@
    "type": "yasa",
    "in": 5,
    "out": 7,
-   "broken_in": 1,
+   "broken_in": 0,
    "regs": 2
   },
   {
@@ -30580,7 +30580,7 @@
    "type": "yasa",
    "in": 39,
    "out": 3,
-   "broken_in": 1,
+   "broken_in": 0,
    "regs": 40
   },
   {
@@ -30733,7 +30733,7 @@
    "type": "yasa",
    "in": 33,
    "out": 1,
-   "broken_in": 1,
+   "broken_in": 0,
    "regs": 19
   },
   {
@@ -32409,7 +32409,7 @@
    "type": "yasa",
    "in": 40,
    "out": 12,
-   "broken_in": 2,
+   "broken_in": 0,
    "regs": 21
   },
   {
@@ -33494,7 +33494,7 @@
    "type": "yasa",
    "in": 16,
    "out": 0,
-   "broken_in": 1,
+   "broken_in": 0,
    "regs": 10
   },
   {
@@ -33698,7 +33698,7 @@
    "type": "yasa",
    "in": 50,
    "out": 2,
-   "broken_in": 3,
+   "broken_in": 1,
    "regs": 2
   },
   {
@@ -39495,7 +39495,7 @@
    "source": "tuzuk-414-2024",
    "target": "yasa-2-1980",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-415-2009",
@@ -40161,7 +40161,7 @@
    "source": "tuzuk-457-2020",
    "target": "yasa-51-1984",
    "count": 7,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-457-2026",
@@ -41487,7 +41487,7 @@
    "source": "tuzuk-538-2021",
    "target": "yasa-27-2000",
    "count": 2,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-539-2010",
@@ -43347,7 +43347,7 @@
    "source": "tuzuk-672-2019",
    "target": "yasa-fasil-224",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-673-2011",
@@ -46665,7 +46665,7 @@
    "source": "tuzuk-917-2018",
    "target": "yasa-fasil-224",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-918-2025",
@@ -47085,7 +47085,7 @@
    "source": "tuzuk-945-2018",
    "target": "yasa-fasil-114",
    "count": 2,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-946-2018",
@@ -51855,7 +51855,7 @@
    "source": "yasa-60-2000",
    "target": "yasa-25-1985",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-60-2000",

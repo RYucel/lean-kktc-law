@@ -2868,7 +2868,7 @@
      "doc": "yasa-fasil-224",
      "title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
      "type": "yasa",
-     "site": "body:11",
+     "site": "body:11A",
      "status": "ok",
      "snippet": "ile her konuyu düzenleyen tüzükler yapabilir. (8) Bu madde kuralları, Anayasanın 109. maddesi ile Devletin hüküm ve tasarrufun"
     }
@@ -7062,7 +7062,7 @@
  "yasa-13-1976": {
   "title": "Kıbrıs Türk Tabipleri Birliği Yasası",
   "type": "yasa",
-  "sections": 52,
+  "sections": 54,
   "articles": {
    "body:3": [
     {
@@ -7452,7 +7452,7 @@
  "yasa-15-1979": {
   "title": "Güvenlik Kamu Görevlileri Yasası",
   "type": "yasa",
-  "sections": 84,
+  "sections": 91,
   "articles": {
    "body:8": [
     {
@@ -8225,7 +8225,7 @@
  "yasa-16-1976": {
   "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
   "type": "yasa",
-  "sections": 166,
+  "sections": 167,
   "articles": {
    "body:4": [
     {
@@ -8848,7 +8848,7 @@
  "yasa-18-1986": {
   "title": "Doğu Akdeniz Üniversitesi Kuruluş Yasası",
   "type": "yasa",
-  "sections": 41,
+  "sections": 42,
   "articles": {
    "body:4": [
     {
@@ -10401,7 +10401,7 @@
  "yasa-19-1986": {
   "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 18,
+  "sections": 19,
   "articles": {
    "body:11": [
     {
@@ -10542,7 +10542,7 @@
  "yasa-2-1980": {
   "title": "Sivil Savunma Teşkilatı Personel Yasası",
   "type": "yasa",
-  "sections": 117,
+  "sections": 120,
   "articles": {
    "body:24": [
     {
@@ -10584,13 +10584,8 @@
      "title": "Sivil Savunma Teşkilat Başkanlığı Sosyal Tesisler (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "3 Sayılı Yasaları Madde 27A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin kendisine verdiği yetkiye day",
-     "history_class": "ayni_yil",
-     "candidate_acts": [
-      "23/2024"
-     ],
-     "cited_year": 2024
+     "status": "ok",
+     "snippet": "3 Sayılı Yasaları Madde 27A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin kendisine verdiği yetkiye day"
     }
    ]
   }
@@ -12156,7 +12151,7 @@
  "yasa-21-1974": {
   "title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
   "type": "yasa",
-  "sections": 31,
+  "sections": 32,
   "articles": {
    "body:4A": [
     {
@@ -14248,7 +14243,7 @@
  "yasa-22-1992": {
   "title": "İş Yasası",
   "type": "yasa",
-  "sections": 76,
+  "sections": 78,
   "articles": {
    "body:2": [
     {
@@ -16135,7 +16130,7 @@
  "yasa-25-1985": {
   "title": "Öğretmenler Yasası",
   "type": "yasa",
-  "sections": 110,
+  "sections": 112,
   "articles": {
    "body:9": [
     {
@@ -16153,23 +16148,8 @@
      "title": "60/2000 SAYILI ATATÜRK ÖĞRETMEN AKADEMİSİ KURULUŞ YASASI",
      "type": "yasa",
      "site": "body:22",
-     "status": "kirik",
-     "snippet": "inti sayılmaz. (B) Bakanlık, gereksinim olması halinde Akademik Kurulun tavsiyesi ve Yönetim Kurulunun talebi üzerine, Öğretmenler Yasasının 10A maddesi kurallarına bakılmaksızın Akadem",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "32/2001",
-      "35/2004",
-      "31/2023",
-      "11/2001",
-      "24/2001",
-      "29/2001"
-     ],
-     "near_acts": [
-      "31/2023",
-      "32/2001",
-      "35/2004"
-     ],
-     "cited_year": 2000
+     "status": "ok",
+     "snippet": "inti sayılmaz. (B) Bakanlık, gereksinim olması halinde Akademik Kurulun tavsiyesi ve Yönetim Kurulunun talebi üzerine, Öğretmenler Yasasının 10A maddesi kurallarına bakılmaksızın Akadem"
     }
    ],
    "body:11": [
@@ -16593,7 +16573,7 @@
  "yasa-26-1977": {
   "title": "Emeklilik Yasası",
   "type": "yasa",
-  "sections": 48,
+  "sections": 49,
   "articles": {
    "body:2": [
     {
@@ -17349,7 +17329,7 @@
  "yasa-27-2000": {
   "title": "Su Ürünleri Yasası",
   "type": "yasa",
-  "sections": 39,
+  "sections": 42,
   "articles": {
    "body:6": [
     {
@@ -17537,10 +17517,8 @@
      "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:3",
-     "status": "kirik",
-     "snippet": "alar 26. Bu Tüzük kurallarına aykırı hareket edenler bir 27/2000 suç işlemiş olurlar ve mahkumiyetleri halinde Su 52/2020 Ürünleri Yasası'nın 32A maddesinin (6)'ncı fıkrasında öngörülen",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2021
+     "status": "ok",
+     "snippet": "alar 26. Bu Tüzük kurallarına aykırı hareket edenler bir 27/2000 suç işlemiş olurlar ve mahkumiyetleri halinde Su 52/2020 Ürünleri Yasası'nın 32A maddesinin (6)'ncı fıkrasında öngörülen"
     }
    ],
    "body:33": [
@@ -23938,7 +23916,7 @@
  "yasa-41-2011": {
   "title": "Türk Ajansı Kıbrıs (Kuruluş Görev ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 63,
+  "sections": 64,
   "articles": {
    "body:8": [
     {
@@ -25041,7 +25019,7 @@
  "yasa-45-1992": {
   "title": "Kuzey Kırbıs Türk Cumhuriyeti Kalkınma Bankası Yasası",
   "type": "yasa",
-  "sections": 40,
+  "sections": 41,
   "articles": {
    "body:34": [
     {
@@ -27294,7 +27272,7 @@
  "yasa-51-1984": {
   "title": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası",
   "type": "yasa",
-  "sections": 151,
+  "sections": 155,
   "articles": {
    "body:2": [
     {
@@ -27504,38 +27482,16 @@
      "title": "Polis Örgütü Sınav Tüzüğü",
      "type": "tuzuk",
      "site": "body:10",
-     "status": "kirik",
-     "snippet": "olis Akademisine Öğrenci Gönderilmesinde Yapılacak Sınavlar | 10. (1) Yasanın 67A maddesi uyarınca başvuruları kabul edile",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "64/2026",
-      "31/2022",
-      "11/2024",
-      "27/2024"
-     ],
-     "near_acts": [
-      "64/2026"
-     ],
-     "cited_year": 2020
+     "status": "ok",
+     "snippet": "olis Akademisine Öğrenci Gönderilmesinde Yapılacak Sınavlar | 10. (1) Yasanın 67A maddesi uyarınca başvuruları kabul edile"
     },
     {
      "doc": "tuzuk-457-2020",
      "title": "Polis Örgütü Sınav Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "145 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, değiştirilmiş Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasası'nın 67A Maddesinin (7)'inci fıkrasının (A) bendi",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "64/2026",
-      "31/2022",
-      "11/2024",
-      "27/2024"
-     ],
-     "near_acts": [
-      "64/2026"
-     ],
-     "cited_year": 2020
+     "status": "ok",
+     "snippet": "145 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, değiştirilmiş Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasası'nın 67A Maddesinin (7)'inci fıkrasının (A) bendi"
     }
    ],
    "body:69": [
@@ -28284,7 +28240,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "karşılığını fiilen çekmiş olması koşuldur. Lise veya dengi bir orta öğretim kurumundan mezun olanlar için Üst Kademe Yöneticileri Yasasının 6'ncı maddesinde öngörülen kuralların uygulanm"
     },
@@ -29297,7 +29253,7 @@
  "yasa-57-1987": {
   "title": "Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası Teşkilat Yasası",
   "type": "yasa",
-  "sections": 97,
+  "sections": 98,
   "articles": {
    "body:11": [
     {
@@ -29574,7 +29530,7 @@
  "yasa-6-2009": {
   "title": "Kamu Sağlık Çalışanları Yasası",
   "type": "yasa",
-  "sections": 131,
+  "sections": 132,
   "articles": {
    "body:23": [
     {
@@ -30294,7 +30250,7 @@
  "yasa-60-1989": {
   "title": "Jeoloji Ve Maden Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
   "type": "yasa",
-  "sections": 16,
+  "sections": 17,
   "articles": {
    "body:5": [
     {
@@ -30321,7 +30277,7 @@
  "yasa-60-1994": {
   "title": "Eski Eserler Yasası",
   "type": "yasa",
-  "sections": 53,
+  "sections": 54,
   "articles": {
    "body:4": [
     {
@@ -30377,7 +30333,7 @@
  "yasa-60-2000": {
   "title": "60/2000 SAYILI ATATÜRK ÖĞRETMEN AKADEMİSİ KURULUŞ YASASI",
   "type": "yasa",
-  "sections": 81,
+  "sections": 82,
   "articles": {
    "body:5": [
     {
@@ -35219,7 +35175,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "fta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak; veya Kamu Görevlileri Yasasının 75 (2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35227,7 +35183,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "fta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak; veya Kamu Görevlileri Yasasının 75 (2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35235,7 +35191,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "fta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak; veya Kamu Görevlileri Yasasının 75 (2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35243,7 +35199,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "çalışmış olmak koşuluna haiz uygun evsafta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak veya Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35251,7 +35207,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "çalışmış olmak koşuluna haiz uygun evsafta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak veya Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35259,7 +35215,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "çalışmış olmak koşuluna haiz uygun evsafta kamu görevlisinin bulunmaması halinde asgari 1yıl çalışmış olmak veya Kamu Görevlileri Yasasının 75 (2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35267,7 +35223,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "çalışmış olmak koşuluna haiz uygun evsafta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak veya Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35275,7 +35231,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "çalışmış olmak koşuluna haiz uygun evsafta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak veya Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35283,7 +35239,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "çalışmış olmak koşuluna haiz uygun evsafta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak veya Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35291,7 +35247,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "çalışmış olmak koşuluna haiz uygun evsafta kamu görevlisinin bulunmaması halinde asgari 1 yıl çalışmış olmak veya Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35299,7 +35255,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "nzeri bir yüksek öğrenim kurumunu bitirmiş olmak; veya (b) Lise veya dengi bir öğretim kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmiş olmaya"
     },
@@ -35307,7 +35263,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "kütüphanecilikle ilgili bölümünden mezun olmak; veya (b) Lise veya dengi bir öğretim kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35315,7 +35271,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "nzeri bir yüksek öğrenim kurumunu bitirmiş olmak; veya (b) Lise veya dengi bir öğretim kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75 (2) maddesi uyarınca bu sınıfa girmiş olmaya"
     },
@@ -35323,7 +35279,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "nzeri bir yüksek öğretim kurumunu bitirmiş olmak; veya (b) Lise veya dengi bir öğretim kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmiş olmaya"
     },
@@ -35331,7 +35287,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "nzeri bir yüksek öğretim kurumunu bitirmiş olmak; veya (b) Lise veya dengi bir öğretim kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmeye hak k"
     },
@@ -35339,7 +35295,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "nzeri bir yüksek öğretim kurumunu bitirmiş olmak; veya (b) Lise veya dengi bir öğretim kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmiş olmaya"
     },
@@ -35347,7 +35303,7 @@
      "doc": "yasa-19-1986",
      "title": "Kültür Dairesi(Kuruluş, Görev Ve Çalışma Esasları) Yasası",
      "type": "yasa",
-     "site": "body:18",
+     "site": "body:18A",
      "status": "ok",
      "snippet": "nzeri bir yüksek öğrenim kurumunu bitirmiş olmak; veya (b) Lise veya dengi bir öğretim kurumunu bitirmiş olmak ve Kamu Görevlileri Yasasının 75(2) maddesi uyarınca bu sınıfa girmiş olmaya"
     },
@@ -39721,7 +39677,7 @@
  "yasa-fasil-113": {
   "title": "Şirketler Yasası",
   "type": "yasa",
-  "sections": 390,
+  "sections": 393,
   "articles": {
    "body:15": [
     {
@@ -39864,7 +39820,7 @@
  "yasa-fasil-114": {
   "title": "BÖLÜM 114 KOOPERATİF ŞİRKETLER YASASI",
   "type": "yasa",
-  "sections": 64,
+  "sections": 65,
   "articles": {
    "body:3": [
     {
@@ -39912,10 +39868,8 @@
      "title": "Kooperatif Şirketler (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "body:2",
-     "status": "kirik",
-     "snippet": "kullanamazlar. [28/1959; 51/1983; 28/2002; 8/2003; 8/2004; 46/2007] (B) Kooperatif Şirketler Yasası’nın 40A maddesi uyarınca görevleri sona eren kom",
-     "history_class": "atif_tarihinde_yoktu",
-     "cited_year": 2018
+     "status": "ok",
+     "snippet": "kullanamazlar. [28/1959; 51/1983; 28/2002; 8/2003; 8/2004; 46/2007] (B) Kooperatif Şirketler Yasası’nın 40A maddesi uyarınca görevleri sona eren kom"
     }
    ],
    "body:51": [
@@ -40298,7 +40252,7 @@
  "yasa-fasil-148": {
   "title": "Haksız Fiiler Yasası",
   "type": "yasa",
-  "sections": 68,
+  "sections": 69,
   "articles": {
    "body:24": [
     {
@@ -40342,7 +40296,7 @@
  "yasa-fasil-154": {
   "title": "BÖLÜM 154 CEZA YASASI",
   "type": "yasa",
-  "sections": 391,
+  "sections": 392,
   "articles": {
    "body:4": [
     {
@@ -40799,7 +40753,7 @@
  "yasa-fasil-171": {
   "title": "Elektrik İnkişaf Yasası",
   "type": "yasa",
-  "sections": 44,
+  "sections": 46,
   "articles": {
    "body:23": [
     {
@@ -41882,7 +41836,7 @@
  "yasa-fasil-224": {
   "title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
   "type": "yasa",
-  "sections": 84,
+  "sections": 85,
   "articles": {
    "body:2": [
     {
@@ -41992,26 +41946,16 @@
      "title": "Taşınmaz Mal (Geçit Verme) 1978 (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "29/2020"
-     ],
-     "cited_year": 2019
+     "status": "ok",
+     "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine"
     },
     {
      "doc": "tuzuk-917-2018",
      "title": "1978 Taşınmaz Mal (Geçit Verme) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
-     "status": "kirik",
-     "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "29/2020"
-     ],
-     "cited_year": 2018
+     "status": "ok",
+     "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine"
     }
    ],
    "body:27": [
@@ -44459,7 +44403,7 @@
  "yasa-fasil-302": {
   "title": "Telekomünikasyon Servisi Yasası",
   "type": "yasa",
-  "sections": 44,
+  "sections": 46,
   "articles": {
    "body:43": [
     {
@@ -45469,7 +45413,7 @@
  "yasa-fasil-6": {
   "title": "Hukuk Muhakemeleri Usulü Yasası",
   "type": "yasa",
-  "sections": 107,
+  "sections": 108,
   "articles": {
    "body:5": [
     {
@@ -45967,7 +45911,7 @@
  "yasa-fasil-9": {
   "title": "Şahadet Yasası",
   "type": "yasa",
-  "sections": 22,
+  "sections": 23,
   "articles": {
    "body:12": [
     {

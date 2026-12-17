@@ -113,7 +113,7 @@
   "consolidated_through": "37/2007",
   "target_doc": "yasa-fasil-224",
   "target_title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
-  "target_sections": 84,
+  "target_sections": 85,
   "cited_as": "taşınmaz mal tasarruf kayıt ve kıymet takdiri",
   "target_position": "numara_boslugunda",
   "cited_year": 1978,
@@ -324,58 +324,6 @@
    }
   ],
   "verdict": "anlasmazlik"
- },
- {
-  "id": "246410020b42",
-  "code": "internal_missing",
-  "doc": "yasa-15-1979",
-  "title": "Güvenlik Kamu Görevlileri Yasası",
-  "type": "yasa",
-  "site": "body:77",
-  "target": "body:56A",
-  "article": "Madde 56A",
-  "snippet": "olmak üzere toplam üç yıl kıdem verilir. (B)Yukarıdaki (A) bendi ile bu Yasanın 56A maddesindeki kıdemlerin toplamı hiçbir ş",
-  "theorem": "d_yasa_15_1979_internal_faults",
-  "shard": "yasa-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=242",
-  "text_method": null,
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@161cf202c7",
-    "date": "2026-12-13",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: nlardan doçent olanlara ayrıca bir yıl olmak üzere toplam üç yıl kıdem verilir. (B)Yukarıdaki (A) bendi ile bu Yasanın 56A maddesindeki kıde"
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-13",
-    "note": "Bulunan '56A.' eşleşmeleri cetvel satırı («56A.Bilgisayar Operatörü …»), madde başı değil; 56A maddesi bulunamadı."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Metinde «bu Yasanın 56A maddesindeki» atfı mevcuttur. Aday listesinde görülen «56A.Bilgisayar Operatörü...» ifadesi kadro/hizmet şemasına ait göründüğünden, 56A maddesinin esas metinde bulunup bulunmadığı sunulan alıntılardan kesin olarak anlaşılamamaktadır."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-15",
-    "note": "Resmî metnin sıralı madde listesinde 56A, 56 ile 56B arasında yer alıyor; ayrıca «56A.Bilgisayar Operatörü» madde başı adayı görülüyor. Atıf hedefi mevcut, araç maddeyi ayıramamış."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "79a4ade5cce4",
@@ -894,50 +842,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "04900ab6b7e8",
-  "code": "internal_missing",
-  "doc": "yasa-22-1992",
-  "title": "İş Yasası",
-  "type": "yasa",
-  "site": "body:60",
-  "target": "body:9A",
-  "article": "Madde 9A",
-  "snippet": "ire Müdürlüğünün uygun görmesi halinde Çalışma Dairesi personeline ve bu Yasanın 9 A Maddesinde belirtilen Resmi Devlet Kurum",
-  "theorem": "d_yasa_22_1992_internal_faults",
-  "shard": "yasa-004",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=304",
-  "text_method": null,
-  "consolidated_through": "1/2026",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@161cf202c7",
-    "date": "2026-12-13",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: [9,51/2002] Ancak söz konusu kitaplar Daire Müdürlüğünün uygun görmesi halinde Çalışma Dairesi personeline ve bu Yasanın 9 A Maddesinde beli"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "metin_eksik",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metnin dizininde: «Madde 9A. Resmi Devlet Kuruluşlarının Harç Bağışıklığı»; madde var, ayrılmamış."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Atıf yapılan 9A maddesi resmî metin adaylarında «Madde 9A. Resmi Devlet Kuruluşlarının Harç Bağışıklığı.» başlığıyla mevcut olduğundan, araç maddeyi ayıramamıştır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "2c4b046573eb",
   "code": "cross_missing",
   "doc": "yasa-34-1993",
@@ -1021,50 +925,6 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-10",
     "note": "Resmî metin (pdftotext/soffice): «Madde 5. Taahhütname imzalanması»"
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "d74b76d6bb68",
-  "code": "internal_missing",
-  "doc": "yasa-41-2011",
-  "title": "Türk Ajansı Kıbrıs (Kuruluş Görev ve Çalışma Esasları) Yasası",
-  "type": "yasa",
-  "site": "body:62",
-  "target": "body:43A",
-  "article": "Madde 43A",
-  "snippet": "de yayımlandığı tarihten başlayarak yürürlüğe girer. [16/2016] Ancak bu Yasanın 43 A maddesi hak sahipliği açısından 1 Mart 2",
-  "theorem": "d_yasa_41_2011_internal_faults",
-  "shard": "yasa-009",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=823",
-  "text_method": "soffice",
-  "consolidated_through": "16/2016",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "metin_eksik",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metnin madde dizininde: «Madde 43 A. Derece Değişikliğinde ve Sınıf Değiştirmede Aylık»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan 43A maddesi resmî metinde «Madde 43 A. Derece Değişikliğinde ve Sınıf Değiştirmede Aylık» şeklinde mevcut olmasına rağmen araç maddeyi ayıramamıştır."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1167,7 +1027,7 @@
   "consolidated_through": "54/2010",
   "target_doc": "yasa-26-1977",
   "target_title": "Emeklilik Yasası",
-  "target_sections": 48,
+  "target_sections": 49,
   "cited_as": "emeklilik",
   "target_position": "numara_boslugunda",
   "cited_year": 1987,
@@ -1276,55 +1136,6 @@
   "verdict": null
  },
  {
-  "id": "f2cfb4a828ae",
-  "code": "cross_missing",
-  "doc": "yasa-60-2000",
-  "title": "60/2000 SAYILI ATATÜRK ÖĞRETMEN AKADEMİSİ KURULUŞ YASASI",
-  "type": "yasa",
-  "site": "body:22",
-  "target": "yasa-25-1985#body:10A",
-  "article": "Öğretmenler Yasası, Madde 10A",
-  "snippet": "inti sayılmaz. (B) Bakanlık, gereksinim olması halinde Akademik Kurulun tavsiyesi ve Yönetim Kurulunun talebi üzerine, Öğretmenler Yasasının 10A maddesi kurallarına bakılmaksızın Akadem",
-  "theorem": "d_yasa_60_2000_cross_faults",
-  "shard": "yasa-011",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/60-2000%20ATATURK%20OGRETMEN%20AKADEMISI%20KURULUS%20YASASI13_10_26.pdf",
-  "text_method": "pypdf",
-  "consolidated_through": "74/2026",
-  "target_doc": "yasa-25-1985",
-  "target_title": "Öğretmenler Yasası",
-  "target_sections": 110,
-  "cited_as": "öğretmenler",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2000,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "32/2001",
-   "35/2004",
-   "31/2023",
-   "11/2001",
-   "24/2001",
-   "29/2001"
-  ],
-  "near_acts": [
-   "31/2023",
-   "32/2001",
-   "35/2004"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC içindekiler: \"Madde 10A. Bakanlıkça Geçici Görevlendirme Yapılması\"; madde var, bölme kaçırmış."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "acf3c24659d1",
   "code": "cross_missing",
   "doc": "yasa-61-2026",
@@ -1372,50 +1183,6 @@
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-14",
     "note": "Hedef yasada 9. madde açıkça vardır: dizinde «Madde 9. Kadro dışından atama.», metinde ise «Kadro 9. (1) Müsteşar ve Özel Kalem Müdürleri…» yazmaktadır. Araç madde başını ayıramamıştır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "c33da45ac70a",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-113",
-  "title": "Şirketler Yasası",
-  "type": "yasa",
-  "site": "body:112",
-  "target": "body:112B",
-  "article": "Madde 112B",
-  "snippet": "fıkrası uyarınca kaydedilebilmesi için aşağıdaki koşullar aranır: (A) Bu Yasanın 112 B maddesinde öngörülen koşulların tümünün",
-  "theorem": "d_yasa_fasil_113_internal_faults",
-  "shard": "yasa-013",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=741",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: herhangi bir şirketin, bu maddenin (1). fıkrası uyarınca kaydedilebilmesi için aşağıdaki koşullar aranır: (A) Bu Yasanın 112 B maddesinde ön"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metnin madde dizininde var: «112B. 15 Temmuz 1974 Öncesi Kıbrıs'ta Kayıtlı Şirketlerin Tescili»; bölücü maddeyi ayırmamış (metinde Anayasa Mahkemesi iptal notları da var, hukukçu bakmalı)."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî metinde «112B. 15 Temmuz 1974 Öncesi Kıbrıs'ta Kayıtlı Şirketlerin Tescili» maddesi bulunmaktadır. Araç bu maddeyi ayıramadığı için hatalı olarak iç atıf eksik bulgusu üretmiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -1572,50 +1339,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "a393fcf1d8f6",
-  "code": "internal_missing",
-  "doc": "yasa-fasil-6",
-  "title": "Hukuk Muhakemeleri Usulü Yasası",
-  "type": "yasa",
-  "site": "body:75A",
-  "target": "body:91A",
-  "article": "Madde 91A",
-  "snippet": "ı kadar meblağ, bu madde tahtında hacizden muaf tutulur. Bu muafiyet, bu Yasanın 91A maddesi hükümlerinin uygulanmasını engel",
-  "theorem": "d_yasa_fasil_6_internal_faults",
-  "shard": "yasa-015",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=277",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "37/2019",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ; hükümlü borçlunun bir aylık maaş tutarı kadar meblağ, bu madde tahtında hacizden muaf tutulur. Bu muafiyet, bu Yasanın 91A maddesi hükümle"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "metin_eksik",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metnin madde dizininde: «91. Taksitle Ödenme 91A. Maaş veya Ödeneklerin Yükümlü Kılınması»; 91A var, bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan 91A maddesi resmî metin içeriğinde «91A. Maaş veya Ödeneklerin Yükümlü Kılınması» başlığıyla yer almaktadır. Araç bu maddeyi ayıramadığı için hatalı bulgu üretmiştir."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "0d66b0ef5c9b",
   "code": "internal_no_sections",
   "doc": "yasa-fasil-78",
@@ -1733,7 +1456,7 @@
   "consolidated_through": "6/1992",
   "target_doc": "yasa-60-1994",
   "target_title": "Eski Eserler Yasası",
-  "target_sections": 53,
+  "target_sections": 54,
   "cited_as": "eski eserler",
   "target_position": "numara_boslugunda",
   "cited_year": null,
@@ -2409,7 +2132,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-21-1974",
   "target_title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
-  "target_sections": 31,
+  "target_sections": 32,
   "cited_as": "motorlu araçlar ve yol trafik",
   "target_position": "son_maddeden_sonra",
   "cited_year": 2021,
@@ -2777,69 +2500,6 @@
   "verdict": "ocr_hatasi"
  },
  {
-  "id": "a33b9a84e566",
-  "code": "cross_missing",
-  "doc": "tuzuk-414-2024",
-  "title": "Sivil Savunma Teşkilat Başkanlığı Sosyal Tesisler (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-2-1980#body:27A",
-  "article": "Sivil Savunma Teşkilatı Personel Yasası, Madde 27A",
-  "snippet": "3 Sayılı Yasaları Madde 27A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kumlu, Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin kendisine verdiği yetkiye day",
-  "theorem": "d_tuzuk_414_2024_cross_faults",
-  "shard": "tuzuk-018",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7023",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "target_doc": "yasa-2-1980",
-  "target_title": "Sivil Savunma Teşkilatı Personel Yasası",
-  "target_sections": 117,
-  "cited_as": "sivil savunma teşkilatı personel",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2024,
-  "history_class": "ayni_yil",
-  "candidate_acts": [
-   "23/2024"
-  ],
-  "near_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var: «Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin kendisine verdiği yetki». Hedefin resmî kopyasında 27A madde başı bulunamadı; tüzük 42/2023'e kadarki değişikliklere dayanıyor, kopya eski olabilir."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Kaynak metinde «Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin» atfı net bir şekilde yer almaktadır; ancak hedef belgeye (yasa-2-1980) ait metin alıntıları verilmediği için 27A maddesinin gerçekte bulunup bulunmadığı veya bir bölme hatası olup olmadığı doğrulanamamaktadır."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Resmî metinde atıf açık: «Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesi». Ancak hedef yasadan 27A'yı gösteren bir madde başı veya metin alıntısı verilmemiş; otomatik aramanın bulamaması gerçek yokluğu kanıtlamaz."
-   }
-  ],
-  "verdict": "belirsiz"
- },
- {
   "id": "beda40f3f2e8",
   "code": "cross_missing",
   "doc": "tuzuk-425-2014",
@@ -3053,120 +2713,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "58870b4a4967",
-  "code": "cross_missing",
-  "doc": "tuzuk-457-2020",
-  "title": "Polis Örgütü Sınav Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:10",
-  "target": "yasa-51-1984#body:67A",
-  "article": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası, Madde 67A",
-  "snippet": "olis Akademisine Öğrenci Gönderilmesinde Yapılacak Sınavlar | 10. (1) Yasanın 67A maddesi uyarınca başvuruları kabul edile",
-  "theorem": "d_tuzuk_457_2020_cross_faults",
-  "shard": "tuzuk-020",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6391",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-51-1984",
-  "target_title": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası",
-  "target_sections": 151,
-  "cited_as": "Yasa (adsız)",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2020,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "64/2026",
-   "31/2022",
-   "11/2024",
-   "27/2024"
-  ],
-  "near_acts": [
-   "64/2026"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@001d18b38d",
-    "date": "2026-12-14",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedef 51/1984 Polis Örgütü Yasası resmî .doc metninde noktasız «67 A (1) Polis Örgütüne, 8'inci derece Polis Çavuşu yetiştirilmek üzere…» maddesi var. Noktasız harfli madde başı bölünmemiş."
-   },
-   {
-    "verdict": "gercek_hata",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-14",
-    "note": "Resmî tüzük metninde «Yasanın 67A maddesi uyarınca başvuruları kabul edilenler» atfı açıkça yer alıyor. 51/1984 sayılı Yasanın resmî metninde 67A madde başı bulunamadığından atıf çözülememektedir."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
-  "id": "c8273a84e631",
-  "code": "cross_missing",
-  "doc": "tuzuk-457-2020",
-  "title": "Polis Örgütü Sınav Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-51-1984#body:67A",
-  "article": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası, Madde 67A",
-  "snippet": "145 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, değiştirilmiş Polis Örgütü (Kuruluş, Görev ve Yetkileri) Yasası'nın 67A Maddesinin (7)'inci fıkrasının (A) bendi",
-  "theorem": "d_tuzuk_457_2020_cross_faults",
-  "shard": "tuzuk-020",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6391",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-51-1984",
-  "target_title": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası",
-  "target_sections": 151,
-  "cited_as": "polis örgütü kuruluş görev ve yetkileri",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2020,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "64/2026",
-   "31/2022",
-   "11/2024",
-   "27/2024"
-  ],
-  "near_acts": [
-   "64/2026"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-15",
-    "note": "Hedef 51/1984 Polis Örgütü Yasası resmî .doc metninde «38/2011 14/2012 67 A (1) Polis Örgütüne, 8'inci derece ‹Polis Çavuşu› yetiştirilmek üzere…» var: noktasız harfli madde başı bölünmemiş (58870b4a4967 ile aynı madde)."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Hedef yasanın resmî alıntısında madde açıkça görülüyor: «67 A (1) Polis Örgütüne...». 67A maddesi mevcut; araç madde başını ayıramadığı için atfı çözümleyememiştir."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "bf6a9030870b",
@@ -3431,66 +2977,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "1f67a29bb3e8",
-  "code": "cross_missing",
-  "doc": "tuzuk-538-2021",
-  "title": "Balıkçı Barınaklarının İşletilmesi ve İdari Esasları (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:3",
-  "target": "yasa-27-2000#body:32A",
-  "article": "Su Ürünleri Yasası, Madde 32A",
-  "snippet": "alar 26. Bu Tüzük kurallarına aykırı hareket edenler bir 27/2000 suç işlemiş olurlar ve mahkumiyetleri halinde Su 52/2020 Ürünleri Yasası'nın 32A maddesinin (6)'ncı fıkrasında öngörülen",
-  "theorem": "d_tuzuk_538_2021_cross_faults",
-  "shard": "tuzuk-024",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6584",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "target_doc": "yasa-27-2000",
-  "target_title": "Su Ürünleri Yasası",
-  "target_sections": 39,
-  "cited_as": "su ürünleri",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2021,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "gercek_hata",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-15",
-    "note": "Resmî 27/2000 Su Ürünleri Yasası içindekiler listesi 1–39, harfli madde yok; 32A yok. Tüzük (2021) kenarında 52/2020 gösteriyor: 32A muhtemelen 52/2020 ile eklendi ve birleştirilmiş metne işlenmedi. Resmî birleştirilmiş metinde atıf çözülmüyor."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Hedef belge olan 27/2000 sayılı Yasa metninden alıntı sunulmadığı için 32A maddesinin resmî metinde bulunup bulunmadığı doğrulanamamaktadır. «Su 52/2020 Ürünleri Yasası'nın 32A maddesinin» atfına ilişkin sunulan alıntılar karar vermek için yetersizdir."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Atıf «Su Ürünleri Yasası'nın 32A maddesinin (6)'ncı fıkrasında» biçiminde açık; ancak hedef metinden 32A'nın varlığını veya yokluğunu kanıtlayan resmî alıntı yok. Otomatik listede harfli maddeler atlanabileceğinden karar verilemez."
-   }
-  ],
-  "verdict": "gercek_hata"
  },
  {
   "id": "4ca2790aa78d",
@@ -3967,46 +3453,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "e15f28c41532",
-  "code": "cross_missing",
-  "doc": "tuzuk-672-2019",
-  "title": "Taşınmaz Mal (Geçit Verme) 1978 (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-fasil-224#body:11A",
-  "article": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası, Madde 11A",
-  "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine",
-  "theorem": "d_tuzuk_672_2019_cross_faults",
-  "shard": "tuzuk-030",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6228",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-fasil-224",
-  "target_title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
-  "target_sections": 84,
-  "cited_as": "taşınmaz mal tasarruf kayıt ve kıymet takdiri",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2019,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "29/2020"
-  ],
-  "near_acts": [],
-  "evidence": "yalniz_tarih",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC içindekiler: \"Madde 11A Geçit Verme Zorunluluğu\"; metinde \"bu Yasanın 11A.\" atfı da var; bölme kaçırmış."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "5751ae8658b9",
@@ -4738,7 +4184,7 @@
   "consolidated_through": null,
   "target_doc": "yasa-21-1974",
   "target_title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
-  "target_sections": 31,
+  "target_sections": 32,
   "cited_as": "motorlu araçlar ve yol trafik",
   "target_position": "son_maddeden_sonra",
   "cited_year": 2021,
@@ -4829,46 +4275,6 @@
    }
   ],
   "verdict": "gercek_hata"
- },
- {
-  "id": "b773d5ddbcd3",
-  "code": "cross_missing",
-  "doc": "tuzuk-917-2018",
-  "title": "1978 Taşınmaz Mal (Geçit Verme) (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslangic",
-  "target": "yasa-fasil-224#body:11A",
-  "article": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası, Madde 11A",
-  "snippet": "Madde 11 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasası’nın 11 A maddesinin (7)’nci fıkrasının kendisine",
-  "theorem": "d_tuzuk_917_2018_cross_faults",
-  "shard": "tuzuk-040",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6087",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-fasil-224",
-  "target_title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
-  "target_sections": 84,
-  "cited_as": "taşınmaz mal tasarruf kayıt ve kıymet takdiri",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2018,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "29/2020"
-  ],
-  "near_acts": [],
-  "evidence": "yalniz_tarih",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC içindekiler: \"Madde 11A Geçit Verme Zorunluluğu\"; metinde \"bu Yasanın 11A.\" atfı da var; bölme kaçırmış."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "4c1b6f3cd764",
@@ -5050,66 +4456,6 @@
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
     "note": "Tüzükteki «Yasası'nın 3A maddesinin verdiği yetkiyi» ifadesi atfı doğruluyor; ancak hedef yasadan 3A’nın varlığını veya yokluğunu gösteren alıntı yok. Harfli maddeler otomatik dizinden atlanabileceğinden kesin karar verilemez."
-   }
-  ],
-  "verdict": "gercek_hata"
- },
- {
-  "id": "850e426ef632",
-  "code": "cross_missing",
-  "doc": "tuzuk-945-2018",
-  "title": "Kooperatif Şirketler (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:2",
-  "target": "yasa-fasil-114#body:40A",
-  "article": "BÖLÜM 114 KOOPERATİF ŞİRKETLER YASASI, Madde 40A",
-  "snippet": "kullanamazlar. [28/1959; 51/1983; 28/2002; 8/2003; 8/2004; 46/2007] (B) Kooperatif Şirketler Yasası’nın 40A maddesi uyarınca görevleri sona eren kom",
-  "theorem": "d_tuzuk_945_2018_cross_faults",
-  "shard": "tuzuk-041",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6091",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "yasa-fasil-114",
-  "target_title": "BÖLÜM 114 KOOPERATİF ŞİRKETLER YASASI",
-  "target_sections": 64,
-  "cited_as": "kooperatif şirketler",
-  "target_position": "numara_boslugunda",
-  "cited_year": 2018,
-  "history_class": "atif_tarihinde_yoktu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "gercek_hata",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-15",
-    "note": "Resmî Fasıl 114 Kooperatif Şirketler Yasası içindekiler listesi 1–62 (53A ve 57A dahil); 40A yok. Tüzük (2018) «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca görevleri sona eren komite üyeleri» diyor. 40A ya kaldırılmış ya hiç olmamış; resmî metinde atıf çözülmüyor."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Hedef belge olan Fasıl 114'ten (yasa-fasil-114) 40A maddesinin varlığına veya yokluğuna ilişkin hiçbir alıntı sunulmadığı için alıntılar karar vermek için yetersizdir."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Atıf resmî metinde açık: «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca». Ancak hedef yasadan 40A'yı gösteren veya yokluğunu kesinleştiren alıntı yok; otomatik listenin harfli maddeleri atlayabileceği belirtiliyor."
    }
   ],
   "verdict": "gercek_hata"
@@ -5447,7 +4793,7 @@
   "consolidated_through": "2026-05-12",
   "target_doc": "yasa-21-1974",
   "target_title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
-  "target_sections": 31,
+  "target_sections": 32,
   "cited_as": "motorlu araçlar ve yol trafik",
   "target_position": "son_maddeden_sonra",
   "cited_year": null,

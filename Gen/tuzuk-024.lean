@@ -159,7 +159,7 @@ def d_tuzuk_521_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-25-1985", Sec.s_yasa_25_1985, "body:103", 108)] }
+    crossRefs := [("baslangic", "yasa-25-1985", Sec.s_yasa_25_1985, "body:103", 110)] }
 
 theorem d_tuzuk_521_2015_internal_faults : internalFaults d_tuzuk_521_2015 = [] := by decide
 theorem d_tuzuk_521_2015_external_faults : externalFaults docIndex d_tuzuk_521_2015 = [] := by decide
@@ -338,7 +338,7 @@ def d_tuzuk_524_2008 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-15-1979", 3936)],
     parentRefs := [("baslik", "yasa-15-1979", 3936)],
-    crossRefs := [("baslangic", "yasa-15-1979", Sec.s_yasa_15_1979, "body:76", 81), ("body:2", "yasa-15-1979", Sec.s_yasa_15_1979, "body:48A", 48), ("body:3", "yasa-15-1979", Sec.s_yasa_15_1979, "body:48A", 48)] }
+    crossRefs := [("baslangic", "yasa-15-1979", Sec.s_yasa_15_1979, "body:76", 87), ("body:2", "yasa-15-1979", Sec.s_yasa_15_1979, "body:48A", 48), ("body:3", "yasa-15-1979", Sec.s_yasa_15_1979, "body:48A", 48)] }
 
 theorem d_tuzuk_524_2008_internal_faults : internalFaults d_tuzuk_524_2008 = [] := by decide
 theorem d_tuzuk_524_2008_external_faults : externalFaults docIndex d_tuzuk_524_2008 = [] := by decide
@@ -510,7 +510,7 @@ def d_tuzuk_526_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-15-1979", Sec.s_yasa_15_1979, "body:76", 81)] }
+    crossRefs := [("baslangic", "yasa-15-1979", Sec.s_yasa_15_1979, "body:76", 87)] }
 
 theorem d_tuzuk_526_2020_internal_faults : internalFaults d_tuzuk_526_2020 = [] := by decide
 theorem d_tuzuk_526_2020_external_faults : externalFaults docIndex d_tuzuk_526_2020 = [] := by decide
@@ -526,7 +526,7 @@ def d_tuzuk_527_1992 : Instr :=
     internalRefs := [("body:3", "body:10", 9), ("body:14", "body:10", 9)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-22-1992", 4127)],
-    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55), ("ek", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
+    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56), ("ek", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56)] }
 
 theorem d_tuzuk_527_1992_internal_faults : internalFaults d_tuzuk_527_1992 = [] := by decide
 theorem d_tuzuk_527_1992_external_faults : externalFaults docIndex d_tuzuk_527_1992 = [] := by decide
@@ -543,7 +543,7 @@ def d_tuzuk_528_1992 : Instr :=
     internalRefs := [("body:14", "body:10", 9)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-22-1992", 4127)],
-    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
+    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56)] }
 
 theorem d_tuzuk_528_1992_internal_faults : internalFaults d_tuzuk_528_1992 = [] := by decide
 theorem d_tuzuk_528_1992_external_faults : externalFaults docIndex d_tuzuk_528_1992 = [] := by decide
@@ -634,7 +634,7 @@ def d_tuzuk_529_2016 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-51-1984", Sec.s_yasa_51_1984, "body:63", 63)] }
+    crossRefs := [("baslangic", "yasa-51-1984", Sec.s_yasa_51_1984, "body:63", 65)] }
 
 theorem d_tuzuk_529_2016_internal_faults : internalFaults d_tuzuk_529_2016 = [] := by decide
 theorem d_tuzuk_529_2016_external_faults : externalFaults docIndex d_tuzuk_529_2016 = [] := by decide
@@ -801,7 +801,7 @@ def d_tuzuk_532_2012 : Instr :=
     internalRefs := [],
     externalRefs := [("baslangic", "yasa-22-1992", 4127)],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:60", 60)] }
+    crossRefs := [("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:60", 61)] }
 
 theorem d_tuzuk_532_2012_internal_faults : internalFaults d_tuzuk_532_2012 = [] := by decide
 theorem d_tuzuk_532_2012_external_faults : externalFaults docIndex d_tuzuk_532_2012 = [] := by decide
@@ -817,7 +817,7 @@ def d_tuzuk_532_2014 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:4", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 27)] }
+    crossRefs := [("body:4", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 28)] }
 
 theorem d_tuzuk_532_2014_internal_faults : internalFaults d_tuzuk_532_2014 = [] := by decide
 theorem d_tuzuk_532_2014_external_faults : externalFaults docIndex d_tuzuk_532_2014 = [] := by decide
@@ -986,7 +986,7 @@ def d_tuzuk_535_2017 : Instr :=
     internalRefs := [],
     externalRefs := [("ek", "yasa-6-2009", 4729), ("ek", "yasa-6-2009", 4729)],
     parentRefs := [],
-    crossRefs := [("ek", "yasa-6-2009", Sec.s_yasa_6_2009, "body:102", 102), ("ek", "yasa-6-2009", Sec.s_yasa_6_2009, "body:102", 102), ("baslangic", "yasa-34-2007", Sec.s_yasa_34_2007, "body:20", 19), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:40", 40)] }
+    crossRefs := [("ek", "yasa-6-2009", Sec.s_yasa_6_2009, "body:102", 103), ("ek", "yasa-6-2009", Sec.s_yasa_6_2009, "body:102", 103), ("baslangic", "yasa-34-2007", Sec.s_yasa_34_2007, "body:20", 19), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:40", 40)] }
 
 theorem d_tuzuk_535_2017_internal_faults : internalFaults d_tuzuk_535_2017 = [] := by decide
 theorem d_tuzuk_535_2017_external_faults : externalFaults docIndex d_tuzuk_535_2017 = [] := by decide
@@ -1181,13 +1181,13 @@ def d_tuzuk_538_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "tuzuk-784-2008", Sec.s_tuzuk_784_2008, "body:12", 11), ("body:4", "tuzuk-784-2008", Sec.s_tuzuk_784_2008, "body:13", 12), ("body:4", "tuzuk-784-2008", Sec.s_tuzuk_784_2008, "body:24", 23), ("body:3", "yasa-27-2000", Sec.s_yasa_27_2000, "body:32A", 39), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16)] }
+    crossRefs := [("body:2", "tuzuk-784-2008", Sec.s_tuzuk_784_2008, "body:12", 11), ("body:4", "tuzuk-784-2008", Sec.s_tuzuk_784_2008, "body:13", 12), ("body:4", "tuzuk-784-2008", Sec.s_tuzuk_784_2008, "body:24", 23), ("body:3", "yasa-27-2000", Sec.s_yasa_27_2000, "body:32A", 32), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16)] }
 
 theorem d_tuzuk_538_2021_internal_faults : internalFaults d_tuzuk_538_2021 = [] := by decide
 theorem d_tuzuk_538_2021_external_faults : externalFaults docIndex d_tuzuk_538_2021 = [] := by decide
 theorem d_tuzuk_538_2021_numbering : orderFaults d_tuzuk_538_2021 = [] := by decide
 theorem d_tuzuk_538_2021_repealed_refs : repealedRefs d_tuzuk_538_2021 = [] := by decide
-theorem d_tuzuk_538_2021_cross_faults : crossFaults d_tuzuk_538_2021 = [("body:3", "yasa-27-2000", "body:32A")] := by decide
+theorem d_tuzuk_538_2021_cross_faults : crossFaults d_tuzuk_538_2021 = [] := by decide
 theorem d_tuzuk_538_2021_cross_repealed : crossRepealed d_tuzuk_538_2021 = [] := by decide
 
 /-- Genel Tarım Sigortası Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
