@@ -57,6 +57,21 @@ DECIDE `biriktirilebilen izin` IS
       `toplam` MEANS `önceki birikmiş izin` PLUS `bu yıldan aktarılabilen`
   IN min `toplam` (`biriktirilebilecek toplam izin sınırı` `toplam hizmet ayı`)
 
+-- (7) "Ancak bu durumda olanlar (3)'üncü fıkradaki kurallara bakılmaksızın muvazzaf tekaüdiyeli
+-- kadroya atanmadan önce kazandıkları izinleri ile kadroya atandıktan sonra yıl içinde biriktirdikleri
+-- izinlerini, toplam 84 günü aşmamak koşuluyla, biriktirebilirler ve bir sonraki yıla aktarabilirler."
+-- "Yıl içinde" = atanılan takvim yılı; sonraki yıllarda (3) uygulanır.
+@export Kamu Görevlileri Yasası (7/1979) m.106(7) uyarınca muvazzaf tekaüdiyeli kadroya atanan bir kamu görevlisinin yıl sonunda biriktirebileceği toplam izni hesaplar (atanma yılında yalnız 84 gün toplam sınırı uygulanır).
+GIVEN `toplam hizmet ayı`              IS A NUMBER @desc Tamamlanmış toplam hizmet süresi, ay olarak
+      `önceki birikmiş izin`           IS A NUMBER @desc Atanmadan önceki hizmetten ve önceki yıllardan kalan izin günü
+      `bu yıldan artan izin`           IS A NUMBER @desc Bu yıl kazanılıp kullanılmadan kalan izin günü
+      `muvazzaf kadroya atandığı yıl`  IS A BOOLEAN @desc Bu takvim yılı muvazzaf tekaüdiyeli kadroya atanılan yıl mı
+GIVETH A NUMBER
+DECIDE `atanan için biriktirilebilen izin` IS
+  IF `muvazzaf kadroya atandığı yıl`
+  THEN min (`önceki birikmiş izin` PLUS `bu yıldan artan izin`) 84
+  ELSE `biriktirilebilen izin` `toplam hizmet ayı` `önceki birikmiş izin` `bu yıldan artan izin`
+
 -- (4) "Üç iş gününden daha uzun bir süre izin alındığı takdirde, bu izin süresi arasına
 -- giren resmi tatiller ve hafta sonu tatilleri de kamu görevlisinin izninden sayılır."
 @export Kamu Görevlileri Yasası (7/1979) m.106(4) uyarınca bir yıllık izin talebinin izinden düşülecek gün sayısını hesaplar (üç iş gününden uzun izinlerde araya giren hafta sonu ve resmi tatiller de sayılır).
@@ -187,6 +202,9 @@ DECIDE `yıl içinde en az kullanılacak izin` IS
 #ASSERT REFUSED `aylık izin kazancı` 24
 #ASSERT `biriktirilebilen izin` 30 70 20 EQUALS 84
 #ASSERT `biriktirilebilen izin` 12 10 20 EQUALS 26
+#ASSERT `atanan için biriktirilebilen izin` 12 10 40 TRUE EQUALS 50
+#ASSERT `atanan için biriktirilebilen izin` 12 60 40 TRUE EQUALS 84
+#ASSERT `atanan için biriktirilebilen izin` 12 10 40 FALSE EQUALS 26
 #ASSERT `izinden düşülecek gün` 3 2 EQUALS 3
 #ASSERT `izinden düşülecek gün` 5 2 EQUALS 7
 #ASSERT `izinden geri çağrılabilir` `tanıklık zorunlu` TRUE

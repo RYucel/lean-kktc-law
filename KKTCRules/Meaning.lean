@@ -66,6 +66,22 @@ theorem m106_3_toplam_84 (m k b : Nat) (h : 24 < m) (hb : b ≤ 84) : b + aktari
   unfold aktarilabilir biriktirmeSiniri
   simp [h']; omega
 
+/-! ## m.106(7): muvazzaf tekaüdiyeli kadroya atananlar -/
+
+/-- "toplam 84 günü aşmamak koşuluyla": atanma yılında da toplam 84'ü aşmaz. -/
+theorem m106_7_toplam_84 (m k b : Nat) (hb : b ≤ 84) : b + aktarilabilirAtanan m k b true ≤ 84 := by
+  simp [aktarilabilirAtanan]; omega
+
+/-- "(3)'üncü fıkradaki kurallara bakılmaksızın": toplam payı yeten görevli kullanmadığının hepsini aktarır
+    (yıllık 16/28 sınırı yok). -/
+theorem m106_7_yillik_sinir_yok (m k b : Nat) (h : b + k ≤ 84) : aktarilabilirAtanan m k b true = k := by
+  simp [aktarilabilirAtanan]; omega
+
+/-- İstisna (3)'ten hiçbir zaman daha az vermez (toplam sınırın altında). -/
+theorem m106_7_lehe (m k b : Nat) (hb : b ≤ 84) : aktarilabilir m k b ≤ aktarilabilirAtanan m k b true := by
+  unfold aktarilabilirAtanan aktarilabilir biriktirmeSiniri
+  split <;> simp <;> omega
+
 /-! ## m.106(4): araya giren tatiller -/
 
 /-- "Üç iş gününden daha uzun bir süre izin alındığı takdirde … tatiller … izninden sayılır." -/
@@ -163,5 +179,15 @@ theorem m90_2_suresiz (a : Andlasma) (h : a.sureAy = none) : yol a ≠ .yayimlaB
   intro hy
   have := (m90_2_kosullar a hy).2.1
   simp [birYiliAsmaz, h] at this
+
+/-- (3) son cümle: (3) yoluyla yapılan ekonomik/ticari andlaşma yayımlanmadan yürürlüğe konamaz. -/
+theorem m90_3_ekonomik_yayim (a : Andlasma) (h : yol a = .uygunBulmaGerekmez)
+    (ht : a.tur = .ekonomik ∨ a.tur = .ticari) : yayimlanmaSart a = true := by
+  rcases ht with ht | ht <;> simp [yayimlanmaSart, h, ht]
+
+/-- (3) son cümle: gerçek kişilerin haklarını ilgilendiren (3) andlaşması da yayımlanmadan yürürlüğe konamaz. -/
+theorem m90_3_kisi_haklari (a : Andlasma) (h : yol a = .uygunBulmaGerekmez)
+    (hk : a.gercekKisiHaklari = true) : yayimlanmaSart a = true := by
+  simp [yayimlanmaSart, h, hk]
 
 end KKTCRules.Meaning
