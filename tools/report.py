@@ -231,6 +231,8 @@ def load_verdicts(folder: Path) -> dict[str, list[dict]]:
     if not folder.exists():
         return out
     for path in sorted(folder.glob("*.jsonl")):
+        if path.name.startswith("rules-"):
+            continue  # Layer 2 kural okumaları (uyumlu/uyumsuz…), bulgu kararı değil
         for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             line = line.strip()
             if not line or line.startswith("//"):
