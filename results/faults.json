@@ -192,12 +192,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ; veya 1963 olaylarından önce tahsil maksadıyla Kıbrıs dışında bulunup da tahsilini tamamladıktan sonra veya bu Yasanın 3'üncü maddesinin (a"
    },
    {
-    "verdict": "belirsiz",
-    "cause": null,
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var; 3. madde başı otomatik aramada bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî 14-1970.doc'ta madde numaraları ayrı satırda, noktasız ('Kapsamı;\\n3\\nBu Kuralın kapsamına'): m.3 var, ayırıcı bu biçimi tanımıyor."
    },
    {
     "verdict": "belirsiz",
@@ -216,7 +216,7 @@
     "note": "Alıntı yalnızca «bu Yasanın 3'üncü maddesinin (a),(b),(c) ve (d) fıkraları» atfını doğruluyor; 3. maddenin resmî metinde var olup olmadığını veya madde başının biçimini göstermiyor. Gerçek hata ile bölme hatası ayırt edilemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "09e799fe26f0",
@@ -244,12 +244,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: a gereğince iktisabı sebebiyle ödenecek olan tazminattan bir menfaat talebinde bulunan her hangi bir şahsı ve bu Yasanın 11’inci maddesinin "
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "ocr_hatasi",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-13",
-    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî 15-1962.doc'ta 'Tazminata hakkı olan şahıslar. ll. (1)': 11 rakamı 'll' (iki küçük L) yazılmış; m.11 var."
    },
    {
     "verdict": "belirsiz",
@@ -268,7 +268,7 @@
     "note": "Resmî alıntıda «bu Yasanın 11'inci maddesinin hükümleri gereğince» atfı açık; ancak 11. maddenin metni veya madde başı ile belgedeki son maddeyi gösteren alıntı verilmemiş. Maddenin gerçekten yokluğu ile ayıramama hatası ayırt edilemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "8da198b551e4",
@@ -351,12 +351,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
    },
    {
-    "verdict": "belirsiz",
-    "cause": null,
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var; 6. madde başı otomatik aramada bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî 16-1970.doc'ta madde numaraları ayrı satırda, noktasız; m.6 (Müdür) var, ayırıcı bu biçimi tanımıyor."
    },
    {
     "verdict": "belirsiz",
@@ -375,7 +375,7 @@
     "note": "Resmî alıntı «Bu Yasanın 6'ncı maddesi gereğince» atfını doğrulasa da, 6. maddenin varlığını veya yokluğunu gösteren madde başı/dizin alıntısı yok. Gerçek eksiklik ile aracın bölme hatası ayırt edilemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "bolme_hatasi"
  },
  {
   "id": "29b40e0af18b",
@@ -986,12 +986,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "ocr_hatasi",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var; 15. madde başı otomatik aramada bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî 57-1987.doc'ta Emeklilik kenar başlıklı madde '115.' diye yazılmış (14 ile 16 arasında); m.15 var, kaynakta yazım hatası."
    },
    {
     "verdict": "belirsiz",
@@ -1010,7 +1010,7 @@
     "note": "Resmî bağlamda atıf aynen «Bu Yasanın 15. maddesi uyarınca» biçimindedir. Madde-başı adaylarında 15. madde bulunmuyor; diğer “15” geçişi yalnızca «Barem 15» ifadesidir. Okunabilir metinde atıf çözülemiyor."
    }
   ],
-  "verdict": "gercek_hata"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "acf3c24659d1",
@@ -1080,8 +1080,17 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=540",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-17",
+    "note": "Resmî f_184.doc: Yasa 5 maddeden oluşuyor (içindekiler 1–5); ardından CETVEL'de 1952 Liman İşçileri Tüzüğü. Tüzüğün 16(c) bendi 'Bu Yasanın 14'üncü maddesi' diyor; Yasada 14. madde yok. Büyük olasılıkla 'Bu Tüzüğün 14'üncü maddesi' (lokavt/grev ihbarı) kastediliyor: metindeki 'Yasa' sözcüğü yanlış."
+   }
+  ],
+  "verdict": "gercek_hata"
  },
  {
   "id": "f34c3a45e613",
@@ -1841,12 +1850,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: tüm mallardan ithal edilmiş olanların bakım, onarım ve kullanımına ait tanıtma ve kullanma kılavuzlarının, bu Tüzüğün 6'ncı maddesinde belir"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "ocr_hatasi",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var (Tesseract, 4 sayfa); 6. madde başı OCR metninde bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî st212-2005.pdf Tesseract ile okundu: madde numaraları okunamıyor ama kenar başlıkları sırayla Kısa İsim, Tefsir, Amaç, Kapsam, Tanıtma ve Kullanma Kılavuzu Düzenleme Zorunluluğu, Tanıtma ve Kullanma Kılavuzunda Bulunması Gereken Bilgiler…; atıf yapılan 6. madde (bulunması gereken bilgiler) var."
    },
    {
     "verdict": "belirsiz",
@@ -1865,7 +1874,7 @@
     "note": "Atıf resmî alıntıda «bu Tüzüğün 6'ncı maddesinde belirtilen hususlara» biçiminde görülüyor. Ancak alıntılarda 6. maddenin başı veya metni yok; maddenin gerçekten bulunmadığı ile aracın maddeyi ayıramadığı ayırt edilemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "0b7d1490a24f",
@@ -3225,12 +3234,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: umuna karşı standardize edilmelidir. BÖLÜM C Ulusal Referans Laboratuvar Ulusal Referans Laboratuvarı 1. Bu Tüzüğün 30'uncu maddesinin 2(B) "
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf ekte (BÖLÜM C): «Bu Tüzüğün 30'uncu maddesinin 2(B) fikrasına uygun olarak». Taranmış resmî metinde (19 sayfa OCR) 30. madde başı bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî 20131210152240897.pdf Tesseract ile okundu: madde başları 26, 27, 28, 29 kenar başlıklarıyla 'Yükümlülüklerin Yerine Getirilmesi, Uygulama, Yürütme Yetkisi, Yürürlüğe Giriş'; Tüzük 29. maddede bitiyor. Ek C'deki 'Bu Tüzüğün 30'uncu maddesinin 2(B) fıkrası' karşılıksız (AB direktifinden aktarılmış numara olabilir)."
    },
    {
     "verdict": "belirsiz",
@@ -3249,7 +3258,7 @@
     "note": "Atıf resmî alıntıda görülüyor: «Bu Tüzüğün 30'uncu maddesinin 2(B) fikrasına…». Ancak 29., 30. ve 31. madde başları doğrulanamıyor; belgenin son maddesi ve 30. maddenin varlığı bu alıntılardan belirlenemez."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "e9e00ad75e64",
@@ -3453,12 +3462,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ıt defteri tutmakta serbesttir. Bilgi ve İstatistik Verme | 50. (1) | Her otel müdürü veya işletme sahibi, bu Tüzüğün 49'uncu maddesinde bel"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "ocr_hatasi",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-13",
-    "note": "Atıf resmî metinde var (Tesseract, 35 sayfa): «bu Tüzüğün 49'uncu maddesinde belirtilen … Kayıt Formlarını»; tablo düzenli OCR'da 49. madde başı bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî 20130109131220705.pdf Tesseract ile okundu: '49' madde başı 48 ile 50 ('30.' okunmuş) arasında var."
    },
    {
     "verdict": "belirsiz",
@@ -3477,7 +3486,7 @@
     "note": "Resmî alıntıda 49. madde başı görünmüyor; 50. madde başı da bulunamadığından 48’den 50’ye geçiş doğrulanamıyor. «4 © (6). 41. (0 © © (0) 6 © 48. (1)» biçimindeki OCR bozulması, 49’un gerçekten yok olduğu sonucuna yetmez."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "fdc75d797eb3",
@@ -3505,12 +3514,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: rar gibi) sorumludur. Müşterilerin Mükkellefiyetleri ve Varış Fişleri 78. (1) Her müşteri, otele girişinde, bu Tüzüğün 49'uncu maddesi uyarı"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "ocr_hatasi",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî taranmış PDF, Tesseract OCR: 49. madde başlığı OCR metninde bulunamadı; okuma kaybı olabilir, sayfa görüntüsüyle bakılmalı."
+    "date": "2026-12-17",
+    "note": "Resmî 20130109131220705.pdf Tesseract ile okundu: '49' madde başı 48 ile 50 arasında var."
    },
    {
     "verdict": "belirsiz",
@@ -3521,7 +3530,7 @@
     "note": "Atıf açık: «bu Tüzüğün 49'uncu maddesi». Ancak yalnız 48. madde başı bulunmuş, 50. madde bulunamamıştır; çevredeki OCR da bozuktur. 49. maddenin gerçekten yok olduğu ile başlığının okunamadığı veya bölünemediği bu alıntılarla ayırt edilemez."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "a9c4fa3c8a1c",
