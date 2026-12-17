@@ -17,9 +17,9 @@
   "parent_refs": 815,
   "faults": 129,
   "index_size": 5052,
-  "cross_refs": 5200,
+  "cross_refs": 5203,
   "sections_recovered": 21,
-  "cross_unchecked": 457,
+  "cross_unchecked": 454,
   "unresolved_names": 395,
   "bare_refs_unresolved": 123
  },

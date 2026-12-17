@@ -46,12 +46,14 @@ def d_tuzuk_376_2016 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-fasil-175-a", Sec.s_yasa_fasil_175_a, "body:6", 5)] }
 
 theorem d_tuzuk_376_2016_internal_faults : internalFaults d_tuzuk_376_2016 = [] := by decide
 theorem d_tuzuk_376_2016_external_faults : externalFaults docIndex d_tuzuk_376_2016 = [] := by decide
 theorem d_tuzuk_376_2016_numbering : orderFaults d_tuzuk_376_2016 = [] := by decide
 theorem d_tuzuk_376_2016_repealed_refs : repealedRefs d_tuzuk_376_2016 = [] := by decide
+theorem d_tuzuk_376_2016_cross_faults : crossFaults d_tuzuk_376_2016 = [] := by decide
+theorem d_tuzuk_376_2016_cross_repealed : crossRepealed d_tuzuk_376_2016 = [] := by decide
 
 /-- Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü -/
 def d_tuzuk_376_2018 : Instr :=

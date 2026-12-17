@@ -7168,6 +7168,14 @@
    "parent": "yasa-12-2006"
   },
   {
+   "id": "tuzuk-272-2021",
+   "title": "2021 Grev Yasağı (Sivil Havacılık Dairesi) Emirnamesi",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-272-2025",
    "title": "Motorlu Araçlar (Üçüncü Şahıs Sigortası) Mal Zararlarına İlişkin Yükümlülükler Tüzüğü",
    "type": "tuzuk",
@@ -10451,6 +10459,14 @@
    "out": 2,
    "broken_in": 0,
    "parent": "yasa-21-1974"
+  },
+  {
+   "id": "tuzuk-376-2016",
+   "title": "2016 Grev Yasağı (Sivil Havacılık Dairesi) Emirnamesi",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
   },
   {
    "id": "tuzuk-376-2018",
@@ -14140,7 +14156,7 @@
    "title": "2020 Grev Yasağı (Hava ve Deniz Limanları) Emirnamesi",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -33539,6 +33555,14 @@
    "regs": 12
   },
   {
+   "id": "yasa-fasil-175-a",
+   "title": "Emtia ve Hizmetler (Geçici Yetkiler) (Devam) Yasası",
+   "type": "yasa",
+   "in": 3,
+   "out": 0,
+   "broken_in": 0
+  },
+  {
    "id": "yasa-fasil-184",
    "title": "Liman İşçileri (Hizmet Düzenleme) Yasası",
    "type": "yasa",
@@ -37346,6 +37370,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-272-2021",
+   "target": "yasa-fasil-175-a",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-272-2025",
    "target": "yasa-fasil-333",
    "count": 1,
@@ -38867,6 +38897,12 @@
    "source": "tuzuk-376-2014",
    "target": "yasa-50-2000",
    "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-376-2016",
+   "target": "yasa-fasil-175-a",
+   "count": 1,
    "broken": 0
   },
   {
@@ -40559,6 +40595,12 @@
    "source": "tuzuk-488-2020",
    "target": "yasa-42-1996",
    "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-488-2020",
+   "target": "yasa-fasil-175-a",
+   "count": 1,
    "broken": 0
   },
   {

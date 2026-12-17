@@ -120,12 +120,14 @@ def d_tuzuk_272_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-fasil-175-a", Sec.s_yasa_fasil_175_a, "body:6", 5)] }
 
 theorem d_tuzuk_272_2021_internal_faults : internalFaults d_tuzuk_272_2021 = [] := by decide
 theorem d_tuzuk_272_2021_external_faults : externalFaults docIndex d_tuzuk_272_2021 = [] := by decide
 theorem d_tuzuk_272_2021_numbering : orderFaults d_tuzuk_272_2021 = [] := by decide
 theorem d_tuzuk_272_2021_repealed_refs : repealedRefs d_tuzuk_272_2021 = [] := by decide
+theorem d_tuzuk_272_2021_cross_faults : crossFaults d_tuzuk_272_2021 = [] := by decide
+theorem d_tuzuk_272_2021_cross_repealed : crossRepealed d_tuzuk_272_2021 = [] := by decide
 
 /-- Motorlu Araçlar (Üçüncü Şahıs Sigortası) Mal Zararlarına İlişkin Yükümlülükler Tüzüğü -/
 def d_tuzuk_272_2025 : Instr :=

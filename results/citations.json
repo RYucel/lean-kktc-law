@@ -40858,6 +40858,39 @@
    ]
   }
  },
+ "yasa-fasil-175-a": {
+  "title": "Emtia ve Hizmetler (Geçici Yetkiler) (Devam) Yasası",
+  "type": "yasa",
+  "sections": 6,
+  "articles": {
+   "body:6": [
+    {
+     "doc": "tuzuk-272-2021",
+     "title": "2021 Grev Yasağı (Sivil Havacılık Dairesi) Emirnamesi",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "rin halkımızın menfaati bakımından elzem ve zaruri olduğuna binaen Fasıl 175 A sayılı Emtia ve Hizmetler (Geçici Yetkiler) (Devam) Yasası'nın 6(3) maddesi tahtında yürürlüğe konan Savunma"
+    },
+    {
+     "doc": "tuzuk-376-2016",
+     "title": "2016 Grev Yasağı (Sivil Havacılık Dairesi) Emirnamesi",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "tlerin KKTC ve halkının menfaati bakımından zaruri olduğuna binaen Fasıl 175 A sayılı Emtia ve Hizmetler (Geçici Yetkiler) (Devam) Yasası'nın 6(3) maddesi tahtında yürürlüğe konan Savunma"
+    },
+    {
+     "doc": "tuzuk-488-2020",
+     "title": "2020 Grev Yasağı (Hava ve Deniz Limanları) Emirnamesi",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "rin halkımızın menfaati bakımından elzem ve zaruri olduğuna binaen Fasıl 175 A sayılı Emtia ve Hizmetler (Geçici Yetkiler) (Devam) Yasası'nın 6(3) maddesi tahtında yürürlüğe konan Savunma"
+    }
+   ]
+  }
+ },
  "yasa-fasil-189": {
   "title": "Terekelerin İdaresi Yasası",
   "type": "yasa",
