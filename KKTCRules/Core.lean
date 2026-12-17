@@ -40,6 +40,8 @@ structure Rule where
   summary : String
   sources : List Source
   interpretation : List String := []
+  /-- Kuralın karar vermediği (refuse) durumlar, düz metin. -/
+  refusals : List String := []
   deriving Repr
 
 /-- Sonuç bir değer mi (karar verilebilir; teoremlerde kullanılır). -/

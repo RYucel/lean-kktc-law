@@ -25,7 +25,8 @@ def kg106_1 : Rule :=
       src "yasa-7-1979" "body:106" "(1)" "İzin, her kamu görevlisinin hakkıdır",
       src "yasa-7-1979" "body:106" "(1)" "az on beş gün izin kullanmak zorundadır" ]
     interpretation := [
-      "Yıl içinde göreve başlayan ve 15 günden az izin kazanan görevli için metin ne olacağını söylemiyor: kural karar vermez (refuse)." ] }
+      "Yıl içinde göreve başlayan ve 15 günden az izin kazanan görevli için metin ne olacağını söylemiyor: kural karar vermez (refuse)." ]
+    refusals := ["Görevli bu yıl 15 günden az izin kazanmışsa (yıl içinde göreve başlayan)."] }
 
 /-- Bu yıl en az kullanılması gereken izin (gün). `kazanilanYarimGun`: bu yıl
     kazanılmış izin, yarım gün biriminde. -/
@@ -40,7 +41,8 @@ def kg106_2 : Rule :=
       src "yasa-7-1979" "body:106" "(2)" "İki yıldan az hizmeti bulunan kamu görevlilerinin her tamamlanmış hizmet aylarına karşı iki buçuk gün; iki yıldan daha fazla hizmeti bulunan kamu görevlilerinin ise, her tamamlanmış hizmet aylarına karşı üç buçuk gün izin hakları vardır." ]
     interpretation := [
       "\"İki yıldan az\" = 24 aydan az; \"iki yıldan daha fazla\" = 24 aydan fazla.",
-      "Tam 24 ay metinde yazılmıyor (m.106(3) aynı kişiyi \"iki yıla kadar\" grubuna koyuyor): kural karar vermez." ] }
+      "Tam 24 ay metinde yazılmıyor (m.106(3) aynı kişiyi \"iki yıla kadar\" grubuna koyuyor): kural karar vermez." ]
+    refusals := ["Hizmet süresi tam 24 ay ise."] }
 
 /-- Bir tamamlanmış hizmet ayına karşı kazanılan izin, yarım gün biriminde. -/
 def aylikKazanc (hizmetAy : Nat) : Outcome Nat :=
