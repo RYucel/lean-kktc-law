@@ -32,7 +32,7 @@ PROVIDERS = {
     "deepseek": ("https://api.deepseek.com/chat/completions", "DEEPSEEK_API_KEY", "deepseek-v4-pro", 0.0),
     # build.nvidia.com ücretsiz uç (OpenAI uyumlu); modeli --model ile değiştirilebilir
     "nvidia": ("https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY",
-               "moonshotai/kimi-k3.1-pro", 2.0),
+               "moonshotai/kimi-k3.1-pro", 15.0),  # ücretsiz uç yoğun: istekler arası 15 sn
 }
 VERDICTS = ("gercek_hata", "cikarici_hatasi", "bolme_hatasi", "ocr_hatasi", "kulliyat_eksik", "belirsiz")
 
@@ -165,6 +165,9 @@ def _parse(content: str) -> dict:
         return json.loads(m.group(0))
 
 
+TRIES = 7  # 429/503'te üstel bekleme: 20, 40, 80 … sn (en çok 5 dk)
+
+
 def ask(url: str, model: str, key: str, user: str) -> dict:
     payload = {
         "model": model,
@@ -174,7 +177,7 @@ def ask(url: str, model: str, key: str, user: str) -> dict:
         "max_tokens": 8000,  # düşünme kipi varsayılan; akıl yürütme de bu sınıra dahil
     }
     last = None
-    for i in range(4):
+    for i in range(TRIES):
         req = urllib.request.Request(url, data=json.dumps(payload).encode(),
                                      headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
         try:
@@ -193,11 +196,11 @@ def ask(url: str, model: str, key: str, user: str) -> dict:
             if e.code == 400 and "response_format" in payload:
                 payload.pop("response_format")  # JSON kipini desteklemeyen uç: istemdeki biçim yeter
                 continue
-            time.sleep(20 * (i + 1))
+            time.sleep(min(300, 20 * 2 ** i))
         except Exception as e:  # noqa: BLE001 - ağ/biçim hatası (429 dahil) yeniden denenir
             last = e
             print(f"  hata: {type(e).__name__}: {str(e)[:300]}", file=sys.stderr, flush=True)
-            time.sleep(20 * (i + 1))
+            time.sleep(min(300, 20 * 2 ** i))
     raise RuntimeError(f"model yanıt vermedi: {last}")
 
 
