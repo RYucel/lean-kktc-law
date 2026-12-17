@@ -13,6 +13,7 @@ Yalnızca Python standart kitaplığı.
 """
 from __future__ import annotations
 
+import hmac
 import http.client
 import io
 import json
@@ -29,10 +30,12 @@ UPSTREAM = ("127.0.0.1", int(os.environ.get("JL4_PORT", "8081")))
 DEPLOYMENT = os.environ.get("L4_DEPLOYMENT", "kktc-izin")
 RULES = Path(os.environ.get("L4_RULES", "/app/rules"))
 MAX_BODY = 64 * 1024
+# Doluysa yalnızca X-Edge-Key başlığında bu anahtarı taşıyan istekler (Cloudflare Worker) kabul edilir.
+EDGE_KEY = os.environ.get("EDGE_KEY", "")
 ALLOWED_POST = re.compile(
     rf"^/deployments/{re.escape(DEPLOYMENT)}/(functions/[^/]+/(evaluation|evaluation/batch|query-plan)|\.mcp)$"
 )
-HOP = {"connection", "keep-alive", "transfer-encoding", "te", "trailer", "upgrade", "proxy-authorization", "proxy-authenticate"}
+HOP = {"x-edge-key", "connection", "keep-alive", "transfer-encoding", "te", "trailer", "upgrade", "proxy-authorization", "proxy-authenticate"}
 
 
 def upstream(method: str, path: str, body: bytes | None = None, headers: dict | None = None, timeout: float = 60):
@@ -106,13 +109,25 @@ class Gate(BaseHTTPRequestHandler):
         if self.command != "HEAD":
             self.wfile.write(data)
 
+    def _edge_ok(self) -> bool:
+        if not EDGE_KEY:
+            return True
+        if hmac.compare_digest(self.headers.get("X-Edge-Key", "").encode(), EDGE_KEY.encode()):
+            return True
+        self._deny(403, "doğrudan erişim kapalı: sunucu yalnızca Cloudflare üzerinden yanıt verir")
+        return False
+
     def do_GET(self) -> None:
-        self._forward(None)
+        if self._edge_ok():
+            self._forward(None)
 
     def do_HEAD(self) -> None:
-        self._forward(None)
+        if self._edge_ok():
+            self._forward(None)
 
     def do_POST(self) -> None:
+        if not self._edge_ok():
+            return
         path = urlsplit(self.path).path
         if not ALLOWED_POST.match(path):
             return self._deny(403, "bu sunucu salt okunur: yalnızca değerlendirme ve MCP istekleri kabul edilir")

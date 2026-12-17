@@ -141,11 +141,21 @@ class Resolver:
         self.anayasa = "anayasa-kktc-anayasasi" if "anayasa-kktc-anayasasi" in ids else None
         self.anayasa_by_pre = {k: v for k, v in {"1960": "anayasa-1960-anayasasi", "cumhuriyet": "anayasa-1960-anayasasi",
                                                   "ktfd": "anayasa-ktfd-anayasasi", "devleti": "anayasa-ktfd-anayasasi"}.items() if v in ids}
+        # Yıl kipi: 1975 öncesi belgede çıplak "Anayasa" 1960 Kıbrıs Cumhuriyeti Anayasası
+        # (6/1961 "Temsilciler Meclisi … Anayasanın 168'inci maddesi"). 1975–1984 yasaları
+        # birleştirilmiş metinlerinde KKTC Anayasasının numaralarını kullanıyor (9/1976 m.143, 148, 151…).
+        self.year = {d.id: d.year for d in docs}
         self.stems = {k: _stems(k) for k in self.keys}
         # boşluksuz anahtar: "DIŞTİCARET (DÜZENLEME VE DENETİM)" ~ "Dış Ticaret (Düzenleme ve Denetim)"
         self.compact: dict[str, str] = {}
         for k in self.keys:
             self.compact.setdefault(k.replace(" ", "").translate(_ASCII), k)
+
+    def anayasa_for(self, self_id: str) -> str | None:
+        y = self.year.get(self_id)
+        if y and y < 1975:
+            return self.anayasa_by_pre.get("1960")
+        return self.anayasa
 
     def resolve(self, phrase: str) -> tuple[str | None, str]:
         """İfadenin sonundaki yasa adını belgeye bağla. (kimlik|None, ad)."""
@@ -219,8 +229,8 @@ def find_named_refs(site: str, text: str, resolver: Resolver, self_id: str) -> l
             pre = extract.fold((m.group("pre") or "").strip()).strip("’'")
             if pre in ("bu", "işbu", "esas"):
                 continue
-            target = resolver.anayasa_by_pre.get(pre, resolver.anayasa)
-            if target == self_id:
+            target = resolver.anayasa_by_pre.get(pre) or resolver.anayasa_for(self_id)
+            if target is None or target == self_id:
                 continue
             n, suf = int(m.group("num")), (m.group("suf") or "")
             out.append(NamedRef(site, target, "Anayasa", f"body:{n}{suf}", n, m.start(), m.end(), "anayasanin_N_maddesi"))
