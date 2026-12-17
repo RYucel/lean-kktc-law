@@ -217,3 +217,9 @@ class HarfliMaddeBasi(unittest.TestCase):
             self.assertTrue(extract._embedded_suffix(n, "A").search(text), text)
         for text, n in [("2.A.E 1071/18", 2), ("1 A.E. 652", 1), ("bu Yasanın 11A Maddesi", 11)]:
             self.assertFalse(extract._embedded_suffix(n, "A").search(text), text)
+
+
+class Bolme61A(unittest.TestCase):
+    def test_kenar_notu_araya_girer(self):
+        # 16/1976: "61.\n\n[2/2012]\nA.\n\n(1) 1 Şubat 2012 tarihinde"
+        self.assertTrue(extract._embedded_suffix(61, "A").search("Kurallar\n61.\n\n[2/2012]\nA.\n\n(1) 1 Şubat"))
