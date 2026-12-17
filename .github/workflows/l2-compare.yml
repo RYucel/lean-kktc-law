@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # main'de rules.json ve l2_compare.json results/'e yazılır
 
 env:
   # l4.yml ile aynı sabitlenmiş sürüm
@@ -40,6 +40,24 @@ jobs:
         run: lake build KKTCRules
       - name: Karşılaştır
         run: python tools/l2_compare.py --l4 l4 --out build/l2
+      - name: rules.json
+        run: lake env lean --run KKTCRules/Export.lean > build/l2/rules.json
+      - name: results/'e yaz (yalnız main)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          cp build/l2/rules.json results/rules.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open("build/l2/l2_compare.json"))
+          d["rows"] = d["rows"][:200]   # sayfa için yeterli; tamamı artefaktta
+          json.dump(d, open("results/l2_compare.json", "w"), ensure_ascii=False, indent=1)
+          PY
+          git config user.name kktc-lean-bot
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add results/rules.json results/l2_compare.json
+          if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
+          git commit -m "Layer 2: rules.json ve çift kodlama sonucu"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - uses: actions/upload-artifact@v6
         if: always()
         with:

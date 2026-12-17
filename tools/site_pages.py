@@ -312,12 +312,12 @@ pre { overflow:auto; border:1px solid var(--line); border-radius:8px; padding:12
 </head>
 <body>__NAV__<main>
 <h1>Kurallar katmanı: maddelerin ne söylediği</h1>
-<p class="mut">Pilot: Kamu Görevlileri Yasası (7/1979), izinler · <a href="__REPO__/blob/main/l4/kamu-gorevlileri-izin.l4">kaynak dosya</a> · <a href="__REPO__/actions/workflows/l4.yml">testler</a></p>
+<p class="mut">Pilot: Kamu Görevlileri Yasası (7/1979) izinler ve Anayasa m.90 · iki bağımsız kodlama: <a href="__REPO__/tree/main/KKTCRules">Lean (KKTCRules)</a> ve <a href="__REPO__/blob/main/l4/kamu-gorevlileri-izin.l4">L4</a> · <a href="__REPO__/actions/workflows/l2-compare.yml">karşılaştırma testi</a></p>
 <div class="note">Resmî değildir ve hukuki görüş değildir. Kurallar birleştirilmiş metnin (mevzuat.gov.ct.tr, 17.09.2026) fıkra fıkra kodlamasıdır; <b>hukukçu onayından geçmedi</b>. Yorum gerektiren yerlerde kural cevap vermez, gerekçesini söyler.</div>
 
 <div class="layers">
   <div class="layer"><span class="tag">Katman 1 · yapı</span><h3 class="ok">Tamam</h3><span id="l1" class="mut"></span></div>
-  <div class="layer"><span class="tag">Katman 2 · kurallar</span><h3 class="part">Pilot</h3><span class="mut">1 yasa, 3 madde (106, 108, 109), 8 kural; __NASSERT__ test L4 ile her derlemede çalışıyor</span></div>
+  <div class="layer"><span class="tag">Katman 2 · kurallar</span><h3 class="part">Pilot</h3><span class="mut" id="l2card">Kamu Görevlileri m.106, 108, 109 ve Anayasa m.90; Lean'de sınır teoremleriyle, L4'te __NASSERT__ testle</span></div>
   <div class="layer"><span class="tag">Katman 3 · yükümlülük ve zaman</span><h3 class="part">Pilot</h3><span class="mut">m.106(1) yükümlülük olarak yazıldı; bir yıl olay olay oynatılıp kimin ihlalde olduğu bulunuyor</span></div>
 </div>
 
@@ -335,6 +335,14 @@ pre { overflow:auto; border:1px solid var(--line); border-radius:8px; padding:12
 <tr><td><code>m.106(1) yükümlülükleri</code></td><td>106(1), (5), (8)</td><td>Kurumun düzenleme ve görevlinin yılda en az 15 gün kullanma yükümlülüğü; kim ihlalde</td><td>5 + 10 gün, kurum düzenlemiş → yerine geldi · yalnız 5 gün → görevli ihlalde · 20 gün, düzenleme yok → kurum ihlalde</td></tr>
 </tbody></table>
 
+<h2>Çift kodlama: Lean ve L4 aynı sonucu veriyor mu</h2>
+<p class="mut">Aynı maddeler iki ayrı dilde, birbirinden bağımsız yazıldı ve her değişiklikte ortak bir girdi ızgarasında karşılaştırılıyor. Ayrılan her nokta ya bir kodlama hatası ya da metnin iki türlü okunabildiği bir yer; açıklanmamış ayrılık testi düşürür.</p>
+<div id="cmp" class="mut">Karşılaştırma sonucu henüz yayımlanmadı.</div>
+
+<h2>Lean'de yazılan kurallar</h2>
+<p class="mut">Her kural resmî metinden kelimesi kelimesine alıntıya bağlı; alıntıların madde metninde geçtiği her derlemede denetleniyor. Metnin cevap vermediği durumlarda kural değer uydurmaz.</p>
+<div id="rules" class="mut">rules.json henüz yayımlanmadı.</div>
+
 <h2>Kodlarken bulunan boşluklar</h2>
 <p class="mut">Bir maddeyi çalıştırılabilir kurala çevirmek, metnin cevap vermediği durumları ortaya çıkarır. İkisi de hukukçu görüşü bekliyor.</p>
 <div class="gap"><b>1. Tam iki yıllık hizmet (m.106(2)–(3))</b><br>m.106(2) "iki yıldan az" ve "iki yıldan daha fazla" hizmeti olanın aylık izin kazancını yazıyor; tam iki yıl (24 ay) hizmeti olanı yazmıyor. m.106(3) ise aynı kişiyi "iki yıla kadar" grubuna koyuyor. Kural bu durumda değer uydurmuyor, gerekçesiyle reddediyor.</div>
@@ -348,6 +356,22 @@ pre { overflow:auto; border:1px solid var(--line); border-radius:8px; padding:12
 <pre>__L4SRC__</pre>
 </main>
 <script>
+const esc2 = x => String(x ?? "").replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+fetch("results/l2_compare.json").then(r => r.ok ? r.json() : null).then(c => {
+  if (!c) return;
+  const rows = Object.entries(c.by_rule).map(([k, v]) => `<tr><td>${esc2(k)}</td><td>${v.cases}</td><td>${v.diffs ? `<b>${v.diffs}</b>` : "0"}</td></tr>`).join("");
+  const known = (c.known || []).map(k => `<div class="gap"><b>${esc2(k.id)} · ${esc2(k.rule)}</b><br>Lean: ${esc2(k.lean)} · L4: ${esc2(k.l4)}<br>${esc2(k.why)}</div>`).join("");
+  document.getElementById("cmp").innerHTML = `<p>${c.cases} girdide ${c.cases - c.diffs} aynı sonuç, ${c.diffs} ayrılık; açıklanmamış ayrılık: ${c.unexplained}.</p>
+    <table><thead><tr><th>Kural</th><th>Girdi</th><th>Ayrılık</th></tr></thead><tbody>${rows}</tbody></table>${known}`;
+});
+fetch("results/rules.json").then(r => r.ok ? r.json() : null).then(d => {
+  if (!d) return;
+  document.getElementById("rules").innerHTML = d.rules.map(r => `<div class="gap"><b>${esc2(r.id)}</b> · ${esc2(r.summary)}
+    ${r.sources.map(s => `<div class="mut" style="margin-top:4px">${esc2(s.doc)} ${esc2(s.key.replace("body:", "m."))}${esc2(s.paragraph)}: «${esc2(s.quote)}»</div>`).join("")}
+    ${r.interpretation.length ? `<div style="margin-top:4px">Yorum: ${r.interpretation.map(esc2).join(" · ")}</div>` : ""}
+    ${r.refusals.length ? `<div style="margin-top:4px">Karar vermez: ${r.refusals.map(esc2).join(" · ")}</div>` : ""}</div>`).join("");
+  document.getElementById("l2card").textContent = `${d.rules.length} kural (Lean), Kamu Görevlileri m.106, 108, 109 ve Anayasa m.90; L4'te __NASSERT__ test`;
+});
 fetch("results/counts.json").then(r => r.json()).then(c => {
   const t = c.totals, n = x => Number(x).toLocaleString("tr-TR");
   document.getElementById("l1").textContent = `${n(t.documents)} belge, ${n(t.sections)} madde, ${n(t.internal_refs + t.cross_refs)} atıf Lean'de denetleniyor; ${n(t.faults)} bulgu`;
