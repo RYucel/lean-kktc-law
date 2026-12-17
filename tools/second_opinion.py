@@ -143,6 +143,27 @@ def prompt(q: dict, ev: dict, catalog: dict[str, str] | None = None) -> str:
                      "Listede olup madde başı aramada bulunamayan madde genellikle bölme ya da metin çıkarma hatasıdır; "
                      "numarası listedeki en büyük numaradan büyük olan madde resmî metinde büyük olasılıkla yoktur (gerçek hata). "
                      "Liste otomatik çıkarıldı; harfli maddeler ('5.A.' gibi) atlanmış olabilir.")
+    nb = ev.get("neighbors") or {}
+    if nb:
+        want = (q.get("target") or "").split("#")[-1].replace("body:", "")
+        num = int(re.match(r"\d+", want).group())
+        heads = lambda xs: " | ".join(f"«{h}»" for h in xs) or "bulunamadı"
+        if "suffix_hits" in nb:
+            sh = nb["suffix_hits"]
+            parts.append("\n".join([
+                f"Harfli hedef ({want}) için hedef belgenin resmî metninde tam metin araması:",
+                f"- {num}. madde başı adayları: {heads(nb.get('n', []))}",
+                f"- {num + 1}. madde başı adayları: {heads(nb.get('n_next', []))}",
+                f"- «{num} {want[len(str(num)):]}» / «{want}» biçiminin geçtiği yerler ({len(sh)}): " + (" | ".join(f"«{h}»" for h in sh) or "hiç geçmiyor"),
+                "N ve N+1 madde başları bulunmuş ve harfli biçim metinde hiç geçmiyorsa madde resmî metinde büyük olasılıkla "
+                "yoktur (gerçek hata); harfli biçim madde başı olarak geçiyorsa madde vardır ve araç bölememiştir."]))
+        else:
+            parts.append("\n".join([
+                f"Hedef maddenin ({want}) komşuları, resmî metinde tam metin araması:",
+                f"- {num - 1}. madde başı adayları: {heads(nb.get('prev', []))}",
+                f"- {num + 1}. madde başı adayları: {heads(nb.get('n_next', []))}",
+                "Komşular bulunup aranan madde bulunamıyorsa ve komşuların arasında başka madde yoksa madde büyük olasılıkla "
+                "yoktur; komşular da bulunamıyorsa belge maddelere ayrılamıyor (bölme/çıkarma sorunu ya da belirsiz)."]))
     if q["code"] == "parent_missing":
         parts.append(f"Resmî belgenin başı: «{ev.get('head', '')}»")
         if catalog:

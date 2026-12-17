@@ -221,6 +221,24 @@ def heading_hits(text: str, article: str, limit: int = 6) -> list[str]:
     return out
 
 
+def neighbors(text: str, article: str) -> dict:
+    """Hedef maddenin komşuları, tam metin aramasıyla: harfli hedefte ('body:27A') N ve N+1 madde
+    başları ile 'N A' / 'NA' / 'N.A' geçen her yer; harfsiz hedefte N-1 ve N+1 madde başları.
+    Kendiliğinden çıkarılan madde listesi harfli maddeleri atlayabildiği ve tablolu metinde
+    okunamadığı için ikinci model bu sorunun yanıtını metinden görsün."""
+    m = re.match(r"body:(\d+)([A-Za-z]?)$", article or "")
+    if not m:
+        return {}
+    n, suf = int(m.group(1)), m.group(2).upper()
+    t = norm(text)
+    if not suf:
+        return {"prev": heading_hits(text, f"body:{n - 1}", 2) if n > 1 else [],
+                "n_next": heading_hits(text, f"body:{n + 1}", 2)}
+    loose = re.compile(rf"(?<![\d/]){n}[ \t]*[.]?[ \t]*{suf}(?![a-zçğıöşü\w])")
+    return {"n": heading_hits(text, f"body:{n}", 2), "n_next": heading_hits(text, f"body:{n + 1}", 2),
+            "suffix_hits": [t[max(0, h.start() - 100): h.end() + 160] for h in loose.finditer(t)][:6]}
+
+
 _TOC = re.compile(r"(?:^|\s)(?:Madde|MADDE)\s*:?\s*(\d{1,3})\s*([A-Z])?\s*[.:\-]?(?=\s)")
 
 
@@ -286,6 +304,7 @@ def main() -> None:
                         target_text = ""
                 rec["heading_hits"] = heading_hits(target_text, article)
                 rec["outline"] = outline(target_text)
+                rec["neighbors"] = neighbors(target_text, article)
             except Exception as e:  # noqa: BLE001 - bir belge düşerse diğerleri sürer
                 rec["error"] = str(e)[:300]
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
