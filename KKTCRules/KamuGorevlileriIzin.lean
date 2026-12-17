@@ -74,7 +74,7 @@ def kg106_7 : Rule :=
   { id := "KG-106-7"
     summary := "Muvazzaf tekaüdiyeli kadroya atananlar, atandıkları yıl, önceki hizmetten kalan izinle o yıl biriktirdiklerini (3)'teki yıllık sınırlara bakılmadan toplam 84 güne kadar biriktirip aktarabilir."
     sources := [
-      src "yasa-7-1979" "body:106" "(7)" "atandıktan sonra bu madde kuralları çerçevesinde kullanabilirler",
+      src "yasa-7-1979" "body:106" "(7)" "kazandıkları izin bakiyelerini, atandıktan sonra bu madde",
       src "yasa-7-1979" "body:106" "(7)" "(3)’üncü fıkradaki kurallara bakılmaksızın muvazzaf tekaüdiyeli kadroya atanmadan önce kazandıkları izinleri ile kadroya atandıktan sonra yıl içinde biriktirdikleri izinlerini, toplam 84 günü aşmamak koşuluyla, biriktirebilirler ve bir sonraki yıla aktarabilirler" ]
     interpretation := [
       "\"Yıl içinde\" atanılan takvim yılı olarak okundu: istisna yalnız atanma yılının sonundaki aktarıma uygulanır; sonraki yıllarda (3) geçerlidir.",
