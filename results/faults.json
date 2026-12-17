@@ -1101,9 +1101,17 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-10",
     "note": "Resmî metin (pdftotext/soffice): 'bu Yasanın 62’nci maddesi kuralına göre hesaplanır'; yasa birkaç maddelik, 62. madde yok. Büyük olasılıkla 16/1976 sayılı Yasanın 62. maddesi kastediliyor; yazım hatası mı, esas yasaya eklenecek metin mi, hukukçu görüşü gerekli."
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "«bu Yasaya tabi sigortalı» ve «bu Yasanın 62'nci maddesi» ifadeleri, değişiklik metnine aktarılan esas yasa hükmünün kendi iç atfıdır; 48/2009 sayılı yasanın 62. maddesine gönderme değildir. Araç “bu Yasa”yı yanlış belgeye yöneltmiştir."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "70b5bcdbe033",
@@ -1272,9 +1280,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-11",
     "note": "Sunulan resmî metin alıntıları ve hedef madde başı adayları arasında 15. madde başlığının bulunup bulunmadığı kesin olarak doğrulanamamaktadır; alıntılar karar vermek için yetersizdir."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî bağlamda atıf aynen «Bu Yasanın 15. maddesi uyarınca» biçimindedir. Madde-başı adaylarında 15. madde bulunmuyor; diğer “15” geçişi yalnızca «Barem 15» ifadesidir. Okunabilir metinde atıf çözülemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "3368b906bf91",
@@ -1488,9 +1504,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-11",
     "note": "Alıntıda 16'ncı madde metni («(c) Bu Yasanın 14'üncü maddesi kurallarından herhangi birine;») yer almakta ancak resmî belgede 14'üncü maddenin bulunup bulunmadığını doğrulamak için sunulan alıntılar yeterli değildir."
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Alıntı bir tüzük hükmüdür: «16. (a) Bu Tüzüğün 5'inci maddesi…». Aynı hükümdeki «Bu Yasanın 14'üncü maddesi» ifadesi tüzüğün kendi maddesine değil, dayanak yasaya atıftır; araç dış atfı iç atıf sanmıştır."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "f34c3a45e613",
@@ -1836,9 +1860,17 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-11",
     "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
+   },
+   {
+    "verdict": "cikarici_hatasi",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Dayanak başlıkta açıkça «Motorlu Araçlar (Üçüncü Şahıs Sigortası) Yasası … Madde 4(1) (c) Altında Tüzük» diye belirtilmiştir. Katalogda yok denen 1/2007 bu dayanak değildir; araç eşleştirmesi hatalıdır."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "cikarici_hatasi"
  },
  {
   "id": "b2b5d769b0f3",
@@ -2344,6 +2376,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Alıntıda «bu Tüzüğün 6'ncı maddesinde» ifadesiyle yapılan bir iç atıf yer almaktadır; ancak sunulan metin parçaları 6. maddenin belgede var olup olmadığını doğrulamak için yeterli değildir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Atıf resmî alıntıda «bu Tüzüğün 6'ncı maddesinde belirtilen hususlara» biçiminde görülüyor. Ancak alıntılarda 6. maddenin başı veya metni yok; maddenin gerçekten bulunmadığı ile aracın maddeyi ayıramadığı ayırt edilemiyor."
    }
   ],
   "verdict": "belirsiz"
@@ -2908,6 +2948,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Kaynak metinde «Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesinin» atfı net bir şekilde yer almaktadır; ancak hedef belgeye (yasa-2-1980) ait metin alıntıları verilmediği için 27A maddesinin gerçekte bulunup bulunmadığı veya bir bölme hatası olup olmadığı doğrulanamamaktadır."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî metinde atıf açık: «Sivil Savunma Teşkilatı Personel Yasası'nın 27A maddesi». Ancak hedef yasadan 27A'yı gösteren bir madde başı veya metin alıntısı verilmemiş; otomatik aramanın bulamaması gerçek yokluğu kanıtlamaz."
    }
   ],
   "verdict": "belirsiz"
@@ -3019,6 +3067,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Metinde «bu Tüzüğün 10 'uncu maddesinde» ifadesiyle atıf yapılmıştır. Ancak verilen alıntı yalnızca 2. ve 3. maddeleri kapsadığı için 10. maddenin belgenin devamında yer alıp almadığı sunulan kesitlerden tespit edilememektedir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Atıf açık: «bu Tüzüğün 10 'uncu maddesinde». Ancak alıntılarda 10. madde başı veya içeriği yer almıyor; otomatik aramanın aday bulamaması, maddenin resmî metinde gerçekten yok olduğunu kanıtlamaz."
    }
   ],
   "verdict": "belirsiz"
@@ -3221,6 +3277,14 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-15",
     "note": "Hedef 51/1984 Polis Örgütü Yasası resmî .doc metninde «38/2011 14/2012 67 A (1) Polis Örgütüne, 8'inci derece ‹Polis Çavuşu› yetiştirilmek üzere…» var: noktasız harfli madde başı bölünmemiş (58870b4a4967 ile aynı madde)."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Hedef yasanın resmî alıntısında madde açıkça görülüyor: «67 A (1) Polis Örgütüne...». 67A maddesi mevcut; araç madde başını ayıramadığı için atfı çözümleyememiştir."
    }
   ],
   "verdict": "bolme_hatasi"
@@ -3581,6 +3645,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Hedef belge olan 27/2000 sayılı Yasa metninden alıntı sunulmadığı için 32A maddesinin resmî metinde bulunup bulunmadığı doğrulanamamaktadır. «Su 52/2020 Ürünleri Yasası'nın 32A maddesinin» atfına ilişkin sunulan alıntılar karar vermek için yetersizdir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Atıf «Su Ürünleri Yasası'nın 32A maddesinin (6)'ncı fıkrasında» biçiminde açık; ancak hedef metinden 32A'nın varlığını veya yokluğunu kanıtlayan resmî alıntı yok. Otomatik listede harfli maddeler atlanabileceğinden karar verilemez."
    }
   ],
   "verdict": "gercek_hata"
@@ -3917,6 +3989,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-13",
     "note": "Sunulan alıntı yalnızca tanım metnini («...bu Tüzüğün 25'inci maddesi ile oluşturulan Encümeni anlatır...») içermekte olup belgenin genelinde 25. maddenin bulunup bulunmadığını doğrulamak için alıntılar yetersizdir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "«bu Tüzüğün 25'inci maddesi ile oluşturulan Encümeni» atfı resmî alıntıda var; ancak 25. maddenin yokluğunu veya son madde numarasını gösteren alıntı yok. Otomatik aramanın başlık bulamaması tek başına gerçek hata olduğunu kanıtlamaz."
    }
   ],
   "verdict": "belirsiz"
@@ -3961,6 +4041,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Sunulan alıntılarda Tüzüğün toplam madde sayısı veya 30'uncu maddenin bulunup bulunmadığı doğrulanamadığından verilen metin parçaları karar vermek için yetersizdir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Alıntı yalnızca «Bu Tüzüğün 30'uncu maddesinin 2(B) fıkrasına» atfını doğruluyor. Belgenin son maddesi veya 30. maddenin madde başı gösterilmediğinden, maddenin gerçekten yok olduğu ya da aracın bölme hatası yaptığı belirlenemiyor."
    }
   ],
   "verdict": "belirsiz"
@@ -4169,6 +4257,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Atıf yapılan «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3.A maddesinin» ifadesine karşılık hedef belgeden (yasa-fasil-307) bir metin alıntısı verilmediği için 3A maddesinin mevcudiyeti doğrulanamamaktadır. Alıntılar karar vermek için yetersizdir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Atıf resmî metinde açık: «Yasası'nın 3.A maddesinin verdiği yetkiyi». Ancak hedef yasadan 3A’yı gösteren veya yokluğunu kanıtlayan alıntı yok; otomatik listenin harfli maddeleri atlayabileceği belirtilmiş."
    }
   ],
   "verdict": "gercek_hata"
@@ -4213,6 +4309,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-13",
     "note": "Alıntıda 50. maddede «bu Tüzüğün 49'uncu maddesinde belirtilen» atfı görülmekle birlikte, sunulan metin parçalarında 49. maddenin resmî metinde var olup olmadığını veya bölme hatasından mı kaynaklandığını teyit edecek yeterli veri bulunmamaktadır."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Alıntı, atfı ve 50. maddeden önceki kayıt formu içeriğini gösteriyor: «Kayıt Formunu doldurmalarını sağlar». Ancak 49. madde başı veya numarası görünmüyor; hedef maddenin var olup bölünemediği, yoksa gerçekten bulunmadığı bu alıntıyla belirlenemez."
    }
   ],
   "verdict": "belirsiz"
@@ -4249,6 +4353,14 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-10",
     "note": "Resmî taranmış PDF, Tesseract OCR: 49. madde başlığı OCR metninde bulunamadı; okuma kaybı olabilir, sayfa görüntüsüyle bakılmalı."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Atıf resmî alıntıda açık: «bu Tüzüğün 49'uncu maddesi uyarınca». Ancak 49. maddenin bulunup bulunmadığını gösteren madde başı veya dizin alıntısı yok; otomatik aramanın sonuçsuz kalması tek başına gerçek hatayı kanıtlamaz."
    }
   ],
   "verdict": "belirsiz"
@@ -4417,9 +4529,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Tüzük metninde «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin verdiği yetkiyi kullanarak» ifadesiyle atıf mevcuttur. Ancak hedef belgeye (yasa-fasil-307) ait metin alıntısı sunulmadığı için 3A maddesinin varlığı doğrulanamamakta ve kesin karar verilememektedir."
+   },
+   {
+    "verdict": "bolme_hatasi",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî başlıktaki «(3A Maddesi Tahtında Tüzük)» ifadesi ve «3A maddesinin verdiği yetkiyi» cümlesi 3A dayanağını açıkça gösterir. Otomatik dizin yalnız sayısal maddeleri listelemiştir; harfli 3A’nın bulunamaması bölme/çıkarma sorunudur."
    }
   ],
-  "verdict": "gercek_hata"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "dd9e1c98375d",
@@ -4685,6 +4805,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Hedef belge olan Fasıl 307'ye ait resmî metin alıntıları sunulmadığı için 3A maddesinin hedef belgede bulunup bulunmadığı veya bir bölme hatası olup olmadığı doğrulanamamaktadır."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî alıntıdaki «GA Maddesi Tahtında Tüzük» ifadesi OCR’lıdır; hedef yasadan 3A’nın madde başı veya metni verilmemiştir. Otomatik listede harfli maddeler atlanabileceğinden 3A’nın gerçekten yok olduğu kanıtlanamaz."
    }
   ],
   "verdict": "gercek_hata"
@@ -4883,6 +5011,14 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-15",
     "note": "Resmî 7/1979 Kamu Görevlileri Yasası metninin içindekiler listesi 145 başlık, en büyük numara 138; 195. madde yok. Tüzük (2019) «Kamu Görevlileri Yasası'nın 195'inci maddesi tahtında yapılan Vardiya, Rotasyon … Tüzüğü» diyor. Yasa 2023–2025 değişiklikleriyle yeniden düzenlenmiş görünüyor: eskimiş atıf."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî alıntıda atıf açıkça «Kamu Görevlileri Yasası'nın 195'inci maddesi tahtında» şeklindedir. Hedef yasanın madde dizininde 195 bulunmuyor ve en büyük madde numarası 138; dolayısıyla atıf resmî metinde çözülemiyor."
    }
   ],
   "verdict": "gercek_hata"
@@ -5099,6 +5235,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Hedef yasa olan Fasıl 307'ye ilişkin metin alıntısı sunulmadığı için 3A maddesinin varlığı veya bölme hatası olup olmadığı doğrulanamamaktadır. «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin» atfı için sunulan alıntılar karar vermeye yetersizdir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Tüzükteki «Yasası'nın 3A maddesinin verdiği yetkiyi» ifadesi atfı doğruluyor; ancak hedef yasadan 3A’nın varlığını veya yokluğunu gösteren alıntı yok. Harfli maddeler otomatik dizinden atlanabileceğinden kesin karar verilemez."
    }
   ],
   "verdict": "gercek_hata"
@@ -5151,6 +5295,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Hedef belge olan Fasıl 114'ten (yasa-fasil-114) 40A maddesinin varlığına veya yokluğuna ilişkin hiçbir alıntı sunulmadığı için alıntılar karar vermek için yetersizdir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Atıf resmî metinde açık: «Kooperatif Şirketler Yasası'nın 40A maddesi uyarınca». Ancak hedef yasadan 40A'yı gösteren veya yokluğunu kesinleştiren alıntı yok; otomatik listenin harfli maddeleri atlayabileceği belirtiliyor."
    }
   ],
   "verdict": "gercek_hata"
@@ -5458,6 +5610,14 @@
     "model": "claude-opus-5-5",
     "date": "2026-12-10",
     "note": "Resmî metin (pdftotext/soffice): ilk sayfalar içindekiler; dayanak yasa girişte görünmüyor, tam metinde aranmalı."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Alıntılar yalnızca «…SAĞLIK YETENEĞİ TÜZÜĞÜ İÇİNDEKİLER…» başlığını ve dizini gösteriyor. Dayanak yasa bu kısımda görünmüyor; ancak metnin sonraki bölümlerinde belirtilip belirtilmediği verilen alıntılardan anlaşılamıyor."
    }
   ],
   "verdict": "belirsiz"
