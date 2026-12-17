@@ -206,14 +206,28 @@ def recover_suffixes(entries: list[list]) -> list[list]:
     return out
 
 
+# Ayraç + CETVEL/EK başlığı ve hemen ardından bir tüzüğün kısa ismi
+ANNEXED_REG = re.compile(r"-{5,}\s*(?:CETVEL|EK)\b[^\n]{0,80}?(?:\s+\S+){0,8}?\s+1\.\s*Bu\s+Tüzük\b")
+
+
 def build_sections(chunks: list[tuple[str, str | None, str]]) -> Parsed:
     """chunks: (kind, ref, text) sırasıyla. Parçalı maddeler birleştirilir."""
     out = Parsed()
     entries: list[list] = []          # [key, number, [metin parçaları]]
     other: dict[str, list[str]] = {}
-    for kind, ref, text in chunks:
+    in_annex = False
+    for i, (kind, ref, text) in enumerate(chunks):
         if kind == "title":
             continue
+        if in_annex:
+            other.setdefault(SITE_ANNEX, []).append(text)
+            continue
+        probe = text + "\n" + (chunks[i + 1][2][:300] if i + 1 < len(chunks) else "")
+        if kind == "article" and (m := ANNEXED_REG.search(probe)) and m.start() < len(text):
+            # Yasaya eklenmiş tüzük ("------ CETVEL … 1. Bu Tüzük, …"): ardındaki "maddeler" tüzüğündür
+            in_annex = True
+            other.setdefault(SITE_ANNEX, []).append(text[m.start():])
+            text = text[:m.start()]
         ak = article_key(ref or "") if kind == "article" else None
         if ak:
             key, num, part, _parts = ak

@@ -165,3 +165,44 @@ class TestExtract(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class KimiCikariciHatalari(unittest.TestCase):
+    """queue-2026-12-17-kimi2: ikinci modelin 'cikarici_hatasi' dediği üç durum."""
+
+    def test_yasaya_ekli_tuzuk_ek_sayilir(self):
+        # yasa-fasil-184: "------ CETVEL … 1. Bu Tüzük, …" sonrası maddeler yasanın değil tüzüğün
+        p = extract.build_sections([
+            ("article", "Madde 4", "4. Bu Yasa uyarınca kayıt yapılır."),
+            ("article", "Madde 5 (1/2)", "5. Bakanlar Kurulu Tüzük yapabilir.\n------------\nCETVEL (5’inci madde)"),
+            ("article", "Madde 5 (2/2)", "1953 Ek II 1. Bu Tüzük, 1952 Liman İşçileri Tüzüğü olarak isimlendirilir."),
+            ("article", "Madde 16", "16. Bu Yasanın 14’üncü maddesi kurallarından herhangi birine")])
+        self.assertEqual([s.key for s in p.sections], ["body:4", "body:5"])
+        self.assertIn("Bu Tüzük", p.site_texts["ek"])
+        self.assertNotIn("CETVEL", p.site_texts["body:5"])
+
+    def test_aktarilan_metin_esas_yasaya(self):
+        # yasa-48-2009 m.4: "X Yasasının 64'üncü maddesi … aşağıdaki şekilde yeniden düzenlenir: “64. … bu Yasanın 62'nci maddesi”"
+        txt = ("Kıbrıs Türk Sosyal Sigortalar Yasasının 64’üncü maddesinde düzenlenen aylığın sürekliliği aşağıdaki "
+               "şekilde yeniden düzenlenir: “64. … bu Yasanın 62’nci maddesi kuralına göre hesaplanır”")
+
+        class R:
+            def resolve(self, phrase):
+                return ("yasa-16-1976", "Sosyal Sigortalar") if "Sosyal Sigortalar" in phrase else (None, "")
+
+        import names
+        orig = names.find_named_refs
+        try:
+            names.find_named_refs = lambda site, t, r, sid: [type("N", (), {"target_doc": "yasa-16-1976"})()] \
+                if "Sosyal Sigortalar Yasasının" in t else []
+            self.assertEqual(generate.transposed_target(txt, txt.index("bu Yasanın 62"), R(), "yasa-48-2009"), "yasa-16-1976")
+            self.assertIsNone(generate.transposed_target("bu Yasanın 62’nci maddesi", 0, R(), "yasa-48-2009"))
+        finally:
+            names.find_named_refs = orig
+
+    def test_yetki_cumlesi(self):
+        t = ("Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 754Motorlu Araçlar (Üçüncü Şahıs Sigortası) Yasası’nın "
+             "4 (1) (c) maddesinin kendisine verdiği yetkiyi kullanarak aşağıdaki Tüzüğü yapar.")
+        m = generate._YETKI.search(t)
+        self.assertIsNotNone(m)
+        self.assertTrue(m.group("phrase").endswith("Sigortası)"))

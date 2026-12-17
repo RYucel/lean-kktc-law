@@ -167,6 +167,62 @@ def is_amendment(title: str) -> bool:
     return bool(_AMEND_TITLE.search(extract.fold(title)))
 
 
+# "X Yasasının 64'üncü maddesinde düzenlenen … aşağıdaki şekilde yeniden düzenlenir: “64. Bu Yasaya
+# göre …”": aktarılan metindeki "bu Yasa" X'tir (48/2009 m.4 -> 16/1976 m.62).
+_TRANSPOSE = re.compile(r"aşağıdaki\s+(?:şekilde|biçimde)\s+(?:yeniden\s+düzenlenir|değiştirilir|eklenir|konulur)")
+# Dayanak yasa metinden: "X Yasası'nın 4 (1) (c) maddesinin kendisine verdiği yetkiyi kullanarak"
+_YETKI = re.compile(r"(?P<phrase>[^\n.;:]{3,200}?)\s+(?:Yasa|YASA|Kanun|KANUN)(?:s[ıi]|S[Iİ]|u|U)?\s*['’`´]?\s*(?:n[ıiu]n|N[IİU]N)\s+"
+                    r"\d{1,3}\s*[A-Z]?[^.]{0,60}?madde\w*\s+(?:\w+\s+){0,3}?verdiği\s+yetki")
+
+
+def transposed_target(txt: str, pos: int, resolver, self_id: str) -> str | None:
+    """`pos`taki iç atıf, başka bir yasaya aktarılan metnin içindeyse o yasanın kimliği."""
+    last = None
+    for m in _TRANSPOSE.finditer(txt, 0, pos):
+        last = m
+    if last is None:
+        return None
+    lo = max(0, last.start() - 400)
+    hits = [nr for nr in names.find_named_refs("x", txt[lo:last.start()], resolver, self_id)
+            if nr.target_doc and nr.target_doc != self_id]
+    return hits[-1].target_doc if hits else None
+
+
+_SAYILI = re.compile(r"\b(\d{1,3})\s*/\s*(\d{4})\s+[Ss]ayılı")
+_SHORT_REG = re.compile(r"Bu\s+Tüzük,?\s+(.{5,200}?)\s+olarak\s+(?:isimlendirilir|anılır)", re.S)
+
+
+def _words(t: str) -> set[str]:
+    return {w for w in re.findall(r"\w{4,}", extract.fold(t)) if not w.isdigit()} - {"tüzüğü", "tüzük", "değişiklik"}
+
+
+def infer_parent(d: Doc, resolver, numbers: dict[str, str], years: dict[str, int | None]) -> str | None:
+    """API dayanak vermediyse metindeki "X Yasası'nın N maddesinin verdiği yetki" ifadesinden.
+    Kabul koşulları: her eşleşme aynı yasaya çözülür (çözülemeyen eşleşme varsa belge birden çok
+    metin içeriyor olabilir: vazgeç); yasa tüzükten yeni değildir; yetki cümlesinin ardındaki kısa
+    isim varsa belgenin başlığıyla örtüşür (Resmî Gazete sayısının tamamı tek belgeye girmişse
+    başka bir tüzüğün dayanağı alınmasın)."""
+    text = "\n".join(d.parsed.site_texts.values())[:20000] if d.parsed else ""
+    found: set[str | None] = set()
+    for m in _YETKI.finditer(text):
+        ph = re.sub(r"\d+(?=[A-ZÇĞİÖŞÜ][a-zçğıöşü])", " ", m.group("phrase"))  # "754Motorlu": sayfa numarası
+        num = list(_SAYILI.finditer(ph))
+        target = numbers.get(f"{int(num[-1].group(1))}/{num[-1].group(2)}") if num \
+            else resolver.resolve(ph + " Yasası")[0]
+        sm = _SHORT_REG.search(text, m.end(), m.end() + 800)
+        if sm:
+            tw, sw = _words(d.title), _words(sm.group(1))
+            if tw and len(tw & sw) < 0.5 * len(tw):
+                continue  # başka bir tüzüğün yetki cümlesi
+        found.add(target if target != d.id else None)
+    if len(found) != 1:
+        return None
+    pl = found.pop()
+    if pl and d.year and years.get(pl) and years[pl] > d.year:
+        return None
+    return pl
+
+
 def doc_head(d: Doc, n: int = 4000) -> str:
     texts = list(d.parsed.site_texts.values()) if d.parsed else []
     return "\n".join(texts)[:n]
@@ -362,6 +418,14 @@ def run(args: argparse.Namespace) -> dict:
                 sec.status, sec.status_source = fix, "fixes"
         d.parsed = p
     by_id = {d.id: d for d in scope}
+    parent_inferred: list[dict] = []  # API'nin vermediği, metinden çıkarılan dayanaklar
+    titles = {x.id: x.title for x in all_docs}
+    for d in scope:
+        if d.type == "tuzuk" and not d.parent_law:
+            pl = infer_parent(d, resolver, numbers, {x.id: x.year for x in all_docs})
+            if pl and doc_type.get(pl) == "yasa":
+                d.parent_law = pl
+                parent_inferred.append({"doc": d.id, "title": d.title, "parent": pl, "parent_title": titles.get(pl, "")})
     for d in scope:  # başlığında işaret olmayan değişiklik metinleri: esas metin belirsiz
         if d.id not in bases and _AMEND_TEXT.search(doc_head(d)):
             bases[d.id] = None
@@ -417,6 +481,12 @@ def run(args: argparse.Namespace) -> dict:
                                       "reason": "değişiklik metni: esas metin belirlenemedi",
                                       "name": meta["name"], "snippet": meta["snippet"]})
                 continue
+            if r.kind == "internal" and said == own_kind(d.type) == "yasa":
+                tt = transposed_target(p.site_texts.get(r.site, ""), r.start, resolver, d.id)
+                if tt:
+                    add_cross(d, r.site, tt, r.target, {"name": "aktarılan metin", "pattern": "aktarilan_metin",
+                              "snippet": extract.snippet(p.site_texts.get(r.site, ""), r.start, r.end)})
+                    continue
             if r.kind == "internal" and said != own_kind(d.type):
                 # "bu Anayasanın 152. maddesi" bir yasada (Anayasa değişikliği), "bu Yasanın 4'üncü
                 # maddesi" bir tüzükte (dayanak yasası): atıf belgenin kendisine değil.
@@ -526,6 +596,7 @@ def run(args: argparse.Namespace) -> dict:
     counts["totals"]["cross_unchecked"] = len(unchecked)
     counts["totals"]["unresolved_names"] = sum(unresolved.values())
     counts["totals"]["bare_refs_unresolved"] = sum(bare_unresolved.values())
+    counts["totals"]["parent_inferred"] = len(parent_inferred)
     source = {
         "input_sha256": input_sha,
         "input_file": input_path.name,
@@ -537,6 +608,7 @@ def run(args: argparse.Namespace) -> dict:
         "shards": len(shard_list),
     }
     dump(results / "faults.json", faults)
+    dump(results / "parent_inferred.json", parent_inferred)
     dump(results / "counts.json", counts)
     dump(results / "source.json", source)
     dump(results / "extras.json", extras)
