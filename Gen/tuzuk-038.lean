@@ -710,13 +710,13 @@ def d_tuzuk_86_1973 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "yasa-26-1977", Sec.s_yasa_26_1977, "body:2", 1), ("body:3", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:5", 6), ("body:3", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:188", 164)] }
+    crossRefs := [("body:3", "yasa-26-1977", Sec.s_yasa_26_1977, "body:2", 1), ("body:3", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:5", 6), ("body:3", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:188", 186)] }
 
 theorem d_tuzuk_86_1973_internal_faults : internalFaults d_tuzuk_86_1973 = [] := by decide
 theorem d_tuzuk_86_1973_external_faults : externalFaults docIndex d_tuzuk_86_1973 = [] := by decide
 theorem d_tuzuk_86_1973_numbering : orderFaults d_tuzuk_86_1973 = [] := by decide
 theorem d_tuzuk_86_1973_repealed_refs : repealedRefs d_tuzuk_86_1973 = [] := by decide
-theorem d_tuzuk_86_1973_cross_faults : crossFaults d_tuzuk_86_1973 = [("body:3", "anayasa-kktc-anayasasi", "body:188")] := by decide
+theorem d_tuzuk_86_1973_cross_faults : crossFaults d_tuzuk_86_1973 = [] := by decide
 theorem d_tuzuk_86_1973_cross_repealed : crossRepealed d_tuzuk_86_1973 = [] := by decide
 
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması Tüzüğü -/

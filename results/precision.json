@@ -1,20 +1,20 @@
 {
  "cross_missing": {
-  "faults": 23,
-  "judged": 22,
+  "faults": 21,
+  "judged": 21,
   "verdicts": {
    "anlasmazlik": 3,
    "bolme_hatasi": 7,
-   "cikarici_hatasi": 2,
+   "cikarici_hatasi": 1,
    "gercek_hata": 10
   },
-  "precision_low": 0.455,
-  "precision_high": 0.455,
-  "precision": 0.526,
+  "precision_low": 0.476,
+  "precision_high": 0.476,
+  "precision": 0.556,
   "cross_model": {
-   "both": 13,
-   "agree": 10,
-   "agreement": 0.769
+   "both": 12,
+   "agree": 9,
+   "agreement": 0.75
   },
   "causes": {
    "bolme_hatasi": {
@@ -66,23 +66,23 @@
   }
  },
  "internal_missing": {
-  "faults": 35,
-  "judged": 35,
+  "faults": 33,
+  "judged": 33,
   "verdicts": {
-   "anlasmazlik": 4,
+   "anlasmazlik": 2,
    "belirsiz": 6,
    "bolme_hatasi": 17,
    "cikarici_hatasi": 1,
    "gercek_hata": 6,
    "ocr_hatasi": 1
   },
-  "precision_low": 0.171,
-  "precision_high": 0.343,
+  "precision_low": 0.182,
+  "precision_high": 0.364,
   "precision": null,
   "cross_model": {
-   "both": 20,
+   "both": 18,
    "agree": 16,
-   "agreement": 0.8
+   "agreement": 0.889
   },
   "causes": {
    "bolme_hatasi": {

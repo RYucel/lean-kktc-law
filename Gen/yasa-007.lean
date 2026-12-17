@@ -940,7 +940,7 @@ def d_yasa_34_1970 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
+    crossRefs := [("baslangic", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:52", 51)] }
 
 theorem d_yasa_34_1970_internal_faults : internalFaults d_yasa_34_1970 = [] := by decide
 theorem d_yasa_34_1970_external_faults : externalFaults docIndex d_yasa_34_1970 = [] := by decide

@@ -754,7 +754,7 @@ def d_yasa_45_1963 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:31", "yasa-fasil-113", Sec.s_yasa_fasil_113, "body:90", 89), ("body:84", "yasa-46-1963", Sec.s_yasa_46_1963, "body:2", 1), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
+    crossRefs := [("body:31", "yasa-fasil-113", Sec.s_yasa_fasil_113, "body:90", 89), ("body:84", "yasa-46-1963", Sec.s_yasa_46_1963, "body:2", 1), ("baslangic", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:52", 51)] }
 
 theorem d_yasa_45_1963_internal_faults : internalFaults d_yasa_45_1963 = [] := by decide
 theorem d_yasa_45_1963_external_faults : externalFaults docIndex d_yasa_45_1963 = [] := by decide
@@ -938,7 +938,7 @@ def d_yasa_46_1963 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
+    crossRefs := [("baslangic", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:52", 51)] }
 
 theorem d_yasa_46_1963_internal_faults : internalFaults d_yasa_46_1963 = [] := by decide
 theorem d_yasa_46_1963_external_faults : externalFaults docIndex d_yasa_46_1963 = [] := by decide
@@ -1108,7 +1108,7 @@ def d_yasa_47_1963 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
+    crossRefs := [("baslangic", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:52", 51)] }
 
 theorem d_yasa_47_1963_internal_faults : internalFaults d_yasa_47_1963 = [] := by decide
 theorem d_yasa_47_1963_external_faults : externalFaults docIndex d_yasa_47_1963 = [] := by decide

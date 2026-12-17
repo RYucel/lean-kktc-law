@@ -482,102 +482,6 @@
   "verdict": "gercek_hata"
  },
  {
-  "id": "334a049de57b",
-  "code": "internal_missing",
-  "doc": "yasa-16-1976",
-  "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "type": "yasa",
-  "site": "body:62A",
-  "target": "body:61A",
-  "article": "Madde 61A",
-  "snippet": "ğu basamak değeri ve/veya o tarihte aldığı ücret dikkate alınır. (2) Bu Yasanın 61A maddesinin (1)’inci fıkrasının göre yaşl",
-  "theorem": "d_yasa_16_1976_internal_faults",
-  "shard": "yasa-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
-  "text_method": null,
-  "consolidated_through": "5/2025",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@161cf202c7",
-    "date": "2026-12-13",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-17",
-    "note": "Resmî 16/1976 gövdesinde 61A, kenar başlığı «1 Şubat 2012 Tarihinden Önce Sigortalı Olarak Çalışanlara Uygulanacak Yaşlılık Aylığından Yararlanma Koşullarına İlişkin Kurallar 2/2012» altında «61.» ve ayrı satırda «A.» olarak yazılmış: madde var, «61. A.» biçimi bölünmemiş."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Araç metni yanlış okumuştur. Resmî metin bağlamında «Bu Yasanın 55'inci maddesinin (2)'nci fıkrasına göre» ifadesi yer almakta olup 61A maddesine bir atıf bulunmamaktadır."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
-  "id": "14c4b9116ebe",
-  "code": "internal_missing",
-  "doc": "yasa-16-1976",
-  "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
-  "type": "yasa",
-  "site": "body:62A",
-  "target": "body:61A",
-  "article": "Madde 61A",
-  "snippet": "an sigortalının aylık bağlama oranı %70 (yüzde yetmiş)’tir. [29/2017] Bu Yasanın 61A maddesinin (1)’inci fıkrasına göre yaşlı",
-  "theorem": "d_yasa_16_1976_internal_faults",
-  "shard": "yasa-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=397",
-  "text_method": null,
-  "consolidated_through": "5/2025",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@161cf202c7",
-    "date": "2026-12-13",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-17",
-    "note": "Resmî 16/1976 gövdesinde 61A, kenar başlığı «1 Şubat 2012 Tarihinden Önce Sigortalı Olarak Çalışanlara Uygulanacak Yaşlılık Aylığından Yararlanma Koşullarına İlişkin Kurallar 2/2012» altında «61.» ve ayrı satırda «A.» olarak yazılmış: madde var, «61. A.» biçimi bölünmemiş."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Alıntıda yalnızca 62A maddesindeki «Bu Yasanın 61A maddesinin (1)'inci fıkrasına göre» atfı yer almakta olup, 61A maddesinin resmî metinde bulunup bulunmadığını veya bir bölme hatası olup olmadığını doğrulamak için yeterli alıntı verilmemiştir."
-   },
-   {
-    "verdict": "gercek_hata",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Resmî bağlamda atıf açıkça «Bu Yasanın 61A maddesinin (1)'inci fıkrasına» biçiminde geçiyor. Resmî metinde 61A madde başı bulunamadığından atıf çözülemiyor; metin okunabilir durumdadır."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
   "id": "340c5fcd4227",
   "code": "internal_missing",
   "doc": "yasa-16-1976",
@@ -1107,33 +1011,6 @@
    }
   ],
   "verdict": "gercek_hata"
- },
- {
-  "id": "3368b906bf91",
-  "code": "cross_missing",
-  "doc": "yasa-6-1961-p613",
-  "title": "Özel Mali Hükümler Kanunu",
-  "type": "yasa",
-  "site": "body:2",
-  "target": "anayasa-kktc-anayasasi#body:168",
-  "article": "KKTC ANAYASASI, Madde 168",
-  "snippet": "silciler Meclisi tarafından tasvip olunmadığı ve Temsilciler Meclisi, Anayasanın 168’inci maddesinin 3’üncü fıkrası tahtında bir k",
-  "theorem": "d_yasa_6_1961_p613_cross_faults",
-  "shard": "yasa-011",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=613",
-  "text_method": "soffice",
-  "consolidated_through": null,
-  "target_doc": "anayasa-kktc-anayasasi",
-  "target_title": "KKTC ANAYASASI",
-  "target_sections": 164,
-  "cited_as": "Anayasa",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 1961,
-  "history_class": "tarihce_yok",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
  },
  {
   "id": "acf3c24659d1",
@@ -4113,58 +3990,6 @@
    }
   ],
   "verdict": "anlasmazlik"
- },
- {
-  "id": "45e59b7a00cd",
-  "code": "cross_missing",
-  "doc": "tuzuk-86-1973",
-  "title": "1972 Uyuşturucu Maddeler Değişiklik Nizamnamesi",
-  "type": "tuzuk",
-  "site": "body:3",
-  "target": "anayasa-kktc-anayasasi#body:188",
-  "article": "KKTC ANAYASASI, Madde 188",
-  "snippet": "me. Fasil 311 Emeklilik Kanununun 2'inci maddesinin (1)'inci fıkrası ve Anayasanın 188'inci maddesinin 3(b) fıkrası altında Bakanlar",
-  "theorem": "d_tuzuk_86_1973_cross_faults",
-  "shard": "tuzuk-038",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7154",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "target_doc": "anayasa-kktc-anayasasi",
-  "target_title": "KKTC ANAYASASI",
-  "target_sections": 164,
-  "cited_as": "Anayasa",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 1973,
-  "history_class": "tarihce_yok",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "1973 tarihli tüzük: «Anayasanın 188'inci maddesinin 3(b) fıkrası» 1960 Anayasası'nı gösterir (KKTC Anayasası 1985'te yapıldı); ad çözücü KKTC Anayasası'na bağlamış."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "1972 tarihli Nizamnamede geçen «Anayasanın 188'inci maddesinin 3(b) fıkrası» atfı 1960 Kıbrıs Cumhuriyeti Anayasası'na aittir. Araç bu atfı yanlışlıkla 1985 KKTC Anayasası ile eşleştirmiştir."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "2acee39adabe",

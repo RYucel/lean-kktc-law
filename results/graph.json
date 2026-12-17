@@ -4,7 +4,7 @@
    "id": "anayasa-1960-anayasasi",
    "title": "1960 ANAYASASI",
    "type": "anayasa",
-   "in": 5,
+   "in": 52,
    "out": 0,
    "broken_in": 0
   },
@@ -12,9 +12,9 @@
    "id": "anayasa-kktc-anayasasi",
    "title": "KKTC ANAYASASI",
    "type": "anayasa",
-   "in": 481,
+   "in": 434,
    "out": 0,
-   "broken_in": 2,
+   "broken_in": 0,
    "regs": 5
   },
   {
@@ -45979,9 +45979,9 @@
   },
   {
    "source": "tuzuk-86-1973",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "tuzuk-86-1973",
@@ -48709,7 +48709,7 @@
   },
   {
    "source": "yasa-1-1971",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -48763,7 +48763,7 @@
   },
   {
    "source": "yasa-10-1961",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -48805,13 +48805,13 @@
   },
   {
    "source": "yasa-11-1960",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 2,
    "broken": 0
   },
   {
    "source": "yasa-11-1970",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -48931,7 +48931,7 @@
   },
   {
    "source": "yasa-12-1969",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -48973,7 +48973,7 @@
   },
   {
    "source": "yasa-13-1971",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 5,
    "broken": 0
   },
@@ -49027,7 +49027,7 @@
   },
   {
    "source": "yasa-14-1970",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -49058,13 +49058,7 @@
   {
    "source": "yasa-15-1962",
    "target": "anayasa-1960-anayasasi",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-15-1962",
-   "target": "anayasa-kktc-anayasasi",
-   "count": 4,
+   "count": 5,
    "broken": 0
   },
   {
@@ -49201,13 +49195,13 @@
   },
   {
    "source": "yasa-16-1970",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
   {
    "source": "yasa-16-1974",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -49273,7 +49267,7 @@
   },
   {
    "source": "yasa-17-1973",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -49489,7 +49483,7 @@
   },
   {
    "source": "yasa-19-1963",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -49567,7 +49561,7 @@
   },
   {
    "source": "yasa-2-1965",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -49657,13 +49651,13 @@
   },
   {
    "source": "yasa-21-1962",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 5,
    "broken": 0
   },
   {
    "source": "yasa-21-1974",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -49777,7 +49771,7 @@
   },
   {
    "source": "yasa-23-1962",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -50173,7 +50167,7 @@
   },
   {
    "source": "yasa-3-1972",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -50221,7 +50215,7 @@
   },
   {
    "source": "yasa-31-1961",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -50407,7 +50401,7 @@
   },
   {
    "source": "yasa-34-1970",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -50527,13 +50521,13 @@
   },
   {
    "source": "yasa-35-1963",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
   {
    "source": "yasa-35-1970",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -50756,13 +50750,7 @@
   {
    "source": "yasa-39-1962",
    "target": "anayasa-1960-anayasasi",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-39-1962",
-   "target": "anayasa-kktc-anayasasi",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -50827,7 +50815,7 @@
   },
   {
    "source": "yasa-4-1962",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 2,
    "broken": 0
   },
@@ -50839,7 +50827,7 @@
   },
   {
    "source": "yasa-4-1969",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -51127,7 +51115,7 @@
   },
   {
    "source": "yasa-45-1963",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -51205,7 +51193,7 @@
   },
   {
    "source": "yasa-46-1963",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -51265,7 +51253,7 @@
   },
   {
    "source": "yasa-47-1963",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -51661,7 +51649,7 @@
   },
   {
    "source": "yasa-57-1962",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -51757,13 +51745,13 @@
   },
   {
    "source": "yasa-6-1961-p613",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 2,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-6-1969",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -52219,7 +52207,7 @@
   },
   {
    "source": "yasa-8-1971",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -52249,7 +52237,7 @@
   },
   {
    "source": "yasa-9-1969",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "anayasa-1960-anayasasi",
    "count": 1,
    "broken": 0
   },

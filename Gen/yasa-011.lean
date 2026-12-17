@@ -30,7 +30,7 @@ def d_yasa_57_1962 : Instr :=
     internalRefs := [("body:6", "body:3", 2)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
+    crossRefs := [("baslangic", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:52", 51)] }
 
 theorem d_yasa_57_1962_internal_faults : internalFaults d_yasa_57_1962 = [] := by decide
 theorem d_yasa_57_1962_external_faults : externalFaults docIndex d_yasa_57_1962 = [] := by decide
@@ -180,7 +180,7 @@ def d_yasa_58_1989 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-16-1976", Sec.s_yasa_16_1976, "body:132", 134), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78)] }
+    crossRefs := [("body:2", "yasa-16-1976", Sec.s_yasa_16_1976, "body:132", 135), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:13", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78)] }
 
 theorem d_yasa_58_1989_internal_faults : internalFaults d_yasa_58_1989 = [] := by decide
 theorem d_yasa_58_1989_external_faults : externalFaults docIndex d_yasa_58_1989 = [] := by decide
@@ -450,13 +450,13 @@ def d_yasa_6_1961_p613 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:168", 164), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
+    crossRefs := [("body:2", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:168", 166), ("baslangic", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:52", 51)] }
 
 theorem d_yasa_6_1961_p613_internal_faults : internalFaults d_yasa_6_1961_p613 = [] := by decide
 theorem d_yasa_6_1961_p613_external_faults : externalFaults docIndex d_yasa_6_1961_p613 = [] := by decide
 theorem d_yasa_6_1961_p613_numbering : orderFaults d_yasa_6_1961_p613 = [] := by decide
 theorem d_yasa_6_1961_p613_repealed_refs : repealedRefs d_yasa_6_1961_p613 = [] := by decide
-theorem d_yasa_6_1961_p613_cross_faults : crossFaults d_yasa_6_1961_p613 = [("body:2", "anayasa-kktc-anayasasi", "body:168")] := by decide
+theorem d_yasa_6_1961_p613_cross_faults : crossFaults d_yasa_6_1961_p613 = [] := by decide
 theorem d_yasa_6_1961_p613_cross_repealed : crossRepealed d_yasa_6_1961_p613 = [] := by decide
 
 /-- Kıbrıs Türk Cemaatine Mensup Olmayan Şahıslara Gayri Menkul Mal Satışını Men Eden Kural -/
@@ -466,7 +466,7 @@ def d_yasa_6_1969 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:2", 1)] }
+    crossRefs := [("body:2", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:2", 1)] }
 
 theorem d_yasa_6_1969_internal_faults : internalFaults d_yasa_6_1969 = [] := by decide
 theorem d_yasa_6_1969_external_faults : externalFaults docIndex d_yasa_6_1969 = [] := by decide
