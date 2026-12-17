@@ -7,29 +7,30 @@
    "yasa": 1165
   },
   "documents_without_sections": 255,
-  "sections": 53814,
+  "sections": 53804,
   "sections_by_status": {
    "mulga": 40,
-   "yururlukte": 53774
+   "yururlukte": 53764
   },
-  "internal_refs": 5267,
+  "internal_refs": 5265,
   "external_refs": 347,
   "parent_refs": 815,
-  "faults": 130,
+  "faults": 126,
   "index_size": 5094,
-  "cross_refs": 5204,
+  "cross_refs": 5210,
   "sections_recovered": 21,
   "cross_unchecked": 455,
   "unresolved_names": 395,
-  "bare_refs_unresolved": 123
+  "bare_refs_unresolved": 119,
+  "parent_inferred": 13
  },
  "faults_by_code": {
   "cross_missing": 31,
   "cross_repealed": 3,
   "internal_beyond": 11,
-  "internal_missing": 41,
+  "internal_missing": 40,
   "internal_no_sections": 3,
-  "parent_missing": 41
+  "parent_missing": 38
  },
  "cross_missing_history": {
   "atif_tarihinde_yoktu": 2,

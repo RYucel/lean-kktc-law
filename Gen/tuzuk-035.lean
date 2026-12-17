@@ -61,12 +61,12 @@ def d_tuzuk_756_2005 : Instr :=
     sections := Sec.s_tuzuk_756_2005,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5094)],
-    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
+    parentRefs := [("baslik", "yasa-21-1974", 4098)],
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
 
 theorem d_tuzuk_756_2005_internal_faults : internalFaults d_tuzuk_756_2005 = [] := by decide
 theorem d_tuzuk_756_2005_external_faults : externalFaults docIndex d_tuzuk_756_2005 = [] := by decide
-theorem d_tuzuk_756_2005_parent_faults : parentFaults docIndex d_tuzuk_756_2005 = [("baslik", "")] := by decide
+theorem d_tuzuk_756_2005_parent_faults : parentFaults docIndex d_tuzuk_756_2005 = [] := by decide
 theorem d_tuzuk_756_2005_numbering : orderFaults d_tuzuk_756_2005 = [] := by decide
 theorem d_tuzuk_756_2005_repealed_refs : repealedRefs d_tuzuk_756_2005 = [] := by decide
 theorem d_tuzuk_756_2005_cross_faults : crossFaults d_tuzuk_756_2005 = [] := by decide

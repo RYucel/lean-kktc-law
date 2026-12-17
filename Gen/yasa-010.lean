@@ -75,12 +75,12 @@ theorem d_yasa_48_1988_cross_repealed : crossRepealed d_yasa_48_1988 = [] := by 
 def d_yasa_48_2009 : Instr :=
   { id := "yasa-48-2009",
     sections := Sec.s_yasa_48_2009,
-    internalRefs := [("body:4", "body:62", 8), ("body:4", "body:4", 3)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-16-1976", Sec.s_yasa_16_1976, "body:64", 64), ("body:4", "yasa-16-1976", Sec.s_yasa_16_1976, "body:64", 64), ("body:5", "yasa-16-1976", Sec.s_yasa_16_1976, "body:90", 89)] }
+    crossRefs := [("body:4", "yasa-16-1976", Sec.s_yasa_16_1976, "body:62", 61), ("body:4", "yasa-16-1976", Sec.s_yasa_16_1976, "body:4", 3), ("body:2", "yasa-16-1976", Sec.s_yasa_16_1976, "body:64", 64), ("body:4", "yasa-16-1976", Sec.s_yasa_16_1976, "body:64", 64), ("body:5", "yasa-16-1976", Sec.s_yasa_16_1976, "body:90", 89)] }
 
-theorem d_yasa_48_2009_internal_faults : internalFaults d_yasa_48_2009 = [("body:4", "body:62")] := by decide
+theorem d_yasa_48_2009_internal_faults : internalFaults d_yasa_48_2009 = [] := by decide
 theorem d_yasa_48_2009_external_faults : externalFaults docIndex d_yasa_48_2009 = [] := by decide
 theorem d_yasa_48_2009_numbering : orderFaults d_yasa_48_2009 = [] := by decide
 theorem d_yasa_48_2009_repealed_refs : repealedRefs d_yasa_48_2009 = [] := by decide

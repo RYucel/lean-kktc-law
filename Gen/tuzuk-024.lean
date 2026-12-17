@@ -446,12 +446,12 @@ def d_tuzuk_525_2018 : Instr :=
     sections := Sec.s_tuzuk_525_2018,
     internalRefs := [("body:2", "body:5", 4), ("body:2", "body:5", 4), ("body:2", "body:5", 4)],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5094)],
+    parentRefs := [("baslik", "yasa-34-2007", 4416)],
     crossRefs := [] }
 
 theorem d_tuzuk_525_2018_internal_faults : internalFaults d_tuzuk_525_2018 = [] := by decide
 theorem d_tuzuk_525_2018_external_faults : externalFaults docIndex d_tuzuk_525_2018 = [] := by decide
-theorem d_tuzuk_525_2018_parent_faults : parentFaults docIndex d_tuzuk_525_2018 = [("baslik", "")] := by decide
+theorem d_tuzuk_525_2018_parent_faults : parentFaults docIndex d_tuzuk_525_2018 = [] := by decide
 theorem d_tuzuk_525_2018_numbering : orderFaults d_tuzuk_525_2018 = [] := by decide
 theorem d_tuzuk_525_2018_repealed_refs : repealedRefs d_tuzuk_525_2018 = [] := by decide
 

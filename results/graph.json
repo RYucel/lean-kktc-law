@@ -160,6 +160,15 @@
    "parent": "yasa-51-1995"
   },
   {
+   "id": "tuzuk-100-2023",
+   "title": "Motorlu Araçlar (Üçüncü Şahıs Sigortası)Mal Zararlarına ilişkin Yükümlülükler Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "parent": "yasa-fasil-333"
+  },
+  {
    "id": "tuzuk-100-2024",
    "title": "Kooperatif Şirketler (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -1449,6 +1458,15 @@
    "out": 0,
    "broken_in": 0,
    "parent": "yasa-51-1995"
+  },
+  {
+   "id": "tuzuk-111-2025",
+   "title": "Güzelyurt Bölgesi 2025 Su İnkişaf Emirnamesi",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "parent": "yasa-348"
   },
   {
    "id": "tuzuk-1112-2024",
@@ -6870,6 +6888,15 @@
    "out": 1,
    "broken_in": 0,
    "parent": "yasa-18-2012"
+  },
+  {
+   "id": "tuzuk-26-2015",
+   "title": "Vadili Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "parent": "yasa-51-1995"
   },
   {
    "id": "tuzuk-26-2026",
@@ -13742,8 +13769,9 @@
    "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
-   "broken_in": 0
+   "out": 3,
+   "broken_in": 0,
+   "parent": "yasa-21-1974"
   },
   {
    "id": "tuzuk-477-2008",
@@ -14506,7 +14534,8 @@
    "type": "tuzuk",
    "in": 0,
    "out": 1,
-   "broken_in": 0
+   "broken_in": 0,
+   "parent": "yasa-34-2007"
   },
   {
    "id": "tuzuk-499-2012",
@@ -15236,6 +15265,15 @@
    "parent": "yasa-51-1995"
   },
   {
+   "id": "tuzuk-523-2018",
+   "title": "Zorunlu Eğitim (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "parent": "yasa-17-1986"
+  },
+  {
    "id": "tuzuk-523-2020",
    "title": "Plaj Hizmetlerinin Kullanım Ücretlerine İlişkin Emirname",
    "type": "tuzuk",
@@ -15324,6 +15362,15 @@
    "out": 0,
    "broken_in": 0,
    "parent": "yasa-8-2009"
+  },
+  {
+   "id": "tuzuk-525-2018",
+   "title": "Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi Girişimsel Olmayan Klinik Araştırmalar Etik Kurul Çalışma Esasları Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "parent": "yasa-34-2007"
   },
   {
    "id": "tuzuk-525-2020",
@@ -18818,7 +18865,8 @@
    "type": "tuzuk",
    "in": 0,
    "out": 1,
-   "broken_in": 0
+   "broken_in": 0,
+   "parent": "yasa-2-1975"
   },
   {
    "id": "tuzuk-646-2011",
@@ -19195,7 +19243,8 @@
    "type": "tuzuk",
    "in": 0,
    "out": 2,
-   "broken_in": 0
+   "broken_in": 0,
+   "parent": "yasa-15-2013"
   },
   {
    "id": "tuzuk-659-2025",
@@ -20024,7 +20073,8 @@
    "type": "tuzuk",
    "in": 0,
    "out": 1,
-   "broken_in": 0
+   "broken_in": 0,
+   "parent": "yasa-12-1983"
   },
   {
    "id": "tuzuk-684-2011",
@@ -21269,8 +21319,9 @@
    "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Belirlenmesi (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
-   "broken_in": 0
+   "out": 3,
+   "broken_in": 0,
+   "parent": "yasa-21-1974"
   },
   {
    "id": "tuzuk-721-2012",
@@ -22424,8 +22475,9 @@
    "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçları Yeniden Belirlenmesi Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
-   "broken_in": 0
+   "out": 3,
+   "broken_in": 0,
+   "parent": "yasa-21-1974"
   },
   {
    "id": "tuzuk-756-2010",
@@ -23078,8 +23130,9 @@
    "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 2,
-   "broken_in": 0
+   "out": 3,
+   "broken_in": 0,
+   "parent": "yasa-21-1974"
   },
   {
    "id": "tuzuk-785-2010",
@@ -29552,7 +29605,7 @@
    "in": 54,
    "out": 0,
    "broken_in": 0,
-   "regs": 86
+   "regs": 87
   },
   {
    "id": "yasa-12-1990",
@@ -29770,7 +29823,7 @@
    "in": 55,
    "out": 3,
    "broken_in": 0,
-   "regs": 21
+   "regs": 22
   },
   {
    "id": "yasa-15-2020",
@@ -29817,7 +29870,7 @@
    "id": "yasa-16-1976",
    "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
    "type": "yasa",
-   "in": 16,
+   "in": 18,
    "out": 1,
    "broken_in": 0
   },
@@ -29911,7 +29964,7 @@
    "in": 3,
    "out": 1,
    "broken_in": 0,
-   "regs": 10
+   "regs": 11
   },
   {
    "id": "yasa-17-1993",
@@ -30134,7 +30187,8 @@
    "type": "yasa",
    "in": 1,
    "out": 1,
-   "broken_in": 0
+   "broken_in": 0,
+   "regs": 1
   },
   {
    "id": "yasa-2-1977",
@@ -30240,10 +30294,10 @@
    "id": "yasa-21-1974",
    "title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
    "type": "yasa",
-   "in": 180,
+   "in": 184,
    "out": 4,
    "broken_in": 3,
-   "regs": 144
+   "regs": 148
   },
   {
    "id": "yasa-21-1975",
@@ -31226,7 +31280,7 @@
    "in": 13,
    "out": 4,
    "broken_in": 0,
-   "regs": 15
+   "regs": 17
   },
   {
    "id": "yasa-34-2010",
@@ -31252,6 +31306,15 @@
    "in": 0,
    "out": 1,
    "broken_in": 0
+  },
+  {
+   "id": "yasa-348",
+   "title": "Su Kaynaklarının Korunması ve Kullanılması Suların Daha İyi Bir Şekilde Dağıtımı ve Bu Amaçlarla İlgili Kural Öngören Yasa",
+   "type": "yasa",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "regs": 1
   },
   {
    "id": "yasa-35-1963",
@@ -32226,7 +32289,7 @@
    "title": "Sosyal Sigorta Gecikme Zammı Oranlarının Yeniden Düzenlenmesine İlişkin Yasa",
    "type": "yasa",
    "in": 0,
-   "out": 3,
+   "out": 5,
    "broken_in": 0
   },
   {
@@ -32356,7 +32419,7 @@
    "in": 27,
    "out": 4,
    "broken_in": 0,
-   "regs": 314
+   "regs": 315
   },
   {
    "id": "yasa-51-2006",
@@ -33862,7 +33925,7 @@
    "in": 6,
    "out": 0,
    "broken_in": 0,
-   "regs": 4
+   "regs": 5
   },
   {
    "id": "yasa-fasil-337",
@@ -40397,7 +40460,7 @@
   {
    "source": "tuzuk-476-2024",
    "target": "yasa-21-1974",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -44129,7 +44192,7 @@
   {
    "source": "tuzuk-721-2006-ilga-935-2007",
    "target": "yasa-21-1974",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -44753,7 +44816,7 @@
   {
    "source": "tuzuk-756-2005",
    "target": "yasa-21-1974",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -45125,7 +45188,7 @@
   {
    "source": "tuzuk-785-2005",
    "target": "yasa-21-1974",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -51263,7 +51326,7 @@
   {
    "source": "yasa-48-2009",
    "target": "yasa-16-1976",
-   "count": 3,
+   "count": 5,
    "broken": 0
   },
   {
@@ -52643,6 +52706,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-100-2023",
+   "target": "yasa-fasil-333",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-100-2024",
    "target": "yasa-fasil-114",
    "count": 1,
@@ -53611,6 +53681,13 @@
   {
    "source": "tuzuk-111-2009",
    "target": "yasa-51-1995",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-111-2025",
+   "target": "yasa-348",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -57790,6 +57867,13 @@
   {
    "source": "tuzuk-26-2014",
    "target": "yasa-18-2012",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-26-2015",
+   "target": "yasa-51-1995",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -63017,6 +63101,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-476-2024",
+   "target": "yasa-21-1974",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-477-2008",
    "target": "yasa-47-1992",
    "count": 1,
@@ -63598,6 +63689,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-498-2025",
+   "target": "yasa-34-2007",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-499-2012",
    "target": "yasa-51-1995",
    "count": 1,
@@ -64151,6 +64249,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-523-2018",
+   "target": "yasa-17-1986",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-523-2020",
    "target": "yasa-26-1993",
    "count": 1,
@@ -64216,6 +64321,13 @@
   {
    "source": "tuzuk-525-2010",
    "target": "yasa-8-2009",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-525-2018",
+   "target": "yasa-34-2007",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -66846,6 +66958,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-645-2025",
+   "target": "yasa-2-1975",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-646-2011",
    "target": "yasa-51-1995",
    "count": 1,
@@ -67128,6 +67247,13 @@
   {
    "source": "tuzuk-659-2008",
    "target": "yasa-40-1982",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-659-2022",
+   "target": "yasa-15-2013",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -67723,6 +67849,13 @@
   {
    "source": "tuzuk-683-2018",
    "target": "yasa-33-2017",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-683-2025",
+   "target": "yasa-12-1983",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -68666,6 +68799,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-721-2006-ilga-935-2007",
+   "target": "yasa-21-1974",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-721-2012",
    "target": "yasa-fasil-96",
    "count": 1,
@@ -69527,6 +69667,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-756-2005",
+   "target": "yasa-21-1974",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-756-2010",
    "target": "yasa-fasil-28",
    "count": 1,
@@ -70012,6 +70159,13 @@
   {
    "source": "tuzuk-784-2026",
    "target": "yasa-fasil-105",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-785-2005",
+   "target": "yasa-21-1974",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"

@@ -1070,50 +1070,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "750d5f759799",
-  "code": "internal_beyond",
-  "doc": "yasa-48-2009",
-  "title": "Sosyal Sigorta Gecikme Zammı Oranlarının Yeniden Düzenlenmesine İlişkin Yasa",
-  "type": "yasa",
-  "site": "body:4",
-  "target": "body:62",
-  "article": "Madde 62",
-  "snippet": "ruş tarihine kadar olan sigorta primlerinin ödenmiş olması koşulu ile bu Yasanın 62’nci maddesi kuralına göre hesaplanır ve bu a",
-  "theorem": "d_yasa_48_2009_internal_faults",
-  "shard": "yasa-010",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=713",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: bağlanacak yaşlılık aylıkları, işten duruş tarihine kadar olan sigorta primlerinin ödenmiş olması koşulu ile bu Yasanın 62’nci maddesi kural"
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî metin (pdftotext/soffice): 'bu Yasanın 62’nci maddesi kuralına göre hesaplanır'; yasa birkaç maddelik, 62. madde yok. Büyük olasılıkla 16/1976 sayılı Yasanın 62. maddesi kastediliyor; yazım hatası mı, esas yasaya eklenecek metin mi, hukukçu görüşü gerekli."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "«bu Yasaya tabi sigortalı» ve «bu Yasanın 62'nci maddesi» ifadeleri, değişiklik metnine aktarılan esas yasa hükmünün kendi iç atfıdır; 48/2009 sayılı yasanın 62. maddesine gönderme değildir. Araç “bu Yasa”yı yanlış belgeye yöneltmiştir."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "70b5bcdbe033",
   "code": "internal_missing",
   "doc": "yasa-52-1999",
@@ -1465,12 +1421,12 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "0557649ec652",
-  "code": "internal_missing",
+  "id": "17bf99942e63",
+  "code": "internal_beyond",
   "doc": "yasa-fasil-184",
   "title": "Liman İşçileri (Hizmet Düzenleme) Yasası",
   "type": "yasa",
-  "site": "body:16",
+  "site": "ek",
   "target": "body:14",
   "article": "Madde 14",
   "snippet": "e, Encümenin veya Hakem Kurulunun herhangi bir kararına; veya (*) (c) Bu Yasanın 14’üncü maddesi kurallarından herhangi birine; a",
@@ -1480,41 +1436,8 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=540",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: kuralları uyarınca alınan, duruma göre, Encümenin veya Hakem Kurulunun herhangi bir kararına; veya (*) (c) Bu Yasanın 14’üncü maddesi kurall"
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var; 14. madde başı otomatik aramada bulunamadı."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Alıntıda 16'ncı madde metni («(c) Bu Yasanın 14'üncü maddesi kurallarından herhangi birine;») yer almakta ancak resmî belgede 14'üncü maddenin bulunup bulunmadığını doğrulamak için sunulan alıntılar yeterli değildir."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Alıntı bir tüzük hükmüdür: «16. (a) Bu Tüzüğün 5'inci maddesi…». Aynı hükümdeki «Bu Yasanın 14'üncü maddesi» ifadesi tüzüğün kendi maddesine değil, dayanak yasaya atıftır; araç dış atfı iç atıf sanmıştır."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "f34c3a45e613",
@@ -1827,50 +1750,6 @@
    }
   ],
   "verdict": "bolme_hatasi"
- },
- {
-  "id": "5f99ab70c562",
-  "code": "parent_missing",
-  "doc": "tuzuk-100-2023",
-  "title": "Motorlu Araçlar (Üçüncü Şahıs Sigortası)Mal Zararlarına ilişkin Yükümlülükler Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Motorlu Araçlar (Üçüncü Şahıs Sigortası)Mal Zararlarına ilişkin Yükümlülükler Tüzüğü",
-  "theorem": "d_tuzuk_100_2023_parent_faults",
-  "shard": "tuzuk-001",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6863",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: KUZEY KIBRIS TÜRK CUMHURİYETİ KAMU HİZMETİ KOMİSYONU BAŞKANLIĞI KUZEYKUZEY KIBRIS TÜRK CUMHURİYETİ KIBRIS TÜRK CUMHURİYE"
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF indirilemedi (mevzuat.gov.ct.tr sertifika zinciri)."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Dayanak başlıkta açıkça «Motorlu Araçlar (Üçüncü Şahıs Sigortası) Yasası … Madde 4(1) (c) Altında Tüzük» diye belirtilmiştir. Katalogda yok denen 1/2007 bu dayanak değildir; araç eşleştirmesi hatalıdır."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "b2b5d769b0f3",
@@ -3554,50 +3433,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "86e1776d5e29",
-  "code": "parent_missing",
-  "doc": "tuzuk-525-2018",
-  "title": "Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi Girişimsel Olmayan Klinik Araştırmalar Etik Kurul Çalışma Esasları Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi Girişimsel Olmayan Klinik Araştırmalar Etik Kurul Çalışma Esasları Tüzüğü",
-  "theorem": "d_tuzuk_525_2018_parent_faults",
-  "shard": "tuzuk-024",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6054",
-  "text_method": "ocr",
-  "consolidated_through": "2/2018",
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 525 YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI (19/2016 ve 2/2018 sayılı Değişiklik Yasasıyla değiştirilmiş ve birleşti"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI … 5'inci, 8'inci ve 21'inci Maddeler Altında Tüzük»; numarasız, adla eşleştirilememiş."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Tüzüğün dayanağı metnin başında «YATAKLI TEDAVİ KURUMLARI DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI» olarak açıkça belirtilmiştir. Aracın dayanak yasayı tespit edememiş olması çıkarıcı hatasıdır."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
   "id": "1f67a29bb3e8",
   "code": "cross_missing",
   "doc": "tuzuk-538-2021",
@@ -4612,34 +4447,6 @@
    }
   ],
   "verdict": "ocr_hatasi"
- },
- {
-  "id": "8c7aeb032bfc",
-  "code": "parent_missing",
-  "doc": "tuzuk-756-2005",
-  "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçları Yeniden Belirlenmesi Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçları Yeniden Belirlenmesi Tüzüğü",
-  "theorem": "d_tuzuk_756_2005_parent_faults",
-  "shard": "tuzuk-035",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4231",
-  "text_method": "ocr",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 756 MOTORLU ARAÇLAR VE YOL TRAFİK YASASI Madde 4 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yas"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "213259c42814",

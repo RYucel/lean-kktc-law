@@ -8235,6 +8235,24 @@
      "site": "body:2",
      "status": "ok",
      "snippet": "cü Maddesinin Değiştirilmesi Kapsam 16/1976 12/1979 9/1981 43/1982 3. 16/1976 sayılı Kıbrıs Türk Sosyal Sigortalar Yasası'nın 4'üncü maddesinin (2)'nci fıkrası kapsamında si"
+    },
+    {
+     "doc": "yasa-48-2009",
+     "title": "Sosyal Sigorta Gecikme Zammı Oranlarının Yeniden Düzenlenmesine İlişkin Yasa",
+     "type": "yasa",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "k ve mükellefiyetleri devam eder. Ancak, yaşlılık aylığı almakta iken bu Yasanın 4’üncü maddesinin (1)’inci veya (2)’nci fıkrala"
+    }
+   ],
+   "body:62": [
+    {
+     "doc": "yasa-48-2009",
+     "title": "Sosyal Sigorta Gecikme Zammı Oranlarının Yeniden Düzenlenmesine İlişkin Yasa",
+     "type": "yasa",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "ruş tarihine kadar olan sigorta primlerinin ödenmiş olması koşulu ile bu Yasanın 62’nci maddesi kuralına göre hesaplanır ve bu a"
     }
    ],
    "body:64": [
@@ -13000,6 +13018,14 @@
      "snippet": "46/2009, 84/2009, 22/2010, 07/2011) Madde 5(1) Tahtında Yapılan Tüzük Bakanlar Kurulu, Motorlu Araçlar Yol ve Trafik Yasası’nın 5. maddesinin (1).fıkrasının verdiği yetkiy"
     },
     {
+     "doc": "tuzuk-476-2024",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "4A maddesinin kendisine veımiş olduğu yetkiyi kullanarak söz konusu Yasanın 5'inci maddesine bağlı EK'in Kısım I ve Kısım !"
+    },
+    {
      "doc": "tuzuk-488-2025",
      "title": "Motorlu Araçlara özel seçilmiş normal kayıt sıra numaralı plaka verilmesi (Esas ve Usulleri) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -13224,6 +13250,14 @@
      "snippet": "yı : 720 MOTORLU ARAÇLAR VE YOL TRAFİK YASASI (21/1974 Sayılı Yasa) Bakanlar Kurulu, 1974 Motorlu Araçlar Yol ve Trafik Yasası'nın 5. Maddesinin (1).fikrasının kendisine verd"
     },
     {
+     "doc": "tuzuk-721-2006-ilga-935-2007",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "4 A maddesinin kendisine vermiş olduğu yetkiyi kullanarak söz konusu Yasanın 5'inci maddesine bağlı EK'n Kısmı I ve Kısmı II"
+    },
+    {
      "doc": "tuzuk-723-2018",
      "title": "Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -13280,6 +13314,14 @@
      "snippet": "MOTORLU ARAÇLAR VE YOL TRAFİK YASASI (21/1974 Sayılı Yasa) Bakanlar Kurulu, 1974 Motorlu Araçlar Yol ve Trafik Yasası'nın 5. Maddesinin (1).fıkrasının kendisine verd"
     },
     {
+     "doc": "tuzuk-756-2005",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçları Yeniden Belirlenmesi Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "4 A maddesinin kendisine vermiş olduğu yetkiyi kullanarak söz konusu Yasanın 5'inci maddesine bağlı EK'n Kısm I ve Kısm II's"
+    },
+    {
      "doc": "tuzuk-756-2019",
      "title": "Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme Tüzüğü",
      "type": "tuzuk",
@@ -13302,6 +13344,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "/2009, 84/2009, 22/2010, 07/2011) Madde 5(1) Tahtında Yapılan Tüzük Bakanlar Kurulu, Motorlu Araçlar Yol ve Trafik Yasası'nın 5. maddesinin (1).fıkrasının verdiği yetkiy"
+    },
+    {
+     "doc": "tuzuk-785-2005",
+     "title": "Motorlu Araçlar Kayıt ve Ruhsat Harçları İle Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "4 A maddesinin kendisine vermiş olduğu yetkiyi kullanarak söz konusu Yasanın 5'inci maddesine bağlı EK'nin Kısm I ve Kısm II"
     },
     {
      "doc": "tuzuk-805-2016",
@@ -24161,7 +24211,7 @@
      "doc": "yasa-fasil-184",
      "title": "Liman İşçileri (Hizmet Düzenleme) Yasası",
      "type": "yasa",
-     "site": "body:13",
+     "site": "ek",
      "status": "ok",
      "snippet": "zlığı ile ilgili greve katılamaz. Bu .madde amaçları bakımından \"iş uyuşmazlığı”, Toplu İş Sözleşmesi, 42/1996 Grev ve Referandum Yasasının 2’nci maddesinde bu deyime verilen anlamı taşı"
     }
