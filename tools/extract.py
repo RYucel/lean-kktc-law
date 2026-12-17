@@ -161,8 +161,10 @@ def recover_gaps(entries: list[list]) -> list[list]:
 
 def _embedded_suffix(n: int, letter: str) -> re.Pattern:
     # "1 A.E. 652" (Resmî Gazete numarası) ve "11A. Maddesi" (atıf) madde başı değildir
-    return re.compile(rf"(?<![\d/.,])\b{n}[ \t]?{letter}[ \t]*\.(?![\d])(?![ \t]*[{_UPPER}]\.)(?![ \t]*[Mm]adde)"
-                      rf"[ \t]*(?=\(1\)|\(A\)|[{_UPPER}])")
+    # "32.A. (1)", "40.A  (1)", "27A Sivil Savunma …": harften önce nokta, sonra nokta olmayabilir;
+    # noktasız biçimde ardından fıkra numarası ya da büyük harfle başlayan bir sözcük gelmeli
+    return re.compile(rf"(?<![\d/.,])\b{n}(?:[ \t]?\.?[ \t]?){letter}(?:[ \t]*\.(?![\d])|(?=\s+(?:\(1\)|[{_UPPER}][a-zçğıöşü]{{2}})))"
+                      rf"(?![ \t]*[{_UPPER}](?:\.|[ \t]\d))(?!\s*[Mm]adde)\s*(?=\(1\)|\(A\)|[{_UPPER}])")
 
 
 _GENITIVE_BEFORE = re.compile(r"(?:Yasa|Tüzü|Kanun|Yönetmeli|Tebli)\w*[ \t]*\n?[ \t]*$")

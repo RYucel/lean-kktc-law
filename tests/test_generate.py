@@ -206,3 +206,14 @@ class KimiCikariciHatalari(unittest.TestCase):
         m = generate._YETKI.search(t)
         self.assertIsNotNone(m)
         self.assertTrue(m.group("phrase").endswith("Sigortası)"))
+
+
+class HarfliMaddeBasi(unittest.TestCase):
+    """Kimi 3. tur kanıtı: '32.A.\\n\\n(1)', '40.A (1)', '27A Sivil …' madde başları ayrılmıyordu."""
+
+    def test_bicimler(self):
+        for text, n in [("Cezalar\n32.A.\n\n(1) (A) Bu", 32), ("2.8/2003 40.A\n\n(1) Mükerrer", 40),
+                        ("yararlanma 27A Sivil Savunma", 27), ("Kurulu 67 A (1) Polis", 67)]:
+            self.assertTrue(extract._embedded_suffix(n, "A").search(text), text)
+        for text, n in [("2.A.E 1071/18", 2), ("1 A.E. 652", 1), ("bu Yasanın 11A Maddesi", 11)]:
+            self.assertFalse(extract._embedded_suffix(n, "A").search(text), text)
