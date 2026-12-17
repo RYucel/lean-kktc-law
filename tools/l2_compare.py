@@ -64,11 +64,10 @@ def run_lean(cases: list[dict], out: Path) -> list[str]:
              "  | .refuse _ => \"refuse\"", "",
              "class Show2 (α : Type) where show2 : α → String",
              "instance : Show2 Nat := ⟨toString⟩",
-             "instance : Show2 (Outcome Nat) := ⟨fmt⟩", "",
-             "def main : IO Unit := do"]
+             "instance : Show2 (Outcome Nat) := ⟨fmt⟩", ""]
+    # tek büyük `do` bloğu özyineleme sınırına takılıyor: her durum ayrı bir #eval
     for c in cases:
-        lines.append(f"  IO.println (Show2.show2 ({c['lean']}))")
-    lines += ["", "#eval main"]
+        lines.append(f"#eval IO.println (Show2.show2 ({c['lean']}))")
     f = out / "Compare.lean"
     f.write_text("\n".join(lines) + "\n", encoding="utf-8")
     p = subprocess.run(["lake", "env", "lean", str(f)], cwd=ROOT, capture_output=True, text=True)
