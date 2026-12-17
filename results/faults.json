@@ -2592,12 +2592,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: uvarların yapılıp bitirilmiş olmasını anlatır. \"Tesis Kira Sözleşmesi\", Daire ile k.iı-acı arasında yapılan bu Tüzüğün 10 'uncu maddesinde v"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "ocr_hatasi",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var (pdftotext); 10. madde başı otomatik aramada bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî PDF (45-2023.pdf, pdftotext -layout) m.10 madde başını içeriyor: 'Tesis Kira Sözleşmesi LO. (1) Devlete ait olan … tesislere ilişkin Tesis Kira Sözleşmelerinin süresi dört yıldır.' '10.' taranmış metinde 'LO.' okunmuş; atıf çözülüyor. Kimi'nin 'gerçek hata' kararı metin katmanındaki bu OCR bozulmasından."
    },
    {
     "verdict": "belirsiz",
@@ -2616,7 +2616,7 @@
     "note": "Resmî metinde «bu Tüzüğün 10 'uncu maddesinde» atfı açıkça yer alıyor. Verilen madde başı alıntılarında «Kira Sözleşmesi 9.» ve «Kira Bedeli 11.» bulunmasına karşın 10. madde başı görünmüyor; atıf resmî metinde çözülemiyor."
    }
   ],
-  "verdict": "gercek_hata"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "cc830dc1ee78",
@@ -3296,12 +3296,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: rı Bursu\", bu Tüzüğün 11 \"inci maddesi uyarınca \"başarılı öğrencilere verilen bursu anlatır. \"Burs Encümeni\", bu Tüzüğün 25'inci maddesi ile"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "ocr_hatasi",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-13",
-    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (pdftotext)"
+    "date": "2026-12-17",
+    "note": "Resmî PDF (st619-2006.pdf) metin katmanında 10, 12, 16, 18, 20, 22, 24, 25, 32–34 madde numaraları yok (numaralar görüntü parçası). Sayfa 16 Tesseract ile okununca '24,' ve '25.' madde başları görünüyor; m.25 'Burs Encümeni aşağıdaki şekilde oluşur' maddesi. Atıf çözülüyor; metin çıkarma (pypdf) OCR'sız yapılmış."
    },
    {
     "verdict": "belirsiz",
@@ -3320,7 +3320,7 @@
     "note": "Resmî alıntıda «23. Bursu başlatma...» sonrası doğrudan «26. Burs Encümeni...» geliyor; 24. madde başı da bulunamıyor. Buna karşın tanım «25'inci maddesi ile oluşturulan Encümeni» diyor. 25. madde atfı çözülemiyor."
    }
   ],
-  "verdict": "gercek_hata"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "be568b38faf7",

@@ -69,20 +69,20 @@
   "faults": 35,
   "judged": 35,
   "verdicts": {
-   "anlasmazlik": 2,
+   "anlasmazlik": 4,
    "belirsiz": 6,
    "bolme_hatasi": 17,
    "cikarici_hatasi": 1,
-   "gercek_hata": 8,
+   "gercek_hata": 6,
    "ocr_hatasi": 1
   },
-  "precision_low": 0.229,
-  "precision_high": 0.4,
+  "precision_low": 0.171,
+  "precision_high": 0.343,
   "precision": null,
   "cross_model": {
-   "both": 18,
+   "both": 20,
    "agree": 16,
-   "agreement": 0.889
+   "agreement": 0.8
   },
   "causes": {
    "bolme_hatasi": {
