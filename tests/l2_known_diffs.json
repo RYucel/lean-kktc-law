@@ -1,0 +1,8 @@
+[
+ {"id": "D1", "rule": "KG-108-2 emzirme", "when": {"dogumdan_sonra_ay": 6},
+  "lean": "0 saat", "l4": "2 saat",
+  "why": "m.108(2) \"6 aya kadar\": L4 6. ay dahil (≤ 6), Lean 6. ay hariç (< 6) okuyor. Metin kesin değil; hukukçu sorusu."},
+ {"id": "D2", "rule": "KG-106-1 yılda en az", "when": {"devreden": 10},
+  "lean": "karar yok", "l4": "15 gün",
+  "why": "m.106(1) yılda en az 15 gün: L4 önceki yıllardan devreden izni de sayıyor, Lean yalnız bu yıl kazanılanı. Bu yıl 15 günden az kazanan ama devreden izni olan görevli için iki kodlama ayrılıyor; hukukçu sorusu."}
+]

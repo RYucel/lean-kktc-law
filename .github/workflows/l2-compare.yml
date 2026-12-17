@@ -1,0 +1,47 @@
+# Layer 2 çift kodlama: KKTCRules (Lean) ile l4/kamu-gorevlileri-izin.l4 (L4) aynı girdi
+# ızgarasında karşılaştırılır. Açıklanmamış ayrılık (tests/l2_known_diffs.json dışında) iş düşer.
+name: L2 karşılaştırma
+
+on:
+  push:
+    branches: [main]
+    paths: ["KKTCRules/**", "l4/**", "tools/l2_compare.py", "tests/l2_known_diffs.json", ".github/workflows/l2-compare.yml", "lean-toolchain"]
+  pull_request:
+    paths: ["KKTCRules/**", "l4/**", "tools/l2_compare.py", "tests/l2_known_diffs.json", ".github/workflows/l2-compare.yml", "lean-toolchain"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # l4.yml ile aynı sabitlenmiş sürüm
+  L4_RELEASE: l4-ide-build-114
+  L4_VSIX: l4-vscode-linux-x64-1.6.114.vsix
+  L4_VSIX_SHA256: 9d689010affc5e27b950940b07666ac97d33826b5d0c92086f46c7442f82e2ab
+  PYTHONIOENCODING: utf-8
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: ./.github/actions/setup-lean
+      - name: L4 CLI
+        run: |
+          curl -sfLo l4.vsix "https://github.com/legalese/l4-ide/releases/download/${L4_RELEASE}/${L4_VSIX}"
+          echo "${L4_VSIX_SHA256}  l4.vsix" | sha256sum -c -
+          unzip -q l4.vsix -d l4vsix && chmod +x l4vsix/extension/bin/linux-x64/*
+          echo "$PWD/l4vsix/extension/bin/linux-x64" >> "$GITHUB_PATH"
+      - name: KKTCRules derle
+        run: lake build KKTCRules
+      - name: Karşılaştır
+        run: python tools/l2_compare.py --l4 l4 --out build/l2
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: l2-compare
+          path: build/l2/
