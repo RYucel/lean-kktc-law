@@ -61,7 +61,12 @@ jobs:
       - name: Python testleri
         run: python -m unittest discover -s tests -v
       - name: Layer 2 alıntıları resmî metinde geçiyor mu
-        run: python tools/check_quotes.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # Layer 1'in girdisinden okunur; canlı API'ye bağlı değil.
+        run: |
+          gh release download "$INPUT_TAG" -R "$API_REPO" -p lean-input.db.gz -D build --clobber
+          python tools/check_quotes.py --db build/lean-input.db.gz
       - name: Fixture'ı üret
         run: |
           python tests/fixture.py build/fixture.db
