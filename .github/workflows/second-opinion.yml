@@ -35,7 +35,7 @@ concurrency:
 jobs:
   second-opinion:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
