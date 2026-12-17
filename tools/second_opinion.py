@@ -237,7 +237,7 @@ def main() -> int:
     out = Path(args.out or f"verifications/{args.provider}-{today}-{seed}.jsonl")
     q = {json.loads(l)["fault_id"]: json.loads(l) for l in Path(args.queue).read_text(encoding="utf-8").splitlines() if l.strip()}
     ev = {json.loads(l)["fault_id"]: json.loads(l) for l in Path(args.evidence).read_text(encoding="utf-8").splitlines() if l.strip()}
-    done = skipped = 0
+    done = skipped = failed = 0
     tokens = {"prompt_tokens": 0, "completion_tokens": 0}
     with out.open("w", encoding="utf-8") as fh:
         fh.write(f"// {args.provider} ({model}): {Path(args.queue).name} için bağımsız karar; yalnızca bulgu, resmî "
@@ -251,14 +251,19 @@ def main() -> int:
                 continue
             if done:
                 time.sleep(pause)
-            r = ask(url, model, key, prompt(row, e, catalog))
+            try:
+                r = ask(url, model, key, prompt(row, e, catalog))
+            except RuntimeError as err:  # uç bu bulguda yanıt vermedi: atla, kalanlarla devam et
+                failed += 1
+                print(f"ATLANDI {fid}: {str(err)[:200]}", flush=True)
+                continue
             for k in tokens:
                 tokens[k] += r["usage"].get(k, 0)
             fh.write(json.dumps({"fault_id": fid, "verdict": r["verdict"], "agent": args.provider, "model": model,
                                  "date": today, "note": r["note"]}, ensure_ascii=False) + "\n")
             done += 1
             print(f"{done} {fid} {row['code']} -> {r['verdict']}", flush=True)
-    print(f"karar {done}, atlanan {skipped} (resmî dosya yok), token {tokens} -> {out}")
+    print(f"karar {done}, atlanan {skipped} (resmî dosya yok), yanıtsız {failed}, token {tokens} -> {out}")
     return 0
 
 
