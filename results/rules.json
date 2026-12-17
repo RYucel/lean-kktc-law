@@ -42,8 +42,27 @@
    "interpretation":
    ["\"İki yıla kadar\" 24 ayı içine alır (24 ay dahil).",
     "\"Toplam\" birikmiş izin stokudur: yeni aktarılan, kalan payı aşamaz.",
-    "m.106(7)'deki önceki hizmet istisnası kodlanmadı."],
+    "m.106(7)'deki muvazzaf tekaüdiyeli kadroya atananlar istisnası KG-106-7'de."],
    "id": "KG-106-3",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary":
+   "Muvazzaf tekaüdiyeli kadroya atananlar, atandıkları yıl, önceki hizmetten kalan izinle o yıl biriktirdiklerini (3)'teki yıllık sınırlara bakılmadan toplam 84 güne kadar biriktirip aktarabilir.",
+   "sources":
+   [{"quote": "kazandıkları izin bakiyelerini, atandıktan sonra bu madde",
+     "paragraph": "(7)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"},
+    {"quote":
+     "(3)’üncü fıkradaki kurallara bakılmaksızın muvazzaf tekaüdiyeli kadroya atanmadan önce kazandıkları izinleri ile kadroya atandıktan sonra yıl içinde biriktirdikleri izinlerini, toplam 84 günü aşmamak koşuluyla, biriktirebilirler ve bir sonraki yıla aktarabilirler",
+     "paragraph": "(7)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"}],
+   "refusals": [],
+   "interpretation":
+   ["\"Yıl içinde\" atanılan takvim yılı olarak okundu: istisna yalnız atanma yılının sonundaki aktarıma uygulanır; sonraki yıllarda (3) geçerlidir.",
+    "\"(3)'üncü fıkradaki kurallara bakılmaksızın\": yıllık 16/28 gün ve toplam 32 gün sınırları uygulanmaz; tek sınır toplam 84 gündür.",
+    "Önceki hizmetin (Devlet Bütçesi, döner sermaye, fon, İhtiyat Sandığı vb.) bu kapsamda olup olmadığı girdi olarak verilir."],
+   "id": "KG-106-7",
    "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
   {"summary":
    "Üç iş gününden uzun izinde araya giren resmi tatiller ve hafta sonları da izinden sayılır.",
@@ -160,6 +179,11 @@
      "key": "body:90",
      "doc": "anayasa-kktc-anayasasi"},
     {"quote":
+     "ancak bu şekilde yapılan ekonomik ve ticari andlaşmalarla gerçek kişilerin haklarını ilgilendiren andlaşmalar, yayımlanmadan yürürlüğe konulamaz",
+     "paragraph": "(3)",
+     "key": "body:90",
+     "doc": "anayasa-kktc-anayasasi"},
+    {"quote":
      "Kuzey Kıbrıs Türk Cumhuriyeti yasalarına değişiklik getiren her türlü andlaşmaların yapılmasında, (1). fıkra kuralları uygulanır.",
      "paragraph": "(4)",
      "key": "body:90",
@@ -169,7 +193,8 @@
    ["\"Bir yılı aşmayan\" = süre 12 ay ya da daha az; süresiz andlaşma bir yılı aşar.",
     "(4) diğer fıkralardan önce gelir: yasa değiştiren andlaşma her zaman (1)'e tabidir.",
     "(2) bir izindir (\"konabilir\"): (1) yolu her zaman da kullanılabilir; kural en hafif yeterli yolu verir.",
-    "(3)'ün son cümlesi (ekonomik/ticari andlaşmaların yayımlanmadan yürürlüğe konamaması) kodlanmadı."],
+    "(3) son cümle: \"bu şekilde yapılan\" (3) yoluyla yapılanlar olarak okundu; bunlardan ekonomik ve ticari olanlar ile gerçek kişilerin haklarını ilgilendirenler yayımlanmadan yürürlüğe konamaz (yayimlanmaSart).",
+    "(2) yoluyla yürürlüğe konan andlaşma zaten yayımlanma ile yürürlüğe girer."],
    "id": "AY-90",
    "group": "Anayasa m.90 uluslararası andlaşmalar"}],
  "note": "Hukuki görüş değildir; hukukçu onayı yoktur.",

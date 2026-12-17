@@ -1,5 +1,5 @@
 {
- "cases": 743,
+ "cases": 1037,
  "diffs": 4,
  "unexplained": 0,
  "by_rule": {
@@ -17,6 +17,10 @@
   },
   "KG-106-3 biriktirme": {
    "cases": 108,
+   "diffs": 0
+  },
+  "KG-106-7 atanan biriktirme": {
+   "cases": 294,
    "diffs": 0
   },
   "KG-106-4 araya giren tatil": {
