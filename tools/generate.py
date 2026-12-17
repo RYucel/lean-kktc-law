@@ -314,9 +314,9 @@ def run(args: argparse.Namespace) -> dict:
     index_pos = {x: i for i, x in enumerate(index)}
     numbers = law_number_map(all_docs, aliases)
     for d in all_docs:
-        m = re.match(r"yasa-fasil-(\d+)$", d.id)
+        m = re.match(r"yasa-fasil-(\d+)(?:-([a-z]))?$", d.id)   # yasa-fasil-175-a -> "Fasıl 175A"
         if m:
-            numbers.setdefault(f"Fasıl {int(m.group(1))}", d.id)
+            numbers.setdefault(f"Fasıl {int(m.group(1))}{(m.group(2) or '').upper()}", d.id)
     short: dict[str, list[str]] = {}
     for d in all_docs:
         if d.type == "yasa" and not d.duplicate_of:

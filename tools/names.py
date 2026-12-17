@@ -25,7 +25,8 @@ NAMED = re.compile(
     r"(?P<num>\d{1,3})" + ORD + r"\s*(?P<suf>[A-Z])?\s*(?:\(\d+\)\s*)?[Mm]adde"
 )
 ANAYASA = re.compile(r"(?P<pre>\b[\w’']+\s+)?Anayasa(?:s[ıi])?\s*['’`´]?\s*n[ıi]n\s+(?P<num>\d{1,3})" + ORD + r"\s*(?P<suf>[A-Z])?\s*[Mm]adde")
-FASIL = re.compile(r"\b(?:Fasıl|FASIL|Bölüm|BÖLÜM)\s*(\d{1,3})\b")
+# "Fasıl 175A" / "Fasıl 175 A" ayrı yasadır (Fasıl 175'in eki değil): harf eki numaranın parçası
+FASIL = re.compile(r"\b(?:Fasıl|FASIL|Bölüm|BÖLÜM)\s*(\d{1,3})(?:[ \t]?([A-Z])\b)?(?!\w)")
 SELF = re.compile(r"(?:^|\W)(?:bu|işbu|esas|aynı|anılan|sözü\s+edilen|yukarıdaki)(?:\s*\(\s*değişiklik\s*\))?\s*$", re.I)
 # Adsız "Yasa'nın 15'inci maddesi": tüzükte Tefsir maddesindeki "Yasa" (dayanak yasa),
 # değişiklik yasasında esas yasa. Ad olsaydı "X Yasası'nın" (iyelik eki) olurdu; ekin
@@ -154,7 +155,7 @@ class Resolver:
             # tırnak, noktalı virgül, virgül ya da sekizden çok kelime varsa bu atıf değil
             tail = phrase[m[-1].end():]
             if not re.search(r"[\"“”;,]", tail) and len(tail.split()) <= 8:
-                fid = self.numbers.get(f"Fasıl {int(m[-1].group(1))}")
+                fid = self.numbers.get(f"Fasıl {int(m[-1].group(1))}{m[-1].group(2) or ''}")
                 if fid:
                     return fid, m[-1].group(0)
         k = key(phrase)
