@@ -455,12 +455,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: 56. (1) Yukarıdaki 55’inci maddede öngörülen koşulları yerine getirmiş olan sigortalıların malullük aylığı, bu Yasanın 62B maddesi kuralları"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-13",
-    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (62B; 62 A bulunuyor)"
+    "date": "2026-12-17",
+    "note": "Resmî 16/1976 Sosyal Sigortalar Yasası (.doc, LibreOffice) gövdesinde 60, 61, 61 A, 62, 62 A, 63 … madde başları var; 62B madde başı yok, '62B' yalnız atıflarda geçiyor (5 atıf). 62A 2/2012 ile eklenen hesaplama kuralı; 62B ya birleştirmeye işlenmemiş ya da atıflar 62A'yı kastediyor. Resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -507,12 +507,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: z bin gün malullük, yaşlılılık ve ölüm sigortaları primi ödemiş olmaları ve işten durmuş olmaları koşulu ile bu Yasanın 62B maddesi kurallar"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var («Bu Yasanın 62B maddesi kuralları çerçevesinde»); 62B madde başı otomatik aramada bulunamadı (62 A bulundu)."
+    "date": "2026-12-17",
+    "note": "Resmî 16/1976 Sosyal Sigortalar Yasası (.doc, LibreOffice) gövdesinde 60, 61, 61 A, 62, 62 A, 63 … madde başları var; 62B madde başı yok, '62B' yalnız atıflarda geçiyor (5 atıf). 62A 2/2012 ile eklenen hesaplama kuralı; 62B ya birleştirmeye işlenmemiş ya da atıflar 62A'yı kastediyor. Resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -559,12 +559,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
    },
    {
-    "verdict": "belirsiz",
-    "cause": null,
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-13",
-    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (61A)"
+    "date": "2026-12-17",
+    "note": "Resmî 16/1976 gövdesinde 61A, kenar başlığı «1 Şubat 2012 Tarihinden Önce Sigortalı Olarak Çalışanlara Uygulanacak Yaşlılık Aylığından Yararlanma Koşullarına İlişkin Kurallar 2/2012» altında «61.» ve ayrı satırda «A.» olarak yazılmış: madde var, «61. A.» biçimi bölünmemiş."
    },
    {
     "verdict": "cikarici_hatasi",
@@ -575,7 +575,7 @@
     "note": "Araç metni yanlış okumuştur. Resmî metin bağlamında «Bu Yasanın 55'inci maddesinin (2)'nci fıkrasına göre» ifadesi yer almakta olup 61A maddesine bir atıf bulunmamaktadır."
    }
   ],
-  "verdict": "cikarici_hatasi"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "14c4b9116ebe",
@@ -603,12 +603,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
    },
    {
-    "verdict": "belirsiz",
-    "cause": null,
+    "verdict": "bolme_hatasi",
+    "cause": "bolunmemis",
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-13",
-    "note": "Atıf resmî metinde var; madde başı resmî kopyada otomatik aramada bulunamadı. (61A)"
+    "date": "2026-12-17",
+    "note": "Resmî 16/1976 gövdesinde 61A, kenar başlığı «1 Şubat 2012 Tarihinden Önce Sigortalı Olarak Çalışanlara Uygulanacak Yaşlılık Aylığından Yararlanma Koşullarına İlişkin Kurallar 2/2012» altında «61.» ve ayrı satırda «A.» olarak yazılmış: madde var, «61. A.» biçimi bölünmemiş."
    },
    {
     "verdict": "belirsiz",
@@ -627,7 +627,7 @@
     "note": "Resmî bağlamda atıf açıkça «Bu Yasanın 61A maddesinin (1)'inci fıkrasına» biçiminde geçiyor. Resmî metinde 61A madde başı bulunamadığından atıf çözülemiyor; metin okunabilir durumdadır."
    }
   ],
-  "verdict": "gercek_hata"
+  "verdict": "anlasmazlik"
  },
  {
   "id": "340c5fcd4227",
@@ -655,12 +655,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var; 62B madde başı otomatik aramada bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî 16/1976 Sosyal Sigortalar Yasası (.doc, LibreOffice) gövdesinde 60, 61, 61 A, 62, 62 A, 63 … madde başları var; 62B madde başı yok, '62B' yalnız atıflarda geçiyor (5 atıf). 62A 2/2012 ile eklenen hesaplama kuralı; 62B ya birleştirmeye işlenmemiş ya da atıflar 62A'yı kastediyor. Resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
@@ -707,12 +707,12 @@
     "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: n 67’nci maddesinin (2)’nci fıkrasında öngörülen koşulları yerine getirmiş olan sigortalının ölümü halinde, bu Yasanın 62B maddesi kuralları"
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "claude",
     "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Atıf resmî metinde var; 62B madde başı otomatik aramada bulunamadı."
+    "date": "2026-12-17",
+    "note": "Resmî 16/1976 Sosyal Sigortalar Yasası (.doc, LibreOffice) gövdesinde 60, 61, 61 A, 62, 62 A, 63 … madde başları var; 62B madde başı yok, '62B' yalnız atıflarda geçiyor (5 atıf). 62A 2/2012 ile eklenen hesaplama kuralı; 62B ya birleştirmeye işlenmemiş ya da atıflar 62A'yı kastediyor. Resmî metinde atıf çözülmüyor."
    },
    {
     "verdict": "belirsiz",
