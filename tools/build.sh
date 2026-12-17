@@ -19,6 +19,10 @@ fi
 lake build KKTCLaw
 # Layer 2 kuralları ve sınır teoremleri (Gen'den bağımsız)
 lake build KKTCRules
+# rules.json üretilebiliyor ve geçerli JSON mu
+mkdir -p build
+lake env lean --run KKTCRules/Export.lean > build/rules.json
+python3 -c "import json,sys; d=json.load(open('build/rules.json')); assert d['rules'], 'kural yok'; print('rules.json:', len(d['rules']), 'kural')"
 
 if [ "$#" -eq 0 ]; then set -- Gen/*.lean; fi
 [ -e "$1" ] || { echo "shard yok"; exit 0; }
