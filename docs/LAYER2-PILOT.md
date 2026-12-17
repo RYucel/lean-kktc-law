@@ -1,6 +1,6 @@
 # Layer 2 pilotu: maddelerin içeriğini Lean'de kural olarak yazmak
 
-**Durum:** Taslak plan, 17 Aralık 2026. PRD Aşama 6'nın ("semantik pilot") ayrıntısı.
+**Durum:** Onaylı plan, 17 Aralık 2026 (kararlar en altta). PRD Aşama 6'nın ("semantik pilot") ayrıntısı.
 **Referans:** [Lean Canadian Law](https://law.nshipyard.com/) dört katmanı (Text → Rules → Logic → Meaning)
 ve [Semantica](https://github.com/richardsondx/semantica) (MIT).
 
@@ -18,7 +18,7 @@ O yüzden pilot dar ve ölçülebilir tutuluyor.
 |---|---|---|
 | **A. Kamu görevlisi izinleri** | Kamu Görevlileri Yasası (7/1979) m.106, 108, 109 | Zaten L4'te kodlu (`l4/kamu-gorevlileri-izin.l4`); ikinci, bağımsız bir kodlama ile karşılaştırma yapılabilir. Sayısal eşikler (2,5/3,5 gün, 16/32, 28/84, 3/6/12/24 ay) ve bilinen iki boşluk (tam 24 ay; yıl içinde başlayan) var. |
 | **B. Uluslararası andlaşmalar** | Anayasa m.90 | Kısa; koşullar ve bir istisna (süresi bir yılı aşmayan, Devlet maliyesine yüklenme getirmeyen…) içeriyor. 16 Aralık'taki API testinde alıntının istisnayı kaçırdığı madde. |
-| C. (sonra) Gelir Vergisi'nden bir dilim | Gelir Vergisi Yasası, oran ve istisna maddeleri | PRD'deki asıl aday; oran ve istisna tabloları büyük. A ve B'den öğrenilenlerle yapılır. |
+| C. (pilottan sonra) Gelir Vergisi'nden bir dilim | Gelir Vergisi Yasası, oran ve istisna maddeleri | PRD'deki asıl aday; oran ve istisna tabloları büyük. A ve B'den öğrenilenlerle yapılır. |
 
 ## Katmanlar ve çıktılar
 
@@ -45,9 +45,8 @@ O yüzden pilot dar ve ölçülebilir tutuluyor.
 
 ## Teknik kararlar
 
-- **Lean sürümü:** repo 4.23'te, Semantica 4.36 istiyor. Öneri: kurallar şimdilik 4.23'te yazılır
-  (çekirdek Lean, Mathlib yok); Semantica denemesi ayrı bir iş akışında, kuralların kopyasıyla 4.36'da.
-  Layer 1'in yükseltilmesi ayrı bir iş.
+- **Lean sürümü:** repo Semantica'nın kullandığı 4.36'ya yükseltilir (çekirdek Lean, Mathlib yok);
+  yükseltme ayrı bir PR'da yapılır ve Layer 1 sonuçlarının bayt bayt aynı kaldığı denetlenir.
 - **Her şey GitHub Actions'ta;** yerelde çalışma gerekmez (mevcut ilke).
 - **Çıktı:** `results/rules.json` (kural, alıntı, durum) ve sitede blok başına bir sayfa.
 
@@ -58,8 +57,8 @@ O yüzden pilot dar ve ölçülebilir tutuluyor.
 - A için Lean ↔ L4 karşılaştırması: ayrılıkların hepsi açıklanmış.
 - Semantica C yoluyla en az bir kural için yorum–kural ilişkisi kanıtlanmış (ya da neden olmadığı yazılmış).
 
-## Açık sorular
+## Kararlar (17 Aralık 2026)
 
-1. Kapsam A + B ile mi başlasın, yoksa doğrudan Gelir Vergisi dilimi mi?
-2. Bloklar dışarıya açık katkıya (Kanada'daki gibi "claim") açılsın mı, yoksa şimdilik yalnız biz mi?
-3. Layer 1'i 4.36'ya yükseltme işi pilotla birlikte mi, sonra mı?
+1. Pilot **A + B** ile başlar; Gelir Vergisi dilimi sonra.
+2. Dışarıdan katkıya açılmaz; bloklar yalnız bu projede yazılır ve denetlenir.
+3. Repo Lean **4.36**'ya yükseltilir (pilotla birlikte, ayrı PR).
