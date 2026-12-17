@@ -79,8 +79,7 @@ theorem m106_7_yillik_sinir_yok (m k b : Nat) (h : b + k ≤ 84) : aktarilabilir
 
 /-- İstisna (3)'ten hiçbir zaman daha az vermez (toplam sınırın altında). -/
 theorem m106_7_lehe (m k b : Nat) (hb : b ≤ 84) : aktarilabilir m k b ≤ aktarilabilirAtanan m k b true := by
-  unfold aktarilabilirAtanan aktarilabilir biriktirmeSiniri
-  split <;> simp <;> omega
+  by_cases h : m ≤ 24 <;> simp [aktarilabilirAtanan, aktarilabilir, biriktirmeSiniri, h] <;> omega
 
 /-! ## m.106(4): araya giren tatiller -/
 
