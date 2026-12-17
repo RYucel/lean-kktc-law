@@ -1,0 +1,177 @@
+{"rules":
+ [{"summary":
+   "Her kamu görevlisi yılda en az 15 gün izin kullanmak zorundadır.",
+   "sources":
+   [{"quote": "İzin, her kamu görevlisinin hakkıdır",
+     "paragraph": "(1)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"},
+    {"quote": "az on beş gün izin kullanmak zorundadır",
+     "paragraph": "(1)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"}],
+   "refusals":
+   ["Görevli bu yıl 15 günden az izin kazanmışsa (yıl içinde göreve başlayan)."],
+   "interpretation":
+   ["Yıl içinde göreve başlayan ve 15 günden az izin kazanan görevli için metin ne olacağını söylemiyor: kural karar vermez (refuse)."],
+   "id": "KG-106-1",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary":
+   "Tamamlanmış her hizmet ayına karşı kazanılan izin: iki yıldan az hizmette 2,5 gün, iki yıldan fazlasında 3,5 gün.",
+   "sources":
+   [{"quote":
+     "İki yıldan az hizmeti bulunan kamu görevlilerinin her tamamlanmış hizmet aylarına karşı iki buçuk gün; iki yıldan daha fazla hizmeti bulunan kamu görevlilerinin ise, her tamamlanmış hizmet aylarına karşı üç buçuk gün izin hakları vardır.",
+     "paragraph": "(2)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"}],
+   "refusals": ["Hizmet süresi tam 24 ay ise."],
+   "interpretation":
+   ["\"İki yıldan az\" = 24 aydan az; \"iki yıldan daha fazla\" = 24 aydan fazla.",
+    "Tam 24 ay metinde yazılmıyor (m.106(3) aynı kişiyi \"iki yıla kadar\" grubuna koyuyor): kural karar vermez."],
+   "id": "KG-106-2",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary":
+   "Biriktirilebilen izin: iki yıla kadar hizmette yılda 16, toplam 32 gün; iki yıldan fazla hizmette yılda 28, toplam 84 gün.",
+   "sources":
+   [{"quote":
+     "İki yıla kadar hizmeti olanların kazanmış oldukları izin, toplam 32 günü aşmamak koşuluyla, herhangi bir hizmet yılı için 16 güne kadar; iki yıldan fazla hizmeti olanların kazandıkları izin, toplam 84 günü aşmamak koşuluyla herhangi bir hizmet yılı için 28 güne kadar biriktirilebilir.",
+     "paragraph": "(3)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"}],
+   "refusals": [],
+   "interpretation":
+   ["\"İki yıla kadar\" 24 ayı içine alır (24 ay dahil).",
+    "\"Toplam\" birikmiş izin stokudur: yeni aktarılan, kalan payı aşamaz.",
+    "m.106(7)'deki önceki hizmet istisnası kodlanmadı."],
+   "id": "KG-106-3",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary":
+   "Üç iş gününden uzun izinde araya giren resmi tatiller ve hafta sonları da izinden sayılır.",
+   "sources":
+   [{"quote":
+     "Üç iş gününden daha uzun bir süre izin alındığı takdirde, bu izin süresi arasına giren resmi tatiller ve hafta sonu tatilleri de kamu görevlisinin izninden sayılır.",
+     "paragraph": "(4)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"}],
+   "refusals": [],
+   "interpretation":
+   ["\"Üç iş gününden daha uzun\" = izindeki iş günü 3'ten fazla; tam 3 iş gününde tatiller sayılmaz."],
+   "id": "KG-106-4",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary":
+   "Yıllık izindeki görevli yalnızca (a) ve (b)'deki hallerde ve maddi zararı kurumca giderilmek koşuluyla geri çağrılabilir.",
+   "sources":
+   [{"quote":
+     "Kamu görevlisi yıllık izin hakkını kullandığı sırada geri çağrılma nedeniyle uğrayacağı maddi zararlar kurumlarınca giderilmek koşuluyla ancak aşağıdaki durumlarda geri göreve çağrılabilir, aksi takdirde çağrılamaz;",
+     "paragraph": "(6)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"},
+    {"quote":
+     "(a) Görevini doğrudan doğruya kendisinin yerine getirmesine zorunluluk olması halinde;",
+     "paragraph": "(6)(a)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"},
+    {"quote":
+     "(b) Görevi ile ilgili tanıklık yapmasının veya Kurumunu temsil etmesinin zorunlu olduğu hallerde;",
+     "paragraph": "(6)(b)",
+     "key": "body:106",
+     "doc": "yasa-7-1979"}],
+   "refusals": [],
+   "interpretation":
+   ["Zararın giderilmesi koşulu, nedenlerden bağımsız olarak her geri çağırmada aranır."],
+   "id": "KG-106-6",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary": "Doğumdan sonra 6 aya kadar her iş gününde 2 saat emzirme izni.",
+   "sources":
+   [{"quote":
+     "Doğumdan sonra her anne kamu görevlisine 6 aya kadar, bir saat sabah ve bir saat da öğleden sonra olmak üzere her iş gününde iki saat emzirme izni verilir.",
+     "paragraph": "(2)",
+     "key": "body:108",
+     "doc": "yasa-7-1979"}],
+   "refusals": [],
+   "interpretation":
+   ["\"6 aya kadar\": doğumdan sonra tamamlanmış ay sayısı 6'dan az olduğu sürece; 6. ayın tamamlandığı gün dahil mi, metinden kesin değil."],
+   "id": "KG-108-2",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary": "Yılda 42 gün hastalık izni hakkı.",
+   "sources":
+   [{"quote":
+     "Her kamu görevlisinin yılda kırk iki gün hastalık izni hakkı vardır.",
+     "paragraph": "(1)",
+     "key": "body:109",
+     "doc": "yasa-7-1979"}],
+   "refusals": [],
+   "interpretation": [],
+   "id": "KG-109-1",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary":
+   "Rapora dayalı hastalık izninin üst sınırı hizmet süresine göre 3, 6, 12 ay; uzun süreli tedavi gerektiren hastalıkta 24 ay. Sağlık kurulu raporuyla bir katına kadar uzar.",
+   "sources":
+   [{"quote": "Üç yıla kadar (üç yıl dahil) hizmeti olanlara üç aya kadar;",
+     "paragraph": "(2)(a)",
+     "key": "body:109",
+     "doc": "yasa-7-1979"},
+    {"quote":
+     "Üç yıldan altı yıla kadar (altı yıl dahil) hizmeti olanlara altı aya kadar;",
+     "paragraph": "(2)(b)",
+     "key": "body:109",
+     "doc": "yasa-7-1979"},
+    {"quote": "Altı yıldan fazla hizmeti olanlara on iki aya kadar;",
+     "paragraph": "(2)(c)",
+     "key": "body:109",
+     "doc": "yasa-7-1979"},
+    {"quote":
+     "Kanser, verem ve akıl hastalıkları gibi uzun süreli bir tedaviye gereksinme gösteren hastalığa yakalananlara yirmi dört aya kadar.",
+     "paragraph": "(2)(ç)",
+     "key": "body:109",
+     "doc": "yasa-7-1979"},
+    {"quote":
+     "İzin süresinin sonunda, hastalıklarının devam ettiği, resmi sağlık kurullarının raporu ile saptananların izinleri bir katına kadar uzatılır.",
+     "paragraph": "(3)",
+     "key": "body:109",
+     "doc": "yasa-7-1979"}],
+   "refusals": [],
+   "interpretation":
+   ["Hizmet süresi tamamlanmış ay: 36 ay \"üç yıl dahil\", 72 ay \"altı yıl dahil\".",
+    "(ç) bendi hizmet süresinden bağımsız olarak uygulanır."],
+   "id": "KG-109-2",
+   "group": "Kamu Görevlileri Yasası (7/1979) izinler"},
+  {"summary":
+   "Uluslararası andlaşmanın yürürlüğe girme yolu: Meclis yasası, yayımlama ve bilgiye sunma, ya da uygun bulma gerekmez.",
+   "sources":
+   [{"quote":
+     "Kuzey Kıbrıs Türk Cumhuriyeti adına yabancı devletlerle veya uluslararası kuruluşlarla yapılacak andlaşmaların onaylanması Cumhuriyet Meclisinin onaylamayı bir yasa ile uygun bulmasına bağlıdır.",
+     "paragraph": "(1)",
+     "key": "body:90",
+     "doc": "anayasa-kktc-anayasasi"},
+    {"quote":
+     "Ekonomik, ticari veya teknik ilişkileri düzenleyen ve süresi bir yılı aşmayan andlaşmalar, Devlet maliyesi bakımından yüklenme getirmemek, kişi hallerine ve yurttaşların yabancı memleketlerdeki mülkiyet haklarına dokunmamak koşuluyla, yayımlanma ile yürürlüğe konabilir.",
+     "paragraph": "(2)",
+     "key": "body:90",
+     "doc": "anayasa-kktc-anayasasi"},
+    {"quote":
+     "Bu takdirde, bu andlaşmalar, yayımlanmalarından başlayarak bir ay içinde Cumhuriyet Meclisinin bilgisine sunulur.",
+     "paragraph": "(2)",
+     "key": "body:90",
+     "doc": "anayasa-kktc-anayasasi"},
+    {"quote":
+     "Uluslararası bir andlaşmaya dayanan uygulama andlaşmaları ile yasanın verdiği yetkiye dayanılarak yapılan ekonomik, ticari, teknik veya idari andlaşmaların Cumhuriyet Meclisince uygun bulunması zorunluluğu yoktur",
+     "paragraph": "(3)",
+     "key": "body:90",
+     "doc": "anayasa-kktc-anayasasi"},
+    {"quote":
+     "Kuzey Kıbrıs Türk Cumhuriyeti yasalarına değişiklik getiren her türlü andlaşmaların yapılmasında, (1). fıkra kuralları uygulanır.",
+     "paragraph": "(4)",
+     "key": "body:90",
+     "doc": "anayasa-kktc-anayasasi"}],
+   "refusals": [],
+   "interpretation":
+   ["\"Bir yılı aşmayan\" = süre 12 ay ya da daha az; süresiz andlaşma bir yılı aşar.",
+    "(4) diğer fıkralardan önce gelir: yasa değiştiren andlaşma her zaman (1)'e tabidir.",
+    "(2) bir izindir (\"konabilir\"): (1) yolu her zaman da kullanılabilir; kural en hafif yeterli yolu verir.",
+    "(3)'ün son cümlesi (ekonomik/ticari andlaşmaların yayımlanmadan yürürlüğe konamaması) kodlanmadı."],
+   "id": "AY-90",
+   "group": "Anayasa m.90 uluslararası andlaşmalar"}],
+ "note": "Hukuki görüş değildir; hukukçu onayı yoktur.",
+ "layer": "2",
+ "generated_by": "KKTCRules/Export.lean"}
