@@ -60,6 +60,8 @@ jobs:
           python-version: "3.12"
       - name: Python testleri
         run: python -m unittest discover -s tests -v
+      - name: Layer 2 alıntıları resmî metinde geçiyor mu
+        run: python tools/check_quotes.py
       - name: Fixture'ı üret
         run: |
           python tests/fixture.py build/fixture.db

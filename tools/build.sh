@@ -12,11 +12,13 @@ JOBS=1
 if [ "$1" = "-j" ]; then JOBS="$2"; shift 2; fi
 
 # sorry / native_decide yasak (PRD §9)
-if grep -rnE '\bsorry\b|native_decide' KKTCLaw Gen 2>/dev/null; then
+if grep -rnE '\bsorry\b|native_decide' KKTCLaw KKTCRules Gen 2>/dev/null; then
   echo "YASAK: sorry ya da native_decide bulundu"; exit 1
 fi
 
 lake build KKTCLaw
+# Layer 2 kuralları ve sınır teoremleri (Gen'den bağımsız)
+lake build KKTCRules
 
 if [ "$#" -eq 0 ]; then set -- Gen/*.lean; fi
 [ -e "$1" ] || { echo "shard yok"; exit 0; }
