@@ -1,10 +1,12 @@
 """Layer 2 kurallarındaki alıntıların resmî metinde gerçekten geçtiğini denetler.
 
 KKTCRules/*.lean içindeki her `src "belge" "body:N" "fıkra" "alıntı"` çağrısı
-okunur; maddenin metni kktc-mevzuat-api'den alınır ve alıntı, boşluklar
-sadeleştirildikten sonra metnin içinde aranır. Bulunamayan her alıntı bir
-hatadır (çıkış kodu 1).
+okunur; maddenin metni Layer 1'in girdisi olan lean-input veritabanından
+(`--db`, Layer 1 ile aynı madde bölme) alınır ve alıntı, boşluklar
+sadeleştirildikten sonra metnin içinde aranır. `--db` verilmezse canlı API
+kullanılır (yerel deneme için). Bulunamayan her alıntı bir hatadır (çıkış kodu 1).
 
+    python tools/check_quotes.py --db build/lean-input.db.gz
     python tools/check_quotes.py [--api URL]
 """
 from __future__ import annotations
@@ -33,19 +35,40 @@ def article_text(api: str, doc: str, key: str, cache: dict) -> str:
     return cache[url]
 
 
+def db_texts(db: Path):
+    """lean-input'tan (belge, madde anahtarı) -> metin; Layer 1 ile aynı bölme."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import extract  # noqa: E402
+    from generate import open_input  # noqa: E402
+
+    conn = open_input(db)
+    parsed: dict[str, dict[str, str]] = {}
+
+    def text(doc: str, key: str) -> str:
+        if doc not in parsed:
+            rows = [(r["kind"], r["ref"], r["text"]) for r in conn.execute(
+                "SELECT kind, ref, text FROM chunks WHERE doc_id = ? ORDER BY ord", (doc,))]
+            parsed[doc] = {s.key: s.text for s in extract.build_sections(rows).sections}
+        return parsed[doc].get(key, "")
+
+    return text
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--db", type=Path, help="lean-input.db(.gz); verilmezse canlı API")
     ap.add_argument("--api", default="https://kktc-mevzuat-api.stevevaius.workers.dev")
     args = ap.parse_args()
     root = Path(__file__).resolve().parent.parent
     cache: dict[str, str] = {}
+    from_db = db_texts(args.db) if args.db else None
     bad = total = 0
     for f in sorted((root / "KKTCRules").glob("*.lean")):
         for m in SRC.finditer(f.read_text(encoding="utf-8")):
             doc, key, para, quote = m.groups()
             quote = quote.replace('\\"', '"').replace("\\\\", "\\")
             total += 1
-            text = norm(article_text(args.api, doc, key, cache))
+            text = norm(from_db(doc, key) if from_db else article_text(args.api, doc, key, cache))
             if norm(quote) in text:
                 print(f"OK   {doc} {key} {para}")
             else:

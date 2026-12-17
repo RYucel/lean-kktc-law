@@ -49,6 +49,17 @@ def grid() -> list[dict]:
                 cases.append({"rule": "KG-106-3 biriktirme", "input": {"hizmet_ay": m, "kullanilmayan": kalan, "birikmis": birikmis},
                               "lean": f"{birikmis} + aktarilabilir {m} {kalan} {birikmis}",
                               "l4": f"`biriktirilebilen izin` {m} {birikmis} {kalan}"})
+    for g in range(0, 11):
+        for t in range(0, 5):
+            cases.append({"rule": "KG-106-4 araya giren tatil", "input": {"is_gunu": g, "tatil": t},
+                          "lean": f"izindenDusulecek {g} {t}", "l4": f"`izinden düşülecek gün` {g} {t}"})
+    reasons = {"gorevZorunlu": "`görevi kendisinin yapması zorunlu`", "taniklik": "`tanıklık zorunlu`",
+               "temsil": "`kurumunu temsil zorunlu`", "baska": "`başka bir neden`"}
+    for lean_reason, l4_reason in reasons.items():
+        for z in (False, True):
+            cases.append({"rule": "KG-106-6 geri çağırma", "input": {"neden": lean_reason, "zarar_gideriliyor": z},
+                          "lean": f"geriCagrilabilir .{lean_reason} {str(z).lower()}",
+                          "l4": f"`izinden geri çağrılabilir` {l4_reason} {str(z).upper()}"})
     for yarim in (0, 10, 15, 29, 30, 31, 60):
         for devreden in (0, 10):
             cases.append({"rule": "KG-106-1 yılda en az", "input": {"kazanilan_gun": yarim / 2, "devreden": devreden},
@@ -64,7 +75,8 @@ def run_lean(cases: list[dict], out: Path) -> list[str]:
              "  | .refuse _ => \"refuse\"", "",
              "class Show2 (α : Type) where show2 : α → String",
              "instance : Show2 Nat := ⟨toString⟩",
-             "instance : Show2 (Outcome Nat) := ⟨fmt⟩", ""]
+             "instance : Show2 (Outcome Nat) := ⟨fmt⟩",
+             "instance : Show2 Bool := ⟨fun b => if b then \"TRUE\" else \"FALSE\"⟩", ""]
     # tek büyük `do` bloğu özyineleme sınırına takılıyor: her durum ayrı bir #eval
     for c in cases:
         lines.append(f"#eval IO.println (Show2.show2 ({c['lean']}))")

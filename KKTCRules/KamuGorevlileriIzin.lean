@@ -68,6 +68,41 @@ def aktarilabilir (hizmetAy kullanilmayan birikmis : Nat) : Nat :=
   let (yillik, toplam) := biriktirmeSiniri hizmetAy
   min (min kullanilmayan yillik) (toplam - birikmis)
 
+def kg106_4 : Rule :=
+  { id := "KG-106-4"
+    summary := "Üç iş gününden uzun izinde araya giren resmi tatiller ve hafta sonları da izinden sayılır."
+    sources := [
+      src "yasa-7-1979" "body:106" "(4)" "Üç iş gününden daha uzun bir süre izin alındığı takdirde, bu izin süresi arasına giren resmi tatiller ve hafta sonu tatilleri de kamu görevlisinin izninden sayılır." ]
+    interpretation := [
+      "\"Üç iş gününden daha uzun\" = izindeki iş günü 3'ten fazla; tam 3 iş gününde tatiller sayılmaz." ] }
+
+/-- İzinden düşülecek gün: izindeki iş günü, üç iş gününden uzunsa araya giren tatillerle birlikte. -/
+def izindenDusulecek (isGunu tatil : Nat) : Nat :=
+  if isGunu > 3 then isGunu + tatil else isGunu
+
+inductive GeriCagirmaNedeni where
+  /-- (a) görevi doğrudan doğruya kendisinin yerine getirmesi zorunlu -/
+  | gorevZorunlu
+  /-- (b) görevi ile ilgili tanıklık zorunlu -/
+  | taniklik
+  /-- (b) kurumunu temsil zorunlu -/
+  | temsil
+  | baska
+  deriving DecidableEq, Repr
+
+def kg106_6 : Rule :=
+  { id := "KG-106-6"
+    summary := "Yıllık izindeki görevli yalnızca (a) ve (b)'deki hallerde ve maddi zararı kurumca giderilmek koşuluyla geri çağrılabilir."
+    sources := [
+      src "yasa-7-1979" "body:106" "(6)" "Kamu görevlisi yıllık izin hakkını kullandığı sırada geri çağrılma nedeniyle uğrayacağı maddi zararlar kurumlarınca giderilmek koşuluyla ancak aşağıdaki durumlarda geri göreve çağrılabilir, aksi takdirde çağrılamaz;",
+      src "yasa-7-1979" "body:106" "(6)(a)" "(a) Görevini doğrudan doğruya kendisinin yerine getirmesine zorunluluk olması halinde;",
+      src "yasa-7-1979" "body:106" "(6)(b)" "(b) Görevi ile ilgili tanıklık yapmasının veya Kurumunu temsil etmesinin zorunlu olduğu hallerde;" ]
+    interpretation := [
+      "Zararın giderilmesi koşulu, nedenlerden bağımsız olarak her geri çağırmada aranır." ] }
+
+def geriCagrilabilir (neden : GeriCagirmaNedeni) (zararGideriliyor : Bool) : Bool :=
+  zararGideriliyor && neden != .baska
+
 /-! ## m.108(2) emzirme izni -/
 
 def kg108_2 : Rule :=
@@ -114,7 +149,7 @@ def hastalikIzniSiniri (hizmetAy : Nat) (uzunSureli kurulRaporu : Bool) : Nat :=
     else 12
   if kurulRaporu then 2 * temel else temel
 
-def rules : List Rule := [kg106_1, kg106_2, kg106_3, kg108_2, kg109_1, kg109_2]
+def rules : List Rule := [kg106_1, kg106_2, kg106_3, kg106_4, kg106_6, kg108_2, kg109_1, kg109_2]
 
 /-! ## Sınır teoremleri: her eşikte, bir altında ve bir üstünde -/
 
@@ -130,6 +165,12 @@ theorem aktar_dolu : aktarilabilir 60 10 84 = 0 := by decide
 
 theorem enaz_30 : enAzKullanilacak 30 = .value 15 := by decide
 theorem enaz_29_tanimsiz : (enAzKullanilacak 29).isValue = false := by decide
+
+theorem dusulecek_3 : izindenDusulecek 3 2 = 3 := by decide
+theorem dusulecek_4 : izindenDusulecek 4 2 = 6 := by decide
+theorem cagri_taniklik : geriCagrilabilir .taniklik true = true := by decide
+theorem cagri_zarar_yok : geriCagrilabilir .gorevZorunlu false = false := by decide
+theorem cagri_baska : geriCagrilabilir .baska true = false := by decide
 
 theorem emzirme_5 : emzirmeSaati 5 true = 2 := by decide
 theorem emzirme_6 : emzirmeSaati 6 true = 0 := by decide
