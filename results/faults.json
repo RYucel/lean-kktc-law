@@ -2608,15 +2608,15 @@
     "note": "Metinde «bu Tüzüğün 10 'uncu maddesinde» ifadesiyle atıf yapılmıştır. Ancak verilen alıntı yalnızca 2. ve 3. maddeleri kapsadığı için 10. maddenin belgenin devamında yer alıp almadığı sunulan kesitlerden tespit edilememektedir."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "Atıf açık: «bu Tüzüğün 10 'uncu maddesinde». Ancak alıntılarda 10. madde başı veya içeriği yer almıyor; otomatik aramanın aday bulamaması, maddenin resmî metinde gerçekten yok olduğunu kanıtlamaz."
+    "note": "Resmî metinde «bu Tüzüğün 10 'uncu maddesinde» atfı açıkça yer alıyor. Verilen madde başı alıntılarında «Kira Sözleşmesi 9.» ve «Kira Bedeli 11.» bulunmasına karşın 10. madde başı görünmüyor; atıf resmî metinde çözülemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "cc830dc1ee78",
@@ -3312,15 +3312,15 @@
     "note": "Sunulan alıntı yalnızca tanım metnini («...bu Tüzüğün 25'inci maddesi ile oluşturulan Encümeni anlatır...») içermekte olup belgenin genelinde 25. maddenin bulunup bulunmadığını doğrulamak için alıntılar yetersizdir."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "«bu Tüzüğün 25'inci maddesi ile oluşturulan Encümeni» atfı resmî alıntıda var; ancak 25. maddenin yokluğunu veya son madde numarasını gösteren alıntı yok. Otomatik aramanın başlık bulamaması tek başına gerçek hata olduğunu kanıtlamaz."
+    "note": "Resmî alıntıda «23. Bursu başlatma...» sonrası doğrudan «26. Burs Encümeni...» geliyor; 24. madde başı da bulunamıyor. Buna karşın tanım «25'inci maddesi ile oluşturulan Encümeni» diyor. 25. madde atfı çözülemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "be568b38faf7",
@@ -3369,7 +3369,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "Alıntı yalnızca «Bu Tüzüğün 30'uncu maddesinin 2(B) fıkrasına» atfını doğruluyor. Belgenin son maddesi veya 30. maddenin madde başı gösterilmediğinden, maddenin gerçekten yok olduğu ya da aracın bölme hatası yaptığı belirlenemiyor."
+    "note": "Atıf resmî alıntıda görülüyor: «Bu Tüzüğün 30'uncu maddesinin 2(B) fikrasına…». Ancak 29., 30. ve 31. madde başları doğrulanamıyor; belgenin son maddesi ve 30. maddenin varlığı bu alıntılardan belirlenemez."
    }
   ],
   "verdict": "belirsiz"
@@ -3540,12 +3540,12 @@
     "note": "Atıf yapılan «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3.A maddesinin» ifadesine karşılık hedef belgeden (yasa-fasil-307) bir metin alıntısı verilmediği için 3A maddesinin mevcudiyeti doğrulanamamaktadır. Alıntılar karar vermek için yetersizdir."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "Atıf resmî metinde açık: «Yasası'nın 3.A maddesinin verdiği yetkiyi». Ancak hedef yasadan 3A’yı gösteren veya yokluğunu kanıtlayan alıntı yok; otomatik listenin harfli maddeleri atlayabileceği belirtilmiş."
+    "note": "Tüzükte «Yasası'nın 3.A maddesinin verdiği yetkiyi» deniyor. Fasıl 307 metninde 3. ve 4. madde başları bulunmasına rağmen «3 A»/«3A» biçimi hiç geçmiyor; içindekiler de yalnız 1–12 maddelerini gösteriyor. Atıf resmî metinde çözülemiyor."
    }
   ],
   "verdict": "gercek_hata"
@@ -3597,7 +3597,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "Alıntı, atfı ve 50. maddeden önceki kayıt formu içeriğini gösteriyor: «Kayıt Formunu doldurmalarını sağlar». Ancak 49. madde başı veya numarası görünmüyor; hedef maddenin var olup bölünemediği, yoksa gerçekten bulunmadığı bu alıntıyla belirlenemez."
+    "note": "Resmî alıntıda 49. madde başı görünmüyor; 50. madde başı da bulunamadığından 48’den 50’ye geçiş doğrulanamıyor. «4 © (6). 41. (0 © © (0) 6 © 48. (1)» biçimindeki OCR bozulması, 49’un gerçekten yok olduğu sonucuna yetmez."
    }
   ],
   "verdict": "belirsiz"
@@ -3641,7 +3641,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "Atıf resmî alıntıda açık: «bu Tüzüğün 49'uncu maddesi uyarınca». Ancak 49. maddenin bulunup bulunmadığını gösteren madde başı veya dizin alıntısı yok; otomatik aramanın sonuçsuz kalması tek başına gerçek hatayı kanıtlamaz."
+    "note": "Atıf açık: «bu Tüzüğün 49'uncu maddesi». Ancak yalnız 48. madde başı bulunmuş, 50. madde bulunamamıştır; çevredeki OCR da bozuktur. 49. maddenin gerçekten yok olduğu ile başlığının okunamadığı veya bölünemediği bu alıntılarla ayırt edilemez."
    }
   ],
   "verdict": "belirsiz"
@@ -4060,12 +4060,12 @@
     "note": "Hedef belge olan Fasıl 307'ye ait resmî metin alıntıları sunulmadığı için 3A maddesinin hedef belgede bulunup bulunmadığı veya bir bölme hatası olup olmadığı doğrulanamamaktadır."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "Resmî alıntıdaki «GA Maddesi Tahtında Tüzük» ifadesi OCR’lıdır; hedef yasadan 3A’nın madde başı veya metni verilmemiştir. Otomatik listede harfli maddeler atlanabileceğinden 3A’nın gerçekten yok olduğu kanıtlanamaz."
+    "note": "Tüzükteki yetki atfı resmî OCR’da «SA maddesinin verdiği yetkiyi» biçiminde okunuyor. Hedefte «Telsiz telgraf ruhsatı verilmesi 3 (1)» ve 4. madde bulunmasına karşın «3A»/«3 A» hiç geçmiyor; atıf resmî hedef metinde çözülemiyor."
    }
   ],
   "verdict": "gercek_hata"
@@ -4450,12 +4450,12 @@
     "note": "Hedef yasa olan Fasıl 307'ye ilişkin metin alıntısı sunulmadığı için 3A maddesinin varlığı veya bölme hatası olup olmadığı doğrulanamamaktadır. «Fasıl 307 sayılı Telsiz Telgraf (Geçici Hükümler) Yasası'nın 3A maddesinin» atfı için sunulan alıntılar karar vermeye yetersizdir."
    },
    {
-    "verdict": "belirsiz",
+    "verdict": "gercek_hata",
     "cause": null,
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "Tüzükteki «Yasası'nın 3A maddesinin verdiği yetkiyi» ifadesi atfı doğruluyor; ancak hedef yasadan 3A’nın varlığını veya yokluğunu gösteren alıntı yok. Harfli maddeler otomatik dizinden atlanabileceğinden kesin karar verilemez."
+    "note": "Tüzük, «Yasası'nın 3A maddesinin verdiği yetkiyi kullanarak» der. Hedef yasanın resmî metninde 3. ve 4. madde başları bulunmasına, içindekilerde 1–12 sayılmasına karşın 3A/3 A biçimi hiç geçmemektedir; atıf resmî metinde çözülememektedir."
    }
   ],
   "verdict": "gercek_hata"
@@ -4770,7 +4770,7 @@
     "agent": "nvidia",
     "model": "moonshotai/kimi-k3.1-pro",
     "date": "2026-12-17",
-    "note": "Alıntılar yalnızca «…SAĞLIK YETENEĞİ TÜZÜĞÜ İÇİNDEKİLER…» başlığını ve dizini gösteriyor. Dayanak yasa bu kısımda görünmüyor; ancak metnin sonraki bölümlerinde belirtilip belirtilmediği verilen alıntılardan anlaşılamıyor."
+    "note": "Resmî alıntıda yalnızca «GÜVENLİK KUVVETLERİ KOMUTANLIĞI SAĞLIK YETENEĞİ TÜZÜĞÜ» başlığı ve içindekiler görünüyor; dayanak yasanın metnin başka bir bölümünde belirtilip belirtilmediği bu alıntılardan anlaşılamıyor."
    }
   ],
   "verdict": "belirsiz"

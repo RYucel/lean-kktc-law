@@ -12,9 +12,9 @@
   "precision_high": 0.455,
   "precision": 0.526,
   "cross_model": {
-   "both": 10,
-   "agree": 7,
-   "agreement": 0.7
+   "both": 13,
+   "agree": 10,
+   "agreement": 0.769
   },
   "causes": {
    "bolme_hatasi": {
@@ -70,13 +70,13 @@
   "judged": 35,
   "verdicts": {
    "anlasmazlik": 2,
-   "belirsiz": 8,
+   "belirsiz": 6,
    "bolme_hatasi": 17,
    "cikarici_hatasi": 1,
-   "gercek_hata": 6,
+   "gercek_hata": 8,
    "ocr_hatasi": 1
   },
-  "precision_low": 0.171,
+  "precision_low": 0.229,
   "precision_high": 0.4,
   "precision": null,
   "cross_model": {
