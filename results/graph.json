@@ -12,9 +12,9 @@
    "id": "anayasa-kktc-anayasasi",
    "title": "KKTC ANAYASASI",
    "type": "anayasa",
-   "in": 479,
+   "in": 481,
    "out": 0,
-   "broken_in": 1,
+   "broken_in": 2,
    "regs": 5
   },
   {
@@ -4531,8 +4531,7 @@
    "type": "tuzuk",
    "in": 0,
    "out": 1,
-   "broken_in": 0,
-   "parent": "yasa-9-1976"
+   "broken_in": 0
   },
   {
    "id": "tuzuk-196-2005",
@@ -13626,7 +13625,7 @@
    "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 0,
    "broken_in": 0,
    "parent": "yasa-64-1993"
   },
@@ -16248,7 +16247,7 @@
    "id": "tuzuk-551-1994",
    "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar Tüzüğü",
    "type": "tuzuk",
-   "in": 1,
+   "in": 0,
    "out": 0,
    "broken_in": 0,
    "parent": "yasa-64-1993"
@@ -28997,6 +28996,15 @@
    "parent": "yasa-64-1993"
   },
   {
+   "id": "tuzuk-p4113",
+   "title": "1955 Tereke İdare Tüzüğü Birleştirilmiş",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "parent": "yasa-fasil-189"
+  },
+  {
    "id": "tuzuk-pasaport-ve-seyahat-belgesi-harclari-tuzugu",
    "title": "PASAPORT VE SEYAHAT BELGESİ HARÇLARI TÜZÜĞÜ",
    "type": "tuzuk",
@@ -29211,15 +29219,6 @@
    "out": 1,
    "broken_in": 0,
    "parent": "yasa-7-1979"
-  },
-  {
-   "id": "tuzuk-tereke-idare-tuzugu",
-   "title": "1955 Tereke İdare Tüzüğü Birleştirilmiş",
-   "type": "tuzuk",
-   "in": 0,
-   "out": 0,
-   "broken_in": 0,
-   "parent": "yasa-fasil-189"
   },
   {
    "id": "tuzuk-trust-ve-benzeri-yasal-olusumlarin-kaydi-tuzugu",
@@ -32737,6 +32736,14 @@
    "broken_in": 0
   },
   {
+   "id": "yasa-6-1961-p613",
+   "title": "Özel Mali Hükümler Kanunu",
+   "type": "yasa",
+   "in": 0,
+   "out": 2,
+   "broken_in": 0
+  },
+  {
    "id": "yasa-6-1969",
    "title": "Kıbrıs Türk Cemaatine Mensup Olmayan Şahıslara Gayri Menkul Mal Satışını Men Eden Kural",
    "type": "yasa",
@@ -33331,7 +33338,7 @@
    "in": 33,
    "out": 38,
    "broken_in": 0,
-   "regs": 2
+   "regs": 1
   },
   {
    "id": "yasa-9-1987",
@@ -40324,12 +40331,6 @@
   {
    "source": "tuzuk-474-2011",
    "target": "yasa-60-2000",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "tuzuk-474-2014",
-   "target": "tuzuk-551-1994",
    "count": 1,
    "broken": 0
   },
@@ -51692,6 +51693,12 @@
    "broken": 0
   },
   {
+   "source": "yasa-6-1961-p613",
+   "target": "anayasa-kktc-anayasasi",
+   "count": 2,
+   "broken": 1
+  },
+  {
    "source": "yasa-6-1969",
    "target": "anayasa-kktc-anayasasi",
    "count": 1,
@@ -55977,13 +55984,6 @@
   {
    "source": "tuzuk-195-2021",
    "target": "yasa-fasil-156",
-   "count": 1,
-   "broken": 0,
-   "kind": "dayanak"
-  },
-  {
-   "source": "tuzuk-195-2025",
-   "target": "yasa-9-1976",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -74511,6 +74511,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-p4113",
+   "target": "yasa-fasil-189",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-pasaport-ve-seyahat-belgesi-harclari-tuzugu",
    "target": "yasa-11-2013",
    "count": 1,
@@ -74674,13 +74681,6 @@
   {
    "source": "tuzuk-teknik-kurullarin-calisma-usul-ve-esaslari-tuzugu",
    "target": "yasa-7-1979",
-   "count": 1,
-   "broken": 0,
-   "kind": "dayanak"
-  },
-  {
-   "source": "tuzuk-tereke-idare-tuzugu",
-   "target": "yasa-fasil-189",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"

@@ -9,6 +9,20 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Gemi Adamlarının Eğitim, Belgelendirme ve Vardiya Standartları Hakkında Uluslararası Sözleşme 1978 (ONAY) Yasası -/
+def d_yasa_64_1999 : Instr :=
+  { id := "yasa-64-1999",
+    sections := Sec.s_yasa_64_1999,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_yasa_64_1999_internal_faults : internalFaults d_yasa_64_1999 = [] := by decide
+theorem d_yasa_64_1999_external_faults : externalFaults docIndex d_yasa_64_1999 = [] := by decide
+theorem d_yasa_64_1999_numbering : orderFaults d_yasa_64_1999 = [] := by decide
+theorem d_yasa_64_1999_repealed_refs : repealedRefs d_yasa_64_1999 = [] := by decide
+
 /-- Game and Wild Birds Protection Law -/
 def d_yasa_65 : Instr :=
   { id := "yasa-65",
@@ -1170,21 +1184,5 @@ theorem d_yasa_9_1976_numbering : orderFaults d_yasa_9_1976 = [] := by decide
 theorem d_yasa_9_1976_repealed_refs : repealedRefs d_yasa_9_1976 = [] := by decide
 theorem d_yasa_9_1976_cross_faults : crossFaults d_yasa_9_1976 = [] := by decide
 theorem d_yasa_9_1976_cross_repealed : crossRepealed d_yasa_9_1976 = [] := by decide
-
-/-- Limanlar Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası -/
-def d_yasa_9_1987 : Instr :=
-  { id := "yasa-9-1987",
-    sections := Sec.s_yasa_9_1987,
-    internalRefs := [("body:12", "body:10", 9)],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78)] }
-
-theorem d_yasa_9_1987_internal_faults : internalFaults d_yasa_9_1987 = [] := by decide
-theorem d_yasa_9_1987_external_faults : externalFaults docIndex d_yasa_9_1987 = [] := by decide
-theorem d_yasa_9_1987_numbering : orderFaults d_yasa_9_1987 = [] := by decide
-theorem d_yasa_9_1987_repealed_refs : repealedRefs d_yasa_9_1987 = [] := by decide
-theorem d_yasa_9_1987_cross_faults : crossFaults d_yasa_9_1987 = [] := by decide
-theorem d_yasa_9_1987_cross_repealed : crossRepealed d_yasa_9_1987 = [] := by decide
 
 end KKTCLaw.Gen

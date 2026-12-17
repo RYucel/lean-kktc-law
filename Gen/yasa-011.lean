@@ -443,6 +443,22 @@ theorem d_yasa_6_1961_external_faults : externalFaults docIndex d_yasa_6_1961 = 
 theorem d_yasa_6_1961_numbering : orderFaults d_yasa_6_1961 = [] := by decide
 theorem d_yasa_6_1961_repealed_refs : repealedRefs d_yasa_6_1961 = [] := by decide
 
+/-- Özel Mali Hükümler Kanunu -/
+def d_yasa_6_1961_p613 : Instr :=
+  { id := "yasa-6-1961-p613",
+    sections := Sec.s_yasa_6_1961_p613,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:2", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:168", 164), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:52", 51)] }
+
+theorem d_yasa_6_1961_p613_internal_faults : internalFaults d_yasa_6_1961_p613 = [] := by decide
+theorem d_yasa_6_1961_p613_external_faults : externalFaults docIndex d_yasa_6_1961_p613 = [] := by decide
+theorem d_yasa_6_1961_p613_numbering : orderFaults d_yasa_6_1961_p613 = [] := by decide
+theorem d_yasa_6_1961_p613_repealed_refs : repealedRefs d_yasa_6_1961_p613 = [] := by decide
+theorem d_yasa_6_1961_p613_cross_faults : crossFaults d_yasa_6_1961_p613 = [("body:2", "anayasa-kktc-anayasasi", "body:168")] := by decide
+theorem d_yasa_6_1961_p613_cross_repealed : crossRepealed d_yasa_6_1961_p613 = [] := by decide
+
 /-- Kıbrıs Türk Cemaatine Mensup Olmayan Şahıslara Gayri Menkul Mal Satışını Men Eden Kural -/
 def d_yasa_6_1969 : Instr :=
   { id := "yasa-6-1969",
@@ -1198,19 +1214,5 @@ theorem d_yasa_64_1994_internal_faults : internalFaults d_yasa_64_1994 = [] := b
 theorem d_yasa_64_1994_external_faults : externalFaults docIndex d_yasa_64_1994 = [] := by decide
 theorem d_yasa_64_1994_numbering : orderFaults d_yasa_64_1994 = [] := by decide
 theorem d_yasa_64_1994_repealed_refs : repealedRefs d_yasa_64_1994 = [] := by decide
-
-/-- Gemi Adamlarının Eğitim, Belgelendirme ve Vardiya Standartları Hakkında Uluslararası Sözleşme 1978 (ONAY) Yasası -/
-def d_yasa_64_1999 : Instr :=
-  { id := "yasa-64-1999",
-    sections := Sec.s_yasa_64_1999,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_yasa_64_1999_internal_faults : internalFaults d_yasa_64_1999 = [] := by decide
-theorem d_yasa_64_1999_external_faults : externalFaults docIndex d_yasa_64_1999 = [] := by decide
-theorem d_yasa_64_1999_numbering : orderFaults d_yasa_64_1999 = [] := by decide
-theorem d_yasa_64_1999_repealed_refs : repealedRefs d_yasa_64_1999 = [] := by decide
 
 end KKTCLaw.Gen

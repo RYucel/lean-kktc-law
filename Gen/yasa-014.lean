@@ -9,6 +9,20 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Taşınmaz Mal Satışlarının Kısıtlanması Yasası -/
+def d_yasa_fasil_223 : Instr :=
+  { id := "yasa-fasil-223",
+    sections := Sec.s_yasa_fasil_223,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_yasa_fasil_223_internal_faults : internalFaults d_yasa_fasil_223 = [] := by decide
+theorem d_yasa_fasil_223_external_faults : externalFaults docIndex d_yasa_fasil_223 = [] := by decide
+theorem d_yasa_fasil_223_numbering : orderFaults d_yasa_fasil_223 = [] := by decide
+theorem d_yasa_fasil_223_repealed_refs : repealedRefs d_yasa_fasil_223 = [] := by decide
+
 /-- Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası -/
 def d_yasa_fasil_224 : Instr :=
   { id := "yasa-fasil-224",
@@ -1052,7 +1066,7 @@ def d_yasa_fasil_342 : Instr :=
   { id := "yasa-fasil-342",
     sections := Sec.s_yasa_fasil_342,
     internalRefs := [("body:28", "body:10", 9)],
-    externalRefs := [("body:22", "yasa-48-1977", 4565), ("body:25", "yasa-48-1977", 4565)],
+    externalRefs := [("body:22", "yasa-48-1977", 4605), ("body:25", "yasa-48-1977", 4605)],
     parentRefs := [],
     crossRefs := [("body:22", "yasa-48-1977", Sec.s_yasa_48_1977, "body:55", 58), ("body:25", "yasa-48-1977", Sec.s_yasa_48_1977, "body:55", 58), ("body:10", "anayasa-1960-anayasasi", Sec.s_anayasa_1960_anayasasi, "body:188", 186), ("body:25", "yasa-48-1977", Sec.s_yasa_48_1977, "body:55", 58)] }
 
@@ -1148,21 +1162,5 @@ theorem d_yasa_fasil_350_numbering : orderFaults d_yasa_fasil_350 = [] := by dec
 theorem d_yasa_fasil_350_repealed_refs : repealedRefs d_yasa_fasil_350 = [] := by decide
 theorem d_yasa_fasil_350_cross_faults : crossFaults d_yasa_fasil_350 = [] := by decide
 theorem d_yasa_fasil_350_cross_repealed : crossRepealed d_yasa_fasil_350 = [] := by decide
-
-/-- Kuyular Yasası -/
-def d_yasa_fasil_351 : Instr :=
-  { id := "yasa-fasil-351",
-    sections := Sec.s_yasa_fasil_351,
-    internalRefs := [("body:6", "body:15", 13), ("body:6", "body:3", 1), ("body:8", "body:7", 5), ("body:9", "body:8", 6), ("body:11", "body:3", 1), ("body:14", "body:3", 1), ("body:15", "body:3", 1)],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("body:14", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:88", 89)] }
-
-theorem d_yasa_fasil_351_internal_faults : internalFaults d_yasa_fasil_351 = [] := by decide
-theorem d_yasa_fasil_351_external_faults : externalFaults docIndex d_yasa_fasil_351 = [] := by decide
-theorem d_yasa_fasil_351_numbering : orderFaults d_yasa_fasil_351 = [] := by decide
-theorem d_yasa_fasil_351_repealed_refs : repealedRefs d_yasa_fasil_351 = [] := by decide
-theorem d_yasa_fasil_351_cross_faults : crossFaults d_yasa_fasil_351 = [] := by decide
-theorem d_yasa_fasil_351_cross_repealed : crossRepealed d_yasa_fasil_351 = [] := by decide
 
 end KKTCLaw.Gen

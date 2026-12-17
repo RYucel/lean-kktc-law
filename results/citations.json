@@ -629,6 +629,14 @@
      "snippet": "eçirilen “ 1962, Mala Yapılan Hasar için Tazminat Alınması Yasası ” , Anayasanın 52’nci Maddesi gereğince Cumhur Başkanı ve Cumh"
     },
     {
+     "doc": "yasa-6-1961-p613",
+     "title": "Özel Mali Hükümler Kanunu",
+     "type": "yasa",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ilciler Meclisi tarafından geçirilen “1961 Özel Malî Hükümler Kanunu” Anayasanın 52’nci Maddesi gereğince Cumhur Başkanı ve Cumh"
+    },
+    {
      "doc": "yasa-8-1971",
      "title": "Türk Göçmenlere Yardım Kuralı",
      "type": "yasa",
@@ -4005,6 +4013,18 @@
      "snippet": "k Cumhuriyeti Cumhuriyet Meclisi’nin 12 Nisan 2010 tarihli Elliikinci Birleşiminde Anayasanın 162’nci maddesi çerçevesinde oy çokluğuyla (39 k"
     }
    ],
+   "body:168": [
+    {
+     "doc": "yasa-6-1961-p613",
+     "title": "Özel Mali Hükümler Kanunu",
+     "type": "yasa",
+     "site": "body:2",
+     "status": "kirik",
+     "snippet": "silciler Meclisi tarafından tasvip olunmadığı ve Temsilciler Meclisi, Anayasanın 168’inci maddesinin 3’üncü fıkrası tahtında bir k",
+     "history_class": "tarihce_yok",
+     "cited_year": 1961
+    }
+   ],
    "body:188": [
     {
      "doc": "tuzuk-86-1973",
@@ -4183,23 +4203,6 @@
      "site": "body:8",
      "status": "ok",
      "snippet": "aat diliminde de uygulanır. Bunun yanında her türlü ürün yerleştirme, bu Tüzüğün 18'inci maddesinin (1)'inci fıkrasının (C) bendi"
-    }
-   ]
-  }
- },
- "tuzuk-551-1994": {
-  "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar Tüzüğü",
-  "type": "tuzuk",
-  "sections": 29,
-  "articles": {
-   "body:3": [
-    {
-     "doc": "tuzuk-474-2014",
-     "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar (Değişiklik) Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:5",
-     "status": "ok",
-     "snippet": "verilmeye devam edilir. Bu alt bend amaçları bakımından özel sektör, bu Tüzüğün 3'üncü maddesinin kendisine verdiği anlamı yanı"
     }
    ]
   }

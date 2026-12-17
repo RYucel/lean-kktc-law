@@ -14,7 +14,7 @@ def d_tuzuk_423_2000 : Instr :=
   { id := "tuzuk-423-2000",
     sections := Sec.s_tuzuk_423_2000,
     internalRefs := [],
-    externalRefs := [("body:3", "yasa-22-1992", 4087), ("body:3", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087)],
+    externalRefs := [("body:3", "yasa-22-1992", 4127), ("body:3", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127)],
     parentRefs := [],
     crossRefs := [("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
 
@@ -46,7 +46,7 @@ def d_tuzuk_424_2000 : Instr :=
   { id := "tuzuk-424-2000",
     sections := Sec.s_tuzuk_424_2000,
     internalRefs := [],
-    externalRefs := [("body:3", "yasa-22-1992", 4087), ("body:3", "yasa-22-1992", 4087), ("body:3", "yasa-22-1992", 4087), ("body:3", "yasa-22-1992", 4087), ("body:3", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087)],
+    externalRefs := [("body:3", "yasa-22-1992", 4127), ("body:3", "yasa-22-1992", 4127), ("body:3", "yasa-22-1992", 4127), ("body:3", "yasa-22-1992", 4127), ("body:3", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127)],
     parentRefs := [],
     crossRefs := [("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:59", 59)] }
 
@@ -108,7 +108,7 @@ def d_tuzuk_424_2014 : Instr :=
   { id := "tuzuk-424-2014",
     sections := Sec.s_tuzuk_424_2014,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-23-1976", 4107)],
+    externalRefs := [("baslangic", "yasa-23-1976", 4147)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4), ("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
 
@@ -124,7 +124,7 @@ def d_tuzuk_425_2000 : Instr :=
   { id := "tuzuk-425-2000",
     sections := Sec.s_tuzuk_425_2000,
     internalRefs := [],
-    externalRefs := [("body:3", "yasa-22-1992", 4087), ("body:3", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087), ("body:4", "yasa-22-1992", 4087)],
+    externalRefs := [("body:3", "yasa-22-1992", 4127), ("body:3", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127)],
     parentRefs := [],
     crossRefs := [("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:59", 59), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
 
@@ -140,7 +140,7 @@ def d_tuzuk_425_2014 : Instr :=
   { id := "tuzuk-425-2014",
     sections := Sec.s_tuzuk_425_2014,
     internalRefs := [],
-    externalRefs := [("ek", "yasa-63-2007", 4727), ("ek", "yasa-63-2007", 4727), ("ek", "yasa-63-2007", 4727), ("ek", "yasa-63-2007", 4727), ("ek", "yasa-63-2007", 4727), ("ek", "yasa-63-2007", 4727), ("ek", "yasa-63-2007", 4727), ("ek", "yasa-63-2007", 4727)],
+    externalRefs := [("ek", "yasa-63-2007", 4768), ("ek", "yasa-63-2007", 4768), ("ek", "yasa-63-2007", 4768), ("ek", "yasa-63-2007", 4768), ("ek", "yasa-63-2007", 4768), ("ek", "yasa-63-2007", 4768), ("ek", "yasa-63-2007", 4768), ("ek", "yasa-63-2007", 4768)],
     parentRefs := [],
     crossRefs := [("ek", "yasa-63-2007", Sec.s_yasa_63_2007, "body:7", 6), ("ek", "yasa-63-2007", Sec.s_yasa_63_2007, "body:7", 6), ("ek", "yasa-63-2007", Sec.s_yasa_63_2007, "body:9", 8), ("ek", "yasa-63-2007", Sec.s_yasa_63_2007, "body:18", 17), ("ek", "yasa-63-2007", Sec.s_yasa_63_2007, "body:31", 41), ("ek", "yasa-63-2007", Sec.s_yasa_63_2007, "body:36", 35), ("ek", "yasa-63-2007", Sec.s_yasa_63_2007, "body:34", 33), ("ek", "yasa-63-2007", Sec.s_yasa_63_2007, "body:30", 29)] }
 
@@ -200,7 +200,7 @@ def d_tuzuk_426_2000 : Instr :=
   { id := "tuzuk-426-2000",
     sections := Sec.s_tuzuk_426_2000,
     internalRefs := [],
-    externalRefs := [("body:13", "yasa-22-1992", 4087), ("body:13", "yasa-22-1992", 4087), ("baslangic", "yasa-22-1992", 4087), ("baslangic", "yasa-22-1992", 4087), ("baslangic", "yasa-22-1992", 4087)],
+    externalRefs := [("body:13", "yasa-22-1992", 4127), ("body:13", "yasa-22-1992", 4127), ("baslangic", "yasa-22-1992", 4127), ("baslangic", "yasa-22-1992", 4127), ("baslangic", "yasa-22-1992", 4127)],
     parentRefs := [],
     crossRefs := [("body:13", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("body:13", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 72), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 55)] }
 
@@ -230,8 +230,8 @@ def d_tuzuk_426_2018 : Instr :=
   { id := "tuzuk-426-2018",
     sections := Sec.s_tuzuk_426_2018,
     internalRefs := [("body:23", "body:21", 20)],
-    externalRefs := [("ek", "yasa-33-2017", 4350), ("ek", "yasa-33-2017", 4350), ("ek", "yasa-33-2017", 4350), ("ek", "yasa-33-2017", 4350), ("ek", "yasa-33-2017", 4350), ("ek", "yasa-33-2017", 4350)],
-    parentRefs := [("baslik", "yasa-33-2017", 4350)],
+    externalRefs := [("ek", "yasa-33-2017", 4390), ("ek", "yasa-33-2017", 4390), ("ek", "yasa-33-2017", 4390), ("ek", "yasa-33-2017", 4390), ("ek", "yasa-33-2017", 4390), ("ek", "yasa-33-2017", 4390)],
+    parentRefs := [("baslik", "yasa-33-2017", 4390)],
     crossRefs := [] }
 
 theorem d_tuzuk_426_2018_internal_faults : internalFaults d_tuzuk_426_2018 = [] := by decide
@@ -259,7 +259,7 @@ def d_tuzuk_427_2020 : Instr :=
   { id := "tuzuk-427-2020",
     sections := Sec.s_tuzuk_427_2020,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-21-1992", 4063)],
+    externalRefs := [("baslangic", "yasa-21-1992", 4103)],
     parentRefs := [],
     crossRefs := [("body:2", "yasa-21-1992", Sec.s_yasa_21_1992, "body:4", 3), ("baslangic", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11), ("body:2", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11), ("baslangic", "yasa-21-1992", Sec.s_yasa_21_1992, "body:12", 11)] }
 
@@ -364,7 +364,7 @@ def d_tuzuk_43_2011 : Instr :=
     sections := Sec.s_tuzuk_43_2011,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-51-1995", 4601)],
+    parentRefs := [("baslik", "yasa-51-1995", 4641)],
     crossRefs := [] }
 
 theorem d_tuzuk_43_2011_internal_faults : internalFaults d_tuzuk_43_2011 = [] := by decide
@@ -378,7 +378,7 @@ def d_tuzuk_43_2013 : Instr :=
   { id := "tuzuk-43-2013",
     sections := Sec.s_tuzuk_43_2013,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-63-2006", 4726)],
+    externalRefs := [("baslangic", "yasa-63-2006", 4767)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-63-2006", Sec.s_yasa_63_2006, "body:23", 23), ("body:5", "yasa-63-2006", Sec.s_yasa_63_2006, "body:7", 7), ("baslangic", "yasa-63-2006", Sec.s_yasa_63_2006, "body:23", 23)] }
 
@@ -410,7 +410,7 @@ def d_tuzuk_43_2017 : Instr :=
   { id := "tuzuk-43-2017",
     sections := Sec.s_tuzuk_43_2017,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-15-2013", 3904)],
+    externalRefs := [("baslangic", "yasa-15-2013", 3944)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:44", 43), ("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:44", 43)] }
 
@@ -427,7 +427,7 @@ def d_tuzuk_43_2019 : Instr :=
     sections := Sec.s_tuzuk_43_2019,
     internalRefs := [("body:8", "body:9", 8), ("body:10", "body:8", 7), ("body:10", "body:6", 5), ("body:11", "body:8", 7), ("body:11", "body:10", 9), ("body:19", "body:21", 20), ("body:20", "body:9", 8), ("body:20", "body:10", 9), ("body:20", "body:10", 9), ("body:20", "body:10", 9), ("body:20", "body:9", 8), ("ek", "body:11", 10), ("ek", "body:12", 11), ("ek", "body:12", 11), ("ek", "body:20", 19)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-42-2014", 4497)],
+    parentRefs := [("baslik", "yasa-42-2014", 4537)],
     crossRefs := [("body:2", "yasa-42-2014", Sec.s_yasa_42_2014, "body:32", 31), ("body:2", "yasa-42-2014", Sec.s_yasa_42_2014, "body:2", 1), ("body:22", "yasa-42-2014", Sec.s_yasa_42_2014, "body:42", 41), ("body:23", "yasa-42-2014", Sec.s_yasa_42_2014, "body:35", 34)] }
 
 theorem d_tuzuk_43_2019_internal_faults : internalFaults d_tuzuk_43_2019 = [] := by decide
@@ -472,7 +472,7 @@ def d_tuzuk_431_2008 : Instr :=
     sections := Sec.s_tuzuk_431_2008,
     internalRefs := [("body:42", "body:14", 13), ("body:53", "body:23", 22)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-18-2012", 3983)],
+    parentRefs := [("baslik", "yasa-18-2012", 4023)],
     crossRefs := [("baslangic", "yasa-18-2012", Sec.s_yasa_18_2012, "body:20", 19)] }
 
 theorem d_tuzuk_431_2008_internal_faults : internalFaults d_tuzuk_431_2008 = [] := by decide
@@ -517,7 +517,7 @@ def d_tuzuk_431_2015 : Instr :=
     sections := Sec.s_tuzuk_431_2015,
     internalRefs := [("body:35", "body:34", 32)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-57-2014", 4657)],
+    parentRefs := [("baslik", "yasa-57-2014", 4697)],
     crossRefs := [("baslangic", "yasa-57-2014", Sec.s_yasa_57_2014, "body:32", 32)] }
 
 theorem d_tuzuk_431_2015_internal_faults : internalFaults d_tuzuk_431_2015 = [] := by decide
@@ -547,7 +547,7 @@ def d_tuzuk_432_2008 : Instr :=
   { id := "tuzuk-432-2008",
     sections := Sec.s_tuzuk_432_2008,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-17-1980", 3948)],
+    externalRefs := [("baslangic", "yasa-17-1980", 3988)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-17-1980", Sec.s_yasa_17_1980, "body:10", 9)] }
 
@@ -636,7 +636,7 @@ def d_tuzuk_433_2008 : Instr :=
     sections := Sec.s_tuzuk_433_2008,
     internalRefs := [("body:13", "body:5", 4), ("body:14", "body:5", 4), ("body:15", "body:14", 13)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-27-2000", 4197)],
+    parentRefs := [("baslik", "yasa-27-2000", 4237)],
     crossRefs := [("body:16", "yasa-27-2000", Sec.s_yasa_27_2000, "body:33", 32), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:36", 35)] }
 
 theorem d_tuzuk_433_2008_internal_faults : internalFaults d_tuzuk_433_2008 = [] := by decide
@@ -726,7 +726,7 @@ def d_tuzuk_434_2017 : Instr :=
   { id := "tuzuk-434-2017",
     sections := Sec.s_tuzuk_434_2017,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-23-1976", 4107)],
+    externalRefs := [("baslangic", "yasa-23-1976", 4147)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
 
@@ -771,7 +771,7 @@ def d_tuzuk_435_2008 : Instr :=
     sections := Sec.s_tuzuk_435_2008,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "", 5052)],
+    parentRefs := [("baslik", "", 5094)],
     crossRefs := [] }
 
 theorem d_tuzuk_435_2008_internal_faults : internalFaults d_tuzuk_435_2008 = [] := by decide
@@ -843,7 +843,7 @@ def d_tuzuk_436_2010 : Instr :=
   { id := "tuzuk-436-2010",
     sections := Sec.s_tuzuk_436_2010,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-23-1976", 4107)],
+    externalRefs := [("baslangic", "yasa-23-1976", 4147)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4), ("baslangic", "yasa-23-1976", Sec.s_yasa_23_1976, "body:5", 4)] }
 
@@ -876,7 +876,7 @@ def d_tuzuk_437_2006 : Instr :=
     sections := Sec.s_tuzuk_437_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-67-1999", 4744)],
+    parentRefs := [("baslik", "yasa-67-1999", 4785)],
     crossRefs := [] }
 
 theorem d_tuzuk_437_2006_internal_faults : internalFaults d_tuzuk_437_2006 = [] := by decide
@@ -936,7 +936,7 @@ def d_tuzuk_438_2005 : Instr :=
   { id := "tuzuk-438-2005",
     sections := Sec.s_tuzuk_438_2005,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-33-1970", 4342)],
+    externalRefs := [("baslangic", "yasa-33-1970", 4382)],
     parentRefs := [],
     crossRefs := [] }
 
@@ -951,7 +951,7 @@ def d_tuzuk_438_2011 : Instr :=
     sections := Sec.s_tuzuk_438_2011,
     internalRefs := [("body:4", "body:19", 18), ("body:4", "body:19", 18), ("body:21", "body:19", 18)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-60-2010", 4701)],
+    parentRefs := [("baslik", "yasa-60-2010", 4742)],
     crossRefs := [("body:2", "yasa-60-2010", Sec.s_yasa_60_2010, "body:2", 1), ("body:4", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12), ("body:4", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12), ("body:4", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12), ("body:5", "yasa-60-2010", Sec.s_yasa_60_2010, "body:62", 61), ("body:11", "yasa-60-2010", Sec.s_yasa_60_2010, "body:72", 71), ("body:19", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12), ("baslangic", "yasa-60-2010", Sec.s_yasa_60_2010, "body:58", 57)] }
 
 theorem d_tuzuk_438_2011_internal_faults : internalFaults d_tuzuk_438_2011 = [] := by decide
@@ -1012,7 +1012,7 @@ def d_tuzuk_439_2011 : Instr :=
     sections := Sec.s_tuzuk_439_2011,
     internalRefs := [("body:16", "body:14", 13)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-60-2010", 4701)],
+    parentRefs := [("baslik", "yasa-60-2010", 4742)],
     crossRefs := [("body:4", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12), ("body:5", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12), ("body:6", "yasa-60-2010", Sec.s_yasa_60_2010, "body:18", 17), ("body:6", "yasa-60-2010", Sec.s_yasa_60_2010, "body:18", 17), ("body:6", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12), ("body:8", "yasa-60-2010", Sec.s_yasa_60_2010, "body:25", 24), ("body:8", "yasa-60-2010", Sec.s_yasa_60_2010, "body:27", 26), ("body:8", "yasa-60-2010", Sec.s_yasa_60_2010, "body:25", 24), ("body:8", "yasa-60-2010", Sec.s_yasa_60_2010, "body:17", 16), ("body:10", "yasa-60-2010", Sec.s_yasa_60_2010, "body:25", 24), ("body:14", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12), ("baslangic", "yasa-60-2010", Sec.s_yasa_60_2010, "body:13", 12)] }
 
 theorem d_tuzuk_439_2011_internal_faults : internalFaults d_tuzuk_439_2011 = [] := by decide
@@ -1077,7 +1077,7 @@ def d_tuzuk_44_2019 : Instr :=
     sections := Sec.s_tuzuk_44_2019,
     internalRefs := [("body:5", "body:11", 10), ("body:6", "body:7", 6), ("body:7", "body:5", 4), ("body:7", "body:10", 9), ("body:8", "body:5", 4), ("body:8", "body:7", 6), ("body:8", "body:11", 10), ("body:8", "body:11", 10), ("body:9", "body:5", 4), ("body:11", "body:12", 11), ("body:12", "body:11", 10), ("body:13", "body:11", 10), ("body:18", "body:11", 10), ("body:18", "body:19", 18), ("body:19", "body:16", 15), ("body:19", "body:11", 10), ("body:20", "body:11", 10), ("ek", "body:11", 10), ("ek", "body:11", 10), ("ek", "body:11", 10), ("ek", "body:20", 19), ("ek", "body:16", 15), ("ek", "body:18", 17), ("ek", "body:12", 11)],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-42-2014", 4497)],
+    parentRefs := [("baslik", "yasa-42-2014", 4537)],
     crossRefs := [("body:2", "yasa-42-2014", Sec.s_yasa_42_2014, "body:2", 1), ("body:2", "yasa-42-2014", Sec.s_yasa_42_2014, "body:2", 1), ("body:2", "yasa-42-2014", Sec.s_yasa_42_2014, "body:2", 1), ("body:2", "yasa-42-2014", Sec.s_yasa_42_2014, "body:32", 31), ("body:5", "yasa-42-2014", Sec.s_yasa_42_2014, "body:11", 10), ("body:7", "yasa-42-2014", Sec.s_yasa_42_2014, "body:12", 11), ("body:8", "yasa-42-2014", Sec.s_yasa_42_2014, "body:13", 12), ("body:23", "yasa-42-2014", Sec.s_yasa_42_2014, "body:42", 41), ("body:25", "yasa-42-2014", Sec.s_yasa_42_2014, "body:40", 39)] }
 
 theorem d_tuzuk_44_2019_internal_faults : internalFaults d_tuzuk_44_2019 = [] := by decide
@@ -1123,7 +1123,7 @@ def d_tuzuk_440_2007 : Instr :=
   { id := "tuzuk-440-2007",
     sections := Sec.s_tuzuk_440_2007,
     internalRefs := [],
-    externalRefs := [("baslangic", "yasa-39-1987", 4438)],
+    externalRefs := [("baslangic", "yasa-39-1987", 4478)],
     parentRefs := [],
     crossRefs := [("baslangic", "yasa-39-1987", Sec.s_yasa_39_1987, "body:7", 6)] }
 
@@ -1214,7 +1214,7 @@ def d_tuzuk_442_2008 : Instr :=
     sections := Sec.s_tuzuk_442_2008,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-21-2000", 4065)],
+    parentRefs := [("baslik", "yasa-21-2000", 4105)],
     crossRefs := [("body:2", "yasa-21-2000", Sec.s_yasa_21_2000, "body:6", 5), ("baslangic", "yasa-21-2000", Sec.s_yasa_21_2000, "body:6", 5)] }
 
 theorem d_tuzuk_442_2008_internal_faults : internalFaults d_tuzuk_442_2008 = [] := by decide

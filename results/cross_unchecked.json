@@ -1221,6 +1221,17 @@
   "snippet": "e ve/veya belgeleri sunmaları zorunludur. a) İş Bitirme Belgesi: i) Bu Tüzüğün 3'üncü maddenin 1'inci fıkrasında belirtilen ka"
  },
  {
+  "doc": "tuzuk-474-2014",
+  "title": "Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar (Değişiklik) Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:5",
+  "target": "",
+  "article": "body:3",
+  "reason": "değişiklik metni: esas metin belirlenemedi",
+  "name": "esas metin",
+  "snippet": "verilmeye devam edilir. Bu alt bend amaçları bakımından özel sektör, bu Tüzüğün 3'üncü maddesinin kendisine verdiği anlamı yanı"
+ },
+ {
   "doc": "tuzuk-655-2015",
   "title": "Devlet İhale (Değişiklik) Tüzüğü",
   "type": "tuzuk",
@@ -2057,17 +2068,6 @@
   "snippet": "şi ile Kuzey Kıbrıs Türk Cumhuriyetinde yerleşik bulunan ve daha önce bu Tüzüğün 6'ncı maddesindeki ithal hakkından yararlanmay"
  },
  {
-  "doc": "tuzuk-158-2008",
-  "title": "Yabancılar ve Muhaceret (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:10",
-  "target": "",
-  "article": "body:6",
-  "reason": "değişiklik metni: esas metin belirlenemedi",
-  "name": "esas metin",
-  "snippet": "ılında olmak üzere, her iki yılda bir Ocak ve Şubat ayları içerisinde bu Tüzüğün 6’ncı maddesi açısından bildirimde bulunmakla"
- },
- {
   "doc": "tuzuk-185-2026",
   "title": "Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme(Değişiklik) Tüzüğü",
   "type": "tuzuk",
@@ -2783,28 +2783,6 @@
   "snippet": "rul raportörü olarak atar. (5) Kurul üyelerine, Kurul Raportörüne ve bu Tüzüğün 9'uncu maddesinin (6)'ncı fıkrasının (a) bendin"
  },
  {
-  "doc": "tuzuk-233-2009",
-  "title": "İlaç Üretimi, Ruhsatı ve Tescili ile İlgili (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:2",
-  "target": "",
-  "article": "body:9",
-  "reason": "değişiklik metni: esas metin belirlenemedi",
-  "name": "esas metin",
-  "snippet": "tilen ve 31 Mart 2010 tarihine kadar KKTC'ye ithal edilecek ilaçların bu Tüzüğün 9'uncu maddesi uyarınca yapılması gereken tesci"
- },
- {
-  "doc": "tuzuk-281-2010",
-  "title": "İlaç Üretimi, Ruhsatı ve Tescili ile İlgili (Değişiklik) Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:2",
-  "target": "",
-  "article": "body:9",
-  "reason": "değişiklik metni: esas metin belirlenemedi",
-  "name": "esas metin",
-  "snippet": "len ve 31 Aralık 2010 tarihine kadar KKTC’ye ithal edilecek ilaçların bu Tüzüğün 9’uncu maddesi uyarınca yapılması gereken tesci"
- },
- {
   "doc": "tuzuk-370-2026",
   "title": "Tüfeklerin Muhafazası ve Kapalı Mevsimde Karga ve Saksağan Mücadelesinde Kullanılmasına İlişkin Usul ve Esaslar (Değişiklik) Tüzüğü",
   "type": "tuzuk",
@@ -2924,6 +2902,39 @@
   "reason": "hedef kapsam dışı",
   "name": "esas metin",
   "snippet": "atılır. (B) Yolcu Taşıyan Araç Mesleki Sürücü Belgesi sahipleri için bu Tüzüğün 5’inci maddesinde belirtilen niteliklerden herh"
+ },
+ {
+  "doc": "tuzuk-233-2009",
+  "title": "İlaç Üretimi, Ruhsatı ve Tescili ile İlgili (Değişiklik) Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "tuzuk-p4403",
+  "article": "body:9",
+  "reason": "hedef kapsam dışı",
+  "name": "esas metin",
+  "snippet": "tilen ve 31 Mart 2010 tarihine kadar KKTC'ye ithal edilecek ilaçların bu Tüzüğün 9'uncu maddesi uyarınca yapılması gereken tesci"
+ },
+ {
+  "doc": "tuzuk-281-2010",
+  "title": "İlaç Üretimi, Ruhsatı ve Tescili ile İlgili (Değişiklik) Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:2",
+  "target": "tuzuk-p4403",
+  "article": "body:9",
+  "reason": "hedef kapsam dışı",
+  "name": "esas metin",
+  "snippet": "len ve 31 Aralık 2010 tarihine kadar KKTC’ye ithal edilecek ilaçların bu Tüzüğün 9’uncu maddesi uyarınca yapılması gereken tesci"
+ },
+ {
+  "doc": "tuzuk-158-2008",
+  "title": "Yabancılar ve Muhaceret (Değişiklik) Tüzüğü",
+  "type": "tuzuk",
+  "site": "body:10",
+  "target": "tuzuk-p4424",
+  "article": "body:6",
+  "reason": "hedef kapsam dışı",
+  "name": "esas metin",
+  "snippet": "ılında olmak üzere, her iki yılda bir Ocak ve Şubat ayları içerisinde bu Tüzüğün 6’ncı maddesi açısından bildirimde bulunmakla"
  },
  {
   "doc": "tuzuk-86-2010",

@@ -1,6 +1,6 @@
 {
  "cross_missing": {
-  "faults": 30,
+  "faults": 31,
   "judged": 30,
   "verdicts": {
    "anlasmazlik": 3,
@@ -70,13 +70,13 @@
   "faults": 41,
   "judged": 41,
   "verdicts": {
-   "belirsiz": 15,
+   "belirsiz": 10,
    "bolme_hatasi": 22,
    "cikarici_hatasi": 2,
-   "gercek_hata": 1,
+   "gercek_hata": 6,
    "ocr_hatasi": 1
   },
-  "precision_low": 0.024,
+  "precision_low": 0.146,
   "precision_high": 0.39,
   "precision": null,
   "cross_model": {

@@ -9,6 +9,22 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Kuyular Yasası -/
+def d_yasa_fasil_351 : Instr :=
+  { id := "yasa-fasil-351",
+    sections := Sec.s_yasa_fasil_351,
+    internalRefs := [("body:6", "body:15", 13), ("body:6", "body:3", 1), ("body:8", "body:7", 5), ("body:9", "body:8", 6), ("body:11", "body:3", 1), ("body:14", "body:3", 1), ("body:15", "body:3", 1)],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:14", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:88", 89)] }
+
+theorem d_yasa_fasil_351_internal_faults : internalFaults d_yasa_fasil_351 = [] := by decide
+theorem d_yasa_fasil_351_external_faults : externalFaults docIndex d_yasa_fasil_351 = [] := by decide
+theorem d_yasa_fasil_351_numbering : orderFaults d_yasa_fasil_351 = [] := by decide
+theorem d_yasa_fasil_351_repealed_refs : repealedRefs d_yasa_fasil_351 = [] := by decide
+theorem d_yasa_fasil_351_cross_faults : crossFaults d_yasa_fasil_351 = [] := by decide
+theorem d_yasa_fasil_351_cross_repealed : crossRepealed d_yasa_fasil_351 = [] := by decide
+
 /-- BÖLÜM 352 ÇOCUKLAR YASASI -/
 def d_yasa_fasil_352 : Instr :=
   { id := "yasa-fasil-352",

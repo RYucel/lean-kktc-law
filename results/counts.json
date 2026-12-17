@@ -3,28 +3,28 @@
   "documents": 4724,
   "documents_by_type": {
    "anayasa": 4,
-   "tuzuk": 3556,
-   "yasa": 1164
+   "tuzuk": 3555,
+   "yasa": 1165
   },
-  "documents_without_sections": 256,
-  "sections": 53812,
+  "documents_without_sections": 255,
+  "sections": 53814,
   "sections_by_status": {
    "mulga": 40,
-   "yururlukte": 53772
+   "yururlukte": 53774
   },
   "internal_refs": 5267,
   "external_refs": 347,
   "parent_refs": 815,
-  "faults": 129,
-  "index_size": 5052,
-  "cross_refs": 5203,
+  "faults": 130,
+  "index_size": 5094,
+  "cross_refs": 5204,
   "sections_recovered": 21,
-  "cross_unchecked": 454,
+  "cross_unchecked": 455,
   "unresolved_names": 395,
   "bare_refs_unresolved": 123
  },
  "faults_by_code": {
-  "cross_missing": 30,
+  "cross_missing": 31,
   "cross_repealed": 3,
   "internal_beyond": 11,
   "internal_missing": 41,
@@ -37,17 +37,17 @@
   "degisiklikle_kaldirildi": 2,
   "metinde_gomulu": 2,
   "sonradan_degisti": 10,
-  "tarihce_yok": 12
+  "tarihce_yok": 13
  },
  "skipped": {
-  "metin_yok": 236,
-  "mukerrer_belge": 92
+  "metin_yok": 277,
+  "mukerrer_belge": 93
  },
  "ignored_refs": 2,
  "extras": {
-  "duplicate_instrument": 92,
-  "amended_after": 185,
-  "ocr_text": 2733,
+  "duplicate_instrument": 93,
+  "amended_after": 184,
+  "ocr_text": 2732,
   "parent_unchecked": 20,
   "external_out_of_scope": 33
  }

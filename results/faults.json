@@ -417,6 +417,14 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-11",
     "note": "Metinde «Bu Yasanın 6'ncı maddesi gereğince» ifadesiyle yapılan atıf görülmektedir; ancak 6. maddenin resmî metinde var olup olmadığını veya bölme hatasından mı kaynaklandığını doğrulamak için sunulan alıntılar yetersizdir."
+   },
+   {
+    "verdict": "belirsiz",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî alıntı «Bu Yasanın 6'ncı maddesi gereğince» atfını doğrulasa da, 6. maddenin varlığını veya yokluğunu gösteren madde başı/dizin alıntısı yok. Gerçek eksiklik ile aracın bölme hatası ayırt edilemiyor."
    }
   ],
   "verdict": "belirsiz"
@@ -461,9 +469,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-13",
     "note": "Alıntıda «bu Yasanın 62B maddesi kuralları çerçevesinde hesaplanır» atfı yer almaktadır; ancak sunulan kesitlerde 62B maddesinin resmî metinde bulunup bulunmadığını doğrulamak için yeterli alıntı yer almamaktadır."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî 56. madde alıntısında «bu Yasanın 62B maddesi kuralları çerçevesinde hesaplanır» atfı aynen bulunuyor; resmî dosyada 62B madde başı adayı da saptanamadığından atıf çözülemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "b9e4c4870c00",
@@ -505,9 +521,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Atıf metninde «bu Yasanın 62B maddesi kuralları çerçevesinde» ifadesi yer almaktadır; ancak resmî metinde 62B maddesinin var olup olmadığını veya bölme hatası yapılıp yapılmadığını doğrulamak için yeterli alıntı sunulmamıştır."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî metinde de «bu Yasanın 62B maddesi kuralları çerçevesinde» atfı açıkça yer alıyor; belgede 62B madde başı bulunmadığından iç atıf çözülemiyor."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "334a049de57b",
@@ -593,9 +617,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-13",
     "note": "Alıntıda yalnızca 62A maddesindeki «Bu Yasanın 61A maddesinin (1)'inci fıkrasına göre» atfı yer almakta olup, 61A maddesinin resmî metinde bulunup bulunmadığını veya bir bölme hatası olup olmadığını doğrulamak için yeterli alıntı verilmemiştir."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî bağlamda atıf açıkça «Bu Yasanın 61A maddesinin (1)'inci fıkrasına» biçiminde geçiyor. Resmî metinde 61A madde başı bulunamadığından atıf çözülemiyor; metin okunabilir durumdadır."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "340c5fcd4227",
@@ -637,9 +669,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Sunulan alıntılarda 62B maddesinin resmî metinde mevcut olup olmadığını (bölme hatası mı yoksa gerçek metin eksikliği mi olduğunu) belirlemek için yeterli metin kesiti bulunmamaktadır."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Atıf resmî metinde de açıkça «Bu Yasanın 62B maddesi kurallarına göre» biçiminde geçiyor. Verilen resmî metinde 62B madde başı bulunmadığından atıf çözülememekte; aracın atfı yanlış okuduğunu gösteren bir kanıt yoktur."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "b930a87b6ba1",
@@ -681,9 +721,17 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-11",
     "note": "Sunulan resmî metin alıntılarında «bu Yasanın 62B maddesi» atfı görülmekle birlikte, metnin tamamı veya madde dizini verilmediği için 62B maddesinin belgede gerçekten bulunup bulunmadığı doğrulanamamaktadır."
+   },
+   {
+    "verdict": "gercek_hata",
+    "cause": null,
+    "agent": "nvidia",
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-12-17",
+    "note": "Resmî bağlamda da atıf aynen «bu Yasanın 62B maddesi kurallarına göre hesaplanan aylığı» biçiminde geçiyor. Belgede 62B madde başı bulunamadığından atıf çözülemiyor; aracın atfı yanlış okuduğuna dair bir belirti yok."
    }
   ],
-  "verdict": "belirsiz"
+  "verdict": "gercek_hata"
  },
  {
   "id": "fa81ae22e88f",
@@ -1227,6 +1275,33 @@
    }
   ],
   "verdict": "belirsiz"
+ },
+ {
+  "id": "3368b906bf91",
+  "code": "cross_missing",
+  "doc": "yasa-6-1961-p613",
+  "title": "Özel Mali Hükümler Kanunu",
+  "type": "yasa",
+  "site": "body:2",
+  "target": "anayasa-kktc-anayasasi#body:168",
+  "article": "KKTC ANAYASASI, Madde 168",
+  "snippet": "silciler Meclisi tarafından tasvip olunmadığı ve Temsilciler Meclisi, Anayasanın 168’inci maddesinin 3’üncü fıkrası tahtında bir k",
+  "theorem": "d_yasa_6_1961_p613_cross_faults",
+  "shard": "yasa-011",
+  "source": "mahkemeler",
+  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=613",
+  "text_method": "soffice",
+  "consolidated_through": null,
+  "target_doc": "anayasa-kktc-anayasasi",
+  "target_title": "KKTC ANAYASASI",
+  "target_sections": 164,
+  "cited_as": "Anayasa",
+  "target_position": "son_maddeden_sonra",
+  "cited_year": 1961,
+  "history_class": "tarihce_yok",
+  "candidate_acts": [],
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "f2cfb4a828ae",

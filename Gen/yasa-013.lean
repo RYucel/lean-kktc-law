@@ -9,6 +9,22 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Limanlar Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası -/
+def d_yasa_9_1987 : Instr :=
+  { id := "yasa-9-1987",
+    sections := Sec.s_yasa_9_1987,
+    internalRefs := [("body:12", "body:10", 9)],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78)] }
+
+theorem d_yasa_9_1987_internal_faults : internalFaults d_yasa_9_1987 = [] := by decide
+theorem d_yasa_9_1987_external_faults : externalFaults docIndex d_yasa_9_1987 = [] := by decide
+theorem d_yasa_9_1987_numbering : orderFaults d_yasa_9_1987 = [] := by decide
+theorem d_yasa_9_1987_repealed_refs : repealedRefs d_yasa_9_1987 = [] := by decide
+theorem d_yasa_9_1987_cross_faults : crossFaults d_yasa_9_1987 = [] := by decide
+theorem d_yasa_9_1987_cross_repealed : crossRepealed d_yasa_9_1987 = [] := by decide
+
 /-- Türkiye Cumhuriyeti Hükümeti ile Kuzey Kıbrıs Türk Cumhuriyeti Hükümeti Arasında Bir Ortaklık Konseyi Kurulmasına İlişkin Anlaşma (Onay) Yasası -/
 def d_yasa_9_1998 : Instr :=
   { id := "yasa-9-1998",
@@ -1066,7 +1082,7 @@ def d_yasa_fasil_2 : Instr :=
   { id := "yasa-fasil-2",
     sections := Sec.s_yasa_fasil_2,
     internalRefs := [("body:2", "body:11", 13), ("body:2", "body:5", 6), ("body:4", "body:17", 20), ("body:19", "body:24", 27), ("body:23", "body:19", 22)],
-    externalRefs := [("body:12", "yasa-9-1976", 4817)],
+    externalRefs := [("body:12", "yasa-9-1976", 4858)],
     parentRefs := [],
     crossRefs := [("body:12", "yasa-9-1976", Sec.s_yasa_9_1976, "body:85", 85), ("body:4B", "yasa-9-1976", Sec.s_yasa_9_1976, "body:2", 1), ("body:18", "yasa-33-1998", Sec.s_yasa_33_1998, "body:3", 2)] }
 
@@ -1148,19 +1164,5 @@ theorem d_yasa_fasil_219_numbering : orderFaults d_yasa_fasil_219 = [] := by dec
 theorem d_yasa_fasil_219_repealed_refs : repealedRefs d_yasa_fasil_219 = [] := by decide
 theorem d_yasa_fasil_219_cross_faults : crossFaults d_yasa_fasil_219 = [] := by decide
 theorem d_yasa_fasil_219_cross_repealed : crossRepealed d_yasa_fasil_219 = [] := by decide
-
-/-- Taşınmaz Mal Satışlarının Kısıtlanması Yasası -/
-def d_yasa_fasil_223 : Instr :=
-  { id := "yasa-fasil-223",
-    sections := Sec.s_yasa_fasil_223,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_yasa_fasil_223_internal_faults : internalFaults d_yasa_fasil_223 = [] := by decide
-theorem d_yasa_fasil_223_external_faults : externalFaults docIndex d_yasa_fasil_223 = [] := by decide
-theorem d_yasa_fasil_223_numbering : orderFaults d_yasa_fasil_223 = [] := by decide
-theorem d_yasa_fasil_223_repealed_refs : repealedRefs d_yasa_fasil_223 = [] := by decide
 
 end KKTCLaw.Gen

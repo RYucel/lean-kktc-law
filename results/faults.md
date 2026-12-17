@@ -4,10 +4,10 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `bad36f22b3f45f73…`, API derlemesi 2026-12-14T19:10:24Z
-- Generator: `5eef7ef5da`, 61 shard
-- Belge: 4724 (anayasa 4, tuzuk 3556, yasa 1164), madde: 53812, iç atıf: 5267, dış atıf: 347, dayanak atfı: 815
-- Maddelere bölünemeyen belge: 256; atlanan: metin_yok 236, mukerrer_belge 92
+- Girdi: `lean-input.db.gz` sha256 `a5a628b6223dc365…`, API derlemesi 2026-12-17T08:36:13Z
+- Generator: `360e5418c0`, 61 shard
+- Belge: 4724 (anayasa 4, tuzuk 3555, yasa 1165), madde: 53814, iç atıf: 5267, dış atıf: 347, dayanak atfı: 815
+- Maddelere bölünemeyen belge: 255; atlanan: metin_yok 277, mukerrer_belge 93
 
 ## Bulgular
 
@@ -16,10 +16,10 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 30 | 30 | %43–47 |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 31 | 30 | %43–47 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 3 | 3 | %100 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 11 | 11 | %9–27 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 41 | 41 | %2–39 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 41 | 41 | %15–39 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
 | `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 41 | 41 | %2–7 |
 
@@ -36,7 +36,7 @@ koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
 | `degisiklikle_kaldirildi` | Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı | 2 |
 | `metinde_gomulu` | Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı | 2 |
 | `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 10 |
-| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 12 |
+| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 13 |
 
 Komşu madde notuna göre en olası bağ koparan değişiklikler:
 
@@ -64,8 +64,8 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 
 ## Lean dışı bulgular
 
-- Aynı metnin iki kimlikle tutulması (`duplicate_instrument`): 92
-- Metninden sonra değişiklik tüzüğü çıkmış tüzük (`amended_after`): 185
-- Metni OCR ile okunmuş belge (`ocr_text`, bulguları düşük güvenli): 2733
+- Aynı metnin iki kimlikle tutulması (`duplicate_instrument`): 93
+- Metninden sonra değişiklik tüzüğü çıkmış tüzük (`amended_after`): 184
+- Metni OCR ile okunmuş belge (`ocr_text`, bulguları düşük güvenli): 2732
 
 Tüm kayıtlar: `results/faults.json`. Düzeltme ve itiraz: README'deki “Düzeltmeler” bölümü.

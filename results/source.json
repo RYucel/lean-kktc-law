@@ -1,9 +1,9 @@
 {
- "input_sha256": "bad36f22b3f45f738f360c2963103745357c98996381a0366cbf42a217404539",
+ "input_sha256": "a5a628b6223dc3651c52836b14d4a3796d447d94ad23691ce377a69850e56bea",
  "input_file": "lean-input.db.gz",
- "api_built_at": "2026-12-14T19:10:24Z",
- "api_commit": "a8e4f2bd6b1ef778de3e591ad44999f11f25c2cf",
- "generator_commit": "5eef7ef5da7c98ad002efecccd88436204065eb0",
+ "api_built_at": "2026-12-17T08:36:13Z",
+ "api_commit": "472796910b55336658d466c88eb646a80f1f54b4",
+ "generator_commit": "360e5418c031bf010949db76b9d6ef4e6037279e",
  "types": [
   "anayasa",
   "yasa",

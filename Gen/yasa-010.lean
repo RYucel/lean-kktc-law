@@ -1044,7 +1044,7 @@ def d_yasa_55_2002 : Instr :=
   { id := "yasa-55-2002",
     sections := Sec.s_yasa_55_2002,
     internalRefs := [("body:5", "body:7", 6), ("body:5", "body:9", 9), ("body:5", "body:19", 19), ("body:7", "body:9", 9), ("body:10", "body:9", 9), ("body:16", "body:14", 14), ("body:16", "body:14", 14), ("body:16", "body:14", 14), ("body:19", "body:14", 14)],
-    externalRefs := [("ek", "yasa-15-2013", 3904)],
+    externalRefs := [("ek", "yasa-15-2013", 3944)],
     parentRefs := [],
     crossRefs := [("ek", "yasa-15-2013", Sec.s_yasa_15_2013, "body:30", 29), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93), ("ek", "yasa-15-2013", Sec.s_yasa_15_2013, "body:30", 29)] }
 
