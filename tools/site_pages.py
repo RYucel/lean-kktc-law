@@ -319,6 +319,7 @@ pre { overflow:auto; border:1px solid var(--line); border-radius:8px; padding:12
   <div class="layer"><span class="tag">Katman 1 · yapı</span><h3 class="ok">Tamam</h3><span id="l1" class="mut"></span></div>
   <div class="layer"><span class="tag">Katman 2 · kurallar</span><h3 class="part">Pilot</h3><span class="mut" id="l2card">Kamu Görevlileri m.106, 108, 109 ve Anayasa m.90; Lean'de sınır teoremleriyle, L4'te __NASSERT__ testle</span></div>
   <div class="layer"><span class="tag">Katman 3 · yükümlülük ve zaman</span><h3 class="part">Pilot</h3><span class="mut">m.106(1) yükümlülük olarak yazıldı; bir yıl olay olay oynatılıp kimin ihlalde olduğu bulunuyor</span></div>
+  <div class="layer"><span class="tag">Katman 4 · anlam</span><h3 class="part">Deneme</h3><span class="mut">Fıkraların beklenen yorumu 24 teorem olarak yazıldı ve kuralların bunu <b>bütün girdiler için</b> sağladığı kanıtlandı (<a href="__REPO__/blob/main/KKTCRules/Meaning.lean">Meaning.lean</a>)</span></div>
 </div>
 
 <h2>Yazılan kurallar</h2>
