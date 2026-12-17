@@ -49,6 +49,16 @@ def grid() -> list[dict]:
                 cases.append({"rule": "KG-106-3 biriktirme", "input": {"hizmet_ay": m, "kullanilmayan": kalan, "birikmis": birikmis},
                               "lean": f"{birikmis} + aktarilabilir {m} {kalan} {birikmis}",
                               "l4": f"`biriktirilebilen izin` {m} {birikmis} {kalan}"})
+    for m in (12, 24, 25, 60):
+        for kalan in (0, 10, 16, 20, 28, 40, 60):
+            for birikmis in (0, 10, 30, 50, 82, 84):
+                for at in (False, True):
+                    if not at and birikmis > (32 if m <= 24 else 84):
+                        continue  # (3)'e göre zaten sınır üstünde; KG-106-3 ızgarası bunu dışlar
+                    cases.append({"rule": "KG-106-7 atanan biriktirme",
+                                  "input": {"hizmet_ay": m, "kullanilmayan": kalan, "birikmis": birikmis, "atanma_yili": at},
+                                  "lean": f"{birikmis} + aktarilabilirAtanan {m} {kalan} {birikmis} {str(at).lower()}",
+                                  "l4": f"`atanan için biriktirilebilen izin` {m} {birikmis} {kalan} {str(at).upper()}"})
     for g in range(0, 11):
         for t in range(0, 5):
             cases.append({"rule": "KG-106-4 araya giren tatil", "input": {"is_gunu": g, "tatil": t},

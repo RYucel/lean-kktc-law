@@ -58,7 +58,7 @@ def kg106_3 : Rule :=
     interpretation := [
       "\"İki yıla kadar\" 24 ayı içine alır (24 ay dahil).",
       "\"Toplam\" birikmiş izin stokudur: yeni aktarılan, kalan payı aşamaz.",
-      "m.106(7)'deki önceki hizmet istisnası kodlanmadı." ] }
+      "m.106(7)'deki muvazzaf tekaüdiyeli kadroya atananlar istisnası KG-106-7'de." ] }
 
 /-- Yıllık ve toplam biriktirme sınırı (gün). -/
 def biriktirmeSiniri (hizmetAy : Nat) : Nat × Nat :=
@@ -69,6 +69,21 @@ def biriktirmeSiniri (hizmetAy : Nat) : Nat × Nat :=
 def aktarilabilir (hizmetAy kullanilmayan birikmis : Nat) : Nat :=
   let (yillik, toplam) := biriktirmeSiniri hizmetAy
   min (min kullanilmayan yillik) (toplam - birikmis)
+
+def kg106_7 : Rule :=
+  { id := "KG-106-7"
+    summary := "Muvazzaf tekaüdiyeli kadroya atananlar, atandıkları yıl, önceki hizmetten kalan izinle o yıl biriktirdiklerini (3)'teki yıllık sınırlara bakılmadan toplam 84 güne kadar biriktirip aktarabilir."
+    sources := [
+      src "yasa-7-1979" "body:106" "(7)" "kazandıkları izin bakiyelerini, atandıktan sonra bu madde",
+      src "yasa-7-1979" "body:106" "(7)" "(3)’üncü fıkradaki kurallara bakılmaksızın muvazzaf tekaüdiyeli kadroya atanmadan önce kazandıkları izinleri ile kadroya atandıktan sonra yıl içinde biriktirdikleri izinlerini, toplam 84 günü aşmamak koşuluyla, biriktirebilirler ve bir sonraki yıla aktarabilirler" ]
+    interpretation := [
+      "\"Yıl içinde\" atanılan takvim yılı olarak okundu: istisna yalnız atanma yılının sonundaki aktarıma uygulanır; sonraki yıllarda (3) geçerlidir.",
+      "\"(3)'üncü fıkradaki kurallara bakılmaksızın\": yıllık 16/28 gün ve toplam 32 gün sınırları uygulanmaz; tek sınır toplam 84 gündür.",
+      "Önceki hizmetin (Devlet Bütçesi, döner sermaye, fon, İhtiyat Sandığı vb.) bu kapsamda olup olmadığı girdi olarak verilir." ] }
+
+/-- m.106(7): atanma yılının sonunda aktarılabilecek izin. `atanmaYili = false` ise (3) uygulanır. -/
+def aktarilabilirAtanan (hizmetAy kullanilmayan birikmis : Nat) (atanmaYili : Bool) : Nat :=
+  if atanmaYili then min kullanilmayan (84 - birikmis) else aktarilabilir hizmetAy kullanilmayan birikmis
 
 def kg106_4 : Rule :=
   { id := "KG-106-4"
@@ -151,7 +166,7 @@ def hastalikIzniSiniri (hizmetAy : Nat) (uzunSureli kurulRaporu : Bool) : Nat :=
     else 12
   if kurulRaporu then 2 * temel else temel
 
-def rules : List Rule := [kg106_1, kg106_2, kg106_3, kg106_4, kg106_6, kg108_2, kg109_1, kg109_2]
+def rules : List Rule := [kg106_1, kg106_2, kg106_3, kg106_7, kg106_4, kg106_6, kg108_2, kg109_1, kg109_2]
 
 /-! ## Sınır teoremleri: her eşikte, bir altında ve bir üstünde -/
 
@@ -164,6 +179,9 @@ theorem birikme_25 : biriktirmeSiniri 25 = (28, 84) := by decide
 theorem aktar_yillik_sinir : aktarilabilir 12 20 0 = 16 := by decide
 theorem aktar_toplam_sinir : aktarilabilir 12 20 30 = 2 := by decide
 theorem aktar_dolu : aktarilabilir 60 10 84 = 0 := by decide
+theorem atanan_yillik_sinirsiz : aktarilabilirAtanan 12 40 10 true = 40 := by decide
+theorem atanan_84 : aktarilabilirAtanan 12 40 60 true = 24 := by decide
+theorem atanan_sonraki_yil : aktarilabilirAtanan 12 40 10 false = 16 := by decide
 
 theorem enaz_30 : enAzKullanilacak 30 = .value 15 := by decide
 theorem enaz_29_tanimsiz : (enAzKullanilacak 29).isValue = false := by decide

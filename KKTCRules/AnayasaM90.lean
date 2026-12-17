@@ -33,6 +33,8 @@ structure Andlasma where
   yasaYetkisi : Bool
   /-- KKTC yasalarına değişiklik getiriyor. -/
   yasaDegistirir : Bool
+  /-- Gerçek kişilerin haklarını ilgilendiriyor ((3) son cümle). -/
+  gercekKisiHaklari : Bool := false
   deriving DecidableEq, Repr
 
 inductive Yol where
@@ -52,12 +54,14 @@ def rule : Rule :=
       src "anayasa-kktc-anayasasi" "body:90" "(2)" "Ekonomik, ticari veya teknik ilişkileri düzenleyen ve süresi bir yılı aşmayan andlaşmalar, Devlet maliyesi bakımından yüklenme getirmemek, kişi hallerine ve yurttaşların yabancı memleketlerdeki mülkiyet haklarına dokunmamak koşuluyla, yayımlanma ile yürürlüğe konabilir.",
       src "anayasa-kktc-anayasasi" "body:90" "(2)" "Bu takdirde, bu andlaşmalar, yayımlanmalarından başlayarak bir ay içinde Cumhuriyet Meclisinin bilgisine sunulur.",
       src "anayasa-kktc-anayasasi" "body:90" "(3)" "Uluslararası bir andlaşmaya dayanan uygulama andlaşmaları ile yasanın verdiği yetkiye dayanılarak yapılan ekonomik, ticari, teknik veya idari andlaşmaların Cumhuriyet Meclisince uygun bulunması zorunluluğu yoktur",
+      src "anayasa-kktc-anayasasi" "body:90" "(3)" "ancak bu şekilde yapılan ekonomik ve ticari andlaşmalarla gerçek kişilerin haklarını ilgilendiren andlaşmalar, yayımlanmadan yürürlüğe konulamaz",
       src "anayasa-kktc-anayasasi" "body:90" "(4)" "Kuzey Kıbrıs Türk Cumhuriyeti yasalarına değişiklik getiren her türlü andlaşmaların yapılmasında, (1). fıkra kuralları uygulanır." ]
     interpretation := [
       "\"Bir yılı aşmayan\" = süre 12 ay ya da daha az; süresiz andlaşma bir yılı aşar.",
       "(4) diğer fıkralardan önce gelir: yasa değiştiren andlaşma her zaman (1)'e tabidir.",
       "(2) bir izindir (\"konabilir\"): (1) yolu her zaman da kullanılabilir; kural en hafif yeterli yolu verir.",
-      "(3)'ün son cümlesi (ekonomik/ticari andlaşmaların yayımlanmadan yürürlüğe konamaması) kodlanmadı." ] }
+      "(3) son cümle: \"bu şekilde yapılan\" (3) yoluyla yapılanlar olarak okundu; bunlardan ekonomik ve ticari olanlar ile gerçek kişilerin haklarını ilgilendirenler yayımlanmadan yürürlüğe konamaz (yayimlanmaSart).",
+      "(2) yoluyla yürürlüğe konan andlaşma zaten yayımlanma ile yürürlüğe girer." ] }
 
 def ekonomikTicariTeknik : Tur → Bool
   | .ekonomik | .ticari | .teknik => true
@@ -73,6 +77,14 @@ def yol (a : Andlasma) : Yol :=
   else if ekonomikTicariTeknik a.tur && birYiliAsmaz a.sureAy
       && !a.maliyeYuklenme && !a.kisiHalleri && !a.yurtdisiMulkiyet then .yayimlaBilgiyeSun
   else .meclisYasasi
+
+/-- Andlaşma yayımlanmadan yürürlüğe konulabilir mi? (2) yolunda yayımlanma zaten şarttır;
+    (3) yolunda ekonomik/ticari olanlar ve gerçek kişilerin haklarını ilgilendirenler için şarttır. -/
+def yayimlanmaSart (a : Andlasma) : Bool :=
+  match yol a with
+  | .yayimlaBilgiyeSun => true
+  | .uygunBulmaGerekmez => a.tur == .ekonomik || a.tur == .ticari || a.gercekKisiHaklari
+  | .meclisYasasi => false
 
 def rules : List Rule := [rule]
 
@@ -91,5 +103,9 @@ theorem suresiz_meclis : yol { protokol 12 false with sureAy := none } = .meclis
 theorem diger_tur_meclis : yol { protokol 6 false with tur := .diger } = .meclisYasasi := by decide
 theorem yasa_degistiren_once : yol { protokol 6 false with uygulamaAndlasmasi := true, yasaDegistirir := true } = .meclisYasasi := by decide
 theorem uygulama_andlasmasi : yol { protokol 36 true with uygulamaAndlasmasi := true } = .uygunBulmaGerekmez := by decide
+
+theorem uygulama_ticari_yayim : yayimlanmaSart { protokol 36 true with uygulamaAndlasmasi := true, tur := .ticari } = true := by decide
+theorem yetki_teknik_yayimsiz : yayimlanmaSart { protokol 36 false with yasaYetkisi := true, tur := .teknik } = false := by decide
+theorem yetki_idari_kisi_yayim : yayimlanmaSart { protokol 36 false with yasaYetkisi := true, tur := .idari, gercekKisiHaklari := true } = true := by decide
 
 end KKTCRules.AnayasaM90
