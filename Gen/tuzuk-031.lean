@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü -/
-def d_tuzuk_676_2017 : Instr :=
-  { id := "tuzuk-676-2017",
-    sections := Sec.s_tuzuk_676_2017,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_676_2017_internal_faults : internalFaults d_tuzuk_676_2017 = [] := by decide
-theorem d_tuzuk_676_2017_external_faults : externalFaults docIndex d_tuzuk_676_2017 = [] := by decide
-theorem d_tuzuk_676_2017_numbering : orderFaults d_tuzuk_676_2017 = [] := by decide
-theorem d_tuzuk_676_2017_repealed_refs : repealedRefs d_tuzuk_676_2017 = [] := by decide
-
 /-- 2001 Petrol Ürünlerini Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü -/
 def d_tuzuk_676_2022 : Instr :=
   { id := "tuzuk-676-2022",
@@ -1011,7 +997,7 @@ def d_tuzuk_692_2009 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-6", Sec.s_yasa_fasil_6, "body:96", 101)] }
+    crossRefs := [("baslangic", "yasa-fasil-6", Sec.s_yasa_fasil_6, "body:96", 102)] }
 
 theorem d_tuzuk_692_2009_internal_faults : internalFaults d_tuzuk_692_2009 = [] := by decide
 theorem d_tuzuk_692_2009_external_faults : externalFaults docIndex d_tuzuk_692_2009 = [] := by decide
@@ -1238,5 +1224,19 @@ theorem d_tuzuk_697_2010_internal_faults : internalFaults d_tuzuk_697_2010 = [] 
 theorem d_tuzuk_697_2010_external_faults : externalFaults docIndex d_tuzuk_697_2010 = [] := by decide
 theorem d_tuzuk_697_2010_numbering : orderFaults d_tuzuk_697_2010 = [] := by decide
 theorem d_tuzuk_697_2010_repealed_refs : repealedRefs d_tuzuk_697_2010 = [] := by decide
+
+/-- Tarımsal Ürünler (Tağşiş) (Değişiklik) Tüzüğü -/
+def d_tuzuk_697_2011 : Instr :=
+  { id := "tuzuk-697-2011",
+    sections := Sec.s_tuzuk_697_2011,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_697_2011_internal_faults : internalFaults d_tuzuk_697_2011 = [] := by decide
+theorem d_tuzuk_697_2011_external_faults : externalFaults docIndex d_tuzuk_697_2011 = [] := by decide
+theorem d_tuzuk_697_2011_numbering : orderFaults d_tuzuk_697_2011 = [] := by decide
+theorem d_tuzuk_697_2011_repealed_refs : repealedRefs d_tuzuk_697_2011 = [] := by decide
 
 end KKTCLaw.Gen

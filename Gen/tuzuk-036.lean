@@ -9,23 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Balıkçı Barınaklarının İşletilmesi ve İdari Esasları Tüzüğü -/
-def d_tuzuk_784_2008 : Instr :=
-  { id := "tuzuk-784-2008",
-    sections := Sec.s_tuzuk_784_2008,
-    internalRefs := [("body:4", "body:3", 2), ("body:5", "body:12", 11), ("body:7", "body:5", 4), ("body:10", "body:8", 7), ("body:14", "body:13", 12), ("body:17", "body:10", 9), ("body:21", "body:11", 10), ("body:25", "body:7", 6)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-27-2000", 4237)],
-    crossRefs := [("body:2", "yasa-34-1975", Sec.s_yasa_34_1975, "body:2", 1), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16)] }
-
-theorem d_tuzuk_784_2008_internal_faults : internalFaults d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_external_faults : externalFaults docIndex d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_parent_faults : parentFaults docIndex d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_numbering : orderFaults d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_repealed_refs : repealedRefs d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_cross_faults : crossFaults d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_cross_repealed : crossRepealed d_tuzuk_784_2008 = [] := by decide
-
 /-- Katma Değer Vergisi Oranları Tüzüğü -/
 def d_tuzuk_784_2010 : Instr :=
   { id := "tuzuk-784-2010",
@@ -1235,5 +1218,22 @@ theorem d_tuzuk_808_2026_internal_faults : internalFaults d_tuzuk_808_2026 = [] 
 theorem d_tuzuk_808_2026_external_faults : externalFaults docIndex d_tuzuk_808_2026 = [] := by decide
 theorem d_tuzuk_808_2026_numbering : orderFaults d_tuzuk_808_2026 = [] := by decide
 theorem d_tuzuk_808_2026_repealed_refs : repealedRefs d_tuzuk_808_2026 = [] := by decide
+
+/-- Radyo ve Televizyon Ruhsat Harçları Tüzüğü -/
+def d_tuzuk_81_2014 : Instr :=
+  { id := "tuzuk-81-2014",
+    sections := Sec.s_tuzuk_81_2014,
+    internalRefs := [],
+    externalRefs := [("baslangic", "yasa-11-1970", 3850)],
+    parentRefs := [("baslik", "yasa-11-1970", 3850)],
+    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:3A", 3), ("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:3A", 3)] }
+
+theorem d_tuzuk_81_2014_internal_faults : internalFaults d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_external_faults : externalFaults docIndex d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_parent_faults : parentFaults docIndex d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_numbering : orderFaults d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_repealed_refs : repealedRefs d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_cross_faults : crossFaults d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_cross_repealed : crossRepealed d_tuzuk_81_2014 = [] := by decide
 
 end KKTCLaw.Gen

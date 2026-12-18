@@ -9,23 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Ambalajlanmış Kaynak Suyu ve İçme Suyu Üretim Tesislerinde Kurulacak Laboratuvarların Teknik Özelliklerinin Ve Çalışan Personelin Niteliklerinin Belirlenmesine İlişkin Tüzük -/
-def d_tuzuk_205_2016 : Instr :=
-  { id := "tuzuk-205-2016",
-    sections := Sec.s_tuzuk_205_2016,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-88-2009", 4853)],
-    crossRefs := [("baslangic", "yasa-88-2009", Sec.s_yasa_88_2009, "body:27", 26)] }
-
-theorem d_tuzuk_205_2016_internal_faults : internalFaults d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_external_faults : externalFaults docIndex d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_parent_faults : parentFaults docIndex d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_numbering : orderFaults d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_repealed_refs : repealedRefs d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_cross_faults : crossFaults d_tuzuk_205_2016 = [] := by decide
-theorem d_tuzuk_205_2016_cross_repealed : crossRepealed d_tuzuk_205_2016 = [] := by decide
-
 /-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_205_2018 : Instr :=
   { id := "tuzuk-205-2018",
@@ -642,7 +625,7 @@ def d_tuzuk_214_1979 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4799)],
-    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:131", 133)] }
+    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:131", 134)] }
 
 theorem d_tuzuk_214_1979_internal_faults : internalFaults d_tuzuk_214_1979 = [] := by decide
 theorem d_tuzuk_214_1979_external_faults : externalFaults docIndex d_tuzuk_214_1979 = [] := by decide
@@ -1241,5 +1224,19 @@ theorem d_tuzuk_224_2023_internal_faults : internalFaults d_tuzuk_224_2023 = [] 
 theorem d_tuzuk_224_2023_external_faults : externalFaults docIndex d_tuzuk_224_2023 = [] := by decide
 theorem d_tuzuk_224_2023_numbering : orderFaults d_tuzuk_224_2023 = [] := by decide
 theorem d_tuzuk_224_2023_repealed_refs : repealedRefs d_tuzuk_224_2023 = [] := by decide
+
+/-- Mal ve Hizmetler (Düzenleme Denetim) Somun Ekmek Azami Satış Fiyatı Emirnamesi -/
+def d_tuzuk_224_2024 : Instr :=
+  { id := "tuzuk-224-2024",
+    sections := Sec.s_tuzuk_224_2024,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_224_2024_internal_faults : internalFaults d_tuzuk_224_2024 = [] := by decide
+theorem d_tuzuk_224_2024_external_faults : externalFaults docIndex d_tuzuk_224_2024 = [] := by decide
+theorem d_tuzuk_224_2024_numbering : orderFaults d_tuzuk_224_2024 = [] := by decide
+theorem d_tuzuk_224_2024_repealed_refs : repealedRefs d_tuzuk_224_2024 = [] := by decide
 
 end KKTCLaw.Gen

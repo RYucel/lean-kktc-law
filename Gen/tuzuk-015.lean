@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- İhracatı Teşvik (Değişiklik) Tüzüğü -/
-def d_tuzuk_331_2026 : Instr :=
-  { id := "tuzuk-331-2026",
-    sections := Sec.s_tuzuk_331_2026,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_331_2026_internal_faults : internalFaults d_tuzuk_331_2026 = [] := by decide
-theorem d_tuzuk_331_2026_external_faults : externalFaults docIndex d_tuzuk_331_2026 = [] := by decide
-theorem d_tuzuk_331_2026_numbering : orderFaults d_tuzuk_331_2026 = [] := by decide
-theorem d_tuzuk_331_2026_repealed_refs : repealedRefs d_tuzuk_331_2026 = [] := by decide
-
 /-- Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri Tüzüğü -/
 def d_tuzuk_332_2008 : Instr :=
   { id := "tuzuk-332-2008",
@@ -1240,5 +1226,22 @@ theorem d_tuzuk_35_2008_internal_faults : internalFaults d_tuzuk_35_2008 = [] :=
 theorem d_tuzuk_35_2008_external_faults : externalFaults docIndex d_tuzuk_35_2008 = [] := by decide
 theorem d_tuzuk_35_2008_numbering : orderFaults d_tuzuk_35_2008 = [] := by decide
 theorem d_tuzuk_35_2008_repealed_refs : repealedRefs d_tuzuk_35_2008 = [] := by decide
+
+/-- Enerji İçecekleri Tüzüğü -/
+def d_tuzuk_35_2009 : Instr :=
+  { id := "tuzuk-35-2009",
+    sections := Sec.s_tuzuk_35_2009,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-fasil-261", 4979)],
+    crossRefs := [("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }
+
+theorem d_tuzuk_35_2009_internal_faults : internalFaults d_tuzuk_35_2009 = [] := by decide
+theorem d_tuzuk_35_2009_external_faults : externalFaults docIndex d_tuzuk_35_2009 = [] := by decide
+theorem d_tuzuk_35_2009_parent_faults : parentFaults docIndex d_tuzuk_35_2009 = [] := by decide
+theorem d_tuzuk_35_2009_numbering : orderFaults d_tuzuk_35_2009 = [] := by decide
+theorem d_tuzuk_35_2009_repealed_refs : repealedRefs d_tuzuk_35_2009 = [] := by decide
+theorem d_tuzuk_35_2009_cross_faults : crossFaults d_tuzuk_35_2009 = [] := by decide
+theorem d_tuzuk_35_2009_cross_repealed : crossRepealed d_tuzuk_35_2009 = [] := by decide
 
 end KKTCLaw.Gen

@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Sürücü Eğiticisi Sınav Koşulları, Özellikleri ve Değerlendirme Yöntemleri Yönetmeliği -/
-def d_tuzuk_177_2021 : Instr :=
-  { id := "tuzuk-177-2021",
-    sections := Sec.s_tuzuk_177_2021,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_177_2021_internal_faults : internalFaults d_tuzuk_177_2021 = [] := by decide
-theorem d_tuzuk_177_2021_external_faults : externalFaults docIndex d_tuzuk_177_2021 = [] := by decide
-theorem d_tuzuk_177_2021_numbering : orderFaults d_tuzuk_177_2021 = [] := by decide
-theorem d_tuzuk_177_2021_repealed_refs : repealedRefs d_tuzuk_177_2021 = [] := by decide
-
 /-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
 def d_tuzuk_177_2026 : Instr :=
   { id := "tuzuk-177-2026",
@@ -1205,5 +1191,21 @@ theorem d_tuzuk_192_2018_numbering : orderFaults d_tuzuk_192_2018 = [] := by dec
 theorem d_tuzuk_192_2018_repealed_refs : repealedRefs d_tuzuk_192_2018 = [] := by decide
 theorem d_tuzuk_192_2018_cross_faults : crossFaults d_tuzuk_192_2018 = [] := by decide
 theorem d_tuzuk_192_2018_cross_repealed : crossRepealed d_tuzuk_192_2018 = [] := by decide
+
+/-- Elektrik İnkişaf (Değişiklik) Nizamnamesi -/
+def d_tuzuk_192_2024 : Instr :=
+  { id := "tuzuk-192-2024",
+    sections := Sec.s_tuzuk_192_2024,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 45)] }
+
+theorem d_tuzuk_192_2024_internal_faults : internalFaults d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_external_faults : externalFaults docIndex d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_numbering : orderFaults d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_repealed_refs : repealedRefs d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_cross_faults : crossFaults d_tuzuk_192_2024 = [] := by decide
+theorem d_tuzuk_192_2024_cross_repealed : crossRepealed d_tuzuk_192_2024 = [] := by decide
 
 end KKTCLaw.Gen

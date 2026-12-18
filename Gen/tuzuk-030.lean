@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Milli Günleri Kutlama ve Anma Günü Törenleri (Değişiklik) Tüzüğü -/
-def d_tuzuk_656_2025 : Instr :=
-  { id := "tuzuk-656-2025",
-    sections := Sec.s_tuzuk_656_2025,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_656_2025_internal_faults : internalFaults d_tuzuk_656_2025 = [] := by decide
-theorem d_tuzuk_656_2025_external_faults : externalFaults docIndex d_tuzuk_656_2025 = [] := by decide
-theorem d_tuzuk_656_2025_numbering : orderFaults d_tuzuk_656_2025 = [] := by decide
-theorem d_tuzuk_656_2025_repealed_refs : repealedRefs d_tuzuk_656_2025 = [] := by decide
-
 /-- 1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_656_2026 : Instr :=
   { id := "tuzuk-656-2026",
@@ -88,7 +74,7 @@ def d_tuzuk_658_2011 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-6", Sec.s_yasa_fasil_6, "body:96", 101)] }
+    crossRefs := [("baslangic", "yasa-fasil-6", Sec.s_yasa_fasil_6, "body:96", 102)] }
 
 theorem d_tuzuk_658_2011_internal_faults : internalFaults d_tuzuk_658_2011 = [] := by decide
 theorem d_tuzuk_658_2011_external_faults : externalFaults docIndex d_tuzuk_658_2011 = [] := by decide
@@ -949,7 +935,7 @@ def d_tuzuk_672_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:11A", 13)] }
+    crossRefs := [("baslangic", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:11A", 12)] }
 
 theorem d_tuzuk_672_2019_internal_faults : internalFaults d_tuzuk_672_2019 = [] := by decide
 theorem d_tuzuk_672_2019_external_faults : externalFaults docIndex d_tuzuk_672_2019 = [] := by decide
@@ -1226,5 +1212,19 @@ theorem d_tuzuk_676_2014_numbering : orderFaults d_tuzuk_676_2014 = [] := by dec
 theorem d_tuzuk_676_2014_repealed_refs : repealedRefs d_tuzuk_676_2014 = [] := by decide
 theorem d_tuzuk_676_2014_cross_faults : crossFaults d_tuzuk_676_2014 = [] := by decide
 theorem d_tuzuk_676_2014_cross_repealed : crossRepealed d_tuzuk_676_2014 = [] := by decide
+
+/-- Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü -/
+def d_tuzuk_676_2017 : Instr :=
+  { id := "tuzuk-676-2017",
+    sections := Sec.s_tuzuk_676_2017,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_676_2017_internal_faults : internalFaults d_tuzuk_676_2017 = [] := by decide
+theorem d_tuzuk_676_2017_external_faults : externalFaults docIndex d_tuzuk_676_2017 = [] := by decide
+theorem d_tuzuk_676_2017_numbering : orderFaults d_tuzuk_676_2017 = [] := by decide
+theorem d_tuzuk_676_2017_repealed_refs : repealedRefs d_tuzuk_676_2017 = [] := by decide
 
 end KKTCLaw.Gen

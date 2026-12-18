@@ -9,21 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Hastahane Yönetim Kurulları'nın Çalışma Usul ve Esasları Tüzüğü -/
-def d_tuzuk_243_2009 : Instr :=
-  { id := "tuzuk-243-2009",
-    sections := Sec.s_tuzuk_243_2009,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-6-2009", 4729)],
-    crossRefs := [] }
-
-theorem d_tuzuk_243_2009_internal_faults : internalFaults d_tuzuk_243_2009 = [] := by decide
-theorem d_tuzuk_243_2009_external_faults : externalFaults docIndex d_tuzuk_243_2009 = [] := by decide
-theorem d_tuzuk_243_2009_parent_faults : parentFaults docIndex d_tuzuk_243_2009 = [] := by decide
-theorem d_tuzuk_243_2009_numbering : orderFaults d_tuzuk_243_2009 = [] := by decide
-theorem d_tuzuk_243_2009_repealed_refs : repealedRefs d_tuzuk_243_2009 = [] := by decide
-
 /-- 2015 Serdarlı Belediyesi İçme Suyu (Değişiklik) Tüzüğü -/
 def d_tuzuk_243_2015 : Instr :=
   { id := "tuzuk-243-2015",
@@ -552,7 +537,7 @@ def d_tuzuk_257_2014 : Instr :=
     internalRefs := [("body:2", "body:5", 4)],
     externalRefs := [("baslangic", "yasa-15-2013", 3944)],
     parentRefs := [("baslik", "yasa-15-2013", 3944)],
-    crossRefs := [("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:26", 25), ("body:2", "yasa-15-2013", Sec.s_yasa_15_2013, "body:31", 30), ("body:6", "yasa-15-2013", Sec.s_yasa_15_2013, "body:32", 31), ("body:7", "yasa-15-2013", Sec.s_yasa_15_2013, "body:27", 26), ("body:20", "yasa-7-1979", Sec.s_yasa_7_1979, "body:100", 101), ("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:26", 25)] }
+    crossRefs := [("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:26", 25), ("body:2", "yasa-15-2013", Sec.s_yasa_15_2013, "body:31", 30), ("body:6", "yasa-15-2013", Sec.s_yasa_15_2013, "body:32", 31), ("body:7", "yasa-15-2013", Sec.s_yasa_15_2013, "body:27", 26), ("body:20", "yasa-7-1979", Sec.s_yasa_7_1979, "body:100", 102), ("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:26", 25)] }
 
 theorem d_tuzuk_257_2014_internal_faults : internalFaults d_tuzuk_257_2014 = [] := by decide
 theorem d_tuzuk_257_2014_external_faults : externalFaults docIndex d_tuzuk_257_2014 = [] := by decide
@@ -1233,5 +1218,21 @@ theorem d_tuzuk_267_2019_numbering : orderFaults d_tuzuk_267_2019 = [] := by dec
 theorem d_tuzuk_267_2019_repealed_refs : repealedRefs d_tuzuk_267_2019 = [] := by decide
 theorem d_tuzuk_267_2019_cross_faults : crossFaults d_tuzuk_267_2019 = [] := by decide
 theorem d_tuzuk_267_2019_cross_repealed : crossRepealed d_tuzuk_267_2019 = [] := by decide
+
+/-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
+def d_tuzuk_267_2021 : Instr :=
+  { id := "tuzuk-267-2021",
+    sections := Sec.s_tuzuk_267_2021,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
+
+theorem d_tuzuk_267_2021_internal_faults : internalFaults d_tuzuk_267_2021 = [] := by decide
+theorem d_tuzuk_267_2021_external_faults : externalFaults docIndex d_tuzuk_267_2021 = [] := by decide
+theorem d_tuzuk_267_2021_numbering : orderFaults d_tuzuk_267_2021 = [] := by decide
+theorem d_tuzuk_267_2021_repealed_refs : repealedRefs d_tuzuk_267_2021 = [] := by decide
+theorem d_tuzuk_267_2021_cross_faults : crossFaults d_tuzuk_267_2021 = [] := by decide
+theorem d_tuzuk_267_2021_cross_repealed : crossRepealed d_tuzuk_267_2021 = [] := by decide
 
 end KKTCLaw.Gen

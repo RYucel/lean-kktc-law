@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Elektrik İnkişaf (Değişiklik) Nizamnamesi -/
-def d_tuzuk_192_2024 : Instr :=
-  { id := "tuzuk-192-2024",
-    sections := Sec.s_tuzuk_192_2024,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-171", Sec.s_yasa_fasil_171, "body:44", 45)] }
-
-theorem d_tuzuk_192_2024_internal_faults : internalFaults d_tuzuk_192_2024 = [] := by decide
-theorem d_tuzuk_192_2024_external_faults : externalFaults docIndex d_tuzuk_192_2024 = [] := by decide
-theorem d_tuzuk_192_2024_numbering : orderFaults d_tuzuk_192_2024 = [] := by decide
-theorem d_tuzuk_192_2024_repealed_refs : repealedRefs d_tuzuk_192_2024 = [] := by decide
-theorem d_tuzuk_192_2024_cross_faults : crossFaults d_tuzuk_192_2024 = [] := by decide
-theorem d_tuzuk_192_2024_cross_repealed : crossRepealed d_tuzuk_192_2024 = [] := by decide
-
 /-- Özürlüleri İstihdam, İşyeri Koşulları ve Özürlülere Yapılacak Yardımlar ( Değişiklik ) Tüzüğü -/
 def d_tuzuk_193_1996 : Instr :=
   { id := "tuzuk-193-1996",
@@ -514,7 +498,7 @@ def d_tuzuk_1980_askerlik_tuzugu : Instr :=
     internalRefs := [("body:8", "body:6", 5)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-59-2000", 4712)],
-    crossRefs := [("body:4", "yasa-59-2000", Sec.s_yasa_59_2000, "body:7", 6), ("body:13", "yasa-59-2000", Sec.s_yasa_59_2000, "body:25", 25), ("baslangic", "yasa-59-2000", Sec.s_yasa_59_2000, "body:50", 51)] }
+    crossRefs := [("body:4", "yasa-59-2000", Sec.s_yasa_59_2000, "body:7", 6), ("body:13", "yasa-59-2000", Sec.s_yasa_59_2000, "body:22", 22), ("body:13", "yasa-59-2000", Sec.s_yasa_59_2000, "body:25", 25), ("baslangic", "yasa-59-2000", Sec.s_yasa_59_2000, "body:50", 51)] }
 
 theorem d_tuzuk_1980_askerlik_tuzugu_internal_faults : internalFaults d_tuzuk_1980_askerlik_tuzugu = [] := by decide
 theorem d_tuzuk_1980_askerlik_tuzugu_external_faults : externalFaults docIndex d_tuzuk_1980_askerlik_tuzugu = [] := by decide
@@ -887,7 +871,7 @@ def d_tuzuk_2001_izinlerin_kullanimi_ve_uygulanacak_yontem_ile_ilgili_us : Instr
     internalRefs := [("body:11", "body:6", 5)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4799)],
-    crossRefs := [("body:4", "yasa-7-1979", Sec.s_yasa_7_1979, "body:106", 107)] }
+    crossRefs := [("body:4", "yasa-7-1979", Sec.s_yasa_7_1979, "body:106", 108)] }
 
 theorem d_tuzuk_2001_izinlerin_kullanimi_ve_uygulanacak_yontem_ile_ilgili_us_internal_faults : internalFaults d_tuzuk_2001_izinlerin_kullanimi_ve_uygulanacak_yontem_ile_ilgili_us = [] := by decide
 theorem d_tuzuk_2001_izinlerin_kullanimi_ve_uygulanacak_yontem_ile_ilgili_us_external_faults : externalFaults docIndex d_tuzuk_2001_izinlerin_kullanimi_ve_uygulanacak_yontem_ile_ilgili_us = [] := by decide
@@ -1079,7 +1063,7 @@ def d_tuzuk_2023_kamu_gorevlileri_ve_kamu_saglik_calisanlari_sinav_tuzug : Instr
     internalRefs := [("body:6", "body:6", 5), ("body:8", "body:6", 5), ("body:10", "body:10", 10), ("body:11", "body:11", 11), ("body:12", "body:12", 12), ("body:13", "body:12", 12), ("body:13", "body:13", 13), ("body:15", "body:6", 5)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4799)],
-    crossRefs := [("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:64", 65), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:64", 65), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:67", 67), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:67", 67), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:112", 113), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:58", 58), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:59", 59), ("body:7", "yasa-7-1979", Sec.s_yasa_7_1979, "body:67", 68), ("body:7", "yasa-6-2009", Sec.s_yasa_6_2009, "body:70", 70), ("body:10", "yasa-7-1979", Sec.s_yasa_7_1979, "body:64", 65), ("body:10", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("body:10", "yasa-6-2009", Sec.s_yasa_6_2009, "body:67", 67), ("body:10", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66), ("body:10", "yasa-6-2009", Sec.s_yasa_6_2009, "body:67", 67), ("body:12", "yasa-7-1979", Sec.s_yasa_7_1979, "body:64", 65), ("body:12", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66)] }
+    crossRefs := [("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:64", 65), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:64", 65), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:67", 67), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:67", 67), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:75", 78), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:112", 114), ("body:6", "yasa-7-1979", Sec.s_yasa_7_1979, "body:58", 58), ("body:6", "yasa-6-2009", Sec.s_yasa_6_2009, "body:59", 59), ("body:7", "yasa-7-1979", Sec.s_yasa_7_1979, "body:67", 68), ("body:7", "yasa-6-2009", Sec.s_yasa_6_2009, "body:70", 70), ("body:10", "yasa-7-1979", Sec.s_yasa_7_1979, "body:64", 65), ("body:10", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("body:10", "yasa-6-2009", Sec.s_yasa_6_2009, "body:67", 67), ("body:10", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66), ("body:10", "yasa-6-2009", Sec.s_yasa_6_2009, "body:67", 67), ("body:12", "yasa-7-1979", Sec.s_yasa_7_1979, "body:64", 65), ("body:12", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66)] }
 
 theorem d_tuzuk_2023_kamu_gorevlileri_ve_kamu_saglik_calisanlari_sinav_tuzug_internal_faults : internalFaults d_tuzuk_2023_kamu_gorevlileri_ve_kamu_saglik_calisanlari_sinav_tuzug = [] := by decide
 theorem d_tuzuk_2023_kamu_gorevlileri_ve_kamu_saglik_calisanlari_sinav_tuzug_external_faults : externalFaults docIndex d_tuzuk_2023_kamu_gorevlileri_ve_kamu_saglik_calisanlari_sinav_tuzug = [] := by decide
@@ -1278,5 +1262,22 @@ theorem d_tuzuk_205_2015_internal_faults : internalFaults d_tuzuk_205_2015 = [] 
 theorem d_tuzuk_205_2015_external_faults : externalFaults docIndex d_tuzuk_205_2015 = [] := by decide
 theorem d_tuzuk_205_2015_numbering : orderFaults d_tuzuk_205_2015 = [] := by decide
 theorem d_tuzuk_205_2015_repealed_refs : repealedRefs d_tuzuk_205_2015 = [] := by decide
+
+/-- Ambalajlanmış Kaynak Suyu ve İçme Suyu Üretim Tesislerinde Kurulacak Laboratuvarların Teknik Özelliklerinin Ve Çalışan Personelin Niteliklerinin Belirlenmesine İlişkin Tüzük -/
+def d_tuzuk_205_2016 : Instr :=
+  { id := "tuzuk-205-2016",
+    sections := Sec.s_tuzuk_205_2016,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-88-2009", 4853)],
+    crossRefs := [("baslangic", "yasa-88-2009", Sec.s_yasa_88_2009, "body:27", 26)] }
+
+theorem d_tuzuk_205_2016_internal_faults : internalFaults d_tuzuk_205_2016 = [] := by decide
+theorem d_tuzuk_205_2016_external_faults : externalFaults docIndex d_tuzuk_205_2016 = [] := by decide
+theorem d_tuzuk_205_2016_parent_faults : parentFaults docIndex d_tuzuk_205_2016 = [] := by decide
+theorem d_tuzuk_205_2016_numbering : orderFaults d_tuzuk_205_2016 = [] := by decide
+theorem d_tuzuk_205_2016_repealed_refs : repealedRefs d_tuzuk_205_2016 = [] := by decide
+theorem d_tuzuk_205_2016_cross_faults : crossFaults d_tuzuk_205_2016 = [] := by decide
+theorem d_tuzuk_205_2016_cross_repealed : crossRepealed d_tuzuk_205_2016 = [] := by decide
 
 end KKTCLaw.Gen

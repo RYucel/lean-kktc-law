@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- İş ( Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü -/
-def d_tuzuk_4_1998 : Instr :=
-  { id := "tuzuk-4-1998",
-    sections := Sec.s_tuzuk_4_1998,
-    internalRefs := [],
-    externalRefs := [("body:3", "yasa-22-1992", 4127), ("baslangic", "yasa-22-1992", 4127)],
-    parentRefs := [],
-    crossRefs := [("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56)] }
-
-theorem d_tuzuk_4_1998_internal_faults : internalFaults d_tuzuk_4_1998 = [] := by decide
-theorem d_tuzuk_4_1998_external_faults : externalFaults docIndex d_tuzuk_4_1998 = [] := by decide
-theorem d_tuzuk_4_1998_numbering : orderFaults d_tuzuk_4_1998 = [] := by decide
-theorem d_tuzuk_4_1998_repealed_refs : repealedRefs d_tuzuk_4_1998 = [] := by decide
-theorem d_tuzuk_4_1998_cross_faults : crossFaults d_tuzuk_4_1998 = [] := by decide
-theorem d_tuzuk_4_1998_cross_repealed : crossRepealed d_tuzuk_4_1998 = [] := by decide
-
 /-- Havaalanlarında Kullanılacak Personel Tanıtma Kartı Tüzüğü -/
 def d_tuzuk_4_2009 : Instr :=
   { id := "tuzuk-4-2009",
@@ -328,7 +312,7 @@ def d_tuzuk_404_2015 : Instr :=
     internalRefs := [("body:14", "body:15", 14)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4799)],
-    crossRefs := [("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 106), ("body:14", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 106)] }
+    crossRefs := [("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 107), ("body:14", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 107)] }
 
 theorem d_tuzuk_404_2015_internal_faults : internalFaults d_tuzuk_404_2015 = [] := by decide
 theorem d_tuzuk_404_2015_external_faults : externalFaults docIndex d_tuzuk_404_2015 = [] := by decide
@@ -1249,5 +1233,21 @@ theorem d_tuzuk_422_2018_numbering : orderFaults d_tuzuk_422_2018 = [] := by dec
 theorem d_tuzuk_422_2018_repealed_refs : repealedRefs d_tuzuk_422_2018 = [] := by decide
 theorem d_tuzuk_422_2018_cross_faults : crossFaults d_tuzuk_422_2018 = [] := by decide
 theorem d_tuzuk_422_2018_cross_repealed : crossRepealed d_tuzuk_422_2018 = [] := by decide
+
+/-- İş (Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü -/
+def d_tuzuk_423_2000 : Instr :=
+  { id := "tuzuk-423-2000",
+    sections := Sec.s_tuzuk_423_2000,
+    internalRefs := [],
+    externalRefs := [("body:3", "yasa-22-1992", 4127), ("body:3", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127)],
+    parentRefs := [],
+    crossRefs := [("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56)] }
+
+theorem d_tuzuk_423_2000_internal_faults : internalFaults d_tuzuk_423_2000 = [] := by decide
+theorem d_tuzuk_423_2000_external_faults : externalFaults docIndex d_tuzuk_423_2000 = [] := by decide
+theorem d_tuzuk_423_2000_numbering : orderFaults d_tuzuk_423_2000 = [] := by decide
+theorem d_tuzuk_423_2000_repealed_refs : repealedRefs d_tuzuk_423_2000 = [] := by decide
+theorem d_tuzuk_423_2000_cross_faults : crossFaults d_tuzuk_423_2000 = [] := by decide
+theorem d_tuzuk_423_2000_cross_repealed : crossRepealed d_tuzuk_423_2000 = [] := by decide
 
 end KKTCLaw.Gen

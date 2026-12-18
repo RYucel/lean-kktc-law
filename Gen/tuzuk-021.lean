@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Gerçek ve Tüzel Kişilere Ait Vinçler ve Araç Gereçler ile İlgili Çalışma (Değişiklik) Tüzüğü -/
-def d_tuzuk_46_2006 : Instr :=
-  { id := "tuzuk-46-2006",
-    sections := Sec.s_tuzuk_46_2006,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-83-2007", Sec.s_yasa_83_2007, "body:21", 20)] }
-
-theorem d_tuzuk_46_2006_internal_faults : internalFaults d_tuzuk_46_2006 = [] := by decide
-theorem d_tuzuk_46_2006_external_faults : externalFaults docIndex d_tuzuk_46_2006 = [] := by decide
-theorem d_tuzuk_46_2006_numbering : orderFaults d_tuzuk_46_2006 = [] := by decide
-theorem d_tuzuk_46_2006_repealed_refs : repealedRefs d_tuzuk_46_2006 = [] := by decide
-theorem d_tuzuk_46_2006_cross_faults : crossFaults d_tuzuk_46_2006 = [] := by decide
-theorem d_tuzuk_46_2006_cross_repealed : crossRepealed d_tuzuk_46_2006 = [] := by decide
-
 /-- Postalar (Genel Posta Ücreti) (Değişiklik) Tüzüğü -/
 def d_tuzuk_46_2008 : Instr :=
   { id := "tuzuk-46-2008",
@@ -1233,5 +1217,20 @@ theorem d_tuzuk_477_2009_numbering : orderFaults d_tuzuk_477_2009 = [] := by dec
 theorem d_tuzuk_477_2009_repealed_refs : repealedRefs d_tuzuk_477_2009 = [] := by decide
 theorem d_tuzuk_477_2009_cross_faults : crossFaults d_tuzuk_477_2009 = [] := by decide
 theorem d_tuzuk_477_2009_cross_repealed : crossRepealed d_tuzuk_477_2009 = [] := by decide
+
+/-- Atatürk Öğretmen Akademisi Akademik Personel Yayın Ödülü Tüzüğü -/
+def d_tuzuk_477_2010 : Instr :=
+  { id := "tuzuk-477-2010",
+    sections := Sec.s_tuzuk_477_2010,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "", 5094)],
+    crossRefs := [] }
+
+theorem d_tuzuk_477_2010_internal_faults : internalFaults d_tuzuk_477_2010 = [] := by decide
+theorem d_tuzuk_477_2010_external_faults : externalFaults docIndex d_tuzuk_477_2010 = [] := by decide
+theorem d_tuzuk_477_2010_parent_faults : parentFaults docIndex d_tuzuk_477_2010 = [("baslik", "")] := by decide
+theorem d_tuzuk_477_2010_numbering : orderFaults d_tuzuk_477_2010 = [] := by decide
+theorem d_tuzuk_477_2010_repealed_refs : repealedRefs d_tuzuk_477_2010 = [] := by decide
 
 end KKTCLaw.Gen

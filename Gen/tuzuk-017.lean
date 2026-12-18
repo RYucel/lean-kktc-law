@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- İnönü Belediyesi Temizlik ve Şehir Aydınlatma (Değişiklik) Tüzüğü -/
-def d_tuzuk_376_2012 : Instr :=
-  { id := "tuzuk-376-2012",
-    sections := Sec.s_tuzuk_376_2012,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_376_2012_internal_faults : internalFaults d_tuzuk_376_2012 = [] := by decide
-theorem d_tuzuk_376_2012_external_faults : externalFaults docIndex d_tuzuk_376_2012 = [] := by decide
-theorem d_tuzuk_376_2012_numbering : orderFaults d_tuzuk_376_2012 = [] := by decide
-theorem d_tuzuk_376_2012_repealed_refs : repealedRefs d_tuzuk_376_2012 = [] := by decide
-
 /-- Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme (Değişiklik) Tüzüğü -/
 def d_tuzuk_376_2014 : Instr :=
   { id := "tuzuk-376-2014",
@@ -1047,7 +1033,7 @@ def d_tuzuk_392_2015 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "tuzuk-besin-maddeleri-tuzugu", Sec.s_tuzuk_besin_maddeleri_tuzugu, "body:388", 379), ("body:3", "tuzuk-besin-maddeleri-tuzugu", Sec.s_tuzuk_besin_maddeleri_tuzugu, "body:3", 2), ("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }
+    crossRefs := [("body:3", "tuzuk-besin-maddeleri-tuzugu", Sec.s_tuzuk_besin_maddeleri_tuzugu, "body:388", 380), ("body:3", "tuzuk-besin-maddeleri-tuzugu", Sec.s_tuzuk_besin_maddeleri_tuzugu, "body:3", 2), ("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }
 
 theorem d_tuzuk_392_2015_internal_faults : internalFaults d_tuzuk_392_2015 = [] := by decide
 theorem d_tuzuk_392_2015_external_faults : externalFaults docIndex d_tuzuk_392_2015 = [] := by decide
@@ -1238,5 +1224,21 @@ theorem d_tuzuk_399_2017_numbering : orderFaults d_tuzuk_399_2017 = [] := by dec
 theorem d_tuzuk_399_2017_repealed_refs : repealedRefs d_tuzuk_399_2017 = [] := by decide
 theorem d_tuzuk_399_2017_cross_faults : crossFaults d_tuzuk_399_2017 = [] := by decide
 theorem d_tuzuk_399_2017_cross_repealed : crossRepealed d_tuzuk_399_2017 = [] := by decide
+
+/-- İş ( Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü -/
+def d_tuzuk_4_1998 : Instr :=
+  { id := "tuzuk-4-1998",
+    sections := Sec.s_tuzuk_4_1998,
+    internalRefs := [],
+    externalRefs := [("body:3", "yasa-22-1992", 4127), ("baslangic", "yasa-22-1992", 4127)],
+    parentRefs := [],
+    crossRefs := [("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56)] }
+
+theorem d_tuzuk_4_1998_internal_faults : internalFaults d_tuzuk_4_1998 = [] := by decide
+theorem d_tuzuk_4_1998_external_faults : externalFaults docIndex d_tuzuk_4_1998 = [] := by decide
+theorem d_tuzuk_4_1998_numbering : orderFaults d_tuzuk_4_1998 = [] := by decide
+theorem d_tuzuk_4_1998_repealed_refs : repealedRefs d_tuzuk_4_1998 = [] := by decide
+theorem d_tuzuk_4_1998_cross_faults : crossFaults d_tuzuk_4_1998 = [] := by decide
+theorem d_tuzuk_4_1998_cross_repealed : crossRepealed d_tuzuk_4_1998 = [] := by decide
 
 end KKTCLaw.Gen

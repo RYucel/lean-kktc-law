@@ -9,23 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- ŞARTLI TAHLİYE TÜZÜĞÜ -/
-def d_tuzuk_sartli_tahliye_tuzugu : Instr :=
-  { id := "tuzuk-sartli-tahliye-tuzugu",
-    sections := Sec.s_tuzuk_sartli_tahliye_tuzugu,
-    internalRefs := [("body:2", "body:8", 7)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-fasil-286", 5001)],
-    crossRefs := [("body:4", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:117", 115), ("body:6", "yasa-fasil-286", Sec.s_yasa_fasil_286, "body:11", 10)] }
-
-theorem d_tuzuk_sartli_tahliye_tuzugu_internal_faults : internalFaults d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_external_faults : externalFaults docIndex d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_numbering : orderFaults d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_repealed_refs : repealedRefs d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_cross_faults : crossFaults d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_cross_repealed : crossRepealed d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-
 /-- SATRANÇ FEDERASYONU ÇALIŞMA, USUL VE ESASLARI TÜZÜĞÜ -/
 def d_tuzuk_satranc_federasyonu_calisma_usul_ve_esaslari_tuzugu : Instr :=
   { id := "tuzuk-satranc-federasyonu-calisma-usul-ve-esaslari-tuzugu",
@@ -320,7 +303,7 @@ def d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es : Instr
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-63-1993", 4763)],
-    crossRefs := [("body:7", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 28), ("body:8", "yasa-63-1993", Sec.s_yasa_63_1993, "body:12", 11), ("body:9", "yasa-63-1993", Sec.s_yasa_63_1993, "body:12", 11), ("baslangic", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 7)] }
+    crossRefs := [("body:7", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 27), ("body:8", "yasa-63-1993", Sec.s_yasa_63_1993, "body:12", 11), ("body:9", "yasa-63-1993", Sec.s_yasa_63_1993, "body:12", 11), ("baslangic", "yasa-63-1993", Sec.s_yasa_63_1993, "body:8", 7)] }
 
 theorem d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es_internal_faults : internalFaults d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es = [] := by decide
 theorem d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es_external_faults : externalFaults docIndex d_tuzuk_tasinmaz_hazine_mallari_kiralama_ve_degerlendirme_usul_ve_es = [] := by decide
@@ -388,7 +371,7 @@ def d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4799)],
-    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:131", 133)] }
+    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:131", 134)] }
 
 theorem d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu_internal_faults : internalFaults d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu = [] := by decide
 theorem d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_teknik_kurullarin_calisma_usul_ve_esaslari_tuzugu = [] := by decide
@@ -419,7 +402,7 @@ theorem d_tuzuk_trust_ve_benzeri_yasal_olusumlarin_kaydi_tuzugu_cross_repealed :
 def d_tuzuk_tufeklerin_muhafazasi_ve_kapali_mevsimde_karga_ve_saksagan_m : Instr :=
   { id := "tuzuk-tufeklerin-muhafazasi-ve-kapali-mevsimde-karga-ve-saksagan-m",
     sections := Sec.s_tuzuk_tufeklerin_muhafazasi_ve_kapali_mevsimde_karga_ve_saksagan_m,
-    internalRefs := [("body:2", "body:7", 5), ("body:8", "body:9", 7)],
+    internalRefs := [("body:2", "body:7", 6), ("body:8", "body:9", 8)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-8-2009", 4835)],
     crossRefs := [("baslangic", "yasa-8-2009", Sec.s_yasa_8_2009, "body:33", 34)] }
@@ -456,7 +439,7 @@ def d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e : Instr
     internalRefs := [("body:14", "body:15", 14)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-7-1979", 4799)],
-    crossRefs := [("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 106), ("body:14", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("body:15", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 106)] }
+    crossRefs := [("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 107), ("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 107)] }
 
 theorem d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e_internal_faults : internalFaults d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e = [] := by decide
 theorem d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e_external_faults : externalFaults docIndex d_tuzuk_vardiya_rotasyon_veya_duzensiz_mesaide_uygulanacak_usul_ve_e = [] := by decide
@@ -487,7 +470,7 @@ theorem d_tuzuk_veri_paylasimi_ve_birlikte_calisabilirlik_ile_ilgili_usul_ve_cro
 def d_tuzuk_yabancilarin_calisma_izinleri_tuzugu : Instr :=
   { id := "tuzuk-yabancilarin-calisma-izinleri-tuzugu",
     sections := Sec.s_tuzuk_yabancilarin_calisma_izinleri_tuzugu,
-    internalRefs := [("body:9", "body:37", 36), ("body:13", "body:8", 7), ("body:13", "body:37", 36), ("body:16", "body:37", 36), ("body:17", "body:12", 11), ("body:17", "body:37", 36), ("body:17", "body:37", 36), ("body:19", "body:37", 36), ("body:22", "body:37", 36), ("body:25", "body:21", 20), ("body:25", "body:37", 36), ("body:27", "body:37", 36), ("body:27", "body:37", 36), ("body:29", "body:37", 36), ("body:30", "body:15", 14), ("body:34", "body:37", 36)],
+    internalRefs := [("body:9", "body:37", 36), ("body:13", "body:8", 7), ("body:13", "body:37", 36), ("body:16", "body:37", 36), ("body:17", "body:12", 11), ("body:17", "body:37", 36), ("body:17", "body:37", 36), ("body:19", "body:37", 36), ("body:22", "body:37", 36), ("body:25", "body:21", 20), ("body:25", "body:37", 36), ("body:27", "body:37", 36), ("body:27", "body:37", 36), ("body:29", "body:37", 36), ("body:30", "body:15", 14), ("body:30", "body:21", 20), ("body:34", "body:37", 36)],
     externalRefs := [("baslangic", "yasa-63-2006", 4767)],
     parentRefs := [("baslik", "yasa-63-2006", 4767)],
     crossRefs := [("baslangic", "yasa-63-2006", Sec.s_yasa_63_2006, "body:23", 23), ("body:32", "yasa-63-2006", Sec.s_yasa_63_2006, "body:7", 7), ("baslangic", "yasa-63-2006", Sec.s_yasa_63_2006, "body:23", 23)] }
@@ -521,7 +504,7 @@ theorem d_tuzuk_yabancilarin_tasinmaz_mal_edinmelerine_konan_sinirlamalar_tu_cro
 def d_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu : Instr :=
   { id := "tuzuk-yari-bagimsiz-hayata-gecis-evleri-tuzugu",
     sections := Sec.s_tuzuk_yari_bagimsiz_hayata_gecis_evleri_tuzugu,
-    internalRefs := [("body:9", "body:6", 4)],
+    internalRefs := [("body:9", "body:6", 5)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-352", 5047)],
     crossRefs := [] }

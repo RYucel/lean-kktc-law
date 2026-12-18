@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Katma Değer Vergisi Oranları ( Değişiklik ) Tüzüğü -/
-def d_tuzuk_289_2008 : Instr :=
-  { id := "tuzuk-289-2008",
-    sections := Sec.s_tuzuk_289_2008,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-47-1992", Sec.s_yasa_47_1992, "body:28", 27)] }
-
-theorem d_tuzuk_289_2008_internal_faults : internalFaults d_tuzuk_289_2008 = [] := by decide
-theorem d_tuzuk_289_2008_external_faults : externalFaults docIndex d_tuzuk_289_2008 = [] := by decide
-theorem d_tuzuk_289_2008_numbering : orderFaults d_tuzuk_289_2008 = [] := by decide
-theorem d_tuzuk_289_2008_repealed_refs : repealedRefs d_tuzuk_289_2008 = [] := by decide
-theorem d_tuzuk_289_2008_cross_faults : crossFaults d_tuzuk_289_2008 = [] := by decide
-theorem d_tuzuk_289_2008_cross_repealed : crossRepealed d_tuzuk_289_2008 = [] := by decide
-
 /-- 2011 Vadili Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü -/
 def d_tuzuk_289_2011 : Instr :=
   { id := "tuzuk-289-2011",
@@ -1222,5 +1206,19 @@ theorem d_tuzuk_305_2013_numbering : orderFaults d_tuzuk_305_2013 = [] := by dec
 theorem d_tuzuk_305_2013_repealed_refs : repealedRefs d_tuzuk_305_2013 = [] := by decide
 theorem d_tuzuk_305_2013_cross_faults : crossFaults d_tuzuk_305_2013 = [] := by decide
 theorem d_tuzuk_305_2013_cross_repealed : crossRepealed d_tuzuk_305_2013 = [] := by decide
+
+/-- Müze ve Ören Yerleri'nin Giriş Ücretleri ve Açık Olduğu Saatler (Değişiklik) Tüzüğü -/
+def d_tuzuk_306_2011 : Instr :=
+  { id := "tuzuk-306-2011",
+    sections := Sec.s_tuzuk_306_2011,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_306_2011_internal_faults : internalFaults d_tuzuk_306_2011 = [] := by decide
+theorem d_tuzuk_306_2011_external_faults : externalFaults docIndex d_tuzuk_306_2011 = [] := by decide
+theorem d_tuzuk_306_2011_numbering : orderFaults d_tuzuk_306_2011 = [] := by decide
+theorem d_tuzuk_306_2011_repealed_refs : repealedRefs d_tuzuk_306_2011 = [] := by decide
 
 end KKTCLaw.Gen

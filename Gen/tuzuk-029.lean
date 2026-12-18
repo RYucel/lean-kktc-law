@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Tarımsal Ürünler (İhraç)(Değişiklik) Tüzüğü -/
-def d_tuzuk_63_2016 : Instr :=
-  { id := "tuzuk-63-2016",
-    sections := Sec.s_tuzuk_63_2016,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("body:5", "yasa-fasil-28", Sec.s_yasa_fasil_28, "body:20", 9), ("baslangic", "yasa-fasil-28", Sec.s_yasa_fasil_28, "body:8", 7)] }
-
-theorem d_tuzuk_63_2016_internal_faults : internalFaults d_tuzuk_63_2016 = [] := by decide
-theorem d_tuzuk_63_2016_external_faults : externalFaults docIndex d_tuzuk_63_2016 = [] := by decide
-theorem d_tuzuk_63_2016_numbering : orderFaults d_tuzuk_63_2016 = [] := by decide
-theorem d_tuzuk_63_2016_repealed_refs : repealedRefs d_tuzuk_63_2016 = [] := by decide
-theorem d_tuzuk_63_2016_cross_faults : crossFaults d_tuzuk_63_2016 = [("body:5", "yasa-fasil-28", "body:20")] := by decide
-theorem d_tuzuk_63_2016_cross_repealed : crossRepealed d_tuzuk_63_2016 = [] := by decide
-
 /-- Yollar ve Binalar (Değişiklik) Tüzüğü -/
 def d_tuzuk_63_2017 : Instr :=
   { id := "tuzuk-63-2017",
@@ -687,7 +671,7 @@ def d_tuzuk_645_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-2-1975", Sec.s_yasa_2_1975, "body:45", 44)] }
+    crossRefs := [("baslangic", "yasa-2-1975", Sec.s_yasa_2_1975, "body:45", 45)] }
 
 theorem d_tuzuk_645_2025_internal_faults : internalFaults d_tuzuk_645_2025 = [] := by decide
 theorem d_tuzuk_645_2025_external_faults : externalFaults docIndex d_tuzuk_645_2025 = [] := by decide
@@ -1251,5 +1235,19 @@ theorem d_tuzuk_656_2021_numbering : orderFaults d_tuzuk_656_2021 = [] := by dec
 theorem d_tuzuk_656_2021_repealed_refs : repealedRefs d_tuzuk_656_2021 = [] := by decide
 theorem d_tuzuk_656_2021_cross_faults : crossFaults d_tuzuk_656_2021 = [] := by decide
 theorem d_tuzuk_656_2021_cross_repealed : crossRepealed d_tuzuk_656_2021 = [] := by decide
+
+/-- Milli Günleri Kutlama ve Anma Günü Törenleri (Değişiklik) Tüzüğü -/
+def d_tuzuk_656_2025 : Instr :=
+  { id := "tuzuk-656-2025",
+    sections := Sec.s_tuzuk_656_2025,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_656_2025_internal_faults : internalFaults d_tuzuk_656_2025 = [] := by decide
+theorem d_tuzuk_656_2025_external_faults : externalFaults docIndex d_tuzuk_656_2025 = [] := by decide
+theorem d_tuzuk_656_2025_numbering : orderFaults d_tuzuk_656_2025 = [] := by decide
+theorem d_tuzuk_656_2025_repealed_refs : repealedRefs d_tuzuk_656_2025 = [] := by decide
 
 end KKTCLaw.Gen

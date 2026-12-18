@@ -3286,7 +3286,7 @@
   "article": "body:32",
   "reason": "hedef maddelere bölünmemiş",
   "name": "kıbrıs türk esnaf ve zanaatkarlar odası",
-  "snippet": "01 Ancak sigorta acenteliği yapacak olan bankalarda bu kural aranmaz. Ayrıca Kıbrıs Türk Esnaf ve Zanaatkarlar Odası Yasasının 32’nci maddesinin (3)’üncü fıkrası uyarınca Oda"
+  "snippet": "r. Ancak sigorta acenteliği yapacak olan bankalarda bu kural aranmaz. Ayrıca Kıbrıs Türk Esnaf ve Zanaatkarlar Odası Yasasının 32’nci maddesinin (3)’üncü fıkrası uyarınca Oda"
  },
  {
   "doc": "tuzuk-147-2009",
@@ -4056,7 +4056,7 @@
   "article": "body:12",
   "reason": "hedef maddelere bölünmemiş",
   "name": "genel gıda ve yem",
-  "snippet": "zeytin ürünlerinin ithali, Dış [56/2014] Ticaret (Düzenleme ve Denetim) Yasası kuralları saklı kalmak kaydı ile Genel Gıda ve Yem Yasasının 12’nci madde kurallarına uygun olarak yapılır."
+  "snippet": "zeytin ve zeytin ürünlerinin ithali, Dış Ticaret (Düzenleme ve Denetim) Yasası kuralları saklı kalmak kaydı ile Genel Gıda ve Yem Yasasının 12’nci madde kurallarına uygun olarak yapılır."
  },
  {
   "doc": "tuzuk-199-2022",
@@ -4089,7 +4089,7 @@
   "article": "body:14",
   "reason": "hedef maddelere bölünmemiş",
   "name": "genel gıda ve yem",
-  "snippet": "ayıtlı işletme adı veya işletmenin tescilli markası olması zorunludur. 56/2014 (2) Genel Gıda ve Yem Yasasının 14’üncü maddesinde belirtilen gıda güvenliği kur"
+  "snippet": "ayıtlı işletme adı veya işletmenin tescilli markası olması zorunludur. (2) Genel Gıda ve Yem Yasasının 14’üncü maddesinde belirtilen gıda güvenliği kur"
  },
  {
   "doc": "tuzuk-893-2021",
@@ -4155,7 +4155,7 @@
   "article": "body:20",
   "reason": "hedef maddelere bölünmemiş",
   "name": "genel gıda ve yem",
-  "snippet": "di kontrolü altında yürütülen faaliyetlerinin her aşamasında (üretim, işleme ve dağıtım) bu Yasa kurallarına ve Genel Gıda ve Yem Yasasının 20’nci maddesinde yer alan ilgili kurallara uym"
+  "snippet": "ndi kontrolü altında yürütülen faaliyetlerinin her aşamasında (üretim, işleme ve dağıtım) bu Yasa kurallarına ve Genel Gıda ve Yem Yasasının 20’nci maddesinde yer alan ilgili kurallara uym"
  },
  {
   "doc": "tuzuk-109-2019",
@@ -4408,7 +4408,18 @@
   "article": "body:23",
   "reason": "hedef maddelere bölünmemiş",
   "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
-  "snippet": "tine uygun olarak başlatılan hukuki işlemlerle ilgili belgeyi anlatır. “Tebliğ”, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 23’üncü maddesi uyarınca yayımlanan, Bankaların"
+  "snippet": "rtı kullanılmak suretiyle oluşan alacak-verecek ilişkisini de içerir. “Donuk Alacak”, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 23’üncü maddesi uyarınca yayımlanan, Bankaların"
+ },
+ {
+  "doc": "yasa-12-2013",
+  "title": "Borç İlişkilerinden Kaynaklanıp Tahsili Geciken ve/veya Tahsil Edilemez Hale Gelen Borçların Ekonomik İyileştirme Kapsamında Yeniden Yapılandırılması Yasası",
+  "type": "yasa",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:23",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "ne uygun olarak başlatılan hukuki işlemlerle ilgili belgeyi anlatır. “Tebliğ”, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 23’üncü maddesi uyarınca yayımlanan, Bankaların"
  },
  {
   "doc": "yasa-29-2013",
@@ -4431,6 +4442,17 @@
   "reason": "hedef maddelere bölünmemiş",
   "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
   "snippet": "tahsilinin 90 (doksan) günden fazla gecikmiş olduğu alacağı anlatır. “Tebliğ”, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 23’üncü maddesi uyarınca 28 Ocak 2002 tarihinde"
+ },
+ {
+  "doc": "yasa-32-2009",
+  "title": "Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonu Yasası",
+  "type": "yasa",
+  "site": "body:2",
+  "target": "yasa-62-2017",
+  "article": "body:23",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "im organlarını anlatır. [39/2001; 59/2002] R.G. III Sayı:6 A.E:26 12/1/2009 “Donuk Kredi”, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 23’üncü maddesinin (6)’ncı fıkrası altında yayım"
  },
  {
   "doc": "tuzuk-281-2020",
@@ -4463,7 +4485,7 @@
   "article": "body:27",
   "reason": "hedef maddelere bölünmemiş",
   "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
-  "snippet": "uyarınca izinlendirilmiş olanlar haricindeki elektronik bahisler; ve 62/2017 22/2020 (Ç) Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 27’inci maddesinin (1)’inci fıkrasına aykırı ola"
+  "snippet": "züğü uyarınca izinlendirilmiş olanlar haricindeki elektronik bahisler; ve (Ç) Kuzey Kıbrıs Türk Cumhuriyeti Bankacılık Yasasının 27’inci maddesinin (1)’inci fıkrasına aykırı ola"
  },
  {
   "doc": "tuzuk-1-2021",
@@ -4488,6 +4510,17 @@
   "snippet": "rası altında çıkarılan “Kredilerle İlgili Esas ve Usuller Tebliği” ve Yasanın 33’üncü maddesi altında çıkarılan “Bankaların Se"
  },
  {
+  "doc": "yasa-32-2009",
+  "title": "Tasarruf Mevduatı Sigortası ve Finansal İstikrar Fonu Yasası",
+  "type": "yasa",
+  "site": "body:11",
+  "target": "yasa-62-2017",
+  "article": "body:33",
+  "reason": "hedef maddelere bölünmemiş",
+  "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
+  "snippet": "/1988; 23/1997; 54/1999; 35/2005] Tasarruf mevduatı sigorta primleri; bankaların, Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 33’üncü maddesi uyarınca düzenledikleri üç aylık"
+ },
+ {
   "doc": "tuzuk-771-2019",
   "title": "Mevduat ve Zamanaşımına ilişkin Tebliğ",
   "type": "tuzuk",
@@ -4507,7 +4540,7 @@
   "article": "body:37",
   "reason": "hedef maddelere bölünmemiş",
   "name": "kuzey kıbrıs türk cumhuriyeti bankacılık",
-  "snippet": "çüncü kişilere satış, devir veya intikalinden sonra da kullanılabilir. (4) Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 37’nci maddesinin (6)’ncı fıkrasının (B) bendi"
+  "snippet": "üncü kişilere satış, devir veya intikalinden sonra da kullanılabilir. (4) Kuzey Kıbrıs Türk Cumhuriyeti Bankalar Yasasının 37’nci maddesinin (6)’ncı fıkrasının (B) bendi"
  },
  {
   "doc": "yasa-41-2008-doc",

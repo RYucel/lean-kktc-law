@@ -9,21 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Atatürk Öğretmen Akademisi Akademik Personel Yayın Ödülü Tüzüğü -/
-def d_tuzuk_477_2010 : Instr :=
-  { id := "tuzuk-477-2010",
-    sections := Sec.s_tuzuk_477_2010,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "", 5094)],
-    crossRefs := [] }
-
-theorem d_tuzuk_477_2010_internal_faults : internalFaults d_tuzuk_477_2010 = [] := by decide
-theorem d_tuzuk_477_2010_external_faults : externalFaults docIndex d_tuzuk_477_2010 = [] := by decide
-theorem d_tuzuk_477_2010_parent_faults : parentFaults docIndex d_tuzuk_477_2010 = [("baslik", "")] := by decide
-theorem d_tuzuk_477_2010_numbering : orderFaults d_tuzuk_477_2010 = [] := by decide
-theorem d_tuzuk_477_2010_repealed_refs : repealedRefs d_tuzuk_477_2010 = [] := by decide
-
 /-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
 def d_tuzuk_477_2011 : Instr :=
   { id := "tuzuk-477-2011",
@@ -608,7 +593,7 @@ def d_tuzuk_486_2012 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:4", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 28)] }
+    crossRefs := [("body:4", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:27", 27)] }
 
 theorem d_tuzuk_486_2012_internal_faults : internalFaults d_tuzuk_486_2012 = [] := by decide
 theorem d_tuzuk_486_2012_external_faults : externalFaults docIndex d_tuzuk_486_2012 = [] := by decide
@@ -1234,5 +1219,19 @@ theorem d_tuzuk_496_2011_numbering : orderFaults d_tuzuk_496_2011 = [] := by dec
 theorem d_tuzuk_496_2011_repealed_refs : repealedRefs d_tuzuk_496_2011 = [] := by decide
 theorem d_tuzuk_496_2011_cross_faults : crossFaults d_tuzuk_496_2011 = [] := by decide
 theorem d_tuzuk_496_2011_cross_repealed : crossRepealed d_tuzuk_496_2011 = [] := by decide
+
+/-- Geçitkale Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü -/
+def d_tuzuk_496_2012 : Instr :=
+  { id := "tuzuk-496-2012",
+    sections := Sec.s_tuzuk_496_2012,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_496_2012_internal_faults : internalFaults d_tuzuk_496_2012 = [] := by decide
+theorem d_tuzuk_496_2012_external_faults : externalFaults docIndex d_tuzuk_496_2012 = [] := by decide
+theorem d_tuzuk_496_2012_numbering : orderFaults d_tuzuk_496_2012 = [] := by decide
+theorem d_tuzuk_496_2012_repealed_refs : repealedRefs d_tuzuk_496_2012 = [] := by decide
 
 end KKTCLaw.Gen

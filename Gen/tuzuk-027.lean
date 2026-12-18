@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Burs (Değişiklik) Tüzüğü -/
-def d_tuzuk_581_2015 : Instr :=
-  { id := "tuzuk-581-2015",
-    sections := Sec.s_tuzuk_581_2015,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-12-1990", Sec.s_yasa_12_1990, "body:12", 11)] }
-
-theorem d_tuzuk_581_2015_internal_faults : internalFaults d_tuzuk_581_2015 = [] := by decide
-theorem d_tuzuk_581_2015_external_faults : externalFaults docIndex d_tuzuk_581_2015 = [] := by decide
-theorem d_tuzuk_581_2015_numbering : orderFaults d_tuzuk_581_2015 = [] := by decide
-theorem d_tuzuk_581_2015_repealed_refs : repealedRefs d_tuzuk_581_2015 = [] := by decide
-theorem d_tuzuk_581_2015_cross_faults : crossFaults d_tuzuk_581_2015 = [] := by decide
-theorem d_tuzuk_581_2015_cross_repealed : crossRepealed d_tuzuk_581_2015 = [] := by decide
-
 /-- Kriz Yönetimi ve Acil Durum Önlemleri ile İlgili Tüzük -/
 def d_tuzuk_581_2018 : Instr :=
   { id := "tuzuk-581-2018",
@@ -1244,7 +1228,7 @@ def d_tuzuk_606_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-16-1987", 3965)],
-    crossRefs := [("body:9", "yasa-16-1987", Sec.s_yasa_16_1987, "body:5", 4), ("body:2", "yasa-16-1987", Sec.s_yasa_16_1987, "body:16", 16), ("body:9", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 38), ("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:8A", 8)] }
+    crossRefs := [("body:9", "yasa-16-1987", Sec.s_yasa_16_1987, "body:5", 4), ("body:2", "yasa-16-1987", Sec.s_yasa_16_1987, "body:16", 16), ("body:9", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 39), ("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:8A", 8)] }
 
 theorem d_tuzuk_606_2024_internal_faults : internalFaults d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_external_faults : externalFaults docIndex d_tuzuk_606_2024 = [] := by decide
@@ -1253,5 +1237,20 @@ theorem d_tuzuk_606_2024_numbering : orderFaults d_tuzuk_606_2024 = [] := by dec
 theorem d_tuzuk_606_2024_repealed_refs : repealedRefs d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_cross_faults : crossFaults d_tuzuk_606_2024 = [] := by decide
 theorem d_tuzuk_606_2024_cross_repealed : crossRepealed d_tuzuk_606_2024 = [] := by decide
+
+/-- Üremeye Yardımcı Tedavi Merkezleri Tüzüğü -/
+def d_tuzuk_607_2009 : Instr :=
+  { id := "tuzuk-607-2009",
+    sections := Sec.s_tuzuk_607_2009,
+    internalRefs := [("body:8", "body:6", 5)],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-32-1998", 4362)],
+    crossRefs := [] }
+
+theorem d_tuzuk_607_2009_internal_faults : internalFaults d_tuzuk_607_2009 = [] := by decide
+theorem d_tuzuk_607_2009_external_faults : externalFaults docIndex d_tuzuk_607_2009 = [] := by decide
+theorem d_tuzuk_607_2009_parent_faults : parentFaults docIndex d_tuzuk_607_2009 = [] := by decide
+theorem d_tuzuk_607_2009_numbering : orderFaults d_tuzuk_607_2009 = [] := by decide
+theorem d_tuzuk_607_2009_repealed_refs : repealedRefs d_tuzuk_607_2009 = [] := by decide
 
 end KKTCLaw.Gen

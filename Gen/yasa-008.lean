@@ -176,7 +176,7 @@ def d_yasa_35_2000 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:11", "yasa-7-1979", Sec.s_yasa_7_1979, "body:84", 87)] }
+    crossRefs := [("body:11", "yasa-7-1979", Sec.s_yasa_7_1979, "body:6", 5)] }
 
 theorem d_yasa_35_2000_internal_faults : internalFaults d_yasa_35_2000 = [] := by decide
 theorem d_yasa_35_2000_external_faults : externalFaults docIndex d_yasa_35_2000 = [] := by decide
@@ -253,10 +253,10 @@ theorem d_yasa_35_2020_cross_repealed : crossRepealed d_yasa_35_2020 = [] := by 
 def d_yasa_35_2025 : Instr :=
   { id := "yasa-35-2025",
     sections := Sec.s_yasa_35_2025,
-    internalRefs := [("body:18", "body:14", 13)],
+    internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 116), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 116), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 116), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 116), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 116), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 116), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 116), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20)] }
+    crossRefs := [("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 117), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 117), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 117), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 117), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 117), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 117), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20), ("ek", "yasa-7-1979", Sec.s_yasa_7_1979, "body:114", 117), ("ek", "yasa-47-2010", Sec.s_yasa_47_2010, "body:22", 20)] }
 
 theorem d_yasa_35_2025_internal_faults : internalFaults d_yasa_35_2025 = [] := by decide
 theorem d_yasa_35_2025_external_faults : externalFaults docIndex d_yasa_35_2025 = [] := by decide
@@ -447,7 +447,7 @@ theorem d_yasa_37_repealed_refs : repealedRefs d_yasa_37 = [] := by decide
 def d_yasa_37_1975 : Instr :=
   { id := "yasa-37-1975",
     sections := Sec.s_yasa_37_1975,
-    internalRefs := [],
+    internalRefs := [("body:29", "body:2", 1)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:27", "anayasa-ktfd-anayasasi", Sec.s_anayasa_ktfd_anayasasi, "body:136", 135), ("body:29", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:46", 45), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:74", 73)] }
@@ -588,7 +588,7 @@ def d_yasa_38_1996 : Instr :=
     internalRefs := [("body:2", "body:18", 17), ("body:2", "body:4", 3), ("body:4", "body:5", 4), ("body:21", "body:16", 15), ("body:22", "body:13", 12)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:5", "yasa-5-1976", Sec.s_yasa_5_1976, "body:9", 9), ("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:102", 103), ("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:102", 103)] }
+    crossRefs := [("body:5", "yasa-5-1976", Sec.s_yasa_5_1976, "body:9", 9), ("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:102", 104), ("body:9", "yasa-7-1979", Sec.s_yasa_7_1979, "body:102", 104)] }
 
 theorem d_yasa_38_1996_internal_faults : internalFaults d_yasa_38_1996 = [] := by decide
 theorem d_yasa_38_1996_external_faults : externalFaults docIndex d_yasa_38_1996 = [] := by decide
@@ -800,7 +800,7 @@ def d_yasa_39_1988 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:8", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 106)] }
+    crossRefs := [("body:8", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 107)] }
 
 theorem d_yasa_39_1988_internal_faults : internalFaults d_yasa_39_1988 = [] := by decide
 theorem d_yasa_39_1988_external_faults : externalFaults docIndex d_yasa_39_1988 = [] := by decide
@@ -813,7 +813,7 @@ theorem d_yasa_39_1988_cross_repealed : crossRepealed d_yasa_39_1988 = [] := by 
 def d_yasa_39_1997 : Instr :=
   { id := "yasa-39-1997",
     sections := Sec.s_yasa_39_1997,
-    internalRefs := [("body:2", "body:6", 5), ("body:7", "body:8", 7), ("body:10", "body:12", 11), ("body:10", "body:7", 6), ("body:10", "body:7", 6), ("body:10", "body:12", 11), ("body:10", "body:7", 6), ("body:12", "body:8", 7), ("body:14", "body:5", 4), ("body:15", "body:16", 15), ("body:15", "body:18", 17), ("body:23", "body:5", 4), ("body:23", "body:43", 42), ("body:25", "body:32", 31), ("body:27", "body:44", 43), ("body:36", "body:42", 41), ("body:43", "body:5", 4), ("body:43", "body:16", 15), ("body:43", "body:16", 15), ("body:43", "body:16", 15), ("body:43", "body:36", 35), ("body:44", "body:43", 42), ("body:44", "body:35", 34), ("body:44", "body:43", 42), ("body:44", "body:44", 43), ("ek", "body:15", 14), ("ek", "body:23", 22)],
+    internalRefs := [("body:2", "body:6", 5), ("body:7", "body:8", 7), ("body:7", "body:8", 7), ("body:10", "body:12", 11), ("body:10", "body:7", 6), ("body:10", "body:7", 6), ("body:10", "body:12", 11), ("body:10", "body:7", 6), ("body:12", "body:8", 7), ("body:14", "body:5", 4), ("body:15", "body:16", 15), ("body:15", "body:18", 17), ("body:23", "body:5", 4), ("body:23", "body:43", 42), ("body:25", "body:32", 31), ("body:27", "body:44", 43), ("body:36", "body:42", 41), ("body:43", "body:5", 4), ("body:43", "body:16", 15), ("body:43", "body:16", 15), ("body:43", "body:16", 15), ("body:43", "body:36", 35), ("body:44", "body:43", 42), ("body:44", "body:35", 34), ("body:44", "body:43", 42), ("body:44", "body:44", 43), ("ek", "body:15", 14), ("ek", "body:23", 22)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -1148,7 +1148,7 @@ def d_yasa_40_1990 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:12", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 106)] }
+    crossRefs := [("body:12", "yasa-7-1979", Sec.s_yasa_7_1979, "body:105", 107)] }
 
 theorem d_yasa_40_1990_internal_faults : internalFaults d_yasa_40_1990 = [] := by decide
 theorem d_yasa_40_1990_external_faults : externalFaults docIndex d_yasa_40_1990 = [] := by decide

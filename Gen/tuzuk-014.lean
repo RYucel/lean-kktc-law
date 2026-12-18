@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Müze ve Ören Yerleri'nin Giriş Ücretleri ve Açık Olduğu Saatler (Değişiklik) Tüzüğü -/
-def d_tuzuk_306_2011 : Instr :=
-  { id := "tuzuk-306-2011",
-    sections := Sec.s_tuzuk_306_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_306_2011_internal_faults : internalFaults d_tuzuk_306_2011 = [] := by decide
-theorem d_tuzuk_306_2011_external_faults : externalFaults docIndex d_tuzuk_306_2011 = [] := by decide
-theorem d_tuzuk_306_2011_numbering : orderFaults d_tuzuk_306_2011 = [] := by decide
-theorem d_tuzuk_306_2011_repealed_refs : repealedRefs d_tuzuk_306_2011 = [] := by decide
-
 /-- Hasarsızlık İndirimi ve Zamlı Prim Uygulaması Tüzüğü -/
 def d_tuzuk_306_2013 : Instr :=
   { id := "tuzuk-306-2013",
@@ -1252,5 +1238,19 @@ theorem d_tuzuk_331_2022_internal_faults : internalFaults d_tuzuk_331_2022 = [] 
 theorem d_tuzuk_331_2022_external_faults : externalFaults docIndex d_tuzuk_331_2022 = [] := by decide
 theorem d_tuzuk_331_2022_numbering : orderFaults d_tuzuk_331_2022 = [] := by decide
 theorem d_tuzuk_331_2022_repealed_refs : repealedRefs d_tuzuk_331_2022 = [] := by decide
+
+/-- İhracatı Teşvik (Değişiklik) Tüzüğü -/
+def d_tuzuk_331_2026 : Instr :=
+  { id := "tuzuk-331-2026",
+    sections := Sec.s_tuzuk_331_2026,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_331_2026_internal_faults : internalFaults d_tuzuk_331_2026 = [] := by decide
+theorem d_tuzuk_331_2026_external_faults : externalFaults docIndex d_tuzuk_331_2026 = [] := by decide
+theorem d_tuzuk_331_2026_numbering : orderFaults d_tuzuk_331_2026 = [] := by decide
+theorem d_tuzuk_331_2026_repealed_refs : repealedRefs d_tuzuk_331_2026 = [] := by decide
 
 end KKTCLaw.Gen

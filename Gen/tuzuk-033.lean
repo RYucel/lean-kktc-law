@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Kamu Görevlileri Yeterlilik Sınavı Harçları (Değişiklik) Tüzüğü -/
-def d_tuzuk_717_2006 : Instr :=
-  { id := "tuzuk-717-2006",
-    sections := Sec.s_tuzuk_717_2006,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64)] }
-
-theorem d_tuzuk_717_2006_internal_faults : internalFaults d_tuzuk_717_2006 = [] := by decide
-theorem d_tuzuk_717_2006_external_faults : externalFaults docIndex d_tuzuk_717_2006 = [] := by decide
-theorem d_tuzuk_717_2006_numbering : orderFaults d_tuzuk_717_2006 = [] := by decide
-theorem d_tuzuk_717_2006_repealed_refs : repealedRefs d_tuzuk_717_2006 = [] := by decide
-theorem d_tuzuk_717_2006_cross_faults : crossFaults d_tuzuk_717_2006 = [] := by decide
-theorem d_tuzuk_717_2006_cross_repealed : crossRepealed d_tuzuk_717_2006 = [] := by decide
-
 /-- Telsiz Telgraf (Değişiklik) Tüzüğü -/
 def d_tuzuk_717_2012 : Instr :=
   { id := "tuzuk-717-2012",
@@ -1265,5 +1249,19 @@ theorem d_tuzuk_735_2006_internal_faults : internalFaults d_tuzuk_735_2006 = [] 
 theorem d_tuzuk_735_2006_external_faults : externalFaults docIndex d_tuzuk_735_2006 = [] := by decide
 theorem d_tuzuk_735_2006_numbering : orderFaults d_tuzuk_735_2006 = [] := by decide
 theorem d_tuzuk_735_2006_repealed_refs : repealedRefs d_tuzuk_735_2006 = [] := by decide
+
+/-- Burs (Değişiklik) Tüzüğü -/
+def d_tuzuk_735_2007 : Instr :=
+  { id := "tuzuk-735-2007",
+    sections := Sec.s_tuzuk_735_2007,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_735_2007_internal_faults : internalFaults d_tuzuk_735_2007 = [] := by decide
+theorem d_tuzuk_735_2007_external_faults : externalFaults docIndex d_tuzuk_735_2007 = [] := by decide
+theorem d_tuzuk_735_2007_numbering : orderFaults d_tuzuk_735_2007 = [] := by decide
+theorem d_tuzuk_735_2007_repealed_refs : repealedRefs d_tuzuk_735_2007 = [] := by decide
 
 end KKTCLaw.Gen

@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Devlet İhale (Değişiklik) Tüzüğü -/
-def d_tuzuk_54_2006 : Instr :=
-  { id := "tuzuk-54-2006",
-    sections := Sec.s_tuzuk_54_2006,
-    internalRefs := [],
-    externalRefs := [("baslangic", "yasa-32-1983", 4358)],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-32-1983", Sec.s_yasa_32_1983, "body:7", 6)] }
-
-theorem d_tuzuk_54_2006_internal_faults : internalFaults d_tuzuk_54_2006 = [] := by decide
-theorem d_tuzuk_54_2006_external_faults : externalFaults docIndex d_tuzuk_54_2006 = [] := by decide
-theorem d_tuzuk_54_2006_numbering : orderFaults d_tuzuk_54_2006 = [] := by decide
-theorem d_tuzuk_54_2006_repealed_refs : repealedRefs d_tuzuk_54_2006 = [] := by decide
-theorem d_tuzuk_54_2006_cross_faults : crossFaults d_tuzuk_54_2006 = [] := by decide
-theorem d_tuzuk_54_2006_cross_repealed : crossRepealed d_tuzuk_54_2006 = [] := by decide
-
 /-- Tarımsal Ürünler Tağşiş (Değişiklik) Tüzüğü -/
 def d_tuzuk_54_2015 : Instr :=
   { id := "tuzuk-54-2015",
@@ -1209,5 +1193,22 @@ theorem d_tuzuk_555_2024_numbering : orderFaults d_tuzuk_555_2024 = [] := by dec
 theorem d_tuzuk_555_2024_repealed_refs : repealedRefs d_tuzuk_555_2024 = [] := by decide
 theorem d_tuzuk_555_2024_cross_faults : crossFaults d_tuzuk_555_2024 = [] := by decide
 theorem d_tuzuk_555_2024_cross_repealed : crossRepealed d_tuzuk_555_2024 = [] := by decide
+
+/-- Halde Satılan Malların Taşınmasına İlişkin Kurallar Tüzüğü -/
+def d_tuzuk_555_2025 : Instr :=
+  { id := "tuzuk-555-2025",
+    sections := Sec.s_tuzuk_555_2025,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-9-2023", 4865)],
+    crossRefs := [("body:2", "yasa-9-2023", Sec.s_yasa_9_2023, "body:5", 4), ("baslangic", "yasa-9-2023", Sec.s_yasa_9_2023, "body:11", 10)] }
+
+theorem d_tuzuk_555_2025_internal_faults : internalFaults d_tuzuk_555_2025 = [] := by decide
+theorem d_tuzuk_555_2025_external_faults : externalFaults docIndex d_tuzuk_555_2025 = [] := by decide
+theorem d_tuzuk_555_2025_parent_faults : parentFaults docIndex d_tuzuk_555_2025 = [] := by decide
+theorem d_tuzuk_555_2025_numbering : orderFaults d_tuzuk_555_2025 = [] := by decide
+theorem d_tuzuk_555_2025_repealed_refs : repealedRefs d_tuzuk_555_2025 = [] := by decide
+theorem d_tuzuk_555_2025_cross_faults : crossFaults d_tuzuk_555_2025 = [] := by decide
+theorem d_tuzuk_555_2025_cross_repealed : crossRepealed d_tuzuk_555_2025 = [] := by decide
 
 end KKTCLaw.Gen

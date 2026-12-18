@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
-def d_tuzuk_267_2021 : Instr :=
-  { id := "tuzuk-267-2021",
-    sections := Sec.s_tuzuk_267_2021,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
-
-theorem d_tuzuk_267_2021_internal_faults : internalFaults d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_external_faults : externalFaults docIndex d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_numbering : orderFaults d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_repealed_refs : repealedRefs d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_cross_faults : crossFaults d_tuzuk_267_2021 = [] := by decide
-theorem d_tuzuk_267_2021_cross_repealed : crossRepealed d_tuzuk_267_2021 = [] := by decide
-
 /-- 2012 Gümrük Vergileri Tarife (Vergi Oranları) (Değişiklik) Tüzüğü -/
 def d_tuzuk_268_2012 : Instr :=
   { id := "tuzuk-268-2012",
@@ -1244,5 +1228,21 @@ theorem d_tuzuk_288_2025_numbering : orderFaults d_tuzuk_288_2025 = [] := by dec
 theorem d_tuzuk_288_2025_repealed_refs : repealedRefs d_tuzuk_288_2025 = [] := by decide
 theorem d_tuzuk_288_2025_cross_faults : crossFaults d_tuzuk_288_2025 = [] := by decide
 theorem d_tuzuk_288_2025_cross_repealed : crossRepealed d_tuzuk_288_2025 = [] := by decide
+
+/-- Katma Değer Vergisi Oranları ( Değişiklik ) Tüzüğü -/
+def d_tuzuk_289_2008 : Instr :=
+  { id := "tuzuk-289-2008",
+    sections := Sec.s_tuzuk_289_2008,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-47-1992", Sec.s_yasa_47_1992, "body:28", 27)] }
+
+theorem d_tuzuk_289_2008_internal_faults : internalFaults d_tuzuk_289_2008 = [] := by decide
+theorem d_tuzuk_289_2008_external_faults : externalFaults docIndex d_tuzuk_289_2008 = [] := by decide
+theorem d_tuzuk_289_2008_numbering : orderFaults d_tuzuk_289_2008 = [] := by decide
+theorem d_tuzuk_289_2008_repealed_refs : repealedRefs d_tuzuk_289_2008 = [] := by decide
+theorem d_tuzuk_289_2008_cross_faults : crossFaults d_tuzuk_289_2008 = [] := by decide
+theorem d_tuzuk_289_2008_cross_repealed : crossRepealed d_tuzuk_289_2008 = [] := by decide
 
 end KKTCLaw.Gen

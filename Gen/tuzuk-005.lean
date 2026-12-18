@@ -356,23 +356,6 @@ theorem d_tuzuk_143_2016_repealed_refs : repealedRefs d_tuzuk_143_2016 = [] := b
 theorem d_tuzuk_143_2016_cross_faults : crossFaults d_tuzuk_143_2016 = [] := by decide
 theorem d_tuzuk_143_2016_cross_repealed : crossRepealed d_tuzuk_143_2016 = [] := by decide
 
-/-- Gazilik Kartı ile Gazi Yakını Kartına İlişkin Tüzük -/
-def d_tuzuk_143_2025 : Instr :=
-  { id := "tuzuk-143-2025",
-    sections := Sec.s_tuzuk_143_2025,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-16-1980", 3963)],
-    crossRefs := [("baslangic", "yasa-16-1980", Sec.s_yasa_16_1980, "body:25A", 26)] }
-
-theorem d_tuzuk_143_2025_internal_faults : internalFaults d_tuzuk_143_2025 = [] := by decide
-theorem d_tuzuk_143_2025_external_faults : externalFaults docIndex d_tuzuk_143_2025 = [] := by decide
-theorem d_tuzuk_143_2025_parent_faults : parentFaults docIndex d_tuzuk_143_2025 = [] := by decide
-theorem d_tuzuk_143_2025_numbering : orderFaults d_tuzuk_143_2025 = [] := by decide
-theorem d_tuzuk_143_2025_repealed_refs : repealedRefs d_tuzuk_143_2025 = [] := by decide
-theorem d_tuzuk_143_2025_cross_faults : crossFaults d_tuzuk_143_2025 = [] := by decide
-theorem d_tuzuk_143_2025_cross_repealed : crossRepealed d_tuzuk_143_2025 = [] := by decide
-
 /-- Fazla Mesai Ücretleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_144_2009 : Instr :=
   { id := "tuzuk-144-2009",
@@ -1238,5 +1221,19 @@ theorem d_tuzuk_156_2010_internal_faults : internalFaults d_tuzuk_156_2010 = [] 
 theorem d_tuzuk_156_2010_external_faults : externalFaults docIndex d_tuzuk_156_2010 = [] := by decide
 theorem d_tuzuk_156_2010_numbering : orderFaults d_tuzuk_156_2010 = [] := by decide
 theorem d_tuzuk_156_2010_repealed_refs : repealedRefs d_tuzuk_156_2010 = [] := by decide
+
+/-- Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü -/
+def d_tuzuk_156_2012 : Instr :=
+  { id := "tuzuk-156-2012",
+    sections := Sec.s_tuzuk_156_2012,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_156_2012_internal_faults : internalFaults d_tuzuk_156_2012 = [] := by decide
+theorem d_tuzuk_156_2012_external_faults : externalFaults docIndex d_tuzuk_156_2012 = [] := by decide
+theorem d_tuzuk_156_2012_numbering : orderFaults d_tuzuk_156_2012 = [] := by decide
+theorem d_tuzuk_156_2012_repealed_refs : repealedRefs d_tuzuk_156_2012 = [] := by decide
 
 end KKTCLaw.Gen

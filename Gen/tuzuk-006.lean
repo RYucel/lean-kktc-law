@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü -/
-def d_tuzuk_156_2012 : Instr :=
-  { id := "tuzuk-156-2012",
-    sections := Sec.s_tuzuk_156_2012,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_156_2012_internal_faults : internalFaults d_tuzuk_156_2012 = [] := by decide
-theorem d_tuzuk_156_2012_external_faults : externalFaults docIndex d_tuzuk_156_2012 = [] := by decide
-theorem d_tuzuk_156_2012_numbering : orderFaults d_tuzuk_156_2012 = [] := by decide
-theorem d_tuzuk_156_2012_repealed_refs : repealedRefs d_tuzuk_156_2012 = [] := by decide
-
 /-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_156_2014 : Instr :=
   { id := "tuzuk-156-2014",
@@ -1231,5 +1217,19 @@ theorem d_tuzuk_177_2018_numbering : orderFaults d_tuzuk_177_2018 = [] := by dec
 theorem d_tuzuk_177_2018_repealed_refs : repealedRefs d_tuzuk_177_2018 = [] := by decide
 theorem d_tuzuk_177_2018_cross_faults : crossFaults d_tuzuk_177_2018 = [] := by decide
 theorem d_tuzuk_177_2018_cross_repealed : crossRepealed d_tuzuk_177_2018 = [] := by decide
+
+/-- Sürücü Eğiticisi Sınav Koşulları, Özellikleri ve Değerlendirme Yöntemleri Yönetmeliği -/
+def d_tuzuk_177_2021 : Instr :=
+  { id := "tuzuk-177-2021",
+    sections := Sec.s_tuzuk_177_2021,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_177_2021_internal_faults : internalFaults d_tuzuk_177_2021 = [] := by decide
+theorem d_tuzuk_177_2021_external_faults : externalFaults docIndex d_tuzuk_177_2021 = [] := by decide
+theorem d_tuzuk_177_2021_numbering : orderFaults d_tuzuk_177_2021 = [] := by decide
+theorem d_tuzuk_177_2021_repealed_refs : repealedRefs d_tuzuk_177_2021 = [] := by decide
 
 end KKTCLaw.Gen

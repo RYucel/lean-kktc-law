@@ -1,54 +1,55 @@
 {
  "totals": {
-  "documents": 4724,
+  "documents": 4723,
   "documents_by_type": {
    "anayasa": 4,
-   "tuzuk": 3555,
+   "tuzuk": 3554,
    "yasa": 1165
   },
   "documents_without_sections": 255,
-  "sections": 53862,
+  "sections": 53900,
   "sections_by_status": {
-   "mulga": 40,
-   "yururlukte": 53822
+   "mulga": 41,
+   "yururlukte": 53859
   },
-  "internal_refs": 5265,
-  "external_refs": 347,
-  "parent_refs": 815,
-  "faults": 109,
+  "internal_refs": 5284,
+  "external_refs": 345,
+  "parent_refs": 814,
+  "faults": 108,
   "index_size": 5094,
-  "cross_refs": 5210,
+  "cross_refs": 5245,
   "sections_recovered": 79,
-  "cross_unchecked": 455,
-  "unresolved_names": 395,
-  "bare_refs_unresolved": 119,
+  "cross_unchecked": 458,
+  "unresolved_names": 398,
+  "bare_refs_unresolved": 120,
   "parent_inferred": 13
  },
  "faults_by_code": {
-  "cross_missing": 21,
+  "cross_missing": 22,
   "cross_repealed": 3,
   "internal_beyond": 11,
-  "internal_missing": 33,
+  "internal_missing": 31,
   "internal_no_sections": 3,
   "parent_missing": 38
  },
  "cross_missing_history": {
+  "atif_tarihinde_yoktu": 2,
   "ayni_yil": 1,
   "degisiklikle_kaldirildi": 2,
-  "metinde_gomulu": 2,
-  "sonradan_degisti": 5,
-  "tarihce_yok": 11
+  "metinde_gomulu": 3,
+  "sonradan_degisti": 4,
+  "tarihce_yok": 10
  },
  "skipped": {
   "metin_yok": 277,
-  "mukerrer_belge": 93
+  "mukerrer_belge": 94
  },
  "ignored_refs": 2,
  "extras": {
-  "duplicate_instrument": 93,
+  "duplicate_instrument": 94,
   "amended_after": 184,
   "ocr_text": 2732,
   "parent_unchecked": 20,
-  "external_out_of_scope": 33
+  "external_out_of_scope": 34
  }
 }

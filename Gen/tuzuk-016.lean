@@ -9,23 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Enerji İçecekleri Tüzüğü -/
-def d_tuzuk_35_2009 : Instr :=
-  { id := "tuzuk-35-2009",
-    sections := Sec.s_tuzuk_35_2009,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-fasil-261", 4979)],
-    crossRefs := [("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }
-
-theorem d_tuzuk_35_2009_internal_faults : internalFaults d_tuzuk_35_2009 = [] := by decide
-theorem d_tuzuk_35_2009_external_faults : externalFaults docIndex d_tuzuk_35_2009 = [] := by decide
-theorem d_tuzuk_35_2009_parent_faults : parentFaults docIndex d_tuzuk_35_2009 = [] := by decide
-theorem d_tuzuk_35_2009_numbering : orderFaults d_tuzuk_35_2009 = [] := by decide
-theorem d_tuzuk_35_2009_repealed_refs : repealedRefs d_tuzuk_35_2009 = [] := by decide
-theorem d_tuzuk_35_2009_cross_faults : crossFaults d_tuzuk_35_2009 = [] := by decide
-theorem d_tuzuk_35_2009_cross_repealed : crossRepealed d_tuzuk_35_2009 = [] := by decide
-
 /-- Alkollü İçkiler Satış Ruhsat Ücretleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_35_2015 : Instr :=
   { id := "tuzuk-35-2015",
@@ -623,7 +606,7 @@ def d_tuzuk_365_2016 : Instr :=
     internalRefs := [("body:2", "body:5", 4), ("body:13", "body:12", 11)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-15-2013", 3944)],
-    crossRefs := [("body:2", "yasa-15-2013", Sec.s_yasa_15_2013, "body:31", 30), ("body:6", "yasa-15-2013", Sec.s_yasa_15_2013, "body:32", 31), ("body:7", "yasa-15-2013", Sec.s_yasa_15_2013, "body:27", 26), ("body:20", "yasa-7-1979", Sec.s_yasa_7_1979, "body:100", 101), ("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:26", 25)] }
+    crossRefs := [("body:2", "yasa-15-2013", Sec.s_yasa_15_2013, "body:31", 30), ("body:6", "yasa-15-2013", Sec.s_yasa_15_2013, "body:32", 31), ("body:7", "yasa-15-2013", Sec.s_yasa_15_2013, "body:27", 26), ("body:20", "yasa-7-1979", Sec.s_yasa_7_1979, "body:100", 102), ("baslangic", "yasa-15-2013", Sec.s_yasa_15_2013, "body:26", 25)] }
 
 theorem d_tuzuk_365_2016_internal_faults : internalFaults d_tuzuk_365_2016 = [] := by decide
 theorem d_tuzuk_365_2016_external_faults : externalFaults docIndex d_tuzuk_365_2016 = [] := by decide
@@ -1218,5 +1201,19 @@ theorem d_tuzuk_376_2011_internal_faults : internalFaults d_tuzuk_376_2011 = [] 
 theorem d_tuzuk_376_2011_external_faults : externalFaults docIndex d_tuzuk_376_2011 = [] := by decide
 theorem d_tuzuk_376_2011_numbering : orderFaults d_tuzuk_376_2011 = [] := by decide
 theorem d_tuzuk_376_2011_repealed_refs : repealedRefs d_tuzuk_376_2011 = [] := by decide
+
+/-- İnönü Belediyesi Temizlik ve Şehir Aydınlatma (Değişiklik) Tüzüğü -/
+def d_tuzuk_376_2012 : Instr :=
+  { id := "tuzuk-376-2012",
+    sections := Sec.s_tuzuk_376_2012,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_376_2012_internal_faults : internalFaults d_tuzuk_376_2012 = [] := by decide
+theorem d_tuzuk_376_2012_external_faults : externalFaults docIndex d_tuzuk_376_2012 = [] := by decide
+theorem d_tuzuk_376_2012_numbering : orderFaults d_tuzuk_376_2012 = [] := by decide
+theorem d_tuzuk_376_2012_repealed_refs : repealedRefs d_tuzuk_376_2012 = [] := by decide
 
 end KKTCLaw.Gen

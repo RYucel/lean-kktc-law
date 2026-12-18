@@ -9,21 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Havaalanı Yapım, Geliştirme, Lisanslandırma ve Çalıştırma Sertifikalandırma Tüzüğü -/
-def d_tuzuk_867_2008 : Instr :=
-  { id := "tuzuk-867-2008",
-    sections := Sec.s_tuzuk_867_2008,
-    internalRefs := [("body:18", "body:17", 16), ("body:18", "body:19", 18), ("body:21", "body:23", 22), ("body:25", "body:21", 20)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-fasil-300", 5017)],
-    crossRefs := [] }
-
-theorem d_tuzuk_867_2008_internal_faults : internalFaults d_tuzuk_867_2008 = [] := by decide
-theorem d_tuzuk_867_2008_external_faults : externalFaults docIndex d_tuzuk_867_2008 = [] := by decide
-theorem d_tuzuk_867_2008_parent_faults : parentFaults docIndex d_tuzuk_867_2008 = [] := by decide
-theorem d_tuzuk_867_2008_numbering : orderFaults d_tuzuk_867_2008 = [] := by decide
-theorem d_tuzuk_867_2008_repealed_refs : repealedRefs d_tuzuk_867_2008 = [] := by decide
-
 /-- Yabancıların Çalışma İzinleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_867_2009 : Instr :=
   { id := "tuzuk-867-2009",
@@ -189,7 +174,7 @@ def d_tuzuk_87_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-6", Sec.s_yasa_fasil_6, "body:96", 101)] }
+    crossRefs := [("baslangic", "yasa-fasil-6", Sec.s_yasa_fasil_6, "body:96", 102)] }
 
 theorem d_tuzuk_87_2020_internal_faults : internalFaults d_tuzuk_87_2020 = [] := by decide
 theorem d_tuzuk_87_2020_external_faults : externalFaults docIndex d_tuzuk_87_2020 = [] := by decide
@@ -517,7 +502,7 @@ def d_tuzuk_884_2019 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("body:2", "yasa-47-2010", Sec.s_yasa_47_2010, "body:11", 10), ("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:195", 141), ("body:2", "yasa-47-2010", Sec.s_yasa_47_2010, "body:12", 11), ("baslangic", "yasa-51-1984", Sec.s_yasa_51_1984, "body:16", 15)] }
+    crossRefs := [("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:27", 27), ("body:2", "yasa-47-2010", Sec.s_yasa_47_2010, "body:11", 10), ("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:195", 142), ("body:2", "yasa-47-2010", Sec.s_yasa_47_2010, "body:12", 11), ("baslangic", "yasa-51-1984", Sec.s_yasa_51_1984, "body:16", 15)] }
 
 theorem d_tuzuk_884_2019_internal_faults : internalFaults d_tuzuk_884_2019 = [] := by decide
 theorem d_tuzuk_884_2019_external_faults : externalFaults docIndex d_tuzuk_884_2019 = [] := by decide
@@ -1261,5 +1246,19 @@ theorem d_tuzuk_90_2016_numbering : orderFaults d_tuzuk_90_2016 = [] := by decid
 theorem d_tuzuk_90_2016_repealed_refs : repealedRefs d_tuzuk_90_2016 = [] := by decide
 theorem d_tuzuk_90_2016_cross_faults : crossFaults d_tuzuk_90_2016 = [] := by decide
 theorem d_tuzuk_90_2016_cross_repealed : crossRepealed d_tuzuk_90_2016 = [] := by decide
+
+/-- Dışişleri Dairesi Örgütlenme Kadro Dağılımı ve Görevlendirme (Değişiklik Tüzüğü) -/
+def d_tuzuk_900_2008 : Instr :=
+  { id := "tuzuk-900-2008",
+    sections := Sec.s_tuzuk_900_2008,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_900_2008_internal_faults : internalFaults d_tuzuk_900_2008 = [] := by decide
+theorem d_tuzuk_900_2008_external_faults : externalFaults docIndex d_tuzuk_900_2008 = [] := by decide
+theorem d_tuzuk_900_2008_numbering : orderFaults d_tuzuk_900_2008 = [] := by decide
+theorem d_tuzuk_900_2008_repealed_refs : repealedRefs d_tuzuk_900_2008 = [] := by decide
 
 end KKTCLaw.Gen

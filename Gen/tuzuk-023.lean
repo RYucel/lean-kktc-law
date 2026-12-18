@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Geçitkale Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü -/
-def d_tuzuk_496_2012 : Instr :=
-  { id := "tuzuk-496-2012",
-    sections := Sec.s_tuzuk_496_2012,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_496_2012_internal_faults : internalFaults d_tuzuk_496_2012 = [] := by decide
-theorem d_tuzuk_496_2012_external_faults : externalFaults docIndex d_tuzuk_496_2012 = [] := by decide
-theorem d_tuzuk_496_2012_numbering : orderFaults d_tuzuk_496_2012 = [] := by decide
-theorem d_tuzuk_496_2012_repealed_refs : repealedRefs d_tuzuk_496_2012 = [] := by decide
-
 /-- 2015 Bakanlıklara Bağlı Daireler Tüzüğü -/
 def d_tuzuk_496_2015 : Instr :=
   { id := "tuzuk-496-2015",
@@ -1162,7 +1148,7 @@ def d_tuzuk_519_1987 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-16-1987", 3965)],
-    crossRefs := [("body:4", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13), ("body:5", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13), ("body:6", "yasa-16-1987", Sec.s_yasa_16_1987, "body:36", 36), ("body:6", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 38)] }
+    crossRefs := [("body:4", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13), ("body:5", "yasa-16-1987", Sec.s_yasa_16_1987, "body:13", 13), ("body:6", "yasa-16-1987", Sec.s_yasa_16_1987, "body:36", 36), ("body:6", "yasa-16-1987", Sec.s_yasa_16_1987, "body:38", 39)] }
 
 theorem d_tuzuk_519_1987_internal_faults : internalFaults d_tuzuk_519_1987 = [] := by decide
 theorem d_tuzuk_519_1987_external_faults : externalFaults docIndex d_tuzuk_519_1987 = [] := by decide
@@ -1247,5 +1233,21 @@ theorem d_tuzuk_52_2015_numbering : orderFaults d_tuzuk_52_2015 = [] := by decid
 theorem d_tuzuk_52_2015_repealed_refs : repealedRefs d_tuzuk_52_2015 = [] := by decide
 theorem d_tuzuk_52_2015_cross_faults : crossFaults d_tuzuk_52_2015 = [] := by decide
 theorem d_tuzuk_52_2015_cross_repealed : crossRepealed d_tuzuk_52_2015 = [] := by decide
+
+/-- Motorlu Araçlar Kayıt ve Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik Tüzüğü -/
+def d_tuzuk_52_2016 : Instr :=
+  { id := "tuzuk-52-2016",
+    sections := Sec.s_tuzuk_52_2016,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5), ("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4)] }
+
+theorem d_tuzuk_52_2016_internal_faults : internalFaults d_tuzuk_52_2016 = [] := by decide
+theorem d_tuzuk_52_2016_external_faults : externalFaults docIndex d_tuzuk_52_2016 = [] := by decide
+theorem d_tuzuk_52_2016_numbering : orderFaults d_tuzuk_52_2016 = [] := by decide
+theorem d_tuzuk_52_2016_repealed_refs : repealedRefs d_tuzuk_52_2016 = [] := by decide
+theorem d_tuzuk_52_2016_cross_faults : crossFaults d_tuzuk_52_2016 = [] := by decide
+theorem d_tuzuk_52_2016_cross_repealed : crossRepealed d_tuzuk_52_2016 = [] := by decide
 
 end KKTCLaw.Gen

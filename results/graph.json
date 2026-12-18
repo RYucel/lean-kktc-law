@@ -12,7 +12,7 @@
    "id": "anayasa-kktc-anayasasi",
    "title": "KKTC ANAYASASI",
    "type": "anayasa",
-   "in": 434,
+   "in": 436,
    "out": 0,
    "broken_in": 0,
    "regs": 5
@@ -2681,15 +2681,6 @@
    "parent": "yasa-7-1979"
   },
   {
-   "id": "tuzuk-143-2025",
-   "title": "Gazilik Kartı ile Gazi Yakını Kartına İlişkin Tüzük",
-   "type": "tuzuk",
-   "in": 0,
-   "out": 1,
-   "broken_in": 0,
-   "parent": "yasa-16-1980"
-  },
-  {
    "id": "tuzuk-144-2009",
    "title": "Fazla Mesai Ücretleri (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -4709,7 +4700,7 @@
    "title": "1980 ASKERLİK TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
-   "out": 3,
+   "out": 4,
    "broken_in": 0,
    "parent": "yasa-59-2000"
   },
@@ -28110,7 +28101,7 @@
    "title": "BESİN MADDELERİ TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 3,
-   "out": 2,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-fasil-261"
   },
@@ -28577,7 +28568,7 @@
    "title": "GÖTÜRÜ USULDE VERGİLENDİRME ESAS VE KISTASLARI TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
-   "out": 3,
+   "out": 2,
    "broken_in": 0,
    "parent": "yasa-24-1982"
   },
@@ -28613,7 +28604,7 @@
    "title": "HALİ ARAZİLER (İCARLAMA VE YÖNETİM) USUL VE ESASLARI TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
-   "out": 7,
+   "out": 6,
    "broken_in": 0,
    "parent": "yasa-53-1989"
   },
@@ -28649,7 +28640,7 @@
    "title": "İLAÇ ÜRETİMİ, RUHSATI, TESCİLİ VE İHRACI İLE İLGİLİ TÜZÜK",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 0,
    "broken_in": 0,
    "parent": "yasa-fasil-254"
   },
@@ -28658,7 +28649,7 @@
    "title": "İNŞAAT MÜHENDİSLERİ ODASI UYGULAMACI ÜYELİK TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
-   "out": 9,
+   "out": 8,
    "broken_in": 0,
    "parent": "yasa-21-2005"
   },
@@ -28739,7 +28730,7 @@
    "title": "KAPALI MEVSİMDE DOĞADA KÖPEK GEZDİRME İLE İLGİLİ KURALLAR VE İSTİSNALAR TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
-   "out": 4,
+   "out": 3,
    "broken_in": 0,
    "parent": "yasa-8-2009"
   },
@@ -28811,7 +28802,7 @@
    "title": "KIRSAL KESİM ARSA HAK SAHİPLİĞİNE BAŞVURU VE SIRALAMA TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
-   "out": 3,
+   "out": 4,
    "broken_in": 0,
    "parent": "yasa-63-2007"
   },
@@ -29305,7 +29296,7 @@
    "title": "VARDİYA, ROTASYON VEYA DÜZENSİZ MESAİDE UYGULANACAK USUL VE ESASLAR TÜZÜĞÜ",
    "type": "tuzuk",
    "in": 0,
-   "out": 4,
+   "out": 2,
    "broken_in": 0,
    "parent": "yasa-7-1979"
   },
@@ -29536,7 +29527,7 @@
    "id": "yasa-11-1978",
    "title": "Taşınmaz Mal (Devir ve İpotek) Yasası",
    "type": "yasa",
-   "in": 1,
+   "in": 0,
    "out": 22,
    "broken_in": 0
   },
@@ -29544,7 +29535,7 @@
    "id": "yasa-11-1981",
    "title": "Kuzey Kıbrıs Türk Cumhuriyeti Cumhurbaşkanlığı Dairesi Kuruluş, Görev Ve Çalışma Esasları Yasası",
    "type": "yasa",
-   "in": 1,
+   "in": 0,
    "out": 6,
    "broken_in": 0
   },
@@ -29706,7 +29697,7 @@
    "title": "Anayasanın 159'uncu Maddesinin (1)'inci Fıkrasının (b) bendi kapsamına Giren, Kuzey Kıbrıs Türk Cumhuriyeti Hukukuna Göre Mülkiyet Hakkı Herhangi Bir Gerçek veya Devlet Dışındaki Tüzel Kişiye Ait Olmayan ve Tasarruf Hakkı Halen Bir Gerçek veya Tüzel Kişiy",
    "type": "yasa",
    "in": 0,
-   "out": 13,
+   "out": 15,
    "broken_in": 0
   },
   {
@@ -29838,7 +29829,7 @@
    "title": "15/2022 SAYILI BELEDİYELERİN BİRLEŞTİRİLMESİNE İLİŞKİN (ÖZEL) YASA",
    "type": "yasa",
    "in": 0,
-   "out": 3,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -29846,7 +29837,7 @@
    "title": "15/2023 SAYILI DEPREM VE DİĞER DOĞAL AFETLERE YÖNELİK MALİ YARDIM VE HAZIRLIK YASASI",
    "type": "yasa",
    "in": 2,
-   "out": 17,
+   "out": 20,
    "broken_in": 0,
    "regs": 1
   },
@@ -29870,7 +29861,7 @@
    "id": "yasa-16-1976",
    "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
    "type": "yasa",
-   "in": 18,
+   "in": 21,
    "out": 1,
    "broken_in": 0
   },
@@ -29878,10 +29869,10 @@
    "id": "yasa-16-1980",
    "title": "16/1980 SAYILI MÜCAHİTLERİN TAZMİNİ İLE GAZİLERİN HAK VE MENFAATLERİNİN BELİRLENMESİ YASASI",
    "type": "yasa",
-   "in": 2,
+   "in": 1,
    "out": 0,
    "broken_in": 0,
-   "regs": 2
+   "regs": 1
   },
   {
    "id": "yasa-16-1981",
@@ -29896,7 +29887,7 @@
    "title": "Turizm Endüstri Teşvik Yasası",
    "type": "yasa",
    "in": 34,
-   "out": 5,
+   "out": 4,
    "broken_in": 0,
    "regs": 21
   },
@@ -30027,7 +30018,7 @@
    "title": "Sayıştay Yasası",
    "type": "yasa",
    "in": 1,
-   "out": 6,
+   "out": 7,
    "broken_in": 0,
    "regs": 1
   },
@@ -30186,7 +30177,7 @@
    "title": "Doğum ve Ölümleri Kayıt Kanunu",
    "type": "yasa",
    "in": 1,
-   "out": 1,
+   "out": 2,
    "broken_in": 0,
    "regs": 1
   },
@@ -30355,7 +30346,7 @@
    "id": "yasa-21-2005",
    "title": "Kıbrıs Türk Mühendis ve Mimar Odaları Birliği Yasası",
    "type": "yasa",
-   "in": 41,
+   "in": 40,
    "out": 0,
    "broken_in": 0,
    "regs": 14
@@ -30397,15 +30388,15 @@
    "id": "yasa-22-1984",
    "title": "GEÇİCİ PERSONELİN KADROLANMASI (ÖZEL KURALLAR) YASASI",
    "type": "yasa",
-   "in": 3,
-   "out": 1,
+   "in": 2,
+   "out": 2,
    "broken_in": 0
   },
   {
    "id": "yasa-22-1992",
    "title": "İş Yasası",
    "type": "yasa",
-   "in": 140,
+   "in": 141,
    "out": 0,
    "broken_in": 0,
    "regs": 75
@@ -30497,7 +30488,7 @@
    "title": "Anayasa Değişikliğine İlişkin Yasa",
    "type": "yasa",
    "in": 0,
-   "out": 3,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -30528,7 +30519,7 @@
    "id": "yasa-24-1982",
    "title": "Gelir Vergisi Yasası",
    "type": "yasa",
-   "in": 48,
+   "in": 46,
    "out": 3,
    "broken_in": 0,
    "regs": 17
@@ -30546,7 +30537,7 @@
    "title": "Özelleştirme Yasası",
    "type": "yasa",
    "in": 6,
-   "out": 6,
+   "out": 9,
    "broken_in": 0,
    "regs": 3
   },
@@ -30579,7 +30570,7 @@
    "title": "Öğretmenler Yasası",
    "type": "yasa",
    "in": 39,
-   "out": 3,
+   "out": 1,
    "broken_in": 0,
    "regs": 40
   },
@@ -30595,7 +30586,7 @@
    "id": "yasa-25-1993",
    "title": "25/1993 SAYILI YURTTAŞLIK YASASI",
    "type": "yasa",
-   "in": 8,
+   "in": 9,
    "out": 1,
    "broken_in": 0,
    "regs": 9
@@ -30630,7 +30621,7 @@
    "title": "Emeklilik Yasası",
    "type": "yasa",
    "in": 43,
-   "out": 2,
+   "out": 5,
    "broken_in": 1
   },
   {
@@ -30706,7 +30697,7 @@
    "id": "yasa-27-1977",
    "title": "27/1977 SAYILI VERGİ USUL YASASI",
    "type": "yasa",
-   "in": 13,
+   "in": 14,
    "out": 0,
    "broken_in": 0,
    "regs": 7
@@ -30741,7 +30732,7 @@
    "title": "Mali Düzenleme Ve Tahsilatın Hızlandırılması (Geçici Kurallar) Yasası",
    "type": "yasa",
    "in": 0,
-   "out": 3,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -30899,7 +30890,7 @@
    "title": "Bakanlar Kurulu Tarafından Kabul Edilen SelYangınDeprem Gibi Doğal Afet Yaşayan Bölgelerde İş Yapan Gerçek Veya Tüzel Kişilere Poliçeler Yasasının 74B ve 74C Maddelerindeki Sürelerin Geçici Olarak Farklı Uygulanması Hakkında Yasa",
    "type": "yasa",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -31032,7 +31023,7 @@
    "title": "31/2018 SAYILI KENT GÜVENLİK YÖNETİM SİSTEMİ YASASI",
    "type": "yasa",
    "in": 15,
-   "out": 3,
+   "out": 4,
    "broken_in": 0,
    "regs": 4
   },
@@ -31084,7 +31075,7 @@
    "title": "Toprak Ürunleri Kurumu (Kuruluş, Görev Ve Yetkileri) Yasası",
    "type": "yasa",
    "in": 1,
-   "out": 1,
+   "out": 5,
    "broken_in": 0,
    "regs": 1
   },
@@ -31252,7 +31243,7 @@
    "id": "yasa-34-1983",
    "title": "Güvenlik Kuvvetleri Mahkemesi İle Güvenlik Kuvvetleri Yargıtayının Kuruluşu Ve Yargılama Usulü Yasası",
    "type": "yasa",
-   "in": 1,
+   "in": 2,
    "out": 6,
    "broken_in": 0
   },
@@ -31261,7 +31252,7 @@
    "title": "İhtiyat Sandığı Yasası",
    "type": "yasa",
    "in": 102,
-   "out": 6,
+   "out": 8,
    "broken_in": 0,
    "regs": 72
   },
@@ -31750,7 +31741,7 @@
    "title": "Kurumlar Vergisi Yasası",
    "type": "yasa",
    "in": 3,
-   "out": 3,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -31767,15 +31758,15 @@
    "title": "Sivil Havacılık Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
    "type": "yasa",
    "in": 0,
-   "out": 5,
+   "out": 7,
    "broken_in": 0
   },
   {
    "id": "yasa-41-2001",
    "title": "Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası Yasası",
    "type": "yasa",
-   "in": 8,
-   "out": 0,
+   "in": 9,
+   "out": 1,
    "broken_in": 0,
    "regs": 7
   },
@@ -31826,7 +31817,7 @@
    "title": "41/2014 SAYILI CUMHURBAŞKANLIĞI SENFONİ ORKESTRASI (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI",
    "type": "yasa",
    "in": 2,
-   "out": 3,
+   "out": 2,
    "broken_in": 0,
    "regs": 1
   },
@@ -31834,7 +31825,7 @@
    "id": "yasa-41-2019",
    "title": "41/2019 SAYILI KAMU MALİ YÖNETİMİ VE KONTROL YASASI",
    "type": "yasa",
-   "in": 2,
+   "in": 3,
    "out": 6,
    "broken_in": 0,
    "regs": 2
@@ -31844,7 +31835,7 @@
    "title": "Meteoroloji Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
    "type": "yasa",
    "in": 0,
-   "out": 2,
+   "out": 3,
    "broken_in": 0,
    "regs": 1
   },
@@ -31852,7 +31843,7 @@
    "id": "yasa-42-1996",
    "title": "Toplu İş Sözleşmesi, Grev Ve Referandum Yasası",
    "type": "yasa",
-   "in": 3,
+   "in": 4,
    "out": 0,
    "broken_in": 0
   },
@@ -32011,7 +32002,7 @@
    "title": "KKTC Sigorta ve Reasürans Şirketler Birliği Yasası",
    "type": "yasa",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -32289,7 +32280,7 @@
    "title": "Sosyal Sigorta Gecikme Zammı Oranlarının Yeniden Düzenlenmesine İlişkin Yasa",
    "type": "yasa",
    "in": 0,
-   "out": 5,
+   "out": 6,
    "broken_in": 0
   },
   {
@@ -32314,7 +32305,7 @@
    "id": "yasa-5-1976",
    "title": "Seçim Ve Halkoylaması Yasası",
    "type": "yasa",
-   "in": 6,
+   "in": 7,
    "out": 7,
    "broken_in": 0
   },
@@ -32407,7 +32398,7 @@
    "id": "yasa-51-1984",
    "title": "Polis Örgütü (Kuruluş, Görev Ve Yetkileri) Yasası",
    "type": "yasa",
-   "in": 40,
+   "in": 42,
    "out": 12,
    "broken_in": 0,
    "regs": 21
@@ -32416,8 +32407,8 @@
    "id": "yasa-51-1995",
    "title": "51/1995 SAYILI BELEDİYELER YASASI",
    "type": "yasa",
-   "in": 27,
-   "out": 4,
+   "in": 28,
+   "out": 6,
    "broken_in": 0,
    "regs": 315
   },
@@ -32430,11 +32421,19 @@
    "broken_in": 0
   },
   {
+   "id": "yasa-51-2009",
+   "title": "Kıbrıs Türk Sosyal Sigortalar Yasasının Geçici 8.inci Maddesinin (4)üncü Fıkrasında Düzenlenmiş Olan Aylık ve Gelirlerin Yükseltilmesinin Yeniden Düzenlenmesine İlişkin Yasa",
+   "type": "yasa",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "yasa-51-2011",
    "title": "Gecikmiş Sosyal Sigorta Prim Borçları ve Gecikme Zamlarının Ödeme Planı İle İlgili Kuralların Düzenlenmesine İlişkin (Geçici Kurallar) Yasası",
    "type": "yasa",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -32467,7 +32466,7 @@
    "title": "51/2024 SAYILI KUZEY KIBRIS MUHASEBE VE DENETİM MESLEK YASASI",
    "type": "yasa",
    "in": 0,
-   "out": 5,
+   "out": 4,
    "broken_in": 0
   },
   {
@@ -32483,7 +32482,7 @@
    "title": "52/2008 SAYILI TAŞINMAZ MAL EDİNME VE UZUN SÜRELİ KİRALAMA (YABANCILAR) YASASI",
    "type": "yasa",
    "in": 6,
-   "out": 2,
+   "out": 1,
    "broken_in": 0,
    "regs": 3
   },
@@ -32492,7 +32491,7 @@
    "title": "Tapu ve Kadastro Dairesi(Harçlar ve Ücretler) Yasasının (3)üncü Maddesine Bağlı Ek Cetvelin Değiştirilmesine İlişkin Yasa",
    "type": "yasa",
    "in": 0,
-   "out": 1,
+   "out": 3,
    "broken_in": 0
   },
   {
@@ -32533,14 +32532,14 @@
    "title": "Kamu Hizmeti Komisyonu Ve Dairesi Kuruluş, Görev Ve Çalışma Esasları Yasası",
    "type": "yasa",
    "in": 0,
-   "out": 3,
+   "out": 5,
    "broken_in": 0
   },
   {
    "id": "yasa-53-1989",
    "title": "53/1989 SAYILI HALİ ARAZİLER (İCARLAMA VE YÖNETİM) YASASI",
    "type": "yasa",
-   "in": 4,
+   "in": 3,
    "out": 3,
    "broken_in": 0,
    "regs": 6
@@ -32660,7 +32659,7 @@
    "id": "yasa-57-1962",
    "title": "Mala Yapılan Hasar İçin Tazminat Alınmasına Dair Yasa",
    "type": "yasa",
-   "in": 1,
+   "in": 0,
    "out": 1,
    "broken_in": 0
   },
@@ -32677,8 +32676,8 @@
    "id": "yasa-57-1987",
    "title": "Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası Teşkilat Yasası",
    "type": "yasa",
-   "in": 1,
-   "out": 1,
+   "in": 2,
+   "out": 0,
    "broken_in": 0
   },
   {
@@ -32769,8 +32768,8 @@
    "id": "yasa-59-2000",
    "title": "59/2000 SAYILI ASKERLİK YASASI",
    "type": "yasa",
-   "in": 8,
-   "out": 0,
+   "in": 9,
+   "out": 3,
    "broken_in": 0,
    "regs": 5
   },
@@ -32902,9 +32901,9 @@
    "id": "yasa-60-1994",
    "title": "Eski Eserler Yasası",
    "type": "yasa",
-   "in": 5,
+   "in": 6,
    "out": 5,
-   "broken_in": 1,
+   "broken_in": 2,
    "regs": 20
   },
   {
@@ -32928,7 +32927,7 @@
    "id": "yasa-60-2010",
    "title": "60/2010 SAYILI SİGORTA HİZMETLERİ (DÜZENLEME VE DENETİM) YASASI",
    "type": "yasa",
-   "in": 80,
+   "in": 83,
    "out": 2,
    "broken_in": 0,
    "regs": 19
@@ -33053,7 +33052,7 @@
    "id": "yasa-63-2007",
    "title": "63/2007 SAYILI KONUT EDİNDİRME YASASI",
    "type": "yasa",
-   "in": 48,
+   "in": 49,
    "out": 0,
    "broken_in": 1,
    "regs": 11
@@ -33063,7 +33062,7 @@
    "title": "Tarımsal İlaçların Denetimi Hakkında Yasa",
    "type": "yasa",
    "in": 37,
-   "out": 2,
+   "out": 4,
    "broken_in": 0,
    "regs": 20
   },
@@ -33089,7 +33088,7 @@
    "title": "Gelir Ve Vergi Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
    "type": "yasa",
    "in": 0,
-   "out": 6,
+   "out": 5,
    "broken_in": 0
   },
   {
@@ -33106,7 +33105,7 @@
    "title": "Belediye Personel Yasası",
    "type": "yasa",
    "in": 3,
-   "out": 2,
+   "out": 3,
    "broken_in": 0,
    "regs": 2
   },
@@ -33123,8 +33122,8 @@
    "id": "yasa-67-2005",
    "title": "67/2005 SAYILI ANAYASANIN 159'UNCU MADDESİNİN (1)'İNCİ FIKRASININ (b) BENDİ KAPSAMINA GİREN TAŞINMAZ MALLARIN TAZMİNİ, TAKASI VE İADESİ YASASI",
    "type": "yasa",
-   "in": 4,
-   "out": 4,
+   "in": 5,
+   "out": 5,
    "broken_in": 0,
    "regs": 2
   },
@@ -33166,7 +33165,7 @@
    "id": "yasa-7-1979",
    "title": "7/1979 SAYILI KAMU GÖREVLİLERİ YASASI",
    "type": "yasa",
-   "in": 398,
+   "in": 411,
    "out": 1,
    "broken_in": 1,
    "regs": 37
@@ -33176,14 +33175,14 @@
    "title": "Yabancıdan Satın Alınan Taşınmaz Malların Kaydı Yasası",
    "type": "yasa",
    "in": 0,
-   "out": 3,
+   "out": 2,
    "broken_in": 0
   },
   {
    "id": "yasa-7-2000",
    "title": "Gece Kulüpleri Ve Benzeri Eğlence Yerleri Yasası",
    "type": "yasa",
-   "in": 4,
+   "in": 5,
    "out": 0,
    "broken_in": 0,
    "regs": 2
@@ -33294,7 +33293,7 @@
    "title": "Sosyal Güvenlik Yasası",
    "type": "yasa",
    "in": 11,
-   "out": 6,
+   "out": 8,
    "broken_in": 0
   },
   {
@@ -33326,7 +33325,7 @@
    "id": "yasa-8-2009",
    "title": "8/2009 SAYILI AV VE AVLA İLGİLİ YABAN HAYATINI DÜZENLEME YASASI",
    "type": "yasa",
-   "in": 80,
+   "in": 79,
    "out": 0,
    "broken_in": 0,
    "regs": 55
@@ -33492,7 +33491,7 @@
    "id": "yasa-fasil-114",
    "title": "BÖLÜM 114 KOOPERATİF ŞİRKETLER YASASI",
    "type": "yasa",
-   "in": 16,
+   "in": 17,
    "out": 0,
    "broken_in": 0,
    "regs": 10
@@ -33519,7 +33518,7 @@
    "title": "Kıbrıs Ziraat Bankası Limited (Özel İmtiyazlar) Yasası",
    "type": "yasa",
    "in": 2,
-   "out": 1,
+   "out": 2,
    "broken_in": 0
   },
   {
@@ -33568,7 +33567,7 @@
    "id": "yasa-fasil-153",
    "title": "Ölüm Sorgu Yargıçları Yasası",
    "type": "yasa",
-   "in": 1,
+   "in": 2,
    "out": 0,
    "broken_in": 0
   },
@@ -33577,7 +33576,7 @@
    "title": "BÖLÜM 154 CEZA YASASI",
    "type": "yasa",
    "in": 13,
-   "out": 1,
+   "out": 2,
    "broken_in": 0,
    "regs": 2
   },
@@ -33646,7 +33645,7 @@
    "title": "Terekelerin İdaresi Yasası",
    "type": "yasa",
    "in": 10,
-   "out": 2,
+   "out": 3,
    "broken_in": 0,
    "regs": 7
   },
@@ -33662,7 +33661,7 @@
    "id": "yasa-fasil-195",
    "title": "Vasiyetnameler ve Veraset Yasası",
    "type": "yasa",
-   "in": 2,
+   "in": 3,
    "out": 0,
    "broken_in": 0
   },
@@ -33671,7 +33670,7 @@
    "title": "BÖLÜM 2 AVUKATLAR YASASI",
    "type": "yasa",
    "in": 32,
-   "out": 3,
+   "out": 2,
    "broken_in": 0,
    "regs": 29
   },
@@ -33687,7 +33686,7 @@
    "id": "yasa-fasil-219",
    "title": "Tapu Ve Kadastro Dairesi (Harç Ve Ücretler) Yasası",
    "type": "yasa",
-   "in": 60,
+   "in": 63,
    "out": 1,
    "broken_in": 0,
    "regs": 39
@@ -33698,7 +33697,7 @@
    "type": "yasa",
    "in": 50,
    "out": 2,
-   "broken_in": 1,
+   "broken_in": 0,
    "regs": 2
   },
   {
@@ -33730,7 +33729,7 @@
    "id": "yasa-fasil-254",
    "title": "Fasıl 254 ECZACILIK VE ZEHİRLER YASASI",
    "type": "yasa",
-   "in": 21,
+   "in": 22,
    "out": 1,
    "broken_in": 0,
    "regs": 20
@@ -33757,10 +33756,18 @@
    "id": "yasa-fasil-261",
    "title": "FASIL 261 GIDA MADDELERİ VE İLAÇLARIN SATIŞI",
    "type": "yasa",
-   "in": 18,
+   "in": 17,
    "out": 0,
    "broken_in": 0,
    "regs": 24
+  },
+  {
+   "id": "yasa-fasil-262",
+   "title": "Poliçeler Yasası",
+   "type": "yasa",
+   "in": 1,
+   "out": 0,
+   "broken_in": 0
   },
   {
    "id": "yasa-fasil-266",
@@ -33804,7 +33811,7 @@
    "type": "yasa",
    "in": 2,
    "out": 2,
-   "broken_in": 0
+   "broken_in": 1
   },
   {
    "id": "yasa-fasil-28",
@@ -33831,14 +33838,6 @@
    "out": 0,
    "broken_in": 0,
    "regs": 47
-  },
-  {
-   "id": "yasa-fasil-287",
-   "title": "Destebanlar Yasası",
-   "type": "yasa",
-   "in": 0,
-   "out": 1,
-   "broken_in": 0
   },
   {
    "id": "yasa-fasil-292",
@@ -34119,7 +34118,7 @@
    "title": "Yollar ve Binalar Düzenleme Yasası",
    "type": "yasa",
    "in": 27,
-   "out": 5,
+   "out": 6,
    "broken_in": 0,
    "regs": 22
   },
@@ -35466,12 +35465,6 @@
    "broken": 0
   },
   {
-   "source": "tuzuk-143-2025",
-   "target": "yasa-16-1980",
-   "count": 1,
-   "broken": 0
-  },
-  {
    "source": "tuzuk-144-2009",
    "target": "yasa-23-1976",
    "count": 2,
@@ -36290,7 +36283,7 @@
   {
    "source": "tuzuk-1980-askerlik-tuzugu",
    "target": "yasa-59-2000",
-   "count": 3,
+   "count": 4,
    "broken": 0
   },
   {
@@ -47858,7 +47851,7 @@
   {
    "source": "tuzuk-besin-maddeleri-tuzugu",
    "target": "yasa-fasil-261",
-   "count": 2,
+   "count": 1,
    "broken": 0
   },
   {
@@ -48152,7 +48145,7 @@
   {
    "source": "tuzuk-goturu-usulde-vergilendirme-esas-ve-kistaslari-tuzugu",
    "target": "yasa-24-1982",
-   "count": 3,
+   "count": 2,
    "broken": 0
   },
   {
@@ -48182,7 +48175,7 @@
   {
    "source": "tuzuk-hali-araziler-icarlama-ve-yonetim-usul-ve-esaslari-tuzugu",
    "target": "yasa-53-1989",
-   "count": 4,
+   "count": 3,
    "broken": 0
   },
   {
@@ -48216,15 +48209,9 @@
    "broken": 0
   },
   {
-   "source": "tuzuk-ilac-uretimi-ruhsati-tescili-ve-ihraci-ile-ilgili-tuzuk",
-   "target": "yasa-fasil-254",
-   "count": 1,
-   "broken": 0
-  },
-  {
    "source": "tuzuk-insaat-muhendisleri-odasi-uygulamaci-uyelik-tuzugu",
    "target": "yasa-21-2005",
-   "count": 9,
+   "count": 8,
    "broken": 0
   },
   {
@@ -48272,7 +48259,7 @@
   {
    "source": "tuzuk-kapali-mevsimde-dogada-kopek-gezdirme-ile-ilgili-kurallar-ve",
    "target": "yasa-8-2009",
-   "count": 4,
+   "count": 3,
    "broken": 0
   },
   {
@@ -48320,7 +48307,7 @@
   {
    "source": "tuzuk-kirsal-kesim-arsa-hak-sahipligine-basvuru-ve-siralama-tuzugu",
    "target": "yasa-63-2007",
-   "count": 3,
+   "count": 4,
    "broken": 0
   },
   {
@@ -48650,7 +48637,7 @@
   {
    "source": "tuzuk-vardiya-rotasyon-veya-duzensiz-mesaide-uygulanacak-usul-ve-e",
    "target": "yasa-7-1979",
-   "count": 4,
+   "count": 2,
    "broken": 0
   },
   {
@@ -48861,7 +48848,7 @@
    "source": "yasa-11-1978",
    "target": "yasa-fasil-224",
    "count": 4,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-11-1978",
@@ -48873,7 +48860,7 @@
    "source": "yasa-11-1978",
    "target": "yasa-fasil-277",
    "count": 2,
-   "broken": 0
+   "broken": 1
   },
   {
    "source": "yasa-11-1978",
@@ -49010,13 +48997,13 @@
   {
    "source": "yasa-13-2008",
    "target": "anayasa-kktc-anayasasi",
-   "count": 11,
+   "count": 12,
    "broken": 0
   },
   {
    "source": "yasa-13-2008",
    "target": "yasa-67-2005",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
@@ -49147,6 +49134,12 @@
   },
   {
    "source": "yasa-15-2022",
+   "target": "yasa-42-1996",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-15-2022",
    "target": "yasa-51-1995",
    "count": 2,
    "broken": 0
@@ -49177,6 +49170,12 @@
   },
   {
    "source": "yasa-15-2023",
+   "target": "yasa-41-2001",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-15-2023",
    "target": "yasa-51-1995",
    "count": 2,
    "broken": 0
@@ -49184,13 +49183,13 @@
   {
    "source": "yasa-15-2023",
    "target": "yasa-60-2010",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
    "source": "yasa-15-2023",
    "target": "yasa-7-2000",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -49213,12 +49212,6 @@
   },
   {
    "source": "yasa-16-1981",
-   "target": "anayasa-kktc-anayasasi",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-16-1987",
    "target": "anayasa-kktc-anayasasi",
    "count": 1,
    "broken": 0
@@ -49430,7 +49423,7 @@
   {
    "source": "yasa-18-1978",
    "target": "yasa-41-2019",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -49568,7 +49561,7 @@
   {
    "source": "yasa-2-1975",
    "target": "yasa-fasil-153",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -49734,6 +49727,12 @@
    "broken": 0
   },
   {
+   "source": "yasa-22-1984",
+   "target": "yasa-7-1979",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "yasa-22-2003",
    "target": "anayasa-kktc-anayasasi",
    "count": 1,
@@ -49808,7 +49807,7 @@
   {
    "source": "yasa-23-2010",
    "target": "anayasa-kktc-anayasasi",
-   "count": 3,
+   "count": 4,
    "broken": 0
   },
   {
@@ -49862,7 +49861,7 @@
   {
    "source": "yasa-24-2012",
    "target": "yasa-7-1979",
-   "count": 5,
+   "count": 8,
    "broken": 0
   },
   {
@@ -49886,18 +49885,6 @@
   {
    "source": "yasa-25-1978",
    "target": "anayasa-kktc-anayasasi",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-25-1985",
-   "target": "yasa-22-1984",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-25-1985",
-   "target": "yasa-26-1977",
    "count": 1,
    "broken": 0
   },
@@ -49940,13 +49927,19 @@
   {
    "source": "yasa-26-1977",
    "target": "anayasa-kktc-anayasasi",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
    "source": "yasa-26-1977",
    "target": "yasa-51-1984",
    "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-26-1977",
+   "target": "yasa-7-1979",
+   "count": 2,
    "broken": 0
   },
   {
@@ -50007,6 +50000,12 @@
    "source": "yasa-27-2003",
    "target": "yasa-24-1982",
    "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "yasa-27-2003",
+   "target": "yasa-27-1977",
+   "count": 1,
    "broken": 0
   },
   {
@@ -50142,6 +50141,12 @@
    "broken": 0
   },
   {
+   "source": "yasa-29-2010",
+   "target": "yasa-fasil-262",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "yasa-29-2012",
    "target": "anayasa-kktc-anayasasi",
    "count": 1,
@@ -50251,6 +50256,12 @@
   },
   {
    "source": "yasa-31-2018",
+   "target": "yasa-51-1984",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-31-2018",
    "target": "yasa-89-2007",
    "count": 1,
    "broken": 0
@@ -50289,6 +50300,12 @@
    "source": "yasa-32-1992",
    "target": "yasa-26-1977",
    "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-32-1992",
+   "target": "yasa-7-1979",
+   "count": 4,
    "broken": 0
   },
   {
@@ -50462,7 +50479,7 @@
   {
    "source": "yasa-34-1993",
    "target": "yasa-7-1979",
-   "count": 2,
+   "count": 4,
    "broken": 0
   },
   {
@@ -50886,6 +50903,12 @@
    "broken": 0
   },
   {
+   "source": "yasa-41-1976",
+   "target": "yasa-60-2010",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "yasa-41-1977",
    "target": "anayasa-kktc-anayasasi",
    "count": 1,
@@ -50894,7 +50917,13 @@
   {
    "source": "yasa-41-1989",
    "target": "yasa-7-1979",
-   "count": 5,
+   "count": 7,
+   "broken": 0
+  },
+  {
+   "source": "yasa-41-2001",
+   "target": "yasa-57-1987",
+   "count": 1,
    "broken": 0
   },
   {
@@ -50941,12 +50970,6 @@
   },
   {
    "source": "yasa-41-2014",
-   "target": "yasa-11-1981",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-41-2014",
    "target": "yasa-7-1979",
    "count": 2,
    "broken": 0
@@ -50966,7 +50989,7 @@
   {
    "source": "yasa-42-1992",
    "target": "yasa-7-1979",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -51092,7 +51115,7 @@
   {
    "source": "yasa-44-2001",
    "target": "yasa-60-2010",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -51314,7 +51337,7 @@
   {
    "source": "yasa-48-2009",
    "target": "yasa-16-1976",
-   "count": 5,
+   "count": 6,
    "broken": 0
   },
   {
@@ -51458,6 +51481,12 @@
   {
    "source": "yasa-51-1995",
    "target": "yasa-5-1976",
+   "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "yasa-51-1995",
+   "target": "yasa-fasil-219",
    "count": 1,
    "broken": 0
   },
@@ -51468,9 +51497,15 @@
    "broken": 0
   },
   {
-   "source": "yasa-51-2011",
+   "source": "yasa-51-2009",
    "target": "yasa-16-1976",
    "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-51-2011",
+   "target": "yasa-16-1976",
+   "count": 2,
    "broken": 0
   },
   {
@@ -51494,7 +51529,7 @@
   {
    "source": "yasa-51-2024",
    "target": "yasa-24-1982",
-   "count": 4,
+   "count": 3,
    "broken": 0
   },
   {
@@ -51506,13 +51541,13 @@
   {
    "source": "yasa-52-2008",
    "target": "anayasa-kktc-anayasasi",
-   "count": 2,
+   "count": 1,
    "broken": 0
   },
   {
    "source": "yasa-52-2009",
    "target": "yasa-fasil-219",
-   "count": 1,
+   "count": 3,
    "broken": 0
   },
   {
@@ -51554,13 +51589,13 @@
   {
    "source": "yasa-53-1983",
    "target": "yasa-26-1977",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
    "source": "yasa-53-1983",
    "target": "yasa-7-1979",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -51666,12 +51701,6 @@
    "broken": 0
   },
   {
-   "source": "yasa-57-1987",
-   "target": "yasa-7-1979",
-   "count": 1,
-   "broken": 0
-  },
-  {
    "source": "yasa-57-1989",
    "target": "yasa-7-1979",
    "count": 2,
@@ -51723,6 +51752,18 @@
    "source": "yasa-59-1989",
    "target": "yasa-7-1979",
    "count": 11,
+   "broken": 0
+  },
+  {
+   "source": "yasa-59-2000",
+   "target": "yasa-25-1993",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-59-2000",
+   "target": "yasa-51-1984",
+   "count": 2,
    "broken": 0
   },
   {
@@ -51980,7 +52021,7 @@
   {
    "source": "yasa-64-1987",
    "target": "yasa-fasil-254",
-   "count": 1,
+   "count": 3,
    "broken": 0
   },
   {
@@ -52009,12 +52050,6 @@
   },
   {
    "source": "yasa-65-1988",
-   "target": "yasa-51-1984",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-65-1988",
    "target": "yasa-7-1979",
    "count": 5,
    "broken": 0
@@ -52034,13 +52069,13 @@
   {
    "source": "yasa-65-2007",
    "target": "yasa-51-1995",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
    "source": "yasa-67-2005",
    "target": "anayasa-kktc-anayasasi",
-   "count": 3,
+   "count": 4,
    "broken": 0
   },
   {
@@ -52076,12 +52111,6 @@
   {
    "source": "yasa-7-1980",
    "target": "anayasa-kktc-anayasasi",
-   "count": 1,
-   "broken": 0
-  },
-  {
-   "source": "yasa-7-1980",
-   "target": "yasa-11-1978",
    "count": 1,
    "broken": 0
   },
@@ -52166,13 +52195,13 @@
   {
    "source": "yasa-73-2007",
    "target": "yasa-22-1992",
-   "count": 2,
+   "count": 3,
    "broken": 0
   },
   {
    "source": "yasa-73-2007",
    "target": "yasa-34-1983",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -52340,7 +52369,7 @@
   {
    "source": "yasa-fasil-122",
    "target": "yasa-fasil-114",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -52352,6 +52381,12 @@
   {
    "source": "yasa-fasil-148",
    "target": "yasa-fasil-189",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-fasil-154",
+   "target": "anayasa-kktc-anayasasi",
    "count": 1,
    "broken": 0
   },
@@ -52375,14 +52410,14 @@
   },
   {
    "source": "yasa-fasil-189",
-   "target": "anayasa-kktc-anayasasi",
+   "target": "yasa-9-1976",
    "count": 1,
    "broken": 0
   },
   {
    "source": "yasa-fasil-189",
    "target": "yasa-fasil-195",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -52400,7 +52435,7 @@
   {
    "source": "yasa-fasil-2",
    "target": "yasa-9-1976",
-   "count": 2,
+   "count": 1,
    "broken": 0
   },
   {
@@ -52461,12 +52496,6 @@
    "source": "yasa-fasil-277",
    "target": "yasa-fasil-189",
    "count": 2,
-   "broken": 0
-  },
-  {
-   "source": "yasa-fasil-287",
-   "target": "yasa-57-1962",
-   "count": 1,
    "broken": 0
   },
   {
@@ -52592,8 +52621,8 @@
   {
    "source": "yasa-fasil-96",
    "target": "yasa-60-1994",
-   "count": 2,
-   "broken": 1
+   "count": 3,
+   "broken": 2
   },
   {
    "source": "tuzuk-1-2008",
@@ -54600,13 +54629,6 @@
   {
    "source": "tuzuk-143-2016",
    "target": "yasa-7-1979",
-   "count": 1,
-   "broken": 0,
-   "kind": "dayanak"
-  },
-  {
-   "source": "tuzuk-143-2025",
-   "target": "yasa-16-1980",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"

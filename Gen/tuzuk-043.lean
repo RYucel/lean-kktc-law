@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
-def d_tuzuk_989_2023 : Instr :=
-  { id := "tuzuk-989-2023",
-    sections := Sec.s_tuzuk_989_2023,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_989_2023_internal_faults : internalFaults d_tuzuk_989_2023 = [] := by decide
-theorem d_tuzuk_989_2023_external_faults : externalFaults docIndex d_tuzuk_989_2023 = [] := by decide
-theorem d_tuzuk_989_2023_numbering : orderFaults d_tuzuk_989_2023 = [] := by decide
-theorem d_tuzuk_989_2023_repealed_refs : repealedRefs d_tuzuk_989_2023 = [] := by decide
-
 /-- Flora, Fauna Türleri ve Yaban Kuşlarının Korunması Tüzüğü -/
 def d_tuzuk_99_2014 : Instr :=
   { id := "tuzuk-99-2014",
@@ -281,7 +267,7 @@ def d_tuzuk_aile_mahkemeleri_tuzugu : Instr :=
     internalRefs := [],
     externalRefs := [("body:10", "yasa-1-1998", 3822)],
     parentRefs := [("baslik", "yasa-1-1998", 3822)],
-    crossRefs := [("body:10", "yasa-1-1998", Sec.s_yasa_1_1998, "body:18", 16), ("body:2", "yasa-1-1998", Sec.s_yasa_1_1998, "body:26", 23), ("body:11", "yasa-1-1998", Sec.s_yasa_1_1998, "body:45", 41), ("body:14", "yasa-1-1998", Sec.s_yasa_1_1998, "body:13", 11), ("body:14", "yasa-1-1998", Sec.s_yasa_1_1998, "body:13", 11), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153), ("ek", "yasa-1-1998", Sec.s_yasa_1_1998, "body:13", 11)] }
+    crossRefs := [("body:10", "yasa-1-1998", Sec.s_yasa_1_1998, "body:18", 16), ("body:2", "yasa-1-1998", Sec.s_yasa_1_1998, "body:26", 23), ("body:11", "yasa-1-1998", Sec.s_yasa_1_1998, "body:45", 41), ("body:14", "yasa-1-1998", Sec.s_yasa_1_1998, "body:13", 11), ("body:14", "yasa-1-1998", Sec.s_yasa_1_1998, "body:13", 11), ("body:20", "yasa-1-1998", Sec.s_yasa_1_1998, "body:13", 11), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
 
 theorem d_tuzuk_aile_mahkemeleri_tuzugu_internal_faults : internalFaults d_tuzuk_aile_mahkemeleri_tuzugu = [] := by decide
 theorem d_tuzuk_aile_mahkemeleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_aile_mahkemeleri_tuzugu = [] := by decide
@@ -377,7 +363,7 @@ theorem d_tuzuk_arazi_yanginlari_ile_mucadele_tuzugu_repealed_refs : repealedRef
 def d_tuzuk_asansorler_denetim_tuzugu : Instr :=
   { id := "tuzuk-asansorler-denetim-tuzugu",
     sections := Sec.s_tuzuk_asansorler_denetim_tuzugu,
-    internalRefs := [("body:6", "body:8", 6), ("body:8", "body:7", 5), ("body:8", "body:44", 43), ("body:9", "body:44", 43), ("body:9", "body:7", 5), ("body:9", "body:44", 43), ("body:9", "body:16", 14), ("body:9", "body:7", 5), ("body:9", "body:44", 43), ("body:9", "body:16", 14), ("body:9", "body:5", 3), ("body:12", "body:44", 43), ("body:30", "body:38", 36), ("body:46", "body:16", 14), ("body:46", "body:44", 43), ("body:47", "body:16", 14), ("body:47", "body:44", 43)],
+    internalRefs := [("body:6", "body:8", 6), ("body:8", "body:7", 5), ("body:8", "body:44", 43), ("body:9", "body:44", 43), ("body:9", "body:7", 5), ("body:9", "body:44", 43), ("body:9", "body:16", 14), ("body:9", "body:7", 5), ("body:9", "body:44", 43), ("body:9", "body:16", 14), ("body:9", "body:5", 3), ("body:12", "body:44", 43), ("body:30", "body:38", 36), ("body:46", "body:16", 14), ("body:46", "body:44", 43), ("ek", "body:16", 14), ("ek", "body:44", 43)],
     externalRefs := [("body:44", "yasa-22-1992", 4127), ("body:44", "yasa-22-1992", 4127)],
     parentRefs := [("baslik", "yasa-22-1992", 4127)],
     crossRefs := [("body:44", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:44", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:6", "yasa-22-1992", Sec.s_yasa_22_1992, "body:60", 61), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56)] }
@@ -841,10 +827,10 @@ theorem d_tuzuk_besin_katki_maddeleri_tuzugu_repealed_refs : repealedRefs d_tuzu
 def d_tuzuk_besin_maddeleri_tuzugu : Instr :=
   { id := "tuzuk-besin-maddeleri-tuzugu",
     sections := Sec.s_tuzuk_besin_maddeleri_tuzugu,
-    internalRefs := [("body:24", "body:25", 25), ("body:79", "body:44", 44), ("body:121", "body:116", 116), ("body:121", "body:114", 114), ("body:389", "body:388", 379), ("body:395", "body:384", 375), ("body:607", "body:101", 101)],
+    internalRefs := [("body:24", "body:25", 25), ("body:79", "body:44", 44), ("body:121", "body:116", 116), ("body:121", "body:114", 114), ("body:389", "body:388", 380), ("body:395", "body:384", 376), ("body:607", "body:101", 101)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-261", 4979)],
-    crossRefs := [("body:395", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:4", 3), ("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }
+    crossRefs := [("baslangic", "yasa-fasil-261", Sec.s_yasa_fasil_261, "body:19", 18)] }
 
 theorem d_tuzuk_besin_maddeleri_tuzugu_internal_faults : internalFaults d_tuzuk_besin_maddeleri_tuzugu = [] := by decide
 theorem d_tuzuk_besin_maddeleri_tuzugu_external_faults : externalFaults docIndex d_tuzuk_besin_maddeleri_tuzugu = [] := by decide
@@ -1088,7 +1074,7 @@ theorem d_tuzuk_cezaevi_personeli_kilik_ve_kiyafet_tuzugu_cross_repealed : cross
 def d_tuzuk_cezaevi_tuzugu : Instr :=
   { id := "tuzuk-cezaevi-tuzugu",
     sections := Sec.s_tuzuk_cezaevi_tuzugu,
-    internalRefs := [("body:83", "body:119", 110)],
+    internalRefs := [("body:83", "body:119", 110), ("body:97", "body:83", 81)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-286", 5001)],
     crossRefs := [("baslangic", "yasa-fasil-286", Sec.s_yasa_fasil_286, "body:4", 3)] }
@@ -1319,5 +1305,22 @@ theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_num
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_repealed_refs : repealedRefs d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_cross_faults : crossFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
 theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_cross_repealed : crossRepealed d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+
+/-- DİJİTAL DÖNÜŞÜM VE ELEKTRONİK DEVLET TEKNİK TEKNİK KURULUNUN ÇALIŞMASINA İLİŞKİN USUL VE ESASLAR TÜZÜĞÜ -/
+def d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun : Instr :=
+  { id := "tuzuk-dijital-donusum-ve-elektronik-devlet-teknik-teknik-kurulunun",
+    sections := Sec.s_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-76-2023", 4827)],
+    crossRefs := [("body:5", "yasa-76-2023", Sec.s_yasa_76_2023, "body:4", 3), ("baslangic", "yasa-76-2023", Sec.s_yasa_76_2023, "body:43", 42)] }
+
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_internal_faults : internalFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_external_faults : externalFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_parent_faults : parentFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_numbering : orderFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_repealed_refs : repealedRefs d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_cross_faults : crossFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_cross_repealed : crossRepealed d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
 
 end KKTCLaw.Gen

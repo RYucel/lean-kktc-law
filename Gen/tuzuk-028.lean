@@ -9,21 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Üremeye Yardımcı Tedavi Merkezleri Tüzüğü -/
-def d_tuzuk_607_2009 : Instr :=
-  { id := "tuzuk-607-2009",
-    sections := Sec.s_tuzuk_607_2009,
-    internalRefs := [("body:8", "body:6", 5)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-32-1998", 4362)],
-    crossRefs := [] }
-
-theorem d_tuzuk_607_2009_internal_faults : internalFaults d_tuzuk_607_2009 = [] := by decide
-theorem d_tuzuk_607_2009_external_faults : externalFaults docIndex d_tuzuk_607_2009 = [] := by decide
-theorem d_tuzuk_607_2009_parent_faults : parentFaults docIndex d_tuzuk_607_2009 = [] := by decide
-theorem d_tuzuk_607_2009_numbering : orderFaults d_tuzuk_607_2009 = [] := by decide
-theorem d_tuzuk_607_2009_repealed_refs : repealedRefs d_tuzuk_607_2009 = [] := by decide
-
 /-- 2022 Rıhtım Harçlarının Oranları (Değişiklik) Tüzüğü -/
 def d_tuzuk_607_2022 : Instr :=
   { id := "tuzuk-607-2022",
@@ -1234,5 +1219,21 @@ theorem d_tuzuk_63_1973_internal_faults : internalFaults d_tuzuk_63_1973 = [] :=
 theorem d_tuzuk_63_1973_external_faults : externalFaults docIndex d_tuzuk_63_1973 = [] := by decide
 theorem d_tuzuk_63_1973_numbering : orderFaults d_tuzuk_63_1973 = [] := by decide
 theorem d_tuzuk_63_1973_repealed_refs : repealedRefs d_tuzuk_63_1973 = [] := by decide
+
+/-- Tarımsal Ürünler (İhraç)(Değişiklik) Tüzüğü -/
+def d_tuzuk_63_2016 : Instr :=
+  { id := "tuzuk-63-2016",
+    sections := Sec.s_tuzuk_63_2016,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:5", "yasa-fasil-28", Sec.s_yasa_fasil_28, "body:20", 9), ("baslangic", "yasa-fasil-28", Sec.s_yasa_fasil_28, "body:8", 7)] }
+
+theorem d_tuzuk_63_2016_internal_faults : internalFaults d_tuzuk_63_2016 = [] := by decide
+theorem d_tuzuk_63_2016_external_faults : externalFaults docIndex d_tuzuk_63_2016 = [] := by decide
+theorem d_tuzuk_63_2016_numbering : orderFaults d_tuzuk_63_2016 = [] := by decide
+theorem d_tuzuk_63_2016_repealed_refs : repealedRefs d_tuzuk_63_2016 = [] := by decide
+theorem d_tuzuk_63_2016_cross_faults : crossFaults d_tuzuk_63_2016 = [("body:5", "yasa-fasil-28", "body:20")] := by decide
+theorem d_tuzuk_63_2016_cross_repealed : crossRepealed d_tuzuk_63_2016 = [] := by decide
 
 end KKTCLaw.Gen

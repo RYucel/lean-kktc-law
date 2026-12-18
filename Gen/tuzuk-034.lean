@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Burs (Değişiklik) Tüzüğü -/
-def d_tuzuk_735_2007 : Instr :=
-  { id := "tuzuk-735-2007",
-    sections := Sec.s_tuzuk_735_2007,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_735_2007_internal_faults : internalFaults d_tuzuk_735_2007 = [] := by decide
-theorem d_tuzuk_735_2007_external_faults : externalFaults docIndex d_tuzuk_735_2007 = [] := by decide
-theorem d_tuzuk_735_2007_numbering : orderFaults d_tuzuk_735_2007 = [] := by decide
-theorem d_tuzuk_735_2007_repealed_refs : repealedRefs d_tuzuk_735_2007 = [] := by decide
-
 /-- Akaryakıt Nakliyesi, İthali ve Depolanmasının Düzenlenmesi (Değişiklik) Tüzüğü -/
 def d_tuzuk_735_2012 : Instr :=
   { id := "tuzuk-735-2012",
@@ -1256,5 +1242,21 @@ theorem d_tuzuk_754_2026_numbering : orderFaults d_tuzuk_754_2026 = [] := by dec
 theorem d_tuzuk_754_2026_repealed_refs : repealedRefs d_tuzuk_754_2026 = [] := by decide
 theorem d_tuzuk_754_2026_cross_faults : crossFaults d_tuzuk_754_2026 = [] := by decide
 theorem d_tuzuk_754_2026_cross_repealed : crossRepealed d_tuzuk_754_2026 = [] := by decide
+
+/-- 2006 Motorlu Araçlar Yol ve Trafik (Değişiklik) Tüzüğü -/
+def d_tuzuk_755_2005 : Instr :=
+  { id := "tuzuk-755-2005",
+    sections := Sec.s_tuzuk_755_2005,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
+
+theorem d_tuzuk_755_2005_internal_faults : internalFaults d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_external_faults : externalFaults docIndex d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_numbering : orderFaults d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_repealed_refs : repealedRefs d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_cross_faults : crossFaults d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_cross_repealed : crossRepealed d_tuzuk_755_2005 = [] := by decide
 
 end KKTCLaw.Gen

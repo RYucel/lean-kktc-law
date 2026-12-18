@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Dış Ticaret (Düzenleme ve Denetim Kuzey Kıbrıs Türk Cumhuriyetinden Güney Kıbrısa İhracat ve Güney Kıbrıstan Kuzey Kıbrıs Türk Cumhuriyetine İthalat ve veya Geçici İthalat (Değişiklik) Tüzüğü -/
-def d_tuzuk_955 : Instr :=
-  { id := "tuzuk-955",
-    sections := Sec.s_tuzuk_955,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
-
-theorem d_tuzuk_955_internal_faults : internalFaults d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_external_faults : externalFaults docIndex d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_numbering : orderFaults d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_repealed_refs : repealedRefs d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_cross_faults : crossFaults d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_cross_repealed : crossRepealed d_tuzuk_955 = [] := by decide
-
 /-- Metroloji (Ölçü ve Ölçü Aletleri Muayene) Tüzüğü -/
 def d_tuzuk_955_2022 : Instr :=
   { id := "tuzuk-955-2022",
@@ -1258,5 +1242,19 @@ theorem d_tuzuk_989_2019_numbering : orderFaults d_tuzuk_989_2019 = [] := by dec
 theorem d_tuzuk_989_2019_repealed_refs : repealedRefs d_tuzuk_989_2019 = [] := by decide
 theorem d_tuzuk_989_2019_cross_faults : crossFaults d_tuzuk_989_2019 = [] := by decide
 theorem d_tuzuk_989_2019_cross_repealed : crossRepealed d_tuzuk_989_2019 = [] := by decide
+
+/-- Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
+def d_tuzuk_989_2023 : Instr :=
+  { id := "tuzuk-989-2023",
+    sections := Sec.s_tuzuk_989_2023,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_989_2023_internal_faults : internalFaults d_tuzuk_989_2023 = [] := by decide
+theorem d_tuzuk_989_2023_external_faults : externalFaults docIndex d_tuzuk_989_2023 = [] := by decide
+theorem d_tuzuk_989_2023_numbering : orderFaults d_tuzuk_989_2023 = [] := by decide
+theorem d_tuzuk_989_2023_repealed_refs : repealedRefs d_tuzuk_989_2023 = [] := by decide
 
 end KKTCLaw.Gen

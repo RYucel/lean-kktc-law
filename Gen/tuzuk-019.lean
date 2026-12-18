@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- İş (Fabrika ve işyerlerinde İşçi Sağlığı ve İş Güvenliği) (Değişiklik) Tüzüğü -/
-def d_tuzuk_423_2000 : Instr :=
-  { id := "tuzuk-423-2000",
-    sections := Sec.s_tuzuk_423_2000,
-    internalRefs := [],
-    externalRefs := [("body:3", "yasa-22-1992", 4127), ("body:3", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127), ("body:4", "yasa-22-1992", 4127)],
-    parentRefs := [],
-    crossRefs := [("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:72", 73), ("body:4", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56)] }
-
-theorem d_tuzuk_423_2000_internal_faults : internalFaults d_tuzuk_423_2000 = [] := by decide
-theorem d_tuzuk_423_2000_external_faults : externalFaults docIndex d_tuzuk_423_2000 = [] := by decide
-theorem d_tuzuk_423_2000_numbering : orderFaults d_tuzuk_423_2000 = [] := by decide
-theorem d_tuzuk_423_2000_repealed_refs : repealedRefs d_tuzuk_423_2000 = [] := by decide
-theorem d_tuzuk_423_2000_cross_faults : crossFaults d_tuzuk_423_2000 = [] := by decide
-theorem d_tuzuk_423_2000_cross_repealed : crossRepealed d_tuzuk_423_2000 = [] := by decide
-
 /-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No 5) Tüzüğü -/
 def d_tuzuk_423_2021 : Instr :=
   { id := "tuzuk-423-2021",
@@ -1224,5 +1208,21 @@ theorem d_tuzuk_442_2008_numbering : orderFaults d_tuzuk_442_2008 = [] := by dec
 theorem d_tuzuk_442_2008_repealed_refs : repealedRefs d_tuzuk_442_2008 = [] := by decide
 theorem d_tuzuk_442_2008_cross_faults : crossFaults d_tuzuk_442_2008 = [] := by decide
 theorem d_tuzuk_442_2008_cross_repealed : crossRepealed d_tuzuk_442_2008 = [] := by decide
+
+/-- Devlet İhale (Değişiklik) Tüzüğü -/
+def d_tuzuk_442_2011 : Instr :=
+  { id := "tuzuk-442-2011",
+    sections := Sec.s_tuzuk_442_2011,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-32-1983", Sec.s_yasa_32_1983, "body:7", 6)] }
+
+theorem d_tuzuk_442_2011_internal_faults : internalFaults d_tuzuk_442_2011 = [] := by decide
+theorem d_tuzuk_442_2011_external_faults : externalFaults docIndex d_tuzuk_442_2011 = [] := by decide
+theorem d_tuzuk_442_2011_numbering : orderFaults d_tuzuk_442_2011 = [] := by decide
+theorem d_tuzuk_442_2011_repealed_refs : repealedRefs d_tuzuk_442_2011 = [] := by decide
+theorem d_tuzuk_442_2011_cross_faults : crossFaults d_tuzuk_442_2011 = [] := by decide
+theorem d_tuzuk_442_2011_cross_repealed : crossRepealed d_tuzuk_442_2011 = [] := by decide
 
 end KKTCLaw.Gen

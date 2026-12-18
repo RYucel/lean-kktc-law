@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Cezaevleri (Değişiklik)Tüzüğü -/
-def d_tuzuk_93_2017 : Instr :=
-  { id := "tuzuk-93-2017",
-    sections := Sec.s_tuzuk_93_2017,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-286", Sec.s_yasa_fasil_286, "body:4", 3)] }
-
-theorem d_tuzuk_93_2017_internal_faults : internalFaults d_tuzuk_93_2017 = [] := by decide
-theorem d_tuzuk_93_2017_external_faults : externalFaults docIndex d_tuzuk_93_2017 = [] := by decide
-theorem d_tuzuk_93_2017_numbering : orderFaults d_tuzuk_93_2017 = [] := by decide
-theorem d_tuzuk_93_2017_repealed_refs : repealedRefs d_tuzuk_93_2017 = [] := by decide
-theorem d_tuzuk_93_2017_cross_faults : crossFaults d_tuzuk_93_2017 = [] := by decide
-theorem d_tuzuk_93_2017_cross_repealed : crossRepealed d_tuzuk_93_2017 = [] := by decide
-
 /-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No 2) Tüzüğü -/
 def d_tuzuk_93_2021 : Instr :=
   { id := "tuzuk-93-2021",
@@ -988,7 +972,7 @@ def d_tuzuk_949_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-6", Sec.s_yasa_fasil_6, "body:96", 101)] }
+    crossRefs := [("baslangic", "yasa-fasil-6", Sec.s_yasa_fasil_6, "body:96", 102)] }
 
 theorem d_tuzuk_949_2024_internal_faults : internalFaults d_tuzuk_949_2024 = [] := by decide
 theorem d_tuzuk_949_2024_external_faults : externalFaults docIndex d_tuzuk_949_2024 = [] := by decide
@@ -1257,5 +1241,21 @@ theorem d_tuzuk_954_2022_external_faults : externalFaults docIndex d_tuzuk_954_2
 theorem d_tuzuk_954_2022_parent_faults : parentFaults docIndex d_tuzuk_954_2022 = [] := by decide
 theorem d_tuzuk_954_2022_numbering : orderFaults d_tuzuk_954_2022 = [] := by decide
 theorem d_tuzuk_954_2022_repealed_refs : repealedRefs d_tuzuk_954_2022 = [] := by decide
+
+/-- Dış Ticaret (Düzenleme ve Denetim Kuzey Kıbrıs Türk Cumhuriyetinden Güney Kıbrısa İhracat ve Güney Kıbrıstan Kuzey Kıbrıs Türk Cumhuriyetine İthalat ve veya Geçici İthalat (Değişiklik) Tüzüğü -/
+def d_tuzuk_955 : Instr :=
+  { id := "tuzuk-955",
+    sections := Sec.s_tuzuk_955,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
+
+theorem d_tuzuk_955_internal_faults : internalFaults d_tuzuk_955 = [] := by decide
+theorem d_tuzuk_955_external_faults : externalFaults docIndex d_tuzuk_955 = [] := by decide
+theorem d_tuzuk_955_numbering : orderFaults d_tuzuk_955 = [] := by decide
+theorem d_tuzuk_955_repealed_refs : repealedRefs d_tuzuk_955 = [] := by decide
+theorem d_tuzuk_955_cross_faults : crossFaults d_tuzuk_955 = [] := by decide
+theorem d_tuzuk_955_cross_repealed : crossRepealed d_tuzuk_955 = [] := by decide
 
 end KKTCLaw.Gen

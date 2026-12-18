@@ -96,47 +96,37 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "83eb8e220dce",
+  "id": "780931f57161",
   "code": "cross_missing",
   "doc": "yasa-11-1978",
   "title": "Taşınmaz Mal (Devir ve İpotek) Yasası",
   "type": "yasa",
-  "site": "body:10",
-  "target": "yasa-fasil-224#body:82",
-  "article": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası, Madde 82",
-  "snippet": "görev ifa eden Fasıl 224 bir tasdik memurunun imza ve mührünü veya 3/1960 Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) 7/1978 Yasasının 82. maddesi kuralları uyarınca görev ifa ed",
+  "site": "ek",
+  "target": "yasa-fasil-277#body:7",
+  "article": "Küçükler ve Mahcurlar Vesayet Yasası, Madde 7",
+  "snippet": "alının taşınmaz malını elden çıkarmasını men eden mahkeme ara emri . Fasıl 277 2 Reşit Olmayanlar ve Mahcurlar Vesayet Yasasının 7. maddesi kuralları gereğince bir mahcura",
   "theorem": "d_yasa_11_1978_cross_faults",
   "shard": "yasa-001",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=766",
   "text_method": "soffice-pdftotext-layout",
   "consolidated_through": "37/2007",
-  "target_doc": "yasa-fasil-224",
-  "target_title": "Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası",
-  "target_sections": 85,
-  "cited_as": "taşınmaz mal tasarruf kayıt ve kıymet takdiri",
+  "target_doc": "yasa-fasil-277",
+  "target_title": "Küçükler ve Mahcurlar Vesayet Yasası",
+  "target_sections": 24,
+  "cited_as": "Fasıl 277",
   "target_position": "numara_boslugunda",
   "cited_year": 1978,
   "history_class": "sonradan_degisti",
   "candidate_acts": [
-   "18/2006",
-   "56/2017",
-   "23/2018",
-   "29/2020"
+   "16/2021"
   ],
-  "near_acts": [],
-  "evidence": "yalniz_tarih",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî DOC içindekiler: \"Madde 82 Köy İhtiyar Heyetleri ve Belgeleri\"; madde var, bölme kaçırmış."
-   }
+  "near_acts": [
+   "16/2021"
   ],
-  "verdict": "bolme_hatasi"
+  "evidence": "komsu_madde_notu",
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "7dc8036f0a08",
@@ -594,12 +584,12 @@
   "site": "body:28",
   "target": "body:2",
   "article": "Madde 2",
-  "snippet": "düzenlemelerin sadece emeklilik maaşı açısından dikkate alınması 1. Bu Yasanın 2’nci maddesi ile Esas Yasaya getirilen yeni 4",
+  "snippet": "rlüğe Giriş Maddesi: (R.G. Yayım Tarihi: 24.05.1996) Geçici Madde 1. Bu Yasanın 2’nci maddesi ile Esas Yasaya getirilen yeni 4",
   "theorem": "d_yasa_16_1980_internal_faults",
   "shard": "yasa-002",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/16-1980%20MUCAHITLERIN%20TAZMINI%20ILE%20GAZILERIN%20HAK%20VE%20MENFAATLERININ%20BELIRLENMESi%20YASASI%20-26_03_2026.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": "17/2026",
   "verdicts": [
    {
@@ -622,50 +612,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "044add487d70",
-  "code": "internal_missing",
-  "doc": "yasa-16-1987",
-  "title": "Turizm Endüstri Teşvik Yasası",
-  "type": "yasa",
-  "site": "body:16",
-  "target": "body:37A",
-  "article": "Madde 37A",
-  "snippet": "nın 8’inci maddesi uyarınca alınacak harçlar ve ücretler; 31/2012 (K) Bu Yasanın 37A maddesi uyarınca alınacak idari para cez",
-  "theorem": "d_yasa_16_1987_internal_faults",
-  "shard": "yasa-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=810",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "31/2012",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: yardım ve bağışlar. 31/2012 (J) Bu Yasanın 8’inci maddesi uyarınca alınacak harçlar ve ücretler; 31/2012 (K) Bu Yasanın 37A maddesi uyarınca"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "metin_eksik",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metin: «İdari Para Cezaları 31/2012 37 A. (1) Bu Yasanın 8'inci maddesinin…»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî metinde hedef madde «37 A. (1) Bu Yasanın» şeklinde bulunmaktadır. Araç bu maddeyi doğru şekilde ayıramadığı için internal_missing bulgusu üretmiştir, dolayısıyla bu bir bölme hatasıdır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "e872aa9f9eea",
   "code": "internal_missing",
   "doc": "yasa-20-2022",
@@ -679,7 +625,7 @@
   "shard": "yasa-004",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/20-2022%20Organize%20Sanayi%20Bolgeleri%20Yasas.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "verdicts": [
    {
@@ -715,7 +661,7 @@
   "shard": "yasa-004",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/20-2022%20Organize%20Sanayi%20Bolgeleri%20Yasas.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "verdicts": [
    {
@@ -754,12 +700,12 @@
   "site": "body:34",
   "target": "yasa-fasil-5#body:38",
   "article": "İflas Yasası, Madde 38",
-  "snippet": "in alındığı tarihten önce biriken İflas Halinde iştirak primi veya depozit ile ilgili yükümlülüklerden Öncelik doğan borçlar İflas Yasası'nın 38’inci maddesi Fasıl 5 kuralları uyarınca iflas",
+  "snippet": "1) Tasfiye emirnamesinin alındığı tarihten önce biriken iştirak primi veya depozit ile ilgili yükümlülüklerden doğan borçlar İflas Yasası'nın 38’inci maddesi kuralları uyarınca iflas edenin",
   "theorem": "d_yasa_34_1993_cross_faults",
   "shard": "yasa-007",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=285",
-  "text_method": "soffice-pdftotext-layout",
+  "text_method": "soffice",
   "consolidated_through": "4/2012",
   "target_doc": "yasa-fasil-5",
   "target_title": "İflas Yasası",
@@ -842,12 +788,12 @@
   "site": "body:18",
   "target": "body:17",
   "article": "Madde 17",
-  "snippet": "m olan işletme sahibinin suç sayılan eylemi yinelemesi İptali halinde bu Yasanın 17’nci maddesinde öngörülen cezaya ilaveten atı",
+  "snippet": "p mahkum olan işletme sahibinin suç sayılan eylemi yinelemesi halinde bu Yasanın 17’nci maddesinde öngörülen cezaya ilaveten atı",
   "theorem": "d_yasa_52_1999_internal_faults",
   "shard": "yasa-010",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=809",
-  "text_method": "soffice-pdftotext-layout",
+  "text_method": "soffice",
   "consolidated_through": null,
   "verdicts": [
    {
@@ -922,12 +868,12 @@
   "site": "body:38",
   "target": "yasa-26-1977#body:29",
   "article": "Emeklilik Yasası, Madde 29",
-  "snippet": "inden hesaplanır. 26/1977 Bölüm311 (4) Emeklilik Yasası ile yürürlükten kaldırılan değiştirilmiş 9/1979 17/1960 şekliyle Emeklilik Yasasının 29’uncu maddesi kuralları, 18/1980 13/1961 gerek",
+  "snippet": "8.12.1961 23.6.1971 3.7.1971 20.9.1972 12.3.1975 (4) Emeklilik Yasası ile yürürlükten kaldırılan değiştirilmiş şekliyle Emeklilik Yasasının 29’uncu maddesi kuralları, gerektiği haller için",
   "theorem": "d_yasa_56_1987_cross_faults",
   "shard": "yasa-010",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=895",
-  "text_method": "soffice-pdftotext-layout",
+  "text_method": "soffice",
   "consolidated_through": "54/2010",
   "target_doc": "yasa-26-1977",
   "target_title": "Emeklilik Yasası",
@@ -938,14 +884,15 @@
   "history_class": "sonradan_degisti",
   "candidate_acts": [
    "23/2002",
-   "4/1990",
-   "50/1990",
-   "35/1997",
-   "12/1998",
-   "23/1998"
+   "48/2017",
+   "27/1988",
+   "31/1988",
+   "32/1988",
+   "36/1988"
   ],
   "near_acts": [
-   "23/2002"
+   "23/2002",
+   "48/2017"
   ],
   "evidence": "komsu_madde_notu",
   "verdicts": [
@@ -961,58 +908,6 @@
   "verdict": "gercek_hata"
  },
  {
-  "id": "9a3bf05bbf9d",
-  "code": "internal_missing",
-  "doc": "yasa-57-1987",
-  "title": "Kuzey Kıbrıs Türk Cumhuriyeti Merkez Bankası Teşkilat Yasası",
-  "type": "yasa",
-  "site": "body:63",
-  "target": "body:15",
-  "article": "Madde 15",
-  "snippet": "görevlerinden çıkarılmaları halinde; [26/1982; 54/1982; 14/1983] (3) Bu Yasanın 15. maddesi uyarınca Emeklilik Yasası kurall",
-  "theorem": "d_yasa_57_1987_internal_faults",
-  "shard": "yasa-011",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=515",
-  "text_method": "soffice",
-  "consolidated_through": "48/2024",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-17",
-    "note": "Resmî 57-1987.doc'ta Emeklilik kenar başlıklı madde '115.' diye yazılmış (14 ile 16 arasında); m.15 var, kaynakta yazım hatası."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Sunulan resmî metin alıntıları ve hedef madde başı adayları arasında 15. madde başlığının bulunup bulunmadığı kesin olarak doğrulanamamaktadır; alıntılar karar vermek için yetersizdir."
-   },
-   {
-    "verdict": "gercek_hata",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Resmî bağlamda atıf aynen «Bu Yasanın 15. maddesi uyarınca» biçimindedir. Madde-başı adaylarında 15. madde bulunmuyor; diğer “15” geçişi yalnızca «Barem 15» ifadesidir. Okunabilir metinde atıf çözülemiyor."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
   "id": "acf3c24659d1",
   "code": "cross_missing",
   "doc": "yasa-61-2026",
@@ -1021,12 +916,12 @@
   "site": "body:28",
   "target": "yasa-53-1977#body:9",
   "article": "53/1977 SAYILI ÜST KADEME YÖNETİCİLİĞİ YAPAN KAMU GÖREVLİLER, Madde 9",
-  "snippet": "ici Personelin, Özel Kalem Müdürlüğü ve Başbakanlık Denetleme Kurulu Üyeliğine, Üst Kademe Yöneticileri Yasasının 9’uncu maddesi uyarınca kadro dışından atanıp d",
+  "snippet": "Göreve Geri Dönme 28. Geçici Personelin, Özel Kalem Müdürlüğü ve Başbakanlık Denetleme Kurulu Üyeliğine, Üst Kademe Yöneticileri Yasasının 9’uncu maddesi uyarınca kadro dışından atanıp d",
   "theorem": "d_yasa_61_2026_cross_faults",
   "shard": "yasa-011",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/61-2026%20Sayl%20Kamuda%20Gorev%20Yapan%20Gecici%20Personele%20Iliskin%20Yasa.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "target_doc": "yasa-53-1977",
   "target_title": "53/1977 SAYILI ÜST KADEME YÖNETİCİLİĞİ YAPAN KAMU GÖREVLİLERİNİN ATANMASI HAKKINDA YASA",
@@ -1101,12 +996,12 @@
   "site": "body:24",
   "target": "body:26",
   "article": "Madde 26",
-  "snippet": "Ağaçlar ve arazi 24. (1) Bu Yasanın 26. maddesi kurallarına bağlı farklı kişiler",
+  "snippet": "24. (1) Bu Yasanın 26. maddesi kurallarına bağlı kalınması koşu",
   "theorem": "d_yasa_fasil_224_internal_faults",
   "shard": "yasa-014",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=768",
-  "text_method": "soffice-pdftotext-layout",
+  "text_method": "soffice",
   "consolidated_through": "23/2018",
   "verdicts": [
    {
@@ -1145,12 +1040,12 @@
   "site": "body:25",
   "target": "body:26",
   "article": "Madde 26",
-  "snippet": "Taşınmaz malın 25. (1) Bu Yasanın 26. maddesi kurallarına bağlı müşterek sahip",
+  "snippet": "25. (1) Bu Yasanın 26. maddesi kurallarına bağlı kalınması koşu",
   "theorem": "d_yasa_fasil_224_internal_faults",
   "shard": "yasa-014",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=768",
-  "text_method": "soffice-pdftotext-layout",
+  "text_method": "soffice",
   "consolidated_through": "23/2018",
   "verdicts": [
    {
@@ -1333,12 +1228,12 @@
   "site": "body:24",
   "target": "yasa-60-1994#body:10",
   "article": "Eski Eserler Yasası, Madde 10",
-  "snippet": "Eski Eserler 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin Yasası veya o Yasayı değiştir",
+  "snippet": "Eski Eserler Yasası uyarınca verilen ruhsatlar 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin veya o Yasayı değiştiren veya",
   "theorem": "d_yasa_fasil_96_cross_faults",
   "shard": "yasa-015",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=944",
-  "text_method": "soffice-pdftotext-layout",
+  "text_method": "soffice",
   "consolidated_through": "6/1992",
   "target_doc": "yasa-60-1994",
   "target_title": "Eski Eserler Yasası",
@@ -1359,6 +1254,33 @@
    }
   ],
   "verdict": "bolme_hatasi"
+ },
+ {
+  "id": "44c7181ce7da",
+  "code": "cross_missing",
+  "doc": "yasa-fasil-96",
+  "title": "Yollar ve Binalar Düzenleme Yasası",
+  "type": "yasa",
+  "site": "body:24",
+  "target": "yasa-60-1994#body:10",
+  "article": "Eski Eserler Yasası, Madde 10",
+  "snippet": "Eski Eserler Yasası uyarınca verilen ruhsatlar 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin veya o Yasayı değiştiren veya",
+  "theorem": "d_yasa_fasil_96_cross_faults",
+  "shard": "yasa-015",
+  "source": "mahkemeler",
+  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=944",
+  "text_method": "soffice",
+  "consolidated_through": "6/1992",
+  "target_doc": "yasa-60-1994",
+  "target_title": "Eski Eserler Yasası",
+  "target_sections": 54,
+  "cited_as": "eski eserler",
+  "target_position": "numara_boslugunda",
+  "cited_year": null,
+  "history_class": "metinde_gomulu",
+  "candidate_acts": [],
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "b2b5d769b0f3",
@@ -2719,7 +2641,7 @@
   "article": null,
   "snippet": "Atatürk Öğretmen Akademisi Akademik Personel Yayın Ödülü Tüzüğü",
   "theorem": "d_tuzuk_477_2010_parent_faults",
-  "shard": "tuzuk-022",
+  "shard": "tuzuk-021",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=3960",
   "text_method": "ocr",
@@ -3271,7 +3193,7 @@
   "article": "Tarım Ürünleri (İhracat) Yasası, Madde 20",
   "snippet": "en ve Tarımsal İlaçlar Yasası ile kendilerine bu hak verilen kişiler, Yasanın 20. Maddesindeki belgeler ile birlikte kurul",
   "theorem": "d_tuzuk_63_2016_cross_faults",
-  "shard": "tuzuk-029",
+  "shard": "tuzuk-028",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5770",
   "text_method": "ocr",
@@ -3282,7 +3204,7 @@
   "cited_as": "Yasa (adsız)",
   "target_position": "son_maddeden_sonra",
   "cited_year": 2016,
-  "history_class": "tarihce_yok",
+  "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
   "verdicts": [
    {
@@ -4075,21 +3997,12 @@
   "consolidated_through": null,
   "target_doc": "yasa-7-1979",
   "target_title": "7/1979 SAYILI KAMU GÖREVLİLERİ YASASI",
-  "target_sections": 141,
+  "target_sections": 142,
   "cited_as": "kamu görevlileri",
   "target_position": "son_maddeden_sonra",
   "cited_year": 2019,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "39/2023",
-   "69/2023",
-   "1/2024",
-   "19/2024",
-   "28/2024",
-   "22/2025"
-  ],
-  "near_acts": [],
-  "evidence": "yalniz_tarih",
+  "history_class": "atif_tarihinde_yoktu",
+  "candidate_acts": [],
   "verdicts": [
    {
     "verdict": "gercek_hata",
@@ -4352,7 +4265,7 @@
   "shard": "tuzuk-043",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Craklk%2C%20Mesleki%20ve%20Teknik%20Egitimi%20Gelistirme%20ve%20Yaygnlastrma%20Fonu%20Tuzugu_1.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "target_doc": "yasa-28-1988",
   "target_title": "28/1988 SAYILI ÇIRAKLIK VE MESLEK EĞİTİMİ YASASI",
@@ -4401,7 +4314,7 @@
   "shard": "tuzuk-043",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Craklk%2C%20Mesleki%20ve%20Teknik%20Egitimi%20Gelistirme%20ve%20Yaygnlastrma%20Fonu%20Tuzugu_1.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "target_doc": "yasa-28-1988",
   "target_title": "28/1988 SAYILI ÇIRAKLIK VE MESLEK EĞİTİMİ YASASI",
@@ -4450,7 +4363,7 @@
   "shard": "tuzuk-043",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Craklk%2C%20Mesleki%20ve%20Teknik%20Egitimi%20Gelistirme%20ve%20Yaygnlastrma%20Fonu%20Tuzugu_1.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "target_doc": "yasa-28-1988",
   "target_title": "28/1988 SAYILI ÇIRAKLIK VE MESLEK EĞİTİMİ YASASI",
@@ -4499,7 +4412,7 @@
   "shard": "tuzuk-043",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/Meclis%20ictuzuk%20birlestirilmis%2004_04_2024_doc_1.pdf",
-  "text_method": "pdftotext-layout",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "verdicts": [
    {
@@ -4535,7 +4448,7 @@
   "shard": "tuzuk-044",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/GUV_K_K_LIGI%20SAGLIK%20YETENEGI%20TUZUGU%20GUNCELLENMIS%20SEKLI%20%282025%29_1.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "verdicts": [
    {
@@ -4579,7 +4492,7 @@
   "shard": "tuzuk-044",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/GUV_K_K_LIGI%20SAGLIK%20YETENEGI%20TUZUGU%20GUNCELLENMIS%20SEKLI%20%282025%29_1.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "verdicts": [
    {
@@ -4618,12 +4531,12 @@
   "site": "body:6",
   "target": "yasa-21-1974#body:53",
   "article": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birl, Madde 53",
-  "snippet": "ihten itibaren en geç bir yıl içerisinde başvuruda bulunması koşuldur. 21/1974 12/1975 42/1975 (4) Motorlu Araçlar ve Yol Trafik Yasasının 53'üncü madde kapsamındaki sol direksiyon araçla",
+  "snippet": "ihten itibaren en geç bir yıl içerisinde başvuruda bulunması koşuldur. (4) Motorlu Araçlar ve Yol Trafik Yasasının 53'üncü madde kapsamındaki sol direksiyon araçla",
   "theorem": "d_tuzuk_motorlu_tasit_araclari_yas_sinirlandirilmasi_tuzugu_cross_faults",
   "shard": "tuzuk-044",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/MOTORLU%20TASIT%20ARACLARI%20YAS%20SINIRLANDIRILMASI%20TUZUGU%2012_05_26.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": "2026-05-12",
   "target_doc": "yasa-21-1974",
   "target_title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
@@ -4675,7 +4588,7 @@
   "shard": "tuzuk-045",
   "source": "gov",
   "source_url": "https://mevzuat.gov.ct.tr/Portals/48/SEHIT%20YAKINI%2C%20MALUL%20GAZI%2C%20MALUL%20GAZI%20YAKINI%2C%20MALUL%20VE%20MALUL%20YAKINI%20KARTI%20VERILMESI%20USUL%20VE%20ESASLARI%20TUZUGU.pdf",
-  "text_method": "pypdf",
+  "text_method": "pdftotext-bbox-margin",
   "consolidated_through": null,
   "verdicts": [
    {
