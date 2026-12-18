@@ -203,20 +203,26 @@ def find_snippet(text: str, snippet: str) -> tuple[bool, str]:
     return False, ""
 
 
+import check_quotes  # noqa: E402  (kenar notu temizliği, alıntı denetimiyle aynı)
+
+
 def heading_hits(text: str, article: str, limit: int = 6) -> list[str]:
     """'body:59' / 'body:11A' için madde başı adayları: '59.', 'Madde 59', '59 A.' ..."""
     m = re.match(r"body:(\d+)([A-Za-z]?)$", article or "")
     if not m:
         return []
     n, suf = m.group(1), m.group(2)
-    suf_re = rf"[ \t]*{suf}" if suf else ""
+    suf_re = rf"[ \t]*\.?[ \t]*{suf}" if suf else ""
     # '59.', '59 A.', '67 A (1)' (noktasız, hemen ardından fıkra numarası)
     pat = re.compile(rf"(?:(?<=\s)|^)(?:Madde|MADDE)?[ \t]*{n}{suf_re}(?:[ \t]*[.\-–:)](?![\d])|\s+(?=\(1\)))", re.M)
-    t = norm(text)
     out = []
-    for h in pat.finditer(t):
-        out.append(t[max(0, h.start() - 120) : h.end() + 200])
-        if len(out) >= limit:
+    # önce metin olduğu gibi; bulunmazsa kenar notu/sayfa bilgisi atılmış hâli ("61. [2/2012] A.")
+    for t in (norm(text), check_quotes.loose(norm(text))):
+        for h in pat.finditer(t):
+            out.append(t[max(0, h.start() - 120) : h.end() + 200])
+            if len(out) >= limit:
+                break
+        if out:
             break
     return out
 

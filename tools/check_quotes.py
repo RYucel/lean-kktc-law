@@ -25,6 +25,17 @@ def norm(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+# Resmî PDF/.doc metninde cümle ortasına giren kenar notu ve sayfa üst/alt bilgisi:
+# "[19.44/1982]", "2.3/2003", "52/2000", "Merkezi Mevzuat Dairesi", "https://mevzuat.gov.ct.tr/ Tel: 227 17 01".
+# API bunları temizleyene kadar da, temizledikten sonra da aynı alıntı tutsun diye iki taraftan da atılır.
+_NOISE = re.compile(r"\[[^\]\n]{1,40}\]|\b\d{1,3}\.\d{1,3}/\d{4}\b|\b\d{1,3}/\d{4}\b(?!\s+[Ss]ayılı)"
+                    r"|https?://\S+|\bTel\s*:\s*[\d ]{6,}|Merkezi Mevzuat Dairesi")
+
+
+def loose(text: str) -> str:
+    return norm(_NOISE.sub(" ", text))
+
+
 def article_text(api: str, doc: str, key: str, cache: dict) -> str:
     number = key.split(":", 1)[1]
     url = f"{api}/v1/documents/{doc}/articles/{number}"
@@ -71,6 +82,8 @@ def main() -> int:
             text = norm(from_db(doc, key) if from_db else article_text(args.api, doc, key, cache))
             if norm(quote) in text:
                 print(f"OK   {doc} {key} {para}")
+            elif loose(quote) in loose(text):
+                print(f"OK~  {doc} {key} {para} (kenar notu/sayfa bilgisi atılınca)")
             else:
                 bad += 1
                 print(f"YOK  {doc} {key} {para}: {quote[:80]}…")
