@@ -4,8 +4,8 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `fe9b87e4d621ec21…`, API derlemesi 2026-12-19T06:44:01Z
-- Generator: `0a17124d9c`, 61 shard
+- Girdi: `lean-input.db.gz` sha256 `84b6a88ac4baf34e…`, API derlemesi 2026-12-20T07:15:53Z
+- Generator: `f1bc36d699`, 61 shard
 - Belge: 4723 (anayasa 4, tuzuk 3554, yasa 1165), madde: 53900, iç atıf: 5284, dış atıf: 345, dayanak atfı: 814
 - Maddelere bölünemeyen belge: 255; atlanan: metin_yok 277, mukerrer_belge 94
 
