@@ -223,3 +223,10 @@ class Bolme61A(unittest.TestCase):
     def test_kenar_notu_araya_girer(self):
         # 16/1976: "61.\n\n[2/2012]\nA.\n\n(1) 1 Şubat 2012 tarihinde"
         self.assertTrue(extract._embedded_suffix(61, "A").search("Kurallar\n61.\n\n[2/2012]\nA.\n\n(1) 1 Şubat"))
+
+
+class SiraBoslugu(unittest.TestCase):
+    def test_noktasiz_ve_ocr_fikra(self):
+        self.assertTrue(extract._embedded(10).search("Yetkisi ve Yöntem 10 (1) Mülkiyetine"))
+        self.assertTrue(extract._embedded(7).search("Verme\nyetkisi 7. (l) Mahkeme"))
+        self.assertFalse(extract._embedded(10).search("en az 10 gün"))

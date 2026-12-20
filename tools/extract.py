@@ -131,7 +131,8 @@ _UPPER = "A-ZÇĞİÖŞÜ"
 
 
 def _embedded(n: int) -> re.Pattern:
-    return re.compile(rf"(?<![\d/.,])\b{n}[ \t]*\.(?![\d])[ \t]*(?=\(1\)|\(A\)|[{_UPPER}])")
+    # "59. (1)", "59. Büyük harf", noktasız "10 (1)" (60/1994) ve OCR'lı "7. (l)" (Fasıl 277)
+    return re.compile(rf"(?<![\d/.,])\b{n}(?:[ \t]*\.(?![\d])[ \t]*(?=\([1l]\)|\(A\)|[{_UPPER}])|[ \t]+(?=\([1l]\)))")
 
 
 def recover_gaps(entries: list[list]) -> list[list]:
