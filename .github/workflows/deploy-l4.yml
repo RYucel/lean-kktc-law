@@ -61,15 +61,26 @@ jobs:
           gcloud run deploy "$SERVICE" --project "${{ vars.GCP_PROJECT }}" --region "$REGION" \
             --source deploy --allow-unauthenticated \
             --memory 512Mi --cpu 1 --min-instances 0 --max-instances 2 --concurrency 20 --timeout 30 \
+            --set-secrets EDGE_KEY=l4-edge-key:latest \
             --quiet
       - name: Duman testi
+        env:
+          EDGE_URL: ${{ vars.L4_EDGE_URL }}
         run: |
           URL="$(gcloud run services describe "$SERVICE" --project "${{ vars.GCP_PROJECT }}" --region "$REGION" --format 'value(status.url)')"
-          echo "Adres: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
-          r="$(curl -sf -X POST "$URL/deployments/kktc-izin/functions/izinden-düşülecek-gün/evaluation" \
-                -H 'Content-Type: application/json' \
-                -d '{"arguments":{"izindeki iş günü":5,"araya giren tatil ve hafta sonu":2}}')"
+          KEY="$(gcloud secrets versions access latest --secret l4-edge-key --project "${{ vars.GCP_PROJECT }}")"
+          echo "::add-mask::$KEY"
+          F="/deployments/kktc-izin/functions/izinden-düşülecek-gün/evaluation"
+          D='{"arguments":{"izindeki iş günü":5,"araya giren tatil ve hafta sonu":2}}'
+          r="$(curl -sf -X POST "$URL$F" -H "X-Edge-Key: $KEY" -H 'Content-Type: application/json' -d "$D")"
           echo "$r"; echo "$r" | grep -q '"value":7'
-          code="$(curl -s -o /dev/null -w '%{http_code}' -X DELETE "$URL/deployments/kktc-izin")"
+          code="$(curl -s -o /dev/null -w '%{http_code}' -X POST "$URL$F" -H 'Content-Type: application/json' -d "$D")"
+          echo "anahtarsız doğrudan erişim -> $code"; test "$code" = 403
+          code="$(curl -s -o /dev/null -w '%{http_code}' -X DELETE -H "X-Edge-Key: $KEY" "$URL/deployments/kktc-izin")"
           echo "DELETE -> $code"; test "$code" = 403
-          echo "MCP: $URL/deployments/kktc-izin/.mcp" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -n "$EDGE_URL" ]; then
+            r="$(curl -sf -X POST "$EDGE_URL$F" -H 'Content-Type: application/json' -d "$D")"
+            echo "Cloudflare: $r"; echo "$r" | grep -q '"value":7'
+            echo "Adres: $EDGE_URL" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "MCP: $EDGE_URL/deployments/kktc-izin/.mcp" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
