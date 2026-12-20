@@ -65,17 +65,17 @@
  },
  "internal_missing": {
   "faults": 30,
-  "judged": 29,
+  "judged": 30,
   "verdicts": {
    "anlasmazlik": 2,
    "bolme_hatasi": 16,
    "cikarici_hatasi": 1,
    "gercek_hata": 5,
-   "ocr_hatasi": 5
+   "ocr_hatasi": 6
   },
-  "precision_low": 0.172,
-  "precision_high": 0.172,
-  "precision": 0.185,
+  "precision_low": 0.167,
+  "precision_high": 0.167,
+  "precision": 0.179,
   "cross_model": {
    "both": 17,
    "agree": 15,

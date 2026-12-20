@@ -246,8 +246,17 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=592",
   "text_method": "soffice",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "ocr_hatasi",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-20",
+    "note": "Resmî 16-1970.doc: 6, 7 ve 8. maddelerin numaraları kenar notlarıyla birleşmiş ('Müdür ve Müdür Yardımcısı' başlıklı madde '16', ardından '27', '38' olarak yazılı; 1.5/1974 vb. notların başındaki rakam). m.6 kaynakta var; API #194 sonrası da kaynak metin bozuk kalan 5 maddeden biri."
+   }
+  ],
+  "verdict": "ocr_hatasi"
  },
  {
   "id": "29b40e0af18b",
