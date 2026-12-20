@@ -32903,7 +32903,7 @@
    "type": "yasa",
    "in": 6,
    "out": 5,
-   "broken_in": 2,
+   "broken_in": 0,
    "regs": 20
   },
   {
@@ -33811,7 +33811,7 @@
    "type": "yasa",
    "in": 2,
    "out": 2,
-   "broken_in": 1
+   "broken_in": 0
   },
   {
    "id": "yasa-fasil-28",
@@ -48860,7 +48860,7 @@
    "source": "yasa-11-1978",
    "target": "yasa-fasil-277",
    "count": 2,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-11-1978",
@@ -52622,7 +52622,7 @@
    "source": "yasa-fasil-96",
    "target": "yasa-60-1994",
    "count": 3,
-   "broken": 2
+   "broken": 0
   },
   {
    "source": "tuzuk-1-2008",

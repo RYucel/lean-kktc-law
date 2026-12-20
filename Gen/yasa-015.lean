@@ -618,13 +618,13 @@ def d_yasa_fasil_96 : Instr :=
     internalRefs := [("body:2", "body:3", 2), ("body:4", "body:3", 2), ("body:4", "body:3", 2), ("body:6", "body:3", 2), ("body:8", "body:3", 2), ("body:9", "body:3", 2), ("body:10", "body:3", 2), ("body:11", "body:3", 2), ("body:12", "body:18", 18), ("body:13", "body:12", 11), ("body:16", "body:3", 2), ("body:18", "body:3", 2), ("body:18", "body:12", 11), ("body:18", "body:15", 14), ("body:20", "body:15", 14), ("body:20", "body:4", 3), ("body:22", "body:20", 20), ("body:22", "body:20", 20), ("body:26", "body:11", 10)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:24", "yasa-60-1994", Sec.s_yasa_60_1994, "body:10", 54), ("body:24", "yasa-60-1994", Sec.s_yasa_60_1994, "body:10", 54), ("body:27", "yasa-60-1994", Sec.s_yasa_60_1994, "body:11", 8), ("body:27", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:75", 74), ("body:27", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:75", 74), ("body:27", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:6", 5)] }
+    crossRefs := [("body:24", "yasa-60-1994", Sec.s_yasa_60_1994, "body:10", 9), ("body:24", "yasa-60-1994", Sec.s_yasa_60_1994, "body:10", 9), ("body:27", "yasa-60-1994", Sec.s_yasa_60_1994, "body:11", 10), ("body:27", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:75", 74), ("body:27", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:75", 74), ("body:27", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:6", 5)] }
 
 theorem d_yasa_fasil_96_internal_faults : internalFaults d_yasa_fasil_96 = [] := by decide
 theorem d_yasa_fasil_96_external_faults : externalFaults docIndex d_yasa_fasil_96 = [] := by decide
 theorem d_yasa_fasil_96_numbering : orderFaults d_yasa_fasil_96 = [] := by decide
 theorem d_yasa_fasil_96_repealed_refs : repealedRefs d_yasa_fasil_96 = [] := by decide
-theorem d_yasa_fasil_96_cross_faults : crossFaults d_yasa_fasil_96 = [("body:24", "yasa-60-1994", "body:10"), ("body:24", "yasa-60-1994", "body:10")] := by decide
+theorem d_yasa_fasil_96_cross_faults : crossFaults d_yasa_fasil_96 = [] := by decide
 theorem d_yasa_fasil_96_cross_repealed : crossRepealed d_yasa_fasil_96 = [] := by decide
 
 /-- Yaz Saati Yasası -/

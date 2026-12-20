@@ -18151,7 +18151,7 @@
  "yasa-3-1972": {
   "title": "Sivil Savunma Kuralı",
   "type": "yasa",
-  "sections": 15,
+  "sections": 16,
   "articles": {
    "body:3": [
     {
@@ -26709,7 +26709,7 @@
  "yasa-50-1983": {
   "title": "Bayrak Radyo – Televizyon Kurumu Yasası",
   "type": "yasa",
-  "sections": 100,
+  "sections": 101,
   "articles": {
    "body:86": [
     {
@@ -28348,7 +28348,7 @@
      "site": "body:28",
      "status": "kirik",
      "snippet": "Göreve Geri Dönme 28. Geçici Personelin, Özel Kalem Müdürlüğü ve Başbakanlık Denetleme Kurulu Üyeliğine, Üst Kademe Yöneticileri Yasasının 9’uncu maddesi uyarınca kadro dışından atanıp d",
-     "history_class": "metinde_gomulu",
+     "history_class": "atif_tarihinde_yoktu",
      "cited_year": 2026
     }
    ]
@@ -28787,7 +28787,7 @@
      "doc": "yasa-60-1994",
      "title": "Eski Eserler Yasası",
      "type": "yasa",
-     "site": "body:8",
+     "site": "body:9",
      "status": "ok",
      "snippet": "rıdaki (1)’inci fıkranın genelliğine bakılmaksızın, kentsel sit alanlarında veya kentsel sit olma özelliğine sahip alanlarda, İmar Yasası’nın 25’inci maddesi uyarınca Planlama Makamı Koruma"
     }
@@ -30341,7 +30341,7 @@
  "yasa-60-1994": {
   "title": "Eski Eserler Yasası",
   "type": "yasa",
-  "sections": 54,
+  "sections": 56,
   "articles": {
    "body:4": [
     {
@@ -30377,18 +30377,16 @@
      "title": "Yollar ve Binalar Düzenleme Yasası",
      "type": "yasa",
      "site": "body:24",
-     "status": "kirik",
-     "snippet": "Eski Eserler Yasası uyarınca verilen ruhsatlar 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin veya o Yasayı değiştiren veya",
-     "history_class": "metinde_gomulu"
+     "status": "ok",
+     "snippet": "Eski Eserler Yasası uyarınca verilen ruhsatlar 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin veya o Yasayı değiştiren veya"
     },
     {
      "doc": "yasa-fasil-96",
      "title": "Yollar ve Binalar Düzenleme Yasası",
      "type": "yasa",
      "site": "body:24",
-     "status": "kirik",
-     "snippet": "değiştiren veya onun yerini alan herhangi bir Yasanın uygulanmasını etkilemez ve bu Yasa uyarınca verilen bir ruhsat, Eski Eserler Yasasının 10. maddesi uyarınca bir ruhsat alınmadıkça",
-     "history_class": "metinde_gomulu"
+     "status": "ok",
+     "snippet": "değiştiren veya onun yerini alan herhangi bir Yasanın uygulanmasını etkilemez ve bu Yasa uyarınca verilen bir ruhsat, Eski Eserler Yasasının 10. maddesi uyarınca bir ruhsat alınmadıkça"
     }
    ],
    "body:11": [
@@ -34684,7 +34682,7 @@
      "type": "yasa",
      "site": "body:103",
      "status": "ok",
-     "snippet": "997 2/1998 31 Merkezi Mevzuat Dairesi https://mevzuat.gov.ct.tr/ (C) Kadro fazlası olarak atanan kişilere, Kamu 3/1982 Görevlileri Yasasının 58’inci maddesinin (4)’üncü 12/1982 fıkrasının ("
+     "snippet": "r. 11/1994 44/1994 3/1995 19/1995 60/1995 14/1996 17/1997 2/1998 (C) Kadro fazlası olarak atanan kişilere, Kamu 3/1982 Görevlileri Yasasının 58’inci maddesinin (4)’üncü 12/1982 fıkrasının ("
     }
    ],
    "body:59": [
@@ -44236,7 +44234,7 @@
  "yasa-fasil-277": {
   "title": "Küçükler ve Mahcurlar Vesayet Yasası",
   "type": "yasa",
-  "sections": 24,
+  "sections": 25,
   "articles": {
    "body:6": [
     {
@@ -44254,16 +44252,8 @@
      "title": "Taşınmaz Mal (Devir ve İpotek) Yasası",
      "type": "yasa",
      "site": "ek",
-     "status": "kirik",
-     "snippet": "alının taşınmaz malını elden çıkarmasını men eden mahkeme ara emri . Fasıl 277 2 Reşit Olmayanlar ve Mahcurlar Vesayet Yasasının 7. maddesi kuralları gereğince bir mahcura",
-     "history_class": "sonradan_degisti",
-     "candidate_acts": [
-      "16/2021"
-     ],
-     "near_acts": [
-      "16/2021"
-     ],
-     "cited_year": 1978
+     "status": "ok",
+     "snippet": "alının taşınmaz malını elden çıkarmasını men eden mahkeme ara emri . Fasıl 277 2 Reşit Olmayanlar ve Mahcurlar Vesayet Yasasının 7. maddesi kuralları gereğince bir mahcura"
     }
    ]
   }

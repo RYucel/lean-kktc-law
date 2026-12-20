@@ -96,39 +96,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "780931f57161",
-  "code": "cross_missing",
-  "doc": "yasa-11-1978",
-  "title": "Taşınmaz Mal (Devir ve İpotek) Yasası",
-  "type": "yasa",
-  "site": "ek",
-  "target": "yasa-fasil-277#body:7",
-  "article": "Küçükler ve Mahcurlar Vesayet Yasası, Madde 7",
-  "snippet": "alının taşınmaz malını elden çıkarmasını men eden mahkeme ara emri . Fasıl 277 2 Reşit Olmayanlar ve Mahcurlar Vesayet Yasasının 7. maddesi kuralları gereğince bir mahcura",
-  "theorem": "d_yasa_11_1978_cross_faults",
-  "shard": "yasa-001",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=766",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "37/2007",
-  "target_doc": "yasa-fasil-277",
-  "target_title": "Küçükler ve Mahcurlar Vesayet Yasası",
-  "target_sections": 24,
-  "cited_as": "Fasıl 277",
-  "target_position": "numara_boslugunda",
-  "cited_year": 1978,
-  "history_class": "sonradan_degisti",
-  "candidate_acts": [
-   "16/2021"
-  ],
-  "near_acts": [
-   "16/2021"
-  ],
-  "evidence": "komsu_madde_notu",
-  "verdicts": [],
-  "verdict": null
- },
- {
   "id": "7dc8036f0a08",
   "code": "internal_missing",
   "doc": "yasa-13-1976",
@@ -155,58 +122,6 @@
    }
   ],
   "verdict": "gercek_hata"
- },
- {
-  "id": "f7958410969b",
-  "code": "internal_missing",
-  "doc": "yasa-14-1970",
-  "title": "Kıbrısı İzinsiz Terkedenler Yasası",
-  "type": "yasa",
-  "site": "body:2",
-  "target": "body:3",
-  "article": "Madde 3",
-  "snippet": "ksadıyla Kıbrıs dışında bulunup da tahsilini tamamladıktan sonra veya bu Yasanın 3'üncü maddesinin (a),(b),(c) ve (d) fıkraları",
-  "theorem": "d_yasa_14_1970_internal_faults",
-  "shard": "yasa-002",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=411",
-  "text_method": "soffice",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ; veya 1963 olaylarından önce tahsil maksadıyla Kıbrıs dışında bulunup da tahsilini tamamladıktan sonra veya bu Yasanın 3'üncü maddesinin (a"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-17",
-    "note": "Resmî 14-1970.doc'ta madde numaraları ayrı satırda, noktasız ('Kapsamı;\\n3\\nBu Kuralın kapsamına'): m.3 var, ayırıcı bu biçimi tanımıyor."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Atıf metinde «bu Yasanın 3'üncü maddesinin (a),(b),(c) ve (d) fıkraları» şeklinde yer almaktadır; ancak sunulan alıntılarda belgede 3. maddenin var olup olmadığını kontrol etmeye yetecek resmi metin parçası bulunmamaktadır."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-15",
-    "note": "Alıntı yalnızca «bu Yasanın 3'üncü maddesinin (a),(b),(c) ve (d) fıkraları» atfını doğruluyor; 3. maddenin resmî metinde var olup olmadığını veya madde başının biçimini göstermiyor. Gerçek hata ile bölme hatası ayırt edilemiyor."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "09e799fe26f0",
@@ -316,12 +231,12 @@
   "verdict": "anlasmazlik"
  },
  {
-  "id": "79a4ade5cce4",
+  "id": "a6fb18281877",
   "code": "internal_missing",
   "doc": "yasa-16-1970",
   "title": "Nüfus Sayımı Bilgi Toplama Tahkikatı Ve İstatistik Araştırma Yapılmasını Öngören Yasa",
   "type": "yasa",
-  "site": "body:1",
+  "site": "body:2",
   "target": "body:6",
   "article": "Madde 6",
   "snippet": "eğince kurulan İstatistik Koordinasyon Komitesini ifade eder. \"Müdür\" Bu Yasanın 6'ncı maddesi gereğince tâyin edilen Müdürü if",
@@ -331,41 +246,8 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=592",
   "text_method": "soffice",
   "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: "
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-17",
-    "note": "Resmî 16-1970.doc'ta madde numaraları ayrı satırda, noktasız; m.6 (Müdür) var, ayırıcı bu biçimi tanımıyor."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Metinde «Bu Yasanın 6'ncı maddesi gereğince» ifadesiyle yapılan atıf görülmektedir; ancak 6. maddenin resmî metinde var olup olmadığını veya bölme hatasından mı kaynaklandığını doğrulamak için sunulan alıntılar yetersizdir."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Resmî alıntı «Bu Yasanın 6'ncı maddesi gereğince» atfını doğrulasa da, 6. maddenin varlığını veya yokluğunu gösteren madde başı/dizin alıntısı yok. Gerçek eksiklik ile aracın bölme hatası ayırt edilemiyor."
-   }
-  ],
-  "verdict": "bolme_hatasi"
+  "verdicts": [],
+  "verdict": null
  },
  {
   "id": "29b40e0af18b",
@@ -929,7 +811,7 @@
   "cited_as": "üst kademe yöneticileri",
   "target_position": "numara_boslugunda",
   "cited_year": 2026,
-  "history_class": "metinde_gomulu",
+  "history_class": "atif_tarihinde_yoktu",
   "candidate_acts": [],
   "verdicts": [
    {
@@ -1218,69 +1100,6 @@
    }
   ],
   "verdict": "bolme_hatasi"
- },
- {
-  "id": "9d186a709eb7",
-  "code": "cross_missing",
-  "doc": "yasa-fasil-96",
-  "title": "Yollar ve Binalar Düzenleme Yasası",
-  "type": "yasa",
-  "site": "body:24",
-  "target": "yasa-60-1994#body:10",
-  "article": "Eski Eserler Yasası, Madde 10",
-  "snippet": "Eski Eserler Yasası uyarınca verilen ruhsatlar 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin veya o Yasayı değiştiren veya",
-  "theorem": "d_yasa_fasil_96_cross_faults",
-  "shard": "yasa-015",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=944",
-  "text_method": "soffice",
-  "consolidated_through": "6/1992",
-  "target_doc": "yasa-60-1994",
-  "target_title": "Eski Eserler Yasası",
-  "target_sections": 54,
-  "cited_as": "eski eserler",
-  "target_position": "numara_boslugunda",
-  "cited_year": null,
-  "history_class": "metinde_gomulu",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "bolunmemis",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedef 60/1994 Eski Eserler Yasası resmî .doc metninde içindekilerde «Madde 10 Taşınmaz Eski Eserler ve Koruma Alanları İle İlgili Karar Alma, İzin Verme Yetkisi ve Yöntem», gövdede başlık satırından sonra noktasız «10» ve «(1) Mülkiyetine bakılmaksızın…» var. Noktasız madde numarası bölünmemiş. Eski girdide (c53962730c6b) 60/1994 m.10 bölünmüştü; 0ac2ff37 girdisinde gerileme olabilir."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "44c7181ce7da",
-  "code": "cross_missing",
-  "doc": "yasa-fasil-96",
-  "title": "Yollar ve Binalar Düzenleme Yasası",
-  "type": "yasa",
-  "site": "body:24",
-  "target": "yasa-60-1994#body:10",
-  "article": "Eski Eserler Yasası, Madde 10",
-  "snippet": "Eski Eserler Yasası uyarınca verilen ruhsatlar 24. Bu Yasanın hiçbir kuralı Eski Eserler Yasasının 10.maddesinin veya o Yasayı değiştiren veya",
-  "theorem": "d_yasa_fasil_96_cross_faults",
-  "shard": "yasa-015",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=944",
-  "text_method": "soffice",
-  "consolidated_through": "6/1992",
-  "target_doc": "yasa-60-1994",
-  "target_title": "Eski Eserler Yasası",
-  "target_sections": 54,
-  "cited_as": "eski eserler",
-  "target_position": "numara_boslugunda",
-  "cited_year": null,
-  "history_class": "metinde_gomulu",
-  "candidate_acts": [],
-  "verdicts": [],
-  "verdict": null
  },
  {
   "id": "b2b5d769b0f3",

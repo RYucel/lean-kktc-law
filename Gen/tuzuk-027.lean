@@ -968,7 +968,7 @@ def d_tuzuk_599_2026 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-50-1983", 4628)],
-    crossRefs := [("baslangic", "yasa-50-1983", Sec.s_yasa_50_1983, "body:86", 85)] }
+    crossRefs := [("baslangic", "yasa-50-1983", Sec.s_yasa_50_1983, "body:86", 86)] }
 
 theorem d_tuzuk_599_2026_internal_faults : internalFaults d_tuzuk_599_2026 = [] := by decide
 theorem d_tuzuk_599_2026_external_faults : externalFaults docIndex d_tuzuk_599_2026 = [] := by decide

@@ -353,7 +353,7 @@ theorem d_yasa_50_repealed_refs : repealedRefs d_yasa_50 = [] := by decide
 def d_yasa_50_1983 : Instr :=
   { id := "yasa-50-1983",
     sections := Sec.s_yasa_50_1983,
-    internalRefs := [("body:2", "body:46", 46), ("body:2", "body:8", 7), ("body:10", "body:46", 46), ("body:12", "body:12", 11), ("body:59", "body:69", 68), ("body:87", "body:86", 85), ("body:98", "body:28", 27), ("body:101", "body:12", 11)],
+    internalRefs := [("body:2", "body:46", 46), ("body:2", "body:8", 7), ("body:10", "body:46", 46), ("body:12", "body:12", 11), ("body:59", "body:69", 69), ("body:87", "body:86", 86), ("body:98", "body:28", 27), ("body:101", "body:12", 11)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("body:2", "yasa-7-1979", Sec.s_yasa_7_1979, "body:3", 2), ("body:25", "yasa-7-1979", Sec.s_yasa_7_1979, "body:10", 9), ("body:40", "yasa-fasil-305", Sec.s_yasa_fasil_305, "body:4", 3), ("body:40", "yasa-fasil-307", Sec.s_yasa_fasil_307, "body:3", 2), ("body:81", "yasa-7-1979", Sec.s_yasa_7_1979, "body:80", 83), ("body:90", "yasa-7-1979", Sec.s_yasa_7_1979, "body:113", 116), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:74", 73)] }

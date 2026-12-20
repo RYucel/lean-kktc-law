@@ -4,9 +4,9 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `84b6a88ac4baf34e…`, API derlemesi 2026-12-20T07:15:53Z
-- Generator: `f1bc36d699`, 61 shard
-- Belge: 4723 (anayasa 4, tuzuk 3554, yasa 1165), madde: 53900, iç atıf: 5284, dış atıf: 345, dayanak atfı: 814
+- Girdi: `lean-input.db.gz` sha256 `5459d2e5804be539…`, API derlemesi 2026-12-20T10:33:23Z
+- Generator: `ed1724f1c2`, 61 shard
+- Belge: 4723 (anayasa 4, tuzuk 3554, yasa 1165), madde: 53924, iç atıf: 5284, dış atıf: 345, dayanak atfı: 814
 - Maddelere bölünemeyen belge: 255; atlanan: metin_yok 277, mukerrer_belge 94
 
 ## Bulgular
@@ -16,10 +16,10 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 22 | 20 | %50 |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 19 | 19 | %53 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 3 | 3 | %100 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 11 | 11 | %27 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 31 | 31 | %16 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 30 | 29 | %17 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
 | `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 38 | 38 | %3–5 |
 
@@ -31,16 +31,14 @@ koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
 
 | Sınıf | Açıklama | Bulgu |
 |---|---|---:|
-| `atif_tarihinde_yoktu` | Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu | 2 |
+| `atif_tarihinde_yoktu` | Hedefin bilinen tüm değişiklikleri atıftan önce; madde atıf yazıldığında da yoktu | 3 |
 | `ayni_yil` | Değişiklik atıfla aynı yılda; sıra bilinemiyor | 1 |
 | `degisiklikle_kaldirildi` | Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı | 2 |
-| `metinde_gomulu` | Eksik madde önceki maddenin metninde duruyor; büyük olasılıkla madde bölme kaybı | 3 |
-| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 4 |
+| `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 3 |
 | `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 10 |
 
 Komşu madde notuna göre en olası bağ koparan değişiklikler:
 
-- 16/2021 (Küçükler ve Mahcurlar Vesayet Yasası): 1 atıf
 - 23/2002 (Emeklilik Yasası): 1 atıf
 
 ## En çok bulgu olan belgeler
@@ -48,11 +46,9 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 - `tuzuk-132-2008` Coğrafi İşaretler ve Geleneksel Özellikli Ürün Adlarının Korunması Tüzüğü: 5
 - `yasa-16-1976` Kıbrıs Türk Sosyal Sigortalar Yasası: 4
 - `tuzuk-ciraklik-mesleki-ve-teknik-egitimi-gelistirme-ve-yayginlasti` ÇIRAKLIK, MESLEKİ VE TEKNİK EĞİTİMİ GELİŞTİRME VE YAYGINLAŞTIRMA FONU TÜZÜĞÜ: 3
-- `yasa-11-1978` Taşınmaz Mal (Devir ve İpotek) Yasası: 2
 - `yasa-15-1962` Zorla Mal İktisabı Yasası: 2
 - `yasa-20-2022` 20/2022 SAYILI ORGANİZE SANAYİ BÖLGELERİ YASASI: 2
 - `yasa-fasil-224` Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası: 2
-- `yasa-fasil-96` Yollar ve Binalar Düzenleme Yasası: 2
 - `tuzuk-200-2022` Hayvansal Gıda İşletmelerinin Özel Hijyen Kuralları Tüzüğü: 2
 - `tuzuk-39-2002` Bankaların kredileri diğer alacaklarının nitelikleri ve karşılıklar tebliği: 2
 - `tuzuk-45-2023` Organize Sanayi Bölgeleri Kira Tüzüğü: 2
@@ -60,6 +56,8 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 - `tuzuk-723-2012` Oteller Tüzüğü: 2
 - `tuzuk-726-2016` Hizmet Alımlarında Mimari ve Mühendislik Projeler ile Bu Kapsamda Yapılacak Yarışmaların Esas ve Usulleri Tüzüğü: 2
 - `tuzuk-755-2023` Doğu Akdeniz Üniversitesi Öğrenci Disiplin Yönetmeliği: 2
+- `tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu` GÜVENLİK KUVVETLERİ KOMUTANLIĞI SAĞLIK YETENEĞİ TÜZÜĞÜ: 2
+- `yasa-1-1977` Kıbrıs Türk Süt Endüstrisi Kurumu Yasası: 1
 
 ## Lean dışı bulgular
 
