@@ -1,0 +1,21 @@
+{
+  "id": "kamu-gorevlileri-yasasi-7-1979",
+  "display_name": "Kamu Görevlileri Yasası (7/1979)",
+  "jurisdiction": "KKTC",
+  "authority": "Kuzey Kıbrıs Türk Cumhuriyeti Cumhuriyet Meclisi (yasa)",
+  "extent": "Kuzey Kıbrıs Türk Cumhuriyeti",
+  "citation": "7/1979 sayılı Kamu Görevlileri Yasası",
+  "title_native": "Kamu Görevlileri Yasası",
+  "source": {
+    "provider": "Merkezi Mevzuat Dairesi (mevzuat.gov.ct.tr), kktc-mevzuat-api üzerinden",
+    "source_id": "kg-7-1979-m106-109",
+    "url": "https://mevzuat.gov.ct.tr/Portals/48/7-1979%20Sayl%20Kamu%20Gorevlileri%20Yasas%20Birlestirilmis17_09_2026____1.pdf",
+    "retrieved_date": "2026-12-21",
+    "note": "Yalnız Altıncı Kısım m.106–109 yatırıldı. Birleştirilmiş metin resmî değil, okuma metnidir; Resmî Gazete'deki yasa ve değişiklik yasaları yatırılmadı."
+  },
+  "source_license": "belirsiz; bkz. SOURCE-LICENSE.md",
+  "corpus_modules": [],
+  "projections": [],
+  "encoding_version": "0.0.0",
+  "status": "draft"
+}

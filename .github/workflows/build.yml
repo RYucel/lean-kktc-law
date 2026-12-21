@@ -21,6 +21,7 @@ on:
       - "KKTCLaw/Sec.lean"
       - "KKTCLaw/Sec/**"
       - "l4/**"
+      - "commons/**"
       - ".github/workflows/l4.yml"
       - "deploy/**"
       - ".github/workflows/deploy-l4.yml"

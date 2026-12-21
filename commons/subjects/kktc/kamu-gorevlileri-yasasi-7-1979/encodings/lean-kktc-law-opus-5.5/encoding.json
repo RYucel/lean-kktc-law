@@ -1,0 +1,42 @@
+{
+  "id": "lean-kktc-law-opus-5.5",
+  "encoder": "lean-kktc-law: Claude Opus 5.5 oturumu (RYucel/lean-kktc-law), tek ajan; ayrıca aynı maddelerin Lean 4 kodlamasıyla (KKTCRules) karşılaştırıldı",
+  "display_name": "Kamu Görevlileri Yasası (7/1979) m.106, 108, 109: yıllık, emzirme ve hastalık izni; yasa katmanı, kamu görevlisinin seat katmanı ve durumları",
+  "status": "draft",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "maintainer": "RYucel",
+  "seat": "izinlerini soran kamu görevlisi (Kamu Görevlileri Yasası'nın uygulandığı kişi): ne kadar izin kazanır, ne kadar kullanmak zorundadır, ne kadarı sonraki yıla geçer, izinden çağrılabilir mi, emzirme ve hastalık izni ne kadardır.",
+  "edition_encoded": "7/1979 birleştirilmiş metin, mevzuat.gov.ct.tr, 17.09.2026 (../../registers/source-bundle/kg-7-1979-m106-109.txt)",
+  "target": "main",
+  "main_build": "1.6.114 (main, c0e7291, 2026-12-09), legalese/l4-ide tag l4-ide-build-114",
+  "modules": [
+    "kg-izin-law.l4",
+    "kg-izin-seat.l4"
+  ],
+  "cases": [
+    "kg-izin-law.l4",
+    "kg-izin-cases-seat.l4"
+  ],
+  "scope": {
+    "encoded": "m.106(1)-(4), (6), (7); m.108(1)-(2); m.109(2)-(3)",
+    "inert": "m.106(5), (8) (yükümlülük simülasyonunda kullanılır); m.109(6)",
+    "out_of_scope": "m.106(6) ilk cümle (yurt içi/dışı); m.107; m.108(3); m.109(1), (3) son iki paragraf, (4), (5); diğer kısımlar"
+  },
+  "checks": {
+    "tool": "./check.sh",
+    "check_sh_exit_status": 0,
+    "check_sh_output": [
+      "l4: 1.6.114 (main, c0e7291, 2026-12-09)",
+      "kg-izin-law.l4 0 errors, 21 satisfied",
+      "kg-izin-seat.l4 0 errors, 0 satisfied",
+      "kg-izin-cases-seat.l4 0 errors, 28 satisfied",
+      "TOPLAM 49"
+    ],
+    "double_coding": "tools/l2_compare.py: aynı maddelerin bağımsız Lean 4 kodlamasıyla (KKTCRules) 1037 girdide karşılaştırma; 4 ayrılık, hepsi fork F3 ve F4; açıklanmamış 0",
+    "lean_meaning": "KKTCRules/Meaning.lean: fıkraların beklenen yorumu Lean kodlaması için 29 ∀-teorem olarak kanıtlı (L4 kodlaması için değil)"
+  },
+  "not_reviewed": "Hiçbir hukukçu bu kodlamayı metinle karşılaştırmadı. Birleştirilmiş metin resmî değildir. Durumların beklenen değerleri kodlayan tarafından metinden yazıldı, bağımsız bir yazar tarafından değil.",
+  "expected_red": [],
+  "assertions": 49
+}

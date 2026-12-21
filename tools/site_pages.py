@@ -312,7 +312,7 @@ pre { overflow:auto; border:1px solid var(--line); border-radius:8px; padding:12
 </head>
 <body>__NAV__<main>
 <h1>Kurallar katmanı: maddelerin ne söylediği</h1>
-<p class="mut">Pilot: Kamu Görevlileri Yasası (7/1979) izinler ve Anayasa m.90 · iki bağımsız kodlama: <a href="__REPO__/tree/main/KKTCRules">Lean (KKTCRules)</a> ve <a href="__REPO__/blob/main/l4/kamu-gorevlileri-izin.l4">L4</a> · <a href="__REPO__/actions/workflows/l2-compare.yml">karşılaştırma testi</a></p>
+<p class="mut">Pilot: Kamu Görevlileri Yasası (7/1979) izinler ve Anayasa m.90 · iki bağımsız kodlama: <a href="__REPO__/tree/main/KKTCRules">Lean (KKTCRules)</a> ve <a href="__REPO__/tree/main/commons/subjects/kktc/kamu-gorevlileri-yasasi-7-1979/encodings/lean-kktc-law-opus-5.5">L4 (Commons düzeninde)</a> · <a href="__REPO__/actions/workflows/l2-compare.yml">karşılaştırma testi</a></p>
 <div class="note">Resmî değildir ve hukuki görüş değildir. Kurallar birleştirilmiş metnin (mevzuat.gov.ct.tr, 17.09.2026) fıkra fıkra kodlamasıdır; <b>hukukçu onayından geçmedi</b>. Yorum gerektiren yerlerde kural cevap vermez, gerekçesini söyler.</div>
 
 <div class="layers">

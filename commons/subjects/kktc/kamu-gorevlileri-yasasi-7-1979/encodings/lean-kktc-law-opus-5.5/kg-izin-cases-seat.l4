@@ -1,0 +1,84 @@
+IMPORT prelude
+IMPORT `kg-izin-seat`
+
+-- Seat katmanının durumları (kg-izin-seat.l4): izinlerini soran kamu görevlisi.
+-- Beklenen değerler Kamu Görevlileri Yasası m.106, 108, 109'un yatırılan metninden
+-- (../../registers/source-bundle/kg-7-1979-m106-109.txt) elle yazıldı; kodlamanın çıktısından kopyalanmadı.
+
+§ `Durum A: 30 aydır görevde olan, önceki yıllardan 70 gün biriktirmiş görevli`
+
+-- m.106(2) "iki yıldan daha fazla hizmeti bulunan ... her tamamlanmış hizmet aylarına karşı üç buçuk gün"
+#ASSERT `ayda kaç gün izin kazanırım` 30 EQUALS 3.5
+-- m.106(1) "yılda en az on beş gün izin kullanmak zorundadır": 42 gün kazanmış, 15 gün.
+#ASSERT `bu yıl en az kaç gün izin kullanmalıyım` 42 0 EQUALS 15
+-- m.106(3) bir yıldan en çok 28, toplam 84: 70 + min(20, 28) = 90, sınır 84.
+#ASSERT `sonraki yıla kaç gün izin geçer` 30 70 20 FALSE EQUALS 84
+-- m.106(4) beş iş günlük izin, araya iki gün hafta sonu: 7 gün düşülür.
+#ASSERT `iznimden kaç gün düşülür` 5 2 EQUALS 7
+-- Üç iş günü izin, araya iki gün tatil: üç günden "daha uzun" değil, 3 gün düşülür.
+#ASSERT `iznimden kaç gün düşülür` 3 2 EQUALS 3
+
+§ `Durum B: 12 aydır görevde olan görevli`
+
+-- m.106(2) "iki yıldan az hizmeti bulunan ... iki buçuk gün"
+#ASSERT `ayda kaç gün izin kazanırım` 12 EQUALS 2.5
+-- m.106(3) iki yıla kadar: bir yıldan en çok 16, toplam 32: 10 + min(20, 16) = 26.
+#ASSERT `sonraki yıla kaç gün izin geçer` 12 10 20 FALSE EQUALS 26
+-- Toplam 32'ye gelmişse biriktirilmez: 30 + 16 = 46, sınır 32.
+#ASSERT `sonraki yıla kaç gün izin geçer` 12 30 20 FALSE EQUALS 32
+
+§ `Durum C: tam 24 aydır görevde olan görevli (fork F1)`
+
+-- m.106(2) "iki yıldan az" ile "iki yıldan daha fazla" arasında tam iki yıl yazılmamış: cevap yok.
+#ASSERT REFUSED `ayda kaç gün izin kazanırım` 24
+-- m.106(3) ise aynı görevliyi "iki yıla kadar" grubuna koyuyor: 16/32 sınırı.
+#ASSERT `sonraki yıla kaç gün izin geçer` 24 10 20 FALSE EQUALS 26
+
+§ `Durum D: Ekim'de göreve başlayan görevli (fork F2)`
+
+-- Yıl sonuna kadar 3 tamamlanmış ay × 2,5 = 7,5 gün kazanır; m.106(1) 15 gün istiyor; yasa bunu düzenlemiyor.
+#ASSERT REFUSED `bu yıl en az kaç gün izin kullanmalıyım` 7.5 0
+-- Fork F3 (bu kodlamanın okuması): devreden izin de sayılır; 7,5 + 10 ≥ 15 ise 15 gün.
+#ASSERT `bu yıl en az kaç gün izin kullanmalıyım` 7.5 10 EQUALS 15
+
+§ `Durum E: bu yıl muvazzaf tekaüdiyeli kadroya atanan görevli (m.106(7), fork F5)`
+
+-- "(3)'üncü fıkradaki kurallara bakılmaksızın ... toplam 84 günü aşmamak koşuluyla": yıllık 16 sınırı yok, 10 + 40 = 50.
+#ASSERT `sonraki yıla kaç gün izin geçer` 12 10 40 TRUE EQUALS 50
+-- Toplam yine 84'ü aşamaz: 60 + 40 = 100, sınır 84.
+#ASSERT `sonraki yıla kaç gün izin geçer` 12 60 40 TRUE EQUALS 84
+-- Atanma yılı değilse (3) uygulanır: 10 + min(40, 16) = 26.
+#ASSERT `sonraki yıla kaç gün izin geçer` 12 10 40 FALSE EQUALS 26
+
+§ `Durum F: izindeyken göreve çağrılan görevli (m.106(6))`
+
+-- Tanıklık zorunlu ve kurum zararı karşılıyor: çağrılabilir.
+#ASSERT `izinden geri çağrılabilir miyim` `tanıklık zorunlu` TRUE
+-- Kurum zararı karşılamıyorsa: "giderilmek koşuluyla ... aksi takdirde çağrılamaz".
+#ASSERT NOT (`izinden geri çağrılabilir miyim` `tanıklık zorunlu` FALSE)
+-- Sayılanlar dışında bir neden: çağrılamaz.
+#ASSERT NOT (`izinden geri çağrılabilir miyim` `başka bir neden` TRUE)
+
+§ `Durum G: doğum yapmış anne görevli (m.108(2), fork F4)`
+
+-- Doğumdan 4,5 ay sonra: "6 aya kadar ... her iş gününde iki saat".
+#ASSERT `günde kaç saat emzirme iznim var` 4.5 EQUALS 2
+-- Doğumdan 7 ay sonra: süre dolmuş.
+#ASSERT `günde kaç saat emzirme iznim var` 7 EQUALS 0
+-- Tam 6. ay: bu kodlama "6 aya kadar"ı dahil okur (Lean kodlaması hariç okur; fork F4).
+#ASSERT `günde kaç saat emzirme iznim var` 6 EQUALS 2
+
+§ `Durum H: raporla hastalık izni isteyen görevli (m.109(2)-(3))`
+
+-- (a) "Üç yıla kadar (üç yıl dahil)": 36 ay, üç ay.
+#ASSERT `en çok kaç ay hastalık izni alabilirim` 36 FALSE FALSE EQUALS 3
+-- (b) "Üç yıldan altı yıla kadar (altı yıl dahil)": 37 ve 72 ay, altı ay.
+#ASSERT `en çok kaç ay hastalık izni alabilirim` 37 FALSE FALSE EQUALS 6
+#ASSERT `en çok kaç ay hastalık izni alabilirim` 72 FALSE FALSE EQUALS 6
+-- (c) "Altı yıldan fazla": 73 ay, on iki ay.
+#ASSERT `en çok kaç ay hastalık izni alabilirim` 73 FALSE FALSE EQUALS 12
+-- (ç) uzun süreli tedavi: yirmi dört ay, hizmet süresine bakılmaksızın.
+#ASSERT `en çok kaç ay hastalık izni alabilirim` 10 TRUE FALSE EQUALS 24
+-- (3) kurul raporuyla "bir katına kadar uzatılır": 12 ay, 24 ay olur.
+#ASSERT `en çok kaç ay hastalık izni alabilirim` 100 FALSE TRUE EQUALS 24
+#ASSERT `en çok kaç ay hastalık izni alabilirim` 10 TRUE TRUE EQUALS 48

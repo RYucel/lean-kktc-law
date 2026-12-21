@@ -5,9 +5,9 @@ name: L2 karşılaştırma
 on:
   push:
     branches: [main]
-    paths: ["KKTCRules/**", "l4/**", "tools/l2_compare.py", "tests/l2_known_diffs.json", ".github/workflows/l2-compare.yml", "lean-toolchain"]
+    paths: ["KKTCRules/**", "l4/**", "commons/**", "tools/l2_compare.py", "tests/l2_known_diffs.json", ".github/workflows/l2-compare.yml", "lean-toolchain"]
   pull_request:
-    paths: ["KKTCRules/**", "l4/**", "tools/l2_compare.py", "tests/l2_known_diffs.json", ".github/workflows/l2-compare.yml", "lean-toolchain"]
+    paths: ["KKTCRules/**", "l4/**", "commons/**", "tools/l2_compare.py", "tests/l2_known_diffs.json", ".github/workflows/l2-compare.yml", "lean-toolchain"]
   workflow_dispatch:
 
 permissions:

@@ -5,9 +5,9 @@ name: L4
 
 on:
   push:
-    paths: ["l4/**", ".github/workflows/l4.yml"]
+    paths: ["l4/**", "commons/**", ".github/workflows/l4.yml"]
   pull_request:
-    paths: ["l4/**", ".github/workflows/l4.yml"]
+    paths: ["l4/**", "commons/**", ".github/workflows/l4.yml"]
   workflow_dispatch:
 
 permissions:
@@ -52,6 +52,10 @@ jobs:
             l4 render "$f" --format html -o "out/$name.html" || true
           done
           cat out/*.coverage.txt | grep -v '^Info' | head -80
+          # legalese/commons düzenindeki kodlamalar (seat katmanı ve durumları dahil)
+          for c in commons/subjects/*/*/encodings/*/check.sh; do
+            echo "== $c"; bash "$c" || status=1
+          done
           exit $status
       - uses: actions/upload-artifact@v6
         with:
