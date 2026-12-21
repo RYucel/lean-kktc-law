@@ -7,19 +7,19 @@
    "yasa": 1165
   },
   "documents_without_sections": 255,
-  "sections": 53924,
+  "sections": 54024,
   "sections_by_status": {
    "mulga": 41,
-   "yururlukte": 53883
+   "yururlukte": 53983
   },
-  "internal_refs": 5284,
-  "external_refs": 345,
-  "parent_refs": 817,
-  "faults": 104,
+  "internal_refs": 5298,
+  "external_refs": 348,
+  "parent_refs": 819,
+  "faults": 102,
   "index_size": 5094,
-  "cross_refs": 5245,
-  "sections_recovered": 95,
-  "cross_unchecked": 458,
+  "cross_refs": 5261,
+  "sections_recovered": 94,
+  "cross_unchecked": 459,
   "unresolved_names": 398,
   "bare_refs_unresolved": 120,
   "parent_inferred": 13
@@ -28,7 +28,7 @@
   "cross_missing": 19,
   "cross_repealed": 3,
   "internal_beyond": 11,
-  "internal_missing": 30,
+  "internal_missing": 28,
   "internal_no_sections": 3,
   "parent_missing": 38
  },
@@ -47,8 +47,8 @@
  "extras": {
   "duplicate_instrument": 94,
   "amended_after": 184,
-  "ocr_text": 2732,
-  "parent_unchecked": 20,
+  "ocr_text": 2758,
+  "parent_unchecked": 17,
   "external_out_of_scope": 34
  }
 }

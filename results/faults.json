@@ -1808,50 +1808,6 @@
   "verdict": "gercek_hata"
  },
  {
-  "id": "5bd7c00f7748",
-  "code": "internal_missing",
-  "doc": "tuzuk-326-2006",
-  "title": "KKTC Yükseköğretim Kurumları Öğrenci Kayıt ve Kabul Koşulları Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:2",
-  "target": "body:4",
-  "article": "Madde 4",
-  "snippet": "rumundan çE~þitli nedenlerle ayrýlan veya uzaklaþtýrýlan öðrencileý', bu Tüzüðün 4'üncü maddesindeki koþullarý yerir~ýe getirdik",
-  "theorem": "d_tuzuk_326_2006_internal_faults",
-  "shard": "tuzuk-014",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4312",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: rýna tabi olurlar. (7) Yükseköðretim kurumundan çE~þitli nedenlerle ayrýlan veya uzaklaþtýrýlan öðrencileý', bu Tüzüðün 4'üncü maddesindeki "
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî PDF'in metin katmanı bozuk kodlanmış (ý/þ); 4. madde başı aranamadı."
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Resmî metin yoğun font kodlaması ve OCR bozulmaları («ö~irencilerýöðrenim», «yerir~ýe», «Tüzü~ür.ý») içerdiğinden, maddelerin yapısı ve atfın varlığı güvenilir şekilde değerlendirilememektedir."
-   }
-  ],
-  "verdict": "ocr_hatasi"
- },
- {
   "id": "e9a8a8148eb3",
   "code": "parent_missing",
   "doc": "tuzuk-326-2013",
@@ -2364,7 +2320,7 @@
   "shard": "tuzuk-021",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4329",
-  "text_method": "pypdf",
+  "text_method": "ocr",
   "consolidated_through": null,
   "verdicts": [
    {
@@ -2905,58 +2861,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "bba81fe9e7af",
-  "code": "internal_missing",
-  "doc": "tuzuk-619-2006",
-  "title": "Burs Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:2",
-  "target": "body:25",
-  "article": "Madde 25",
-  "snippet": "yarınca \"başarılı öğrencilere verilen bursu anlatır. \"Burs Encümeni\", bu Tüzüğün 25'inci maddesi ile oluşturulan Encümeni anlatır",
-  "theorem": "d_tuzuk_619_2006_internal_faults",
-  "shard": "tuzuk-028",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4348",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@161cf202c7",
-    "date": "2026-12-13",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: rı Bursu\", bu Tüzüğün 11 \"inci maddesi uyarınca \"başarılı öğrencilere verilen bursu anlatır. \"Burs Encümeni\", bu Tüzüğün 25'inci maddesi ile"
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-17",
-    "note": "Resmî PDF (st619-2006.pdf) metin katmanında 10, 12, 16, 18, 20, 22, 24, 25, 32–34 madde numaraları yok (numaralar görüntü parçası). Sayfa 16 Tesseract ile okununca '24,' ve '25.' madde başları görünüyor; m.25 'Burs Encümeni aşağıdaki şekilde oluşur' maddesi. Atıf çözülüyor; metin çıkarma (pypdf) OCR'sız yapılmış."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Sunulan alıntı yalnızca tanım metnini («...bu Tüzüğün 25'inci maddesi ile oluşturulan Encümeni anlatır...») içermekte olup belgenin genelinde 25. maddenin bulunup bulunmadığını doğrulamak için alıntılar yetersizdir."
-   },
-   {
-    "verdict": "gercek_hata",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Resmî alıntıda «23. Bursu başlatma...» sonrası doğrudan «26. Burs Encümeni...» geliyor; 24. madde başı da bulunamıyor. Buna karşın tanım «25'inci maddesi ile oluşturulan Encümeni» diyor. 25. madde atfı çözülemiyor."
-   }
-  ],
-  "verdict": "anlasmazlik"
  },
  {
   "id": "be568b38faf7",

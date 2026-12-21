@@ -841,15 +841,18 @@ theorem d_tuzuk_325_2014_cross_repealed : crossRepealed d_tuzuk_325_2014 = [] :=
 def d_tuzuk_326_2006 : Instr :=
   { id := "tuzuk-326-2006",
     sections := Sec.s_tuzuk_326_2006,
-    internalRefs := [("body:2", "body:4", 5)],
+    internalRefs := [("body:4", "body:4", 3)],
     externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
+    parentRefs := [("baslik", "yasa-65-2005", 4779)],
+    crossRefs := [("body:2", "yasa-65-2005", Sec.s_yasa_65_2005, "body:7", 6), ("body:4", "yasa-65-2005", Sec.s_yasa_65_2005, "body:14", 13)] }
 
-theorem d_tuzuk_326_2006_internal_faults : internalFaults d_tuzuk_326_2006 = [("body:2", "body:4")] := by decide
+theorem d_tuzuk_326_2006_internal_faults : internalFaults d_tuzuk_326_2006 = [] := by decide
 theorem d_tuzuk_326_2006_external_faults : externalFaults docIndex d_tuzuk_326_2006 = [] := by decide
+theorem d_tuzuk_326_2006_parent_faults : parentFaults docIndex d_tuzuk_326_2006 = [] := by decide
 theorem d_tuzuk_326_2006_numbering : orderFaults d_tuzuk_326_2006 = [] := by decide
 theorem d_tuzuk_326_2006_repealed_refs : repealedRefs d_tuzuk_326_2006 = [] := by decide
+theorem d_tuzuk_326_2006_cross_faults : crossFaults d_tuzuk_326_2006 = [] := by decide
+theorem d_tuzuk_326_2006_cross_repealed : crossRepealed d_tuzuk_326_2006 = [] := by decide
 
 /-- Tarım İlaçlarının Kullanımının Denetim Altına Alınması ve İzlenmesi Tüzüğü -/
 def d_tuzuk_326_2013 : Instr :=

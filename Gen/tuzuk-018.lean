@@ -730,12 +730,14 @@ def d_tuzuk_410_2006_ilga_761_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 44)] }
 
 theorem d_tuzuk_410_2006_ilga_761_2006_internal_faults : internalFaults d_tuzuk_410_2006_ilga_761_2006 = [] := by decide
 theorem d_tuzuk_410_2006_ilga_761_2006_external_faults : externalFaults docIndex d_tuzuk_410_2006_ilga_761_2006 = [] := by decide
 theorem d_tuzuk_410_2006_ilga_761_2006_numbering : orderFaults d_tuzuk_410_2006_ilga_761_2006 = [] := by decide
 theorem d_tuzuk_410_2006_ilga_761_2006_repealed_refs : repealedRefs d_tuzuk_410_2006_ilga_761_2006 = [] := by decide
+theorem d_tuzuk_410_2006_ilga_761_2006_cross_faults : crossFaults d_tuzuk_410_2006_ilga_761_2006 = [] := by decide
+theorem d_tuzuk_410_2006_ilga_761_2006_cross_repealed : crossRepealed d_tuzuk_410_2006_ilga_761_2006 = [] := by decide
 
 /-- 1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_410_2025 : Instr :=

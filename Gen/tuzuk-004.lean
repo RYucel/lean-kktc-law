@@ -1075,13 +1075,12 @@ def d_tuzuk_136_2014 : Instr :=
   { id := "tuzuk-136-2014",
     sections := Sec.s_tuzuk_136_2014,
     internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-67-1999", 4785)],
+    externalRefs := [("baslangic", "yasa-67-1999", 4785)],
+    parentRefs := [],
     crossRefs := [("baslangic", "yasa-67-1999", Sec.s_yasa_67_1999, "body:39", 38)] }
 
 theorem d_tuzuk_136_2014_internal_faults : internalFaults d_tuzuk_136_2014 = [] := by decide
 theorem d_tuzuk_136_2014_external_faults : externalFaults docIndex d_tuzuk_136_2014 = [] := by decide
-theorem d_tuzuk_136_2014_parent_faults : parentFaults docIndex d_tuzuk_136_2014 = [] := by decide
 theorem d_tuzuk_136_2014_numbering : orderFaults d_tuzuk_136_2014 = [] := by decide
 theorem d_tuzuk_136_2014_repealed_refs : repealedRefs d_tuzuk_136_2014 = [] := by decide
 theorem d_tuzuk_136_2014_cross_faults : crossFaults d_tuzuk_136_2014 = [] := by decide

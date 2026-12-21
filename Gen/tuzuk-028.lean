@@ -660,12 +660,12 @@ theorem d_tuzuk_618_2015_repealed_refs : repealedRefs d_tuzuk_618_2015 = [] := b
 def d_tuzuk_619_2006 : Instr :=
   { id := "tuzuk-619-2006",
     sections := Sec.s_tuzuk_619_2006,
-    internalRefs := [("body:2", "body:25", 24), ("body:7", "body:5", 4), ("body:13", "body:9", 8)],
+    internalRefs := [("body:2", "body:11", 10), ("body:2", "body:25", 24), ("body:6", "body:5", 4), ("body:6", "body:5", 4), ("body:7", "body:5", 4), ("body:12", "body:19", 18), ("body:13", "body:9", 8)],
     externalRefs := [("baslangic", "yasa-12-1990", 3875)],
     parentRefs := [("baslik", "yasa-12-1990", 3875)],
-    crossRefs := [("baslangic", "yasa-12-1990", Sec.s_yasa_12_1990, "body:12", 11)] }
+    crossRefs := [("baslangic", "yasa-12-1990", Sec.s_yasa_12_1990, "body:12", 11), ("baslangic", "yasa-12-1990", Sec.s_yasa_12_1990, "body:12", 11)] }
 
-theorem d_tuzuk_619_2006_internal_faults : internalFaults d_tuzuk_619_2006 = [("body:2", "body:25")] := by decide
+theorem d_tuzuk_619_2006_internal_faults : internalFaults d_tuzuk_619_2006 = [] := by decide
 theorem d_tuzuk_619_2006_external_faults : externalFaults docIndex d_tuzuk_619_2006 = [] := by decide
 theorem d_tuzuk_619_2006_parent_faults : parentFaults docIndex d_tuzuk_619_2006 = [] := by decide
 theorem d_tuzuk_619_2006_numbering : orderFaults d_tuzuk_619_2006 = [] := by decide

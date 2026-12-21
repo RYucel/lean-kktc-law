@@ -780,16 +780,18 @@ theorem d_tuzuk_488_2025_cross_repealed : crossRepealed d_tuzuk_488_2025 = [] :=
 def d_tuzuk_489_2006 : Instr :=
   { id := "tuzuk-489-2006",
     sections := Sec.s_tuzuk_489_2006,
-    internalRefs := [],
+    internalRefs := [("body:13", "body:5", 3), ("body:14", "body:5", 3), ("body:14", "body:5", 3), ("body:14", "body:5", 3), ("body:14", "body:5", 3)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-342", 5039)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-fasil-342", Sec.s_yasa_fasil_342, "body:17", 16)] }
 
 theorem d_tuzuk_489_2006_internal_faults : internalFaults d_tuzuk_489_2006 = [] := by decide
 theorem d_tuzuk_489_2006_external_faults : externalFaults docIndex d_tuzuk_489_2006 = [] := by decide
 theorem d_tuzuk_489_2006_parent_faults : parentFaults docIndex d_tuzuk_489_2006 = [] := by decide
 theorem d_tuzuk_489_2006_numbering : orderFaults d_tuzuk_489_2006 = [] := by decide
 theorem d_tuzuk_489_2006_repealed_refs : repealedRefs d_tuzuk_489_2006 = [] := by decide
+theorem d_tuzuk_489_2006_cross_faults : crossFaults d_tuzuk_489_2006 = [] := by decide
+theorem d_tuzuk_489_2006_cross_repealed : crossRepealed d_tuzuk_489_2006 = [] := by decide
 
 /-- Sakinlerin Kaydı (Değişiklik) Tüzüğü -/
 def d_tuzuk_489_2015 : Instr :=

@@ -679,12 +679,14 @@ def d_tuzuk_341_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:3", "yasa-7-1979", Sec.s_yasa_7_1979, "body:106", 108)] }
 
 theorem d_tuzuk_341_2006_internal_faults : internalFaults d_tuzuk_341_2006 = [] := by decide
 theorem d_tuzuk_341_2006_external_faults : externalFaults docIndex d_tuzuk_341_2006 = [] := by decide
 theorem d_tuzuk_341_2006_numbering : orderFaults d_tuzuk_341_2006 = [] := by decide
 theorem d_tuzuk_341_2006_repealed_refs : repealedRefs d_tuzuk_341_2006 = [] := by decide
+theorem d_tuzuk_341_2006_cross_faults : crossFaults d_tuzuk_341_2006 = [] := by decide
+theorem d_tuzuk_341_2006_cross_repealed : crossRepealed d_tuzuk_341_2006 = [] := by decide
 
 /-- 2008 Akdoğan Belediyesi, Vidanjör Ücreti (Değişiklik) Tüzüğü -/
 def d_tuzuk_341_2008 : Instr :=

@@ -4,9 +4,9 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `c138facc7c443129…`, API derlemesi 2026-12-21T06:47:01Z
-- Generator: `039d4f4969`, 61 shard
-- Belge: 4723 (anayasa 4, tuzuk 3554, yasa 1165), madde: 53924, iç atıf: 5284, dış atıf: 345, dayanak atfı: 817
+- Girdi: `lean-input.db.gz` sha256 `631ad094a7e6b168…`, API derlemesi 2026-12-21T10:35:20Z
+- Generator: `341fb601e3`, 61 shard
+- Belge: 4723 (anayasa 4, tuzuk 3554, yasa 1165), madde: 54024, iç atıf: 5298, dış atıf: 348, dayanak atfı: 819
 - Maddelere bölünemeyen belge: 255; atlanan: metin_yok 277, mukerrer_belge 94
 
 ## Bulgular
@@ -19,7 +19,7 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 | `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 19 | 19 | %53 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 3 | 3 | %100 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 11 | 11 | %27 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 30 | 30 | %17 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 28 | 28 | %18 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
 | `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 38 | 38 | %3–5 |
 
@@ -63,6 +63,6 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 
 - Aynı metnin iki kimlikle tutulması (`duplicate_instrument`): 94
 - Metninden sonra değişiklik tüzüğü çıkmış tüzük (`amended_after`): 184
-- Metni OCR ile okunmuş belge (`ocr_text`, bulguları düşük güvenli): 2732
+- Metni OCR ile okunmuş belge (`ocr_text`, bulguları düşük güvenli): 2758
 
 Tüm kayıtlar: `results/faults.json`. Düzeltme ve itiraz: README'deki “Düzeltmeler” bölümü.

@@ -151,7 +151,7 @@ theorem d_tuzuk_460_2026_cross_repealed : crossRepealed d_tuzuk_460_2026 = [] :=
 def d_tuzuk_461_2006 : Instr :=
   { id := "tuzuk-461-2006",
     sections := Sec.s_tuzuk_461_2006,
-    internalRefs := [("body:2", "body:4", 3), ("body:6", "body:3", 2)],
+    internalRefs := [("body:2", "body:4", 3), ("body:6", "body:6", 5), ("body:6", "body:6", 5), ("body:6", "body:3", 2)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-12-1983", 3874)],
     crossRefs := [] }
@@ -576,13 +576,15 @@ def d_tuzuk_469_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "", 5094)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_469_2006_internal_faults : internalFaults d_tuzuk_469_2006 = [] := by decide
 theorem d_tuzuk_469_2006_external_faults : externalFaults docIndex d_tuzuk_469_2006 = [] := by decide
 theorem d_tuzuk_469_2006_parent_faults : parentFaults docIndex d_tuzuk_469_2006 = [("baslik", "")] := by decide
 theorem d_tuzuk_469_2006_numbering : orderFaults d_tuzuk_469_2006 = [] := by decide
 theorem d_tuzuk_469_2006_repealed_refs : repealedRefs d_tuzuk_469_2006 = [] := by decide
+theorem d_tuzuk_469_2006_cross_faults : crossFaults d_tuzuk_469_2006 = [] := by decide
+theorem d_tuzuk_469_2006_cross_repealed : crossRepealed d_tuzuk_469_2006 = [] := by decide
 
 /-- Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü -/
 def d_tuzuk_469_2011 : Instr :=
@@ -746,13 +748,15 @@ def d_tuzuk_470_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-2-1980", 4067)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-2-1980", Sec.s_yasa_2_1980, "body:4", 3)] }
 
 theorem d_tuzuk_470_2006_internal_faults : internalFaults d_tuzuk_470_2006 = [] := by decide
 theorem d_tuzuk_470_2006_external_faults : externalFaults docIndex d_tuzuk_470_2006 = [] := by decide
 theorem d_tuzuk_470_2006_parent_faults : parentFaults docIndex d_tuzuk_470_2006 = [] := by decide
 theorem d_tuzuk_470_2006_numbering : orderFaults d_tuzuk_470_2006 = [] := by decide
 theorem d_tuzuk_470_2006_repealed_refs : repealedRefs d_tuzuk_470_2006 = [] := by decide
+theorem d_tuzuk_470_2006_cross_faults : crossFaults d_tuzuk_470_2006 = [] := by decide
+theorem d_tuzuk_470_2006_cross_repealed : crossRepealed d_tuzuk_470_2006 = [] := by decide
 
 /-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
 def d_tuzuk_470_2013 : Instr :=

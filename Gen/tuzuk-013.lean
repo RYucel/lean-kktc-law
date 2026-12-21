@@ -476,12 +476,14 @@ def d_tuzuk_295_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:159", 158)] }
 
 theorem d_tuzuk_295_2006_internal_faults : internalFaults d_tuzuk_295_2006 = [] := by decide
 theorem d_tuzuk_295_2006_external_faults : externalFaults docIndex d_tuzuk_295_2006 = [] := by decide
 theorem d_tuzuk_295_2006_numbering : orderFaults d_tuzuk_295_2006 = [] := by decide
 theorem d_tuzuk_295_2006_repealed_refs : repealedRefs d_tuzuk_295_2006 = [] := by decide
+theorem d_tuzuk_295_2006_cross_faults : crossFaults d_tuzuk_295_2006 = [] := by decide
+theorem d_tuzuk_295_2006_cross_repealed : crossRepealed d_tuzuk_295_2006 = [] := by decide
 
 /-- Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü -/
 def d_tuzuk_295_2009 : Instr :=
@@ -1125,13 +1127,16 @@ def d_tuzuk_304_2006 : Instr :=
     sections := Sec.s_tuzuk_304_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
+    parentRefs := [("baslik", "yasa-73-1991", 4822)],
+    crossRefs := [("baslangic", "yasa-73-1991", Sec.s_yasa_73_1991, "body:23", 22)] }
 
 theorem d_tuzuk_304_2006_internal_faults : internalFaults d_tuzuk_304_2006 = [] := by decide
 theorem d_tuzuk_304_2006_external_faults : externalFaults docIndex d_tuzuk_304_2006 = [] := by decide
+theorem d_tuzuk_304_2006_parent_faults : parentFaults docIndex d_tuzuk_304_2006 = [] := by decide
 theorem d_tuzuk_304_2006_numbering : orderFaults d_tuzuk_304_2006 = [] := by decide
 theorem d_tuzuk_304_2006_repealed_refs : repealedRefs d_tuzuk_304_2006 = [] := by decide
+theorem d_tuzuk_304_2006_cross_faults : crossFaults d_tuzuk_304_2006 = [] := by decide
+theorem d_tuzuk_304_2006_cross_repealed : crossRepealed d_tuzuk_304_2006 = [] := by decide
 
 /-- Geçici İthaller (Özel Taşıt Araçları) (Değişiklik) Tüzüğü -/
 def d_tuzuk_304_2023 : Instr :=

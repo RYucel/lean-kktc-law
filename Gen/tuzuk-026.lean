@@ -46,15 +46,17 @@ def d_tuzuk_557_2006 : Instr :=
   { id := "tuzuk-557-2006",
     sections := Sec.s_tuzuk_557_2006,
     internalRefs := [],
-    externalRefs := [],
+    externalRefs := [("baslangic", "yasa-57-1977", 4692)],
     parentRefs := [("baslik", "yasa-57-1977", 4692)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-57-1977", Sec.s_yasa_57_1977, "body:4", 3), ("baslangic", "yasa-57-1977", Sec.s_yasa_57_1977, "body:4", 3)] }
 
 theorem d_tuzuk_557_2006_internal_faults : internalFaults d_tuzuk_557_2006 = [] := by decide
 theorem d_tuzuk_557_2006_external_faults : externalFaults docIndex d_tuzuk_557_2006 = [] := by decide
 theorem d_tuzuk_557_2006_parent_faults : parentFaults docIndex d_tuzuk_557_2006 = [] := by decide
 theorem d_tuzuk_557_2006_numbering : orderFaults d_tuzuk_557_2006 = [] := by decide
 theorem d_tuzuk_557_2006_repealed_refs : repealedRefs d_tuzuk_557_2006 = [] := by decide
+theorem d_tuzuk_557_2006_cross_faults : crossFaults d_tuzuk_557_2006 = [] := by decide
+theorem d_tuzuk_557_2006_cross_repealed : crossRepealed d_tuzuk_557_2006 = [] := by decide
 
 /-- 1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_557_2020 : Instr :=

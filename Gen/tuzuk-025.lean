@@ -987,16 +987,18 @@ theorem d_tuzuk_551_2015_repealed_refs : repealedRefs d_tuzuk_551_2015 = [] := b
 def d_tuzuk_552_2006 : Instr :=
   { id := "tuzuk-552-2006",
     sections := Sec.s_tuzuk_552_2006,
-    internalRefs := [],
-    externalRefs := [],
+    internalRefs := [("body:3", "body:13", 12), ("body:3", "body:12", 11), ("body:3", "body:13", 12)],
+    externalRefs := [("baslangic", "yasa-46-1988", 4583)],
     parentRefs := [("baslik", "yasa-46-1988", 4583)],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-46-1988", Sec.s_yasa_46_1988, "body:5", 4), ("baslangic", "yasa-46-1988", Sec.s_yasa_46_1988, "body:5", 4)] }
 
 theorem d_tuzuk_552_2006_internal_faults : internalFaults d_tuzuk_552_2006 = [] := by decide
 theorem d_tuzuk_552_2006_external_faults : externalFaults docIndex d_tuzuk_552_2006 = [] := by decide
 theorem d_tuzuk_552_2006_parent_faults : parentFaults docIndex d_tuzuk_552_2006 = [] := by decide
 theorem d_tuzuk_552_2006_numbering : orderFaults d_tuzuk_552_2006 = [] := by decide
 theorem d_tuzuk_552_2006_repealed_refs : repealedRefs d_tuzuk_552_2006 = [] := by decide
+theorem d_tuzuk_552_2006_cross_faults : crossFaults d_tuzuk_552_2006 = [] := by decide
+theorem d_tuzuk_552_2006_cross_repealed : crossRepealed d_tuzuk_552_2006 = [] := by decide
 
 /-- Kapıdan Satışlar Tüzüğü -/
 def d_tuzuk_552_2011 : Instr :=

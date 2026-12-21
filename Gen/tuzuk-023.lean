@@ -65,11 +65,12 @@ def d_tuzuk_497_2006 : Instr :=
     sections := Sec.s_tuzuk_497_2006,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [],
+    parentRefs := [("baslik", "yasa-58-2006", 4703)],
     crossRefs := [] }
 
 theorem d_tuzuk_497_2006_internal_faults : internalFaults d_tuzuk_497_2006 = [] := by decide
 theorem d_tuzuk_497_2006_external_faults : externalFaults docIndex d_tuzuk_497_2006 = [] := by decide
+theorem d_tuzuk_497_2006_parent_faults : parentFaults docIndex d_tuzuk_497_2006 = [] := by decide
 theorem d_tuzuk_497_2006_numbering : orderFaults d_tuzuk_497_2006 = [] := by decide
 theorem d_tuzuk_497_2006_repealed_refs : repealedRefs d_tuzuk_497_2006 = [] := by decide
 

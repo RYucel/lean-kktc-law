@@ -12,7 +12,7 @@
    "id": "anayasa-kktc-anayasasi",
    "title": "KKTC ANAYASASI",
    "type": "anayasa",
-   "in": 436,
+   "in": 437,
    "out": 0,
    "broken_in": 0,
    "regs": 5
@@ -8060,7 +8060,7 @@
    "title": "2006 Taşınmaz Mal Komisyonu (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-67-2005"
   },
@@ -8422,6 +8422,15 @@
    "out": 0,
    "broken_in": 0,
    "parent": "yasa-fasil-105"
+  },
+  {
+   "id": "tuzuk-304-2006",
+   "title": "Vakıflar İdaresi ve Bağlı İşletmelerinin Satınalma, İhale ve İnşaat Hizmetleri Temin Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0,
+   "parent": "yasa-73-1991"
   },
   {
    "id": "tuzuk-304-2023",
@@ -8939,6 +8948,15 @@
    "out": 3,
    "broken_in": 0,
    "parent": "yasa-50-1989"
+  },
+  {
+   "id": "tuzuk-326-2006",
+   "title": "KKTC Yükseköğretim Kurumları Öğrenci Kayıt ve Kabul Koşulları Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 2,
+   "broken_in": 0,
+   "parent": "yasa-65-2005"
   },
   {
    "id": "tuzuk-326-2013",
@@ -9516,6 +9534,15 @@
    "parent": "yasa-22-1992"
   },
   {
+   "id": "tuzuk-341-2006",
+   "title": "2001 İzinlerin Kullanımı ve Uygulanacak Yöntem ile İlgili Usul ve Esaslar (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0,
+   "parent": "yasa-7-1979"
+  },
+  {
    "id": "tuzuk-341-2008",
    "title": "2008 Akdoğan Belediyesi, Vidanjör Ücreti (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -10028,6 +10055,15 @@
    "parent": "yasa-20-2018"
   },
   {
+   "id": "tuzuk-359-2006",
+   "title": "Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "parent": "yasa-12-1983"
+  },
+  {
    "id": "tuzuk-359-2008",
    "title": "2008 Tatlısu Belediyesi, İhale (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -10347,7 +10383,7 @@
    "title": "Kuzey Kıbrıs Türk Cumhuriyeti'nde İkamet Etmeyen Yolculara Tanınan İhracat İstisnası (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-47-1992"
   },
@@ -10446,7 +10482,7 @@
    "title": "Motorlu Araçlara Özel Tahsisli Plaka Verilmesi Esas ve Usulleri (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-21-1974"
   },
@@ -11535,6 +11571,15 @@
    "out": 1,
    "broken_in": 0,
    "parent": "yasa-63-2006"
+  },
+  {
+   "id": "tuzuk-410-2006-ilga-761-2006",
+   "title": "Telekomünikasyon Hizmetleri (Genel Telefon, Telgraf, Teleks ve Teleteks) Ücretleri ve Telefon/Teleks Tesis ve Nakil Ücretleri (Değişiklik) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0,
+   "parent": "yasa-fasil-302"
   },
   {
    "id": "tuzuk-410-2025",
@@ -13441,6 +13486,14 @@
    "parent": "yasa-1-2024"
   },
   {
+   "id": "tuzuk-469-2006",
+   "title": "Motorlu Araçlara Özel Seçilmiş Normal Kayıt Sıra Numaralı Plaka Verilmesi (Esas ve Usulleri) Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-469-2011",
    "title": "Petrol Ürünleri Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü",
    "type": "tuzuk",
@@ -13535,7 +13588,7 @@
    "title": "Sivil Savunma Teşkilat Başkanlığı Lojman Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-2-1980"
   },
@@ -14209,7 +14262,7 @@
    "title": "Gönendere Yeni Dere Göleti Sulama Bölgesi Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-fasil-342"
   },
@@ -14500,6 +14553,15 @@
    "out": 6,
    "broken_in": 0,
    "parent": "yasa-63-2007"
+  },
+  {
+   "id": "tuzuk-497-2006",
+   "title": "Lisanslı Harita Kadastro Mühendislik Büroları ve Şirketleri Tüzüğü",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 0,
+   "broken_in": 0,
+   "parent": "yasa-58-2006"
   },
   {
    "id": "tuzuk-497-2012",
@@ -16322,7 +16384,7 @@
    "title": "Basın Kartı Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 2,
    "broken_in": 0,
    "parent": "yasa-46-1988"
   },
@@ -16475,7 +16537,7 @@
    "title": "2006 Bakanlıklara Bağlı Daireler Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 2,
    "broken_in": 0,
    "parent": "yasa-57-1977"
   },
@@ -18193,7 +18255,7 @@
    "title": "Burs Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 1,
+   "out": 2,
    "broken_in": 0,
    "parent": "yasa-12-1990"
   },
@@ -29596,13 +29658,13 @@
    "in": 54,
    "out": 0,
    "broken_in": 0,
-   "regs": 87
+   "regs": 88
   },
   {
    "id": "yasa-12-1990",
    "title": "12/1990 SAYILI YÜKSEK ÖĞRENİM VE DIŞİLİŞKİLER DAİRESİ (KURULUŞ, GÖREV VE ÇALIŞMA ESASLARI) YASASI",
    "type": "yasa",
-   "in": 19,
+   "in": 20,
    "out": 1,
    "broken_in": 0,
    "regs": 19
@@ -30193,7 +30255,7 @@
    "id": "yasa-2-1980",
    "title": "Sivil Savunma Teşkilatı Personel Yasası",
    "type": "yasa",
-   "in": 5,
+   "in": 6,
    "out": 7,
    "broken_in": 0,
    "regs": 2
@@ -30285,7 +30347,7 @@
    "id": "yasa-21-1974",
    "title": "Motorlu Araçlar Ve Yol Trafiği Yasalarını Tadil Eden Ve Birleştiren Yasa",
    "type": "yasa",
-   "in": 184,
+   "in": 186,
    "out": 4,
    "broken_in": 3,
    "regs": 148
@@ -32152,7 +32214,7 @@
    "id": "yasa-46-1988",
    "title": "Enformasyon Dairesi (Kuruluş, Görev Ve Çalışma Esasları) Yasası",
    "type": "yasa",
-   "in": 0,
+   "in": 2,
    "out": 5,
    "broken_in": 0,
    "regs": 1
@@ -32203,7 +32265,7 @@
    "id": "yasa-47-1992",
    "title": "Katma Değer Vergisi Yasası",
    "type": "yasa",
-   "in": 84,
+   "in": 85,
    "out": 10,
    "broken_in": 0,
    "regs": 81
@@ -32667,7 +32729,7 @@
    "id": "yasa-57-1977",
    "title": "Bakanlıkların Kuruluş İlkeleri Yasası",
    "type": "yasa",
-   "in": 30,
+   "in": 32,
    "out": 8,
    "broken_in": 0,
    "regs": 33
@@ -32720,7 +32782,8 @@
    "type": "yasa",
    "in": 0,
    "out": 1,
-   "broken_in": 0
+   "broken_in": 0,
+   "regs": 1
   },
   {
    "id": "yasa-58-2011",
@@ -33095,10 +33158,10 @@
    "id": "yasa-65-2005",
    "title": "Yükseköğretim Yasası YÖDAK",
    "type": "yasa",
-   "in": 25,
+   "in": 27,
    "out": 1,
    "broken_in": 0,
-   "regs": 9
+   "regs": 10
   },
   {
    "id": "yasa-65-2007",
@@ -33165,10 +33228,10 @@
    "id": "yasa-7-1979",
    "title": "7/1979 SAYILI KAMU GÖREVLİLERİ YASASI",
    "type": "yasa",
-   "in": 411,
+   "in": 412,
    "out": 1,
    "broken_in": 1,
-   "regs": 37
+   "regs": 38
   },
   {
    "id": "yasa-7-1980",
@@ -33283,10 +33346,10 @@
    "id": "yasa-73-1991",
    "title": "Vakıflar Örgütü ve Din İşleri Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası",
    "type": "yasa",
-   "in": 7,
+   "in": 8,
    "out": 3,
    "broken_in": 0,
-   "regs": 3
+   "regs": 4
   },
   {
    "id": "yasa-73-2007",
@@ -33869,10 +33932,10 @@
    "id": "yasa-fasil-302",
    "title": "Telekomünikasyon Servisi Yasası",
    "type": "yasa",
-   "in": 29,
+   "in": 30,
    "out": 4,
    "broken_in": 0,
-   "regs": 28
+   "regs": 29
   },
   {
    "id": "yasa-fasil-303",
@@ -33962,7 +34025,7 @@
    "id": "yasa-fasil-342",
    "title": "Sulama Bölgeleri (Köyler) Yasası",
    "type": "yasa",
-   "in": 2,
+   "in": 3,
    "out": 4,
    "broken_in": 0,
    "regs": 3
@@ -37859,6 +37922,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-295-2006",
+   "target": "anayasa-kktc-anayasasi",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-295-2014",
    "target": "yasa-6-2012",
    "count": 2,
@@ -37987,6 +38056,12 @@
   {
    "source": "tuzuk-302-2023",
    "target": "yasa-21-1974",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-304-2006",
+   "target": "yasa-73-1991",
    "count": 1,
    "broken": 0
   },
@@ -38285,6 +38360,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-326-2006",
+   "target": "yasa-65-2005",
+   "count": 2,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-326-2013",
    "target": "yasa-64-1987",
    "count": 1,
@@ -38546,6 +38627,12 @@
    "source": "tuzuk-341-2000",
    "target": "yasa-22-1992",
    "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-341-2006",
+   "target": "yasa-7-1979",
+   "count": 1,
    "broken": 0
   },
   {
@@ -38933,6 +39020,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-374-2006",
+   "target": "yasa-47-1992",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-374-2017",
    "target": "yasa-21-1974",
    "count": 1,
@@ -38953,6 +39046,12 @@
   {
    "source": "tuzuk-375-2022",
    "target": "yasa-fasil-254",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-376-2006",
+   "target": "yasa-21-1974",
    "count": 1,
    "broken": 0
   },
@@ -39445,6 +39544,12 @@
   {
    "source": "tuzuk-41-2026",
    "target": "yasa-63-2006",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-410-2006-ilga-761-2006",
+   "target": "yasa-fasil-302",
    "count": 1,
    "broken": 0
   },
@@ -40295,6 +40400,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-469-2006",
+   "target": "yasa-21-1974",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-469-2018",
    "target": "yasa-33-1983",
    "count": 2,
@@ -40333,6 +40444,12 @@
   {
    "source": "tuzuk-47-2025",
    "target": "yasa-60-2000",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-470-2006",
+   "target": "yasa-2-1980",
    "count": 1,
    "broken": 0
   },
@@ -40675,6 +40792,12 @@
   {
    "source": "tuzuk-488-2025",
    "target": "yasa-21-1974",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-489-2006",
+   "target": "yasa-fasil-342",
    "count": 1,
    "broken": 0
   },
@@ -41717,6 +41840,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-552-2006",
+   "target": "yasa-46-1988",
+   "count": 2,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-552-2011",
    "target": "yasa-40-2003",
    "count": 2,
@@ -41780,6 +41909,12 @@
    "source": "tuzuk-556-2020",
    "target": "yasa-34-1993",
    "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-557-2006",
+   "target": "yasa-57-1977",
+   "count": 2,
    "broken": 0
   },
   {
@@ -42637,7 +42772,7 @@
   {
    "source": "tuzuk-619-2006",
    "target": "yasa-12-1990",
-   "count": 1,
+   "count": 2,
    "broken": 0
   },
   {
@@ -59051,6 +59186,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-304-2006",
+   "target": "yasa-73-1991",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-304-2023",
    "target": "yasa-37-1983",
    "count": 1,
@@ -59417,6 +59559,13 @@
   {
    "source": "tuzuk-325-2014",
    "target": "yasa-50-1989",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-326-2006",
+   "target": "yasa-65-2005",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -59863,6 +60012,13 @@
    "kind": "dayanak"
   },
   {
+   "source": "tuzuk-341-2006",
+   "target": "yasa-7-1979",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
    "source": "tuzuk-341-2008",
    "target": "yasa-51-1995",
    "count": 1,
@@ -60250,6 +60406,13 @@
   {
    "source": "tuzuk-358-2024",
    "target": "yasa-20-2018",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-359-2006",
+   "target": "yasa-12-1983",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -61405,6 +61568,13 @@
   {
    "source": "tuzuk-41-2026",
    "target": "yasa-63-2006",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-410-2006-ilga-761-2006",
+   "target": "yasa-fasil-302",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"
@@ -63680,6 +63850,13 @@
   {
    "source": "tuzuk-496-2025",
    "target": "yasa-63-2007",
+   "count": 1,
+   "broken": 0,
+   "kind": "dayanak"
+  },
+  {
+   "source": "tuzuk-497-2006",
+   "target": "yasa-58-2006",
    "count": 1,
    "broken": 0,
    "kind": "dayanak"

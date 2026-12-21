@@ -1018,12 +1018,14 @@ def d_tuzuk_374_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:6", "yasa-47-1992", Sec.s_yasa_47_1992, "body:32", 31)] }
 
 theorem d_tuzuk_374_2006_internal_faults : internalFaults d_tuzuk_374_2006 = [] := by decide
 theorem d_tuzuk_374_2006_external_faults : externalFaults docIndex d_tuzuk_374_2006 = [] := by decide
 theorem d_tuzuk_374_2006_numbering : orderFaults d_tuzuk_374_2006 = [] := by decide
 theorem d_tuzuk_374_2006_repealed_refs : repealedRefs d_tuzuk_374_2006 = [] := by decide
+theorem d_tuzuk_374_2006_cross_faults : crossFaults d_tuzuk_374_2006 = [] := by decide
+theorem d_tuzuk_374_2006_cross_repealed : crossRepealed d_tuzuk_374_2006 = [] := by decide
 
 /-- Serdarlı Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü -/
 def d_tuzuk_374_2011 : Instr :=
@@ -1181,12 +1183,14 @@ def d_tuzuk_376_2006 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_376_2006_internal_faults : internalFaults d_tuzuk_376_2006 = [] := by decide
 theorem d_tuzuk_376_2006_external_faults : externalFaults docIndex d_tuzuk_376_2006 = [] := by decide
 theorem d_tuzuk_376_2006_numbering : orderFaults d_tuzuk_376_2006 = [] := by decide
 theorem d_tuzuk_376_2006_repealed_refs : repealedRefs d_tuzuk_376_2006 = [] := by decide
+theorem d_tuzuk_376_2006_cross_faults : crossFaults d_tuzuk_376_2006 = [] := by decide
+theorem d_tuzuk_376_2006_cross_repealed : crossRepealed d_tuzuk_376_2006 = [] := by decide
 
 /-- Serdarlı Belediyesi Temizlik ve Şehir Aydınlatma Resmi (Değişiklik) Tüzüğü -/
 def d_tuzuk_376_2011 : Instr :=
