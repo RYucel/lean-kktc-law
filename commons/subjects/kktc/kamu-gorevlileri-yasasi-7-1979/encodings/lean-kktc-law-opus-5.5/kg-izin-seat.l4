@@ -1,0 +1,65 @@
+IMPORT prelude
+IMPORT `kg-izin-law`
+
+-- Seat katmanı: izinlerini soran kamu görevlisi (Kamu Görevlileri Yasası 7/1979, m.106, 108, 109).
+-- Görevlinin sorularını sorar, girdileri görevlinin bildiği düz olgulardır, kg-izin-law.l4'teki
+-- kuralları çağırır; hiçbir kuralı yeniden yazmaz. Hedef derleyici: main (l4-ide-build-114).
+
+§ `Yıllık izin (m.106)`
+
+@export Bir tamamlanmış hizmet ayıma karşı kaç gün yıllık izin kazanırım? m.106(2)'den cevaplar; tam 24 ay hizmette yasa cevap vermez (gerekçesiyle reddeder).
+GIVEN `tam hizmet ayım` IS A NUMBER @desc Bugüne kadar tamamladığınız toplam hizmet süresi, ay olarak (ör. 30)
+GIVETH A NUMBER
+DECIDE `ayda kaç gün izin kazanırım` IS
+  `aylık izin kazancı` `tam hizmet ayım`
+
+@export Bu takvim yılında en az kaç gün yıllık izin kullanmak zorundayım? m.106(1)'den cevaplar; bu yıl kazandığınız ve devreden izin 15 günden azsa yasa bunu düzenlemiyor (gerekçesiyle reddeder).
+GIVEN `bu yıl kazandığım izin` IS A NUMBER @desc Bu takvim yılında m.106(2)'ye göre kazandığınız yıllık izin günü (önceki yıllardan devreden hariç)
+      `devreden iznim`         IS A NUMBER @desc Önceki yıllardan biriktirip bu yıla getirdiğiniz izin günü
+GIVETH A NUMBER
+DECIDE `bu yıl en az kaç gün izin kullanmalıyım` IS
+  `yıl içinde en az kullanılacak izin` `bu yıl kazandığım izin` `devreden iznim`
+
+@export Yıl sonunda toplam kaç gün yıllık iznim birikmiş olarak sonraki yıla geçer? m.106(3) ile, muvazzaf tekaüdiyeli kadroya bu yıl atandıysanız m.106(7) ile cevaplar.
+GIVEN `tam hizmet ayım`                   IS A NUMBER  @desc Bugüne kadar tamamladığınız toplam hizmet süresi, ay olarak
+      `önceden birikmiş iznim`            IS A NUMBER  @desc Önceki yıllardan (ya da atanmadan önceki hizmetinizden) biriktirdiğiniz ve kullanmadığınız izin günü
+      `bu yıldan artan iznim`             IS A NUMBER  @desc Bu yıl kazanıp kullanmadığınız izin günü
+      `bu yıl muvazzaf kadroya atandım`   IS A BOOLEAN @desc Bu takvim yılında Kamu Hizmeti Komisyonu sizi muvazzaf tekaüdiyeli bir kadroya atadı mı (m.106(7))
+GIVETH A NUMBER
+DECIDE `sonraki yıla kaç gün izin geçer` IS
+  `atanan için biriktirilebilen izin` `tam hizmet ayım` `önceden birikmiş iznim` `bu yıldan artan iznim` `bu yıl muvazzaf kadroya atandım`
+
+@export Aldığım izin için yıllık iznimden kaç gün düşülür? m.106(4)'ten cevaplar: üç iş gününden uzun izinde araya giren hafta sonu ve resmi tatiller de sayılır.
+GIVEN `izindeki iş günüm`         IS A NUMBER @desc İzniniz süresince çalışmanız gereken iş günü sayısı
+      `araya giren tatil günüm`   IS A NUMBER @desc İzin süresinin arasına giren hafta sonu ve resmi tatil günü sayısı
+GIVETH A NUMBER
+DECIDE `iznimden kaç gün düşülür` IS
+  `izinden düşülecek gün` `izindeki iş günüm` `araya giren tatil günüm`
+
+-- Bu grup yalnız izindeyken göreve çağrılan görevli için anlamlıdır.
+@export Yıllık iznimdeyken göreve geri çağrılabilir miyim? m.106(6)'dan cevaplar: yalnız sayılan nedenlerle ve kurum uğrayacağınız maddi zararı karşılarsa.
+GIVEN `çağrılma nedenim`               IS A `geri çağırma nedeni` @desc Geri çağrılma nedeni: "görevi kendisinin yapması zorunlu", "tanıklık zorunlu", "kurumunu temsil zorunlu" ya da "başka bir neden"
+      `zararımı kurum karşılıyor`      IS A BOOLEAN @desc Geri çağrılmanız yüzünden uğrayacağınız maddi zararı kurumunuz karşılıyor mu
+GIVETH A BOOLEAN
+DECIDE `izinden geri çağrılabilir miyim` IF
+  `izinden geri çağrılabilir` `çağrılma nedenim` `zararımı kurum karşılıyor`
+
+§ `Doğum ve emzirme izni (m.108)`
+
+-- Bu grup yalnız doğum yapmış anne kamu görevlisi için anlamlıdır.
+@export Doğumdan sonra her iş günü kaç saat emzirme iznim var? m.108(2)'den cevaplar: doğumdan sonra 6 aya kadar günde iki saat.
+GIVEN `doğumdan bu yana geçen ayım` IS A NUMBER @desc Doğumdan bu yana geçen süre, ay olarak (ör. 4,5)
+GIVETH A NUMBER
+DECIDE `günde kaç saat emzirme iznim var` IS
+  `günlük emzirme izni saati` `doğumdan bu yana geçen ayım`
+
+§ `Hastalık izni (m.109)`
+
+-- Bu grup yalnız hastalanmış ve rapor almış görevli için anlamlıdır.
+@export Raporla en çok kaç ay hastalık izni alabilirim? m.109(2) ve (3)'ten cevaplar.
+GIVEN `tam hizmet ayım`                  IS A NUMBER  @desc Bugüne kadar tamamladığınız toplam hizmet süresi, ay olarak
+      `uzun tedavi gerektiren hastalığım` IS A BOOLEAN @desc Kanser, verem ya da akıl hastalığı gibi uzun süreli tedavi gerektiren bir hastalığınız mı var (m.109(2)(ç))
+      `sağlık kurulu uzatma raporum`     IS A BOOLEAN @desc İzin süresinin sonunda hastalığınızın sürdüğü resmi sağlık kurulu raporuyla saptandı mı (m.109(3))
+GIVETH A NUMBER
+DECIDE `en çok kaç ay hastalık izni alabilirim` IS
+  `en uzun hastalık izni ayı` `tam hizmet ayım` `uzun tedavi gerektiren hastalığım` `sağlık kurulu uzatma raporum`

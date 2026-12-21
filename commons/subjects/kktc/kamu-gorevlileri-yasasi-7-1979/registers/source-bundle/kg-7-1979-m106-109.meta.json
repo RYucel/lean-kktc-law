@@ -1,0 +1,12 @@
+{
+  "source_id": "kg-7-1979-m106-109",
+  "title": "7/1979 Sayılı Kamu Görevlileri Yasası (birleştirilmiş), madde 106–109",
+  "provider": "Merkezi Mevzuat Dairesi, mevzuat.gov.ct.tr",
+  "url": "https://mevzuat.gov.ct.tr/Portals/48/7-1979%20Sayl%20Kamu%20Gorevlileri%20Yasas%20Birlestirilmis17_09_2026____1.pdf",
+  "edition": "birleştirilmiş metin, 17.09.2026 (dosya adındaki tarih)",
+  "retrieved_via": "RYucel/kktc-mevzuat-api lean-input release (lean-input.db.gz sha256 5459d2e5804be539baa5c816da440c7c2060d71c9bccbe4db8390b858d5a886d), belge yasa-7-1979, metin yöntemi pdftotext-bbox-margin, belge checksum 421b090341e4d8f41749b91aea3f737cc487c6db",
+  "retrieved_date": "2026-12-21",
+  "extraction": "madde 106–109 metinleri lean-kktc-law tools/extract.py bölmesiyle; kenar başlığı madde başında kaldı, metin değiştirilmedi",
+  "language": "tr (Türkçe tek resmî metin)",
+  "sha256": "723e8938801f7483df86a8ac2d82749ce8a1dc0d6393c3b0b4a5b47a0f5419a6"
+}
