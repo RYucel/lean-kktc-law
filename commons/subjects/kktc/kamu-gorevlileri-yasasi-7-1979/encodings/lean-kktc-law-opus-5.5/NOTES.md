@@ -2,8 +2,8 @@
 
 Bu kodlama, kamu görevlisinin yıllık izin, emzirme izni ve hastalık izni haklarını ve yıllık izin kullanma yükümlülüğünü
 Kamu Görevlileri Yasası'nın Altıncı Kısmındaki m.106, 108 ve 109'dan çalıştırılabilir kurallar olarak yazar.
-Kodlama `legalese/commons` düzenine göre hazırlandı, ama şimdilik yalnız `RYucel/lean-kktc-law` deposunda duruyor
-(kaynak metnin koşulları belirsiz; bkz. `SOURCE-LICENSE.md`).
+Kodlama `legalese/commons` düzenine göre hazırlandı, ama yalnız `RYucel/lean-kktc-law` deposunda duruyor;
+Commons'a gönderilmeyecek (21.12.2026). Düzen, biçim ve araç uyumu için kullanılıyor.
 
 Kaynak: `../../registers/source-bundle/kg-7-1979-m106-109.txt`, mevzuat.gov.ct.tr'deki 17.09.2026 tarihli birleştirilmiş
 metinden `kktc-mevzuat-api` üzerinden alındı (ayrıntı `.meta.json`'da). Türkçe tek resmî metindir; çeviri kullanılmadı.
@@ -98,5 +98,4 @@ Alınan: yalnız atanma yılı (Durum E); sonraki yıllarda (3). Öteki okuma: a
 - Bir KKTC hukukçusunun bu kodlamayı Türkçe metinle fıkra fıkra karşılaştırması (Commons HG1) ve F1–F5'i karara bağlaması.
 - Birleştirilmiş metnin Resmî Gazete'deki yasa ve değişiklik yasalarıyla karşılaştırılması.
 - "Tamamlanmış hizmet ayı"nın nasıl sayıldığının (hangi hizmetler, kısmi aylar) kodlanması.
-- Kaynak metnin kullanım koşullarının netleşmesi; Commons'a pull request ancak ondan sonra. KKTC'nin Commons'taki
-  yetki alanı kodu (`kktc` klasörü, `"jurisdiction": "KKTC"`) da Commons bakımcılarıyla konuşulmalı: ISO 3166'da bir kodu yok.
+- Kaynak metnin kullanım koşullarının netleşmesi (bkz. `SOURCE-LICENSE.md`).

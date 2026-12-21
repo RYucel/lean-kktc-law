@@ -12,7 +12,7 @@ sıralı mı, mülga maddeye atıf var mı. Bu klasör bir üst katmanı deniyor
 [`commons/subjects/kktc/kamu-gorevlileri-yasasi-7-1979/`](../commons/subjects/kktc/kamu-gorevlileri-yasasi-7-1979/)
 altında (`kg-izin-law.l4`), yanında kamu görevlisinin sorularını soran seat katmanı (`kg-izin-seat.l4`), metinden
 elle yazılmış durumlar (`kg-izin-cases-seat.l4`), `NOTES.md` (kapsam tablosu, fork register F1–F5) ve
-`encoding.json`. Commons'a gönderilmedi: kaynak metnin koşulları belirsiz.
+`encoding.json`. Commons'a gönderilmeyecek; düzen yalnız biçim olarak kullanılıyor.
 
 Kodlanan maddeler: m.106 (yıllık izin), m.108 (doğum ve emzirme
 izni), m.109 (hastalık izni). Kaynak, mevzuat.gov.ct.tr'deki 17.09.2026 tarihli birleştirilmiş metin.
