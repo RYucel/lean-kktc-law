@@ -724,6 +724,11 @@
       "12",
       "9"
      ]
+    },
+    {
+     "id": "tuzuk-216-2020",
+     "date": "2020-03-25",
+     "articles": []
     }
    ]
   },
@@ -2322,6 +2327,14 @@
      ]
     },
     {
+     "id": "tuzuk-244-2020",
+     "date": "2020-04-03",
+     "articles": [
+      "7",
+      "12"
+     ]
+    },
+    {
      "id": "tuzuk-521-2020",
      "date": "2020-08-11",
      "articles": [
@@ -2434,6 +2447,13 @@
    "doc": "tuzuk-329-2016",
    "title": "Numara Taşınabilirliği Tüzüğü",
    "amendments": [
+    {
+     "id": "tuzuk-241-2020",
+     "date": "2020-04-02",
+     "articles": [
+      "12"
+     ]
+    },
     {
      "id": "tuzuk-807-2024",
      "date": "2024-09-21",
@@ -3888,6 +3908,11 @@
      "articles": [
       "8"
      ]
+    },
+    {
+     "id": "tuzuk-213-2020",
+     "date": "2020-03-25",
+     "articles": []
     }
    ]
   },
@@ -4161,6 +4186,11 @@
      ]
     },
     {
+     "id": "tuzuk-198-2020",
+     "date": "2020-03-13",
+     "articles": []
+    },
+    {
      "id": "tuzuk-350-2020",
      "date": "2020-06-09",
      "articles": []
@@ -4260,11 +4290,6 @@
     {
      "id": "tuzuk-30-2026",
      "date": "2026-01-15",
-     "articles": []
-    },
-    {
-     "id": "tuzuk-64-2026",
-     "date": "2026-01-28",
      "articles": []
     }
    ]
@@ -4864,6 +4889,19 @@
      "articles": []
     },
     {
+     "id": "tuzuk-217-2020",
+     "date": "2020-03-25",
+     "articles": [
+      "8",
+      "9",
+      "14",
+      "16",
+      "20",
+      "26",
+      "10"
+     ]
+    },
+    {
      "id": "tuzuk-261-2020",
      "date": "2020-04-12",
      "articles": []
@@ -4911,11 +4949,6 @@
     {
      "id": "tuzuk-745-2020",
      "date": "2020-10-06",
-     "articles": []
-    },
-    {
-     "id": "tuzuk-93-2021",
-     "date": "2021-02-19",
      "articles": []
     }
    ]
@@ -5789,16 +5822,16 @@
      "articles": []
     },
     {
-     "id": "tuzuk-272-2020",
-     "date": "2020-04-30",
-     "articles": []
-    },
-    {
-     "id": "tuzuk-622-2020",
-     "date": "2020-09-04",
+     "id": "tuzuk-201-2020",
+     "date": "2020-03-20",
      "articles": [
       "3"
      ]
+    },
+    {
+     "id": "tuzuk-272-2020",
+     "date": "2020-04-30",
+     "articles": []
     }
    ]
   },
@@ -8088,7 +8121,7 @@
   },
   {
    "doc": "tuzuk-177-2018",
-   "title": "Bilgi ve Belgeye Erişim (Ücretler) (Değişiklik) Yasası"
+   "title": "Bilgi veya Belgeye Erişim (Ücretler) (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-177-2021",
@@ -8436,7 +8469,7 @@
   },
   {
    "doc": "tuzuk-198-2020",
-   "title": "Yabancılar ve Muhaceret Yasası"
+   "title": "İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-199-2004",
@@ -8492,7 +8525,7 @@
   },
   {
    "doc": "tuzuk-201-2020",
-   "title": "Katma Değer Vergisi Yasası"
+   "title": "Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-202-2008",
@@ -8668,7 +8701,7 @@
   },
   {
    "doc": "tuzuk-213-2020",
-   "title": "İhtiyat Sandığı Yasası"
+   "title": "İhtiyat Sandığı Sürekli Personel Avans (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-214-1979",
@@ -8692,7 +8725,7 @@
   },
   {
    "doc": "tuzuk-216-2020",
-   "title": "İhtiyat Sandığı Yasası"
+   "title": "İhtiyat Sandığı Avans (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-217-2008",
@@ -8708,7 +8741,7 @@
   },
   {
    "doc": "tuzuk-217-2020",
-   "title": "İhtiyat Sandığı Yasası"
+   "title": "Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-218-2014",
@@ -8800,7 +8833,7 @@
   },
   {
    "doc": "tuzuk-226-2020",
-   "title": "1974 Motorlu Araçlar ve Yol Trafik Yasası"
+   "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-227-2008",
@@ -8808,7 +8841,7 @@
   },
   {
    "doc": "tuzuk-227-2020",
-   "title": "1974 Motorlu Araçlar ve Yol Trafik Yasası"
+   "title": "1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-228-2008",
@@ -9004,7 +9037,7 @@
   },
   {
    "doc": "tuzuk-241-2020",
-   "title": "Elektronik Haberleşme Yasası"
+   "title": "Numara Taşınabilirliği (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-242-1994",
@@ -9040,7 +9073,7 @@
   },
   {
    "doc": "tuzuk-244-2020",
-   "title": "Dış Ticaret (Düzenleme ve Denetim) Yasası"
+   "title": "İthalatı ve İhracatı (Düzenleme ve Denetim) (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-245-2009",
@@ -13164,7 +13197,7 @@
   },
   {
    "doc": "tuzuk-62-2016",
-   "title": "Tarımsal İlaçlar Yasası"
+   "title": "Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü"
   },
   {
    "doc": "tuzuk-62-2017",

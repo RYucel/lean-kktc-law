@@ -734,7 +734,7 @@ theorem d_tuzuk_619_2025_repealed_refs : repealedRefs d_tuzuk_619_2025 = [] := b
 theorem d_tuzuk_619_2025_cross_faults : crossFaults d_tuzuk_619_2025 = [] := by decide
 theorem d_tuzuk_619_2025_cross_repealed : crossRepealed d_tuzuk_619_2025 = [] := by decide
 
-/-- Tarımsal İlaçlar Yasası -/
+/-- Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü -/
 def d_tuzuk_62_2016 : Instr :=
   { id := "tuzuk-62-2016",
     sections := Sec.s_tuzuk_62_2016,

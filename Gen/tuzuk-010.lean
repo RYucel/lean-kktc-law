@@ -117,7 +117,7 @@ theorem d_tuzuk_226_2014_external_faults : externalFaults docIndex d_tuzuk_226_2
 theorem d_tuzuk_226_2014_numbering : orderFaults d_tuzuk_226_2014 = [] := by decide
 theorem d_tuzuk_226_2014_repealed_refs : repealedRefs d_tuzuk_226_2014 = [] := by decide
 
-/-- 1974 Motorlu Araçlar ve Yol Trafik Yasası -/
+/-- 1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_226_2020 : Instr :=
   { id := "tuzuk-226-2020",
     sections := Sec.s_tuzuk_226_2020,
@@ -163,7 +163,7 @@ theorem d_tuzuk_227_2008_repealed_refs : repealedRefs d_tuzuk_227_2008 = [] := b
 theorem d_tuzuk_227_2008_cross_faults : crossFaults d_tuzuk_227_2008 = [] := by decide
 theorem d_tuzuk_227_2008_cross_repealed : crossRepealed d_tuzuk_227_2008 = [] := by decide
 
-/-- 1974 Motorlu Araçlar ve Yol Trafik Yasası -/
+/-- 1974 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_227_2020 : Instr :=
   { id := "tuzuk-227-2020",
     sections := Sec.s_tuzuk_227_2020,
@@ -1126,7 +1126,7 @@ theorem d_tuzuk_241_2015_external_faults : externalFaults docIndex d_tuzuk_241_2
 theorem d_tuzuk_241_2015_numbering : orderFaults d_tuzuk_241_2015 = [] := by decide
 theorem d_tuzuk_241_2015_repealed_refs : repealedRefs d_tuzuk_241_2015 = [] := by decide
 
-/-- Elektronik Haberleşme Yasası -/
+/-- Numara Taşınabilirliği (Değişiklik) Tüzüğü -/
 def d_tuzuk_241_2020 : Instr :=
   { id := "tuzuk-241-2020",
     sections := Sec.s_tuzuk_241_2020,

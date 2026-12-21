@@ -54,7 +54,7 @@ theorem d_tuzuk_244_2009_repealed_refs : repealedRefs d_tuzuk_244_2009 = [] := b
 theorem d_tuzuk_244_2009_cross_faults : crossFaults d_tuzuk_244_2009 = [] := by decide
 theorem d_tuzuk_244_2009_cross_repealed : crossRepealed d_tuzuk_244_2009 = [] := by decide
 
-/-- Dış Ticaret (Düzenleme ve Denetim) Yasası -/
+/-- İthalatı ve İhracatı (Düzenleme ve Denetim) (Değişiklik) Tüzüğü -/
 def d_tuzuk_244_2020 : Instr :=
   { id := "tuzuk-244-2020",
     sections := Sec.s_tuzuk_244_2020,

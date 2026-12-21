@@ -459,7 +459,7 @@ theorem d_tuzuk_198_2018_repealed_refs : repealedRefs d_tuzuk_198_2018 = [] := b
 theorem d_tuzuk_198_2018_cross_faults : crossFaults d_tuzuk_198_2018 = [] := by decide
 theorem d_tuzuk_198_2018_cross_repealed : crossRepealed d_tuzuk_198_2018 = [] := by decide
 
-/-- Yabancılar ve Muhaceret Yasası -/
+/-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
 def d_tuzuk_198_2020 : Instr :=
   { id := "tuzuk-198-2020",
     sections := Sec.s_tuzuk_198_2020,
@@ -1007,7 +1007,7 @@ theorem d_tuzuk_201_2018_repealed_refs : repealedRefs d_tuzuk_201_2018 = [] := b
 theorem d_tuzuk_201_2018_cross_faults : crossFaults d_tuzuk_201_2018 = [] := by decide
 theorem d_tuzuk_201_2018_cross_repealed : crossRepealed d_tuzuk_201_2018 = [] := by decide
 
-/-- Katma Değer Vergisi Yasası -/
+/-- Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü -/
 def d_tuzuk_201_2020 : Instr :=
   { id := "tuzuk-201-2020",
     sections := Sec.s_tuzuk_201_2020,

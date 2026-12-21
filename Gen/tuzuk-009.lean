@@ -602,7 +602,7 @@ theorem d_tuzuk_213_2017_repealed_refs : repealedRefs d_tuzuk_213_2017 = [] := b
 theorem d_tuzuk_213_2017_cross_faults : crossFaults d_tuzuk_213_2017 = [] := by decide
 theorem d_tuzuk_213_2017_cross_repealed : crossRepealed d_tuzuk_213_2017 = [] := by decide
 
-/-- İhtiyat Sandığı Yasası -/
+/-- İhtiyat Sandığı Sürekli Personel Avans (Değişiklik) Tüzüğü -/
 def d_tuzuk_213_2020 : Instr :=
   { id := "tuzuk-213-2020",
     sections := Sec.s_tuzuk_213_2020,
@@ -721,7 +721,7 @@ theorem d_tuzuk_216_2015_external_faults : externalFaults docIndex d_tuzuk_216_2
 theorem d_tuzuk_216_2015_numbering : orderFaults d_tuzuk_216_2015 = [] := by decide
 theorem d_tuzuk_216_2015_repealed_refs : repealedRefs d_tuzuk_216_2015 = [] := by decide
 
-/-- İhtiyat Sandığı Yasası -/
+/-- İhtiyat Sandığı Avans (Değişiklik) Tüzüğü -/
 def d_tuzuk_216_2020 : Instr :=
   { id := "tuzuk-216-2020",
     sections := Sec.s_tuzuk_216_2020,
@@ -797,7 +797,7 @@ theorem d_tuzuk_217_2016_repealed_refs : repealedRefs d_tuzuk_217_2016 = [] := b
 theorem d_tuzuk_217_2016_cross_faults : crossFaults d_tuzuk_217_2016 = [] := by decide
 theorem d_tuzuk_217_2016_cross_repealed : crossRepealed d_tuzuk_217_2016 = [] := by decide
 
-/-- İhtiyat Sandığı Yasası -/
+/-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik) Tüzüğü -/
 def d_tuzuk_217_2020 : Instr :=
   { id := "tuzuk-217-2020",
     sections := Sec.s_tuzuk_217_2020,
