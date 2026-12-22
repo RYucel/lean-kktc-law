@@ -1153,10 +1153,10 @@ theorem d_yasa_fasil_218_repealed_refs : repealedRefs d_yasa_fasil_218 = [] := b
 def d_yasa_fasil_219 : Instr :=
   { id := "yasa-fasil-219",
     sections := Sec.s_yasa_fasil_219,
-    internalRefs := [("body:7", "body:4", 3)],
+    internalRefs := [("ek", "body:4", 3)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:7", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:80", 80)] }
+    crossRefs := [("ek", "yasa-fasil-224", Sec.s_yasa_fasil_224, "body:80", 80)] }
 
 theorem d_yasa_fasil_219_internal_faults : internalFaults d_yasa_fasil_219 = [] := by decide
 theorem d_yasa_fasil_219_external_faults : externalFaults docIndex d_yasa_fasil_219 = [] := by decide

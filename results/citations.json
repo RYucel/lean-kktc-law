@@ -6411,7 +6411,7 @@
      "doc": "tuzuk-963-2018",
      "title": "İthalatı ve İhracatı (Düzenleme ve Denetim) (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:7",
+     "site": "ek",
      "status": "ok",
      "snippet": "rı bu amaç için gerekli alt yapıya sahip işletme tarafından gerçekleştirilmiş olması koşulu ile Dış Ticaret (Düzenleme ve Denetim) Yasası’nın 4’üncü maddesinin birinci paragrafı ve İthalatı"
     },
@@ -41723,7 +41723,7 @@
  "yasa-fasil-219": {
   "title": "Tapu Ve Kadastro Dairesi (Harç Ve Ücretler) Yasası",
   "type": "yasa",
-  "sections": 15,
+  "sections": 7,
   "articles": {
    "body:3": [
     {
@@ -42643,7 +42643,7 @@
      "doc": "yasa-fasil-219",
      "title": "Tapu Ve Kadastro Dairesi (Harç Ve Ücretler) Yasası",
      "type": "yasa",
-     "site": "body:7",
+     "site": "ek",
      "status": "ok",
      "snippet": "rafından en geç üç aya kadar takdir edilir ve devralana tebliğ edilir. Devralan, Taşınmaz Mal (Tasarruf, Kayıt ve Kıymet Takdiri) Yasasının 80’inci maddesine göre itiraz etme hakkına sahip"
     }
@@ -43812,7 +43812,7 @@
      "doc": "tuzuk-51-2016",
      "title": "Maden ve Taş Ocakları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "ek",
      "status": "ok",
      "snippet": "angi bir maden veya taş ocağı malzemesi %5 - Bir arama ruhsatı sahibi Yasa’nın 15(3) maddesi uyarınca muhafaza ettiği veya el"
     },
@@ -43820,7 +43820,7 @@
      "doc": "tuzuk-51-2016",
      "title": "Maden ve Taş Ocakları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "ek",
      "status": "ok",
      "snippet": "piyasa değeri üzerinden %5 muhafaza etme halinde geçer piyasa değeri Yasa’nın 15(3) maddesi altında verilen yetki tarihinden"
     },
@@ -43828,9 +43828,9 @@
      "doc": "tuzuk-51-2016",
      "title": "Maden ve Taş Ocakları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "ek",
      "status": "ok",
-     "snippet": "ilgili Daire Müdürüne ödenir. (c) Maden veya Taş Ocağı malzemesinin Yasa’nın 15(3) maddesi uyarınca muhafaza edilmesi veya"
+     "snippet": "e ilgili Daire Müdürüne ödenir. (c) Maden veya Taş Ocağı malzemesinin Yasa’nın 15(3) maddesi uyarınca muhafaza edilmesi veya"
     },
     {
      "doc": "tuzuk-685-2011",
@@ -43980,7 +43980,7 @@
      "doc": "tuzuk-852-2009",
      "title": "Maden ve Taş Ocakları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "ek",
      "status": "ok",
      "snippet": "gi bir maden veya taş ocacı malzemesi | %5 - Bir arama ruhsatı sahibi Yasa’nın 15(3) maddesi uyarınca muhafaza ettiği veya el"
     },
@@ -43988,7 +43988,7 @@
      "doc": "tuzuk-852-2009",
      "title": "Maden ve Taş Ocakları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "ek",
      "status": "ok",
      "snippet": "piyasa değeri üzerinden %5 muhafaza etme halinde geçer piyasa değeri Yasa’nın 15(3) maddesi altında verilen yetki tarihinden"
     },
@@ -43996,7 +43996,7 @@
      "doc": "tuzuk-852-2009",
      "title": "Maden ve Taş Ocakları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:6",
+     "site": "ek",
      "status": "ok",
      "snippet": "ilgili Daire Müdürüne ödenir. (c) Maden veya Taş Ocacı malzemesinin Yasa’nın 15(3) maddesi uyarınca muhafaza edilmesi veya"
     },
@@ -45276,7 +45276,7 @@
  "yasa-fasil-340": {
   "title": "Türk Din Reisi (Müftü) Yasası",
   "type": "yasa",
-  "sections": 13,
+  "sections": 11,
   "articles": {
    "body:6": [
     {
