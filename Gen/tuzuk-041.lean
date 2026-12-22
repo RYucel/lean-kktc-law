@@ -469,7 +469,7 @@ def d_tuzuk_939_2007 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:4", "yasa-19-1963", Sec.s_yasa_19_1963, "body:32", 30), ("body:4", "yasa-19-1963", Sec.s_yasa_19_1963, "body:20", 18), ("body:5", "yasa-19-1963", Sec.s_yasa_19_1963, "body:20", 18), ("baslangic", "yasa-19-1963", Sec.s_yasa_19_1963, "body:62A", 60)] }
+    crossRefs := [("body:4", "yasa-19-1963", Sec.s_yasa_19_1963, "body:32", 31), ("body:4", "yasa-19-1963", Sec.s_yasa_19_1963, "body:20", 19), ("body:5", "yasa-19-1963", Sec.s_yasa_19_1963, "body:20", 19), ("baslangic", "yasa-19-1963", Sec.s_yasa_19_1963, "body:62A", 61)] }
 
 theorem d_tuzuk_939_2007_internal_faults : internalFaults d_tuzuk_939_2007 = [] := by decide
 theorem d_tuzuk_939_2007_external_faults : externalFaults docIndex d_tuzuk_939_2007 = [] := by decide

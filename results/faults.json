@@ -1,49 +1,5 @@
 [
  {
-  "id": "963f4058499c",
-  "code": "internal_missing",
-  "doc": "yasa-1-1977",
-  "title": "Kıbrıs Türk Süt Endüstrisi Kurumu Yasası",
-  "type": "yasa",
-  "site": "body:30",
-  "target": "body:25",
-  "article": "Madde 25",
-  "snippet": "Pazarlamayı 30. Bu Yasanın 25’inci maddesi ile bu Yasanın diğer kurallarına",
-  "theorem": "d_yasa_1_1977_internal_faults",
-  "shard": "yasa-001",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=400",
-  "text_method": "soffice-pdftotext-layout",
-  "consolidated_through": "36/2016",
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: nayı üzerine Kurum, ruhsatlılara, söz konusu ruhsatlar (*) için harç koyabilir ve tahsil edebilir. Pazarlamayı 30. Bu Yasanın 25’inci maddes"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "metin_eksik",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metnin madde dizininde: «Madde 25. Yasanın tümü veya bir kısmının uygulanması»; madde var, bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan 25. madde resmî metin dizininde «Madde 25. Yasanın tümü veya bir kısmının uygulanması.» olarak açıkça yer almaktadır. Aracın maddeyi tespit edememesi bölme hatasından kaynaklanmaktadır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "6395f44c0668",
   "code": "cross_missing",
   "doc": "yasa-11-1978",
@@ -583,58 +539,6 @@
   "verdict": "bolme_hatasi"
  },
  {
-  "id": "2c4b046573eb",
-  "code": "cross_missing",
-  "doc": "yasa-34-1993",
-  "title": "İhtiyat Sandığı Yasası",
-  "type": "yasa",
-  "site": "body:34",
-  "target": "yasa-fasil-5#body:38",
-  "article": "İflas Yasası, Madde 38",
-  "snippet": "1) Tasfiye emirnamesinin alındığı tarihten önce biriken iştirak primi veya depozit ile ilgili yükümlülüklerden doğan borçlar İflas Yasası'nın 38’inci maddesi kuralları uyarınca iflas edenin",
-  "theorem": "d_yasa_34_1993_cross_faults",
-  "shard": "yasa-007",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=285",
-  "text_method": "soffice",
-  "consolidated_through": "4/2012",
-  "target_doc": "yasa-fasil-5",
-  "target_title": "İflas Yasası",
-  "target_sections": 28,
-  "cited_as": "iflas",
-  "target_position": "son_maddeden_sonra",
-  "cited_year": 1993,
-  "history_class": "tarihce_yok",
-  "candidate_acts": [],
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Bu kod için kural yok."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "metin_eksik",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Hedefin (Fasıl 5) resmî metninde: «Borçların Önceliği 38. (1) Müflisin malının dağıtımında…»; bölünmemiş."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Atıf yapılan Fasıl 5'in 38'inci maddesi resmî metinde «Borçların Önceliği 38. (1) Müflisin malının dağıtımında...» şeklinde açıkça bulunmaktadır. Çıkarıcı araç maddeyi ayrıştıramadığı için hatalı tespitte bulunmuştur."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
   "id": "0677f55b7dbb",
   "code": "internal_missing",
   "doc": "yasa-35-1970",
@@ -1006,34 +910,6 @@
     "model": "gemini-3.5-flash",
     "date": "2026-12-14",
     "note": "Atıf yapılan 73A maddesi resmî metinde «73 A. Çeklerin Banka Tarafından Ödenmesi» şeklinde mevcut olup araç maddeyi doğru ayıramamıştır."
-   }
-  ],
-  "verdict": "bolme_hatasi"
- },
- {
-  "id": "0d66b0ef5c9b",
-  "code": "internal_no_sections",
-  "doc": "yasa-fasil-78",
-  "title": "İskeleler Yasası",
-  "type": "yasa",
-  "site": "metin",
-  "target": "body:3",
-  "article": "Madde 3",
-  "snippet": "ik) Yasası kuralları, bu (Değişiklik) Yasası yürürlüğe girmeden önce, bu Yasanın 3’üncü maddesinin (1)’inci fıkrasına aykırı ola",
-  "theorem": "d_yasa_fasil_78_internal_faults",
-  "shard": "yasa-015",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Yasa/Duzenle?YasaPkey=299",
-  "text_method": "soffice",
-  "consolidated_through": "43/2017",
-  "verdicts": [
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: hedef madde başlığı tam metinde var, bölücü ayırmamış. Başlık: «43/2017 3. (1) Kimse, Bakanlar Kurulunun bu Yasa uyarınca, uygun göreceği ve üzerinde bel»"
    }
   ],
   "verdict": "bolme_hatasi"
@@ -4165,50 +4041,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "e68e1e848a58",
-  "code": "internal_beyond",
-  "doc": "tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu",
-  "title": "GÜVENLİK KUVVETLERİ KOMUTANLIĞI SAĞLIK YETENEĞİ TÜZÜĞÜ",
-  "type": "tuzuk",
-  "site": "body:51",
-  "target": "body:86",
-  "article": "Madde 86",
-  "snippet": "kmünde olması. (Bu fıkra Hava Kuvvetleri Komutanlığı uçucuları için, bu Tüzüğün 86’ncı maddesinin (1)’inci fıkrasının (A) bendi",
-  "theorem": "d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_internal_faults",
-  "shard": "tuzuk-044",
-  "source": "gov",
-  "source_url": "https://mevzuat.gov.ct.tr/Portals/48/GUV_K_K_LIGI%20SAGLIK%20YETENEGI%20TUZUGU%20GUNCELLENMIS%20SEKLI%20%282025%29_1.pdf",
-  "text_method": "pdftotext-bbox-margin",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: ası ya da fonksiyon bakımından yok hükmünde olması. (Bu fıkra Hava Kuvvetleri Komutanlığı uçucuları için, bu Tüzüğün 86’ncı maddesinin (1)’i"
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": "metin_eksik",
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-14",
-    "note": "Resmî metinde «Yetişmiş Uçuculara … 86. Güvenlik Kuvvetlerindeki yetişmiş uçucular …» maddesi var. Bölücü ayırmamış."
-   },
-   {
-    "verdict": "bolme_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Resmî metin alıntılarında «86. Güvenlik Kuvvetlerindeki yetişmiş uçucular…» ifadesiyle 86'ncı maddenin mevcut olduğu görülmektedir. Aracın belgeyi maddelerine doğru şekilde ayıramamasından kaynaklanan bir bölme hatası mevcuttur."
-   }
-  ],
-  "verdict": "bolme_hatasi"
  },
  {
   "id": "41ebcd62e6e0",

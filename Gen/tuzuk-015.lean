@@ -1019,7 +1019,7 @@ def d_tuzuk_344_2023 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-19-1963", Sec.s_yasa_19_1963, "body:62A", 60)] }
+    crossRefs := [("baslangic", "yasa-19-1963", Sec.s_yasa_19_1963, "body:62A", 61)] }
 
 theorem d_tuzuk_344_2023_internal_faults : internalFaults d_tuzuk_344_2023 = [] := by decide
 theorem d_tuzuk_344_2023_external_faults : externalFaults docIndex d_tuzuk_344_2023 = [] := by decide

@@ -828,12 +828,14 @@ def d_tuzuk_892_2021 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-fasil-78", Sec.s_yasa_fasil_78, "body:13", 12)] }
 
 theorem d_tuzuk_892_2021_internal_faults : internalFaults d_tuzuk_892_2021 = [] := by decide
 theorem d_tuzuk_892_2021_external_faults : externalFaults docIndex d_tuzuk_892_2021 = [] := by decide
 theorem d_tuzuk_892_2021_numbering : orderFaults d_tuzuk_892_2021 = [] := by decide
 theorem d_tuzuk_892_2021_repealed_refs : repealedRefs d_tuzuk_892_2021 = [] := by decide
+theorem d_tuzuk_892_2021_cross_faults : crossFaults d_tuzuk_892_2021 = [] := by decide
+theorem d_tuzuk_892_2021_cross_repealed : crossRepealed d_tuzuk_892_2021 = [] := by decide
 
 /-- 1974 Motorlu Araçlar ve Yol Trafik Değişiklik Tüzüğü -/
 def d_tuzuk_892_2024 : Instr :=

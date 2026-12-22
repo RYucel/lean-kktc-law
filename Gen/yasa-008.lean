@@ -224,7 +224,7 @@ def d_yasa_35_2017 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("metin", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
+    crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:94", 93)] }
 
 theorem d_yasa_35_2017_internal_faults : internalFaults d_yasa_35_2017 = [] := by decide
 theorem d_yasa_35_2017_external_faults : externalFaults docIndex d_yasa_35_2017 = [] := by decide

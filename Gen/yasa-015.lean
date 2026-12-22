@@ -143,15 +143,17 @@ theorem d_yasa_fasil_46_repealed_refs : repealedRefs d_yasa_fasil_46 = [] := by 
 def d_yasa_fasil_5 : Instr :=
   { id := "yasa-fasil-5",
     sections := Sec.s_yasa_fasil_5,
-    internalRefs := [],
+    internalRefs := [("body:17", "body:26", 25)],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("body:38", "yasa-fasil-116", Sec.s_yasa_fasil_116, "body:7", 6)] }
 
 theorem d_yasa_fasil_5_internal_faults : internalFaults d_yasa_fasil_5 = [] := by decide
 theorem d_yasa_fasil_5_external_faults : externalFaults docIndex d_yasa_fasil_5 = [] := by decide
 theorem d_yasa_fasil_5_numbering : orderFaults d_yasa_fasil_5 = [] := by decide
 theorem d_yasa_fasil_5_repealed_refs : repealedRefs d_yasa_fasil_5 = [] := by decide
+theorem d_yasa_fasil_5_cross_faults : crossFaults d_yasa_fasil_5 = [] := by decide
+theorem d_yasa_fasil_5_cross_repealed : crossRepealed d_yasa_fasil_5 = [] := by decide
 
 /-- Reklamların Teşhiri (Denetim) Yasası -/
 def d_yasa_fasil_50 : Instr :=
@@ -429,12 +431,12 @@ theorem d_yasa_fasil_76_repealed_refs : repealedRefs d_yasa_fasil_76 = [] := by 
 def d_yasa_fasil_78 : Instr :=
   { id := "yasa-fasil-78",
     sections := Sec.s_yasa_fasil_78,
-    internalRefs := [("metin", "body:3", 0)],
+    internalRefs := [("body:14", "body:3", 2)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
 
-theorem d_yasa_fasil_78_internal_faults : internalFaults d_yasa_fasil_78 = [("metin", "body:3")] := by decide
+theorem d_yasa_fasil_78_internal_faults : internalFaults d_yasa_fasil_78 = [] := by decide
 theorem d_yasa_fasil_78_external_faults : externalFaults docIndex d_yasa_fasil_78 = [] := by decide
 theorem d_yasa_fasil_78_numbering : orderFaults d_yasa_fasil_78 = [] := by decide
 theorem d_yasa_fasil_78_repealed_refs : repealedRefs d_yasa_fasil_78 = [] := by decide

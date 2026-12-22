@@ -3054,7 +3054,7 @@
    "title": "İskeleler (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-fasil-78"
   },
@@ -16573,7 +16573,7 @@
    "title": "İskeleler (Değişiklik) Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-fasil-78"
   },
@@ -20223,7 +20223,7 @@
    "title": "İskeleler Değişiklik Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-fasil-78"
   },
@@ -24889,7 +24889,7 @@
    "title": "İskeleler Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 2,
    "broken_in": 0,
    "parent": "yasa-fasil-78"
   },
@@ -25536,7 +25536,7 @@
    "title": "İskeleler Değişiklik Tüzüğü",
    "type": "tuzuk",
    "in": 0,
-   "out": 0,
+   "out": 1,
    "broken_in": 0,
    "parent": "yasa-fasil-78"
   },
@@ -28653,6 +28653,14 @@
    "parent": "yasa-15-1979"
   },
   {
+   "id": "tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu",
+   "title": "GÜVENLİK KUVVETLERİ KOMUTANLIĞI SAĞLIK YETENEĞİ TÜZÜĞÜ",
+   "type": "tuzuk",
+   "in": 0,
+   "out": 1,
+   "broken_in": 0
+  },
+  {
    "id": "tuzuk-hal-hakem-heyeti-tuzugu",
    "title": "HAL HAKEM HEYETİ TÜZÜĞÜ",
    "type": "tuzuk",
@@ -29822,7 +29830,7 @@
    "id": "yasa-15-1979",
    "title": "Güvenlik Kamu Görevlileri Yasası",
    "type": "yasa",
-   "in": 27,
+   "in": 28,
    "out": 8,
    "broken_in": 0,
    "regs": 19
@@ -33563,7 +33571,7 @@
    "id": "yasa-fasil-116",
    "title": "Kollektif ve Komandit Şirketler ve Ticari Ünvanlar Yasası",
    "type": "yasa",
-   "in": 3,
+   "in": 4,
    "out": 0,
    "broken_in": 0,
    "regs": 4
@@ -34060,8 +34068,8 @@
    "title": "İflas Yasası",
    "type": "yasa",
    "in": 1,
-   "out": 0,
-   "broken_in": 1
+   "out": 1,
+   "broken_in": 0
   },
   {
    "id": "yasa-fasil-50",
@@ -34146,7 +34154,7 @@
    "id": "yasa-fasil-78",
    "title": "İskeleler Yasası",
    "type": "yasa",
-   "in": 0,
+   "in": 6,
    "out": 0,
    "broken_in": 0,
    "regs": 6
@@ -35674,6 +35682,12 @@
   {
    "source": "tuzuk-153-2012",
    "target": "yasa-18-1978",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-153-2020",
+   "target": "yasa-fasil-78",
    "count": 1,
    "broken": 0
   },
@@ -41924,6 +41938,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-559-2014",
+   "target": "yasa-fasil-78",
+   "count": 1,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-56-2012",
    "target": "yasa-56-2000",
    "count": 6,
@@ -43720,6 +43740,12 @@
   {
    "source": "tuzuk-687-2018",
    "target": "yasa-7-1979",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-687-2019",
+   "target": "yasa-fasil-78",
    "count": 1,
    "broken": 0
   },
@@ -46154,6 +46180,12 @@
    "broken": 0
   },
   {
+   "source": "tuzuk-860-2008",
+   "target": "yasa-fasil-78",
+   "count": 2,
+   "broken": 0
+  },
+  {
    "source": "tuzuk-860-2009",
    "target": "yasa-41-1977",
    "count": 1,
@@ -46475,6 +46507,12 @@
    "source": "tuzuk-891-2009",
    "target": "yasa-23-1976",
    "count": 2,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-892-2021",
+   "target": "yasa-fasil-78",
+   "count": 1,
    "broken": 0
   },
   {
@@ -48298,6 +48336,12 @@
   {
    "source": "tuzuk-guvenlik-kuvvetleri-komutanligi-muvazzaf-subay-astsubay-ayli",
    "target": "yasa-29-1983",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu",
+   "target": "yasa-15-1979",
    "count": 1,
    "broken": 0
   },
@@ -50627,7 +50671,7 @@
    "source": "yasa-34-1993",
    "target": "yasa-fasil-5",
    "count": 1,
-   "broken": 1
+   "broken": 0
   },
   {
    "source": "yasa-34-2002",
@@ -52714,6 +52758,12 @@
   {
    "source": "yasa-fasil-352",
    "target": "yasa-fasil-157",
+   "count": 1,
+   "broken": 0
+  },
+  {
+   "source": "yasa-fasil-5",
+   "target": "yasa-fasil-116",
    "count": 1,
    "broken": 0
   },

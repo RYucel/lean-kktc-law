@@ -43,12 +43,12 @@ theorem d_yasa_1_1971_cross_repealed : crossRepealed d_yasa_1_1971 = [] := by de
 def d_yasa_1_1977 : Instr :=
   { id := "yasa-1-1977",
     sections := Sec.s_yasa_1_1977,
-    internalRefs := [("body:2", "body:4", 3), ("body:2", "body:3", 2), ("body:2", "body:21", 20), ("body:2", "body:4", 3), ("body:4", "body:23", 22), ("body:5", "body:17", 16), ("body:5", "body:4", 3), ("body:30", "body:25", 59), ("body:33", "body:52", 50), ("body:33", "body:22", 21), ("body:34", "body:22", 21), ("body:43", "body:36", 34), ("body:48", "body:33", 31), ("body:48", "body:53", 51), ("body:48", "body:54", 52)],
+    internalRefs := [("body:2", "body:4", 3), ("body:2", "body:3", 2), ("body:2", "body:21", 20), ("body:2", "body:4", 3), ("body:4", "body:23", 22), ("body:5", "body:17", 16), ("body:5", "body:4", 3), ("body:30", "body:25", 24), ("body:33", "body:52", 51), ("body:33", "body:22", 21), ("body:34", "body:22", 21), ("body:43", "body:36", 35), ("body:48", "body:33", 32), ("body:48", "body:53", 52), ("body:48", "body:54", 53)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:74", 73)] }
 
-theorem d_yasa_1_1977_internal_faults : internalFaults d_yasa_1_1977 = [("body:30", "body:25")] := by decide
+theorem d_yasa_1_1977_internal_faults : internalFaults d_yasa_1_1977 = [] := by decide
 theorem d_yasa_1_1977_external_faults : externalFaults docIndex d_yasa_1_1977 = [] := by decide
 theorem d_yasa_1_1977_numbering : orderFaults d_yasa_1_1977 = [] := by decide
 theorem d_yasa_1_1977_repealed_refs : repealedRefs d_yasa_1_1977 = [] := by decide

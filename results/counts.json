@@ -6,30 +6,30 @@
    "tuzuk": 3554,
    "yasa": 1165
   },
-  "documents_without_sections": 255,
-  "sections": 54024,
+  "documents_without_sections": 253,
+  "sections": 54236,
   "sections_by_status": {
    "mulga": 41,
-   "yururlukte": 53983
+   "yururlukte": 54195
   },
-  "internal_refs": 5298,
+  "internal_refs": 5322,
   "external_refs": 348,
   "parent_refs": 819,
-  "faults": 102,
+  "faults": 98,
   "index_size": 5094,
-  "cross_refs": 5261,
-  "sections_recovered": 94,
-  "cross_unchecked": 459,
-  "unresolved_names": 398,
+  "cross_refs": 5269,
+  "sections_recovered": 85,
+  "cross_unchecked": 453,
+  "unresolved_names": 399,
   "bare_refs_unresolved": 120,
   "parent_inferred": 13
  },
  "faults_by_code": {
-  "cross_missing": 19,
+  "cross_missing": 18,
   "cross_repealed": 3,
-  "internal_beyond": 11,
-  "internal_missing": 28,
-  "internal_no_sections": 3,
+  "internal_beyond": 10,
+  "internal_missing": 27,
+  "internal_no_sections": 2,
   "parent_missing": 38
  },
  "cross_missing_history": {
@@ -37,7 +37,7 @@
   "ayni_yil": 1,
   "degisiklikle_kaldirildi": 2,
   "sonradan_degisti": 3,
-  "tarihce_yok": 10
+  "tarihce_yok": 9
  },
  "skipped": {
   "metin_yok": 277,

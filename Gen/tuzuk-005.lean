@@ -864,7 +864,7 @@ def d_tuzuk_151_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-19-1963", Sec.s_yasa_19_1963, "body:62A", 60)] }
+    crossRefs := [("baslangic", "yasa-19-1963", Sec.s_yasa_19_1963, "body:62A", 61)] }
 
 theorem d_tuzuk_151_2025_internal_faults : internalFaults d_tuzuk_151_2025 = [] := by decide
 theorem d_tuzuk_151_2025_external_faults : externalFaults docIndex d_tuzuk_151_2025 = [] := by decide
@@ -1050,12 +1050,14 @@ def d_tuzuk_153_2020 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-fasil-78", Sec.s_yasa_fasil_78, "body:13", 12)] }
 
 theorem d_tuzuk_153_2020_internal_faults : internalFaults d_tuzuk_153_2020 = [] := by decide
 theorem d_tuzuk_153_2020_external_faults : externalFaults docIndex d_tuzuk_153_2020 = [] := by decide
 theorem d_tuzuk_153_2020_numbering : orderFaults d_tuzuk_153_2020 = [] := by decide
 theorem d_tuzuk_153_2020_repealed_refs : repealedRefs d_tuzuk_153_2020 = [] := by decide
+theorem d_tuzuk_153_2020_cross_faults : crossFaults d_tuzuk_153_2020 = [] := by decide
+theorem d_tuzuk_153_2020_cross_repealed : crossRepealed d_tuzuk_153_2020 = [] := by decide
 
 /-- Eczacılık ve Zehirler Tüzüğü -/
 def d_tuzuk_153_2024 : Instr :=

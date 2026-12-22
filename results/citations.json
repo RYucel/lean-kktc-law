@@ -2068,7 +2068,7 @@
      "doc": "yasa-35-2017",
      "title": "Kıbrıs Türk Hemşireler ve Ebeler Birliği Yasası",
      "type": "yasa",
-     "site": "metin",
+     "site": "baslangic",
      "status": "ok",
      "snippet": "iğiyle kabul olunan “Kıbrıs Türk Hemşireler ve Ebeler Birliği Yasası” Anayasanın 94’üncü maddesinin (1)’inci fıkrası gereğince Ku"
     },
@@ -4624,7 +4624,7 @@
  "yasa-1-1977": {
   "title": "Kıbrıs Türk Süt Endüstrisi Kurumu Yasası",
   "type": "yasa",
-  "sections": 59,
+  "sections": 60,
   "articles": {
    "body:13": [
     {
@@ -7562,6 +7562,16 @@
      "snippet": "ldurup da kadrosuzluk nedeni ile terfi edemeyen Subay ve Astsubaylar, Yasanın 51’inci maddesinde öngörülen ek süreler içinde t"
     }
    ],
+   "body:68": [
+    {
+     "doc": "tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu",
+     "title": "GÜVENLİK KUVVETLERİ KOMUTANLIĞI SAĞLIK YETENEĞİ TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "body:86",
+     "status": "ok",
+     "snippet": "uçağı (jet uçakları hariç) ve helikopter pilotu için bu süre üç aydır. Emzirme döneminde Güvenlik Kamu Görevlileri Yasası’nın 68’inci maddesi hükümleri saklı kalmak üzere yuk"
+    }
+   ],
    "body:76": [
     {
      "doc": "tuzuk-132-2013",
@@ -8223,7 +8233,7 @@
  "yasa-16-1976": {
   "title": "Kıbrıs Türk Sosyal Sigortalar Yasası",
   "type": "yasa",
-  "sections": 168,
+  "sections": 169,
   "articles": {
    "body:4": [
     {
@@ -9780,7 +9790,7 @@
  "yasa-19-1963": {
   "title": "Pul Yasası",
   "type": "yasa",
-  "sections": 65,
+  "sections": 66,
   "articles": {
    "body:3": [
     {
@@ -18193,7 +18203,7 @@
  "yasa-3-1972": {
   "title": "Sivil Savunma Kuralı",
   "type": "yasa",
-  "sections": 16,
+  "sections": 17,
   "articles": {
    "body:3": [
     {
@@ -40313,6 +40323,16 @@
   "type": "yasa",
   "sections": 67,
   "articles": {
+   "body:7": [
+    {
+     "doc": "yasa-fasil-5",
+     "title": "İflas Yasası",
+     "type": "yasa",
+     "site": "body:38",
+     "status": "ok",
+     "snippet": "ek için kullanılır. Bölüm 116 Bölüm 189 (7) Bu maddenin içerdiği hiçbir kural, Kollektif ve Komandit Şirketler ve Ticari Unvanlar Yasasının 7. maddesi etkisini veya Tereke İdare Yasas"
+    }
+   ],
    "body:25": [
     {
      "doc": "tuzuk-453",
@@ -45386,7 +45406,7 @@
  "yasa-fasil-5": {
   "title": "İflas Yasası",
   "type": "yasa",
-  "sections": 28,
+  "sections": 122,
   "articles": {
    "body:38": [
     {
@@ -45394,10 +45414,8 @@
      "title": "İhtiyat Sandığı Yasası",
      "type": "yasa",
      "site": "body:34",
-     "status": "kirik",
-     "snippet": "1) Tasfiye emirnamesinin alındığı tarihten önce biriken iştirak primi veya depozit ile ilgili yükümlülüklerden doğan borçlar İflas Yasası'nın 38’inci maddesi kuralları uyarınca iflas edenin",
-     "history_class": "tarihce_yok",
-     "cited_year": 1993
+     "status": "ok",
+     "snippet": "1) Tasfiye emirnamesinin alındığı tarihten önce biriken iştirak primi veya depozit ile ilgili yükümlülüklerden doğan borçlar İflas Yasası'nın 38’inci maddesi kuralları uyarınca iflas edenin"
     }
    ]
   }
@@ -46058,6 +46076,63 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "Fasıl 74 ve 23/1981 Sayılı Yasalar) Madde 5 Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Piyangolar Yasasının 5'inci maddesinin kendisine verdiği yetkiye day"
+    }
+   ]
+  }
+ },
+ "yasa-fasil-78": {
+  "title": "İskeleler Yasası",
+  "type": "yasa",
+  "sections": 14,
+  "articles": {
+   "body:13": [
+    {
+     "doc": "tuzuk-153-2020",
+     "title": "İskeleler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "(Fasıl 78 ve 43/2017 Sayılı Yasalar) (Madde 13 Altında Yapılan Tüzük) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İskeleler Yasası'nın 13'üncü maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-559-2014",
+     "title": "İskeleler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Sayı : 559 İSKELELER YASASI (Fasıl 78) Madde 13 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İskeleler Yasası’nın 13’üncü maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-687-2019",
+     "title": "İskeleler Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "İSKELELER YASASI FASIL 78 Madde 13 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İskeleler Yasası'nın 13'üncü maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-860-2008",
+     "title": "İskeleler Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "ine döşenen boru , kablo hattı ile pilon ve taşıyıcı kayışı da kapsar. \"İskele Sahibi\", yürürlükteki İskeleler Yasası'nın 13'üncü maddesi uyarınca iskele ve /veya rihtım"
+    },
+    {
+     "doc": "tuzuk-860-2008",
+     "title": "İskeleler Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ı : 860 İSKELELER YASASI FASIL 78 (Madde 13 Altında Yapılan Tüzük) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İskeleler Yasası'nın 13'üncü maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-892-2021",
+     "title": "İskeleler Değişiklik Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ": 892 İSKELELER YASASI FASIL 78 (Madde 13 Altında Yapılan Tüzük) Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İskeleler Yasası'nın 13'üncü maddesinin kendisine verdiği yetkiye day"
     }
    ]
   }

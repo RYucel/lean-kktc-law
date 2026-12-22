@@ -4,10 +4,10 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `631ad094a7e6b168…`, API derlemesi 2026-12-21T10:35:20Z
-- Generator: `341fb601e3`, 61 shard
-- Belge: 4723 (anayasa 4, tuzuk 3554, yasa 1165), madde: 54024, iç atıf: 5298, dış atıf: 348, dayanak atfı: 819
-- Maddelere bölünemeyen belge: 255; atlanan: metin_yok 277, mukerrer_belge 94
+- Girdi: `lean-input.db.gz` sha256 `c114c85f257186a0…`, API derlemesi 2026-12-22T10:14:20Z
+- Generator: `0e0143e858`, 61 shard
+- Belge: 4723 (anayasa 4, tuzuk 3554, yasa 1165), madde: 54236, iç atıf: 5322, dış atıf: 348, dayanak atfı: 819
+- Maddelere bölünemeyen belge: 253; atlanan: metin_yok 277, mukerrer_belge 94
 
 ## Bulgular
 
@@ -16,11 +16,11 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 
 | Kod | Açıklama | Bulgu | Karar verilen | Kesinlik |
 |---|---|---:|---:|---:|
-| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 19 | 19 | %53 |
+| `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 18 | 18 | %56 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 3 | 3 | %100 |
-| `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 11 | 11 | %27 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 28 | 28 | %18 |
-| `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 3 | 3 | %0 |
+| `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 10 | 10 | %30 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 27 | 27 | %18 |
+| `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 2 | 2 | %0 |
 | `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 38 | 38 | %3–5 |
 
 ## Kırık yasalar arası atıfların tarihçesi
@@ -35,7 +35,7 @@ koparmış olabilir; kırık olan atıf yapan metin değil, değişikliktir.
 | `ayni_yil` | Değişiklik atıfla aynı yılda; sıra bilinemiyor | 1 |
 | `degisiklikle_kaldirildi` | Hedefin metni maddenin bir değişiklikle kaldırıldığını söylüyor; bağı o değişiklik kırdı | 2 |
 | `sonradan_degisti` | Hedef yasa atıftan sonraki bir yılda değiştirilmiş; bağı o değişiklik koparmış olabilir | 3 |
-| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 10 |
+| `tarihce_yok` | Değişiklik bilgisi ya da atıf tarihi yok | 9 |
 
 Komşu madde notuna göre en olası bağ koparan değişiklikler:
 
@@ -56,8 +56,8 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 - `tuzuk-723-2012` Oteller Tüzüğü: 2
 - `tuzuk-726-2016` Hizmet Alımlarında Mimari ve Mühendislik Projeler ile Bu Kapsamda Yapılacak Yarışmaların Esas ve Usulleri Tüzüğü: 2
 - `tuzuk-755-2023` Doğu Akdeniz Üniversitesi Öğrenci Disiplin Yönetmeliği: 2
-- `tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu` GÜVENLİK KUVVETLERİ KOMUTANLIĞI SAĞLIK YETENEĞİ TÜZÜĞÜ: 2
-- `yasa-1-1977` Kıbrıs Türk Süt Endüstrisi Kurumu Yasası: 1
+- `yasa-11-1978` Taşınmaz Mal (Devir ve İpotek) Yasası: 1
+- `yasa-13-1976` Kıbrıs Türk Tabipleri Birliği Yasası: 1
 
 ## Lean dışı bulgular
 

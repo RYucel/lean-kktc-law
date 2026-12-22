@@ -850,13 +850,15 @@ def d_tuzuk_860_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-78", 5077)],
-    crossRefs := [] }
+    crossRefs := [("body:2", "yasa-fasil-78", Sec.s_yasa_fasil_78, "body:13", 12), ("baslangic", "yasa-fasil-78", Sec.s_yasa_fasil_78, "body:13", 12)] }
 
 theorem d_tuzuk_860_2008_internal_faults : internalFaults d_tuzuk_860_2008 = [] := by decide
 theorem d_tuzuk_860_2008_external_faults : externalFaults docIndex d_tuzuk_860_2008 = [] := by decide
 theorem d_tuzuk_860_2008_parent_faults : parentFaults docIndex d_tuzuk_860_2008 = [] := by decide
 theorem d_tuzuk_860_2008_numbering : orderFaults d_tuzuk_860_2008 = [] := by decide
 theorem d_tuzuk_860_2008_repealed_refs : repealedRefs d_tuzuk_860_2008 = [] := by decide
+theorem d_tuzuk_860_2008_cross_faults : crossFaults d_tuzuk_860_2008 = [] := by decide
+theorem d_tuzuk_860_2008_cross_repealed : crossRepealed d_tuzuk_860_2008 = [] := by decide
 
 /-- Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü -/
 def d_tuzuk_860_2009 : Instr :=

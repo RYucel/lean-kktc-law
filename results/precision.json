@@ -1,25 +1,25 @@
 {
  "cross_missing": {
-  "faults": 19,
-  "judged": 19,
+  "faults": 18,
+  "judged": 18,
   "verdicts": {
    "anlasmazlik": 3,
-   "bolme_hatasi": 5,
+   "bolme_hatasi": 4,
    "cikarici_hatasi": 1,
    "gercek_hata": 10
   },
-  "precision_low": 0.526,
-  "precision_high": 0.526,
-  "precision": 0.625,
+  "precision_low": 0.556,
+  "precision_high": 0.556,
+  "precision": 0.667,
   "cross_model": {
-   "both": 12,
-   "agree": 9,
-   "agreement": 0.75
+   "both": 11,
+   "agree": 8,
+   "agreement": 0.727
   },
   "causes": {
    "bolme_hatasi": {
     "bolunmemis": 2,
-    "metin_eksik": 3
+    "metin_eksik": 2
    }
   }
  },
@@ -40,60 +40,58 @@
   "causes": {}
  },
  "internal_beyond": {
-  "faults": 11,
-  "judged": 11,
+  "faults": 10,
+  "judged": 10,
   "verdicts": {
    "anlasmazlik": 1,
-   "bolme_hatasi": 7,
+   "bolme_hatasi": 6,
    "gercek_hata": 3
   },
-  "precision_low": 0.273,
-  "precision_high": 0.273,
-  "precision": 0.3,
+  "precision_low": 0.3,
+  "precision_high": 0.3,
+  "precision": 0.333,
   "cross_model": {
-   "both": 6,
-   "agree": 5,
-   "agreement": 0.833
+   "both": 5,
+   "agree": 4,
+   "agreement": 0.8
   },
   "causes": {
    "bolme_hatasi": {
     "bolunmemis": 4,
-    "metin_eksik": 1,
     "yok": 2
    }
   }
  },
  "internal_missing": {
-  "faults": 28,
-  "judged": 28,
+  "faults": 27,
+  "judged": 27,
   "verdicts": {
    "anlasmazlik": 1,
-   "bolme_hatasi": 16,
+   "bolme_hatasi": 15,
    "cikarici_hatasi": 1,
    "gercek_hata": 5,
    "ocr_hatasi": 5
   },
-  "precision_low": 0.179,
-  "precision_high": 0.179,
-  "precision": 0.185,
+  "precision_low": 0.185,
+  "precision_high": 0.185,
+  "precision": 0.192,
   "cross_model": {
-   "both": 16,
-   "agree": 15,
-   "agreement": 0.938
+   "both": 15,
+   "agree": 14,
+   "agreement": 0.933
   },
   "causes": {
    "bolme_hatasi": {
     "bolunmemis": 6,
-    "metin_eksik": 7,
+    "metin_eksik": 6,
     "yok": 3
    }
   }
  },
  "internal_no_sections": {
-  "faults": 3,
-  "judged": 3,
+  "faults": 2,
+  "judged": 2,
   "verdicts": {
-   "bolme_hatasi": 1,
    "ocr_hatasi": 2
   },
   "precision_low": 0.0,
@@ -104,11 +102,7 @@
    "agree": 0,
    "agreement": null
   },
-  "causes": {
-   "bolme_hatasi": {
-    "yok": 1
-   }
-  }
+  "causes": {}
  },
  "parent_missing": {
   "faults": 38,

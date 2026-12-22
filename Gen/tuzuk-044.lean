@@ -432,16 +432,18 @@ theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_muvazzaf_subay_astsubay_ayli_cro
 def d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu : Instr :=
   { id := "tuzuk-guvenlik-kuvvetleri-komutanligi-saglik-yetenegi-tuzugu",
     sections := Sec.s_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu,
-    internalRefs := [("body:51", "body:86", 68), ("body:51", "body:43", 42), ("body:53", "body:43", 42)],
+    internalRefs := [("body:21", "body:33", 32), ("body:31", "body:15", 14), ("body:37", "body:33", 32), ("body:39", "body:8", 7), ("body:47", "body:54", 53), ("body:47", "body:54", 53), ("body:47", "body:8", 7), ("body:48", "body:46", 45), ("body:48", "body:46", 45), ("body:54", "body:33", 32), ("body:54", "body:33", 32), ("body:54", "body:33", 32), ("body:57", "body:43", 42), ("body:61", "body:18", 17), ("body:63", "body:22", 21), ("body:64", "body:21", 20), ("body:65", "body:33", 32), ("body:68", "body:43", 42), ("body:73", "body:11", 10), ("body:75", "body:74", 73), ("body:78", "body:77", 76), ("body:85", "body:88", 87), ("body:90", "body:85", 84), ("ek", "body:86", 85), ("ek", "body:43", 42), ("ek", "body:43", 42)],
     externalRefs := [],
     parentRefs := [("baslik", "", 5094)],
-    crossRefs := [] }
+    crossRefs := [("body:86", "yasa-15-1979", Sec.s_yasa_15_1979, "body:68", 78)] }
 
-theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_internal_faults : internalFaults d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu = [("body:51", "body:86")] := by decide
+theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_internal_faults : internalFaults d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu = [] := by decide
 theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_external_faults : externalFaults docIndex d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu = [] := by decide
 theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu = [("baslik", "")] := by decide
 theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_numbering : orderFaults d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu = [] := by decide
 theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_repealed_refs : repealedRefs d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu = [] := by decide
+theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_cross_faults : crossFaults d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu = [] := by decide
+theorem d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu_cross_repealed : crossRepealed d_tuzuk_guvenlik_kuvvetleri_komutanligi_saglik_yetenegi_tuzugu = [] := by decide
 
 /-- HAL HAKEM HEYETİ TÜZÜĞÜ -/
 def d_tuzuk_hal_hakem_heyeti_tuzugu : Instr :=
