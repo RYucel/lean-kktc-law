@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Milli Eğitim Şurası (Değişiklik) Tüzüğü -/
-def d_tuzuk_139_2014 : Instr :=
-  { id := "tuzuk-139-2014",
-    sections := Sec.s_tuzuk_139_2014,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-31-2000", Sec.s_yasa_31_2000, "body:5", 4)] }
-
-theorem d_tuzuk_139_2014_internal_faults : internalFaults d_tuzuk_139_2014 = [] := by decide
-theorem d_tuzuk_139_2014_external_faults : externalFaults docIndex d_tuzuk_139_2014 = [] := by decide
-theorem d_tuzuk_139_2014_numbering : orderFaults d_tuzuk_139_2014 = [] := by decide
-theorem d_tuzuk_139_2014_repealed_refs : repealedRefs d_tuzuk_139_2014 = [] := by decide
-theorem d_tuzuk_139_2014_cross_faults : crossFaults d_tuzuk_139_2014 = [] := by decide
-theorem d_tuzuk_139_2014_cross_repealed : crossRepealed d_tuzuk_139_2014 = [] := by decide
-
 /-- 2000 Genel Tarım Sigortası Fonu Hayvancılık Zorunlu Sigorta (Değişiklik) Tüzüğü -/
 def d_tuzuk_139_2021 : Instr :=
   { id := "tuzuk-139-2021",
@@ -1237,5 +1221,21 @@ theorem d_tuzuk_156_2012_internal_faults : internalFaults d_tuzuk_156_2012 = [] 
 theorem d_tuzuk_156_2012_external_faults : externalFaults docIndex d_tuzuk_156_2012 = [] := by decide
 theorem d_tuzuk_156_2012_numbering : orderFaults d_tuzuk_156_2012 = [] := by decide
 theorem d_tuzuk_156_2012_repealed_refs : repealedRefs d_tuzuk_156_2012 = [] := by decide
+
+/-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
+def d_tuzuk_156_2014 : Instr :=
+  { id := "tuzuk-156-2014",
+    sections := Sec.s_tuzuk_156_2014,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
+
+theorem d_tuzuk_156_2014_internal_faults : internalFaults d_tuzuk_156_2014 = [] := by decide
+theorem d_tuzuk_156_2014_external_faults : externalFaults docIndex d_tuzuk_156_2014 = [] := by decide
+theorem d_tuzuk_156_2014_numbering : orderFaults d_tuzuk_156_2014 = [] := by decide
+theorem d_tuzuk_156_2014_repealed_refs : repealedRefs d_tuzuk_156_2014 = [] := by decide
+theorem d_tuzuk_156_2014_cross_faults : crossFaults d_tuzuk_156_2014 = [] := by decide
+theorem d_tuzuk_156_2014_cross_repealed : crossRepealed d_tuzuk_156_2014 = [] := by decide
 
 end KKTCLaw.Gen

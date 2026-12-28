@@ -954,23 +954,6 @@ theorem d_tuzuk_283_2025_external_faults : externalFaults docIndex d_tuzuk_283_2
 theorem d_tuzuk_283_2025_numbering : orderFaults d_tuzuk_283_2025 = [] := by decide
 theorem d_tuzuk_283_2025_repealed_refs : repealedRefs d_tuzuk_283_2025 = [] := by decide
 
-/-- 1992 İş (İşgücü Planlama ve Geliştirme Merkezi) Tüzüğü -/
-def d_tuzuk_284_1992 : Instr :=
-  { id := "tuzuk-284-1992",
-    sections := Sec.s_tuzuk_284_1992,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-22-1992", 4127)],
-    crossRefs := [("body:3", "yasa-22-1992", Sec.s_yasa_22_1992, "body:60", 61), ("baslangic", "yasa-22-1992", Sec.s_yasa_22_1992, "body:60", 61)] }
-
-theorem d_tuzuk_284_1992_internal_faults : internalFaults d_tuzuk_284_1992 = [] := by decide
-theorem d_tuzuk_284_1992_external_faults : externalFaults docIndex d_tuzuk_284_1992 = [] := by decide
-theorem d_tuzuk_284_1992_parent_faults : parentFaults docIndex d_tuzuk_284_1992 = [] := by decide
-theorem d_tuzuk_284_1992_numbering : orderFaults d_tuzuk_284_1992 = [] := by decide
-theorem d_tuzuk_284_1992_repealed_refs : repealedRefs d_tuzuk_284_1992 = [] := by decide
-theorem d_tuzuk_284_1992_cross_faults : crossFaults d_tuzuk_284_1992 = [] := by decide
-theorem d_tuzuk_284_1992_cross_repealed : crossRepealed d_tuzuk_284_1992 = [] := by decide
-
 /-- Yatırımların Teşvik ve Yönlendirilmesine İlişkin ( Değişiklik ) Tüzüğü -/
 def d_tuzuk_284_2005 : Instr :=
   { id := "tuzuk-284-2005",
@@ -1220,7 +1203,7 @@ def d_tuzuk_288_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-40-2003", Sec.s_yasa_40_2003, "body:19", 21)] }
+    crossRefs := [("body:3", "yasa-27-1977", Sec.s_yasa_27_1977, "body:116", 117), ("baslangic", "yasa-40-2003", Sec.s_yasa_40_2003, "body:19", 21)] }
 
 theorem d_tuzuk_288_2025_internal_faults : internalFaults d_tuzuk_288_2025 = [] := by decide
 theorem d_tuzuk_288_2025_external_faults : externalFaults docIndex d_tuzuk_288_2025 = [] := by decide
@@ -1244,5 +1227,19 @@ theorem d_tuzuk_289_2008_numbering : orderFaults d_tuzuk_289_2008 = [] := by dec
 theorem d_tuzuk_289_2008_repealed_refs : repealedRefs d_tuzuk_289_2008 = [] := by decide
 theorem d_tuzuk_289_2008_cross_faults : crossFaults d_tuzuk_289_2008 = [] := by decide
 theorem d_tuzuk_289_2008_cross_repealed : crossRepealed d_tuzuk_289_2008 = [] := by decide
+
+/-- 2011 Vadili Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü -/
+def d_tuzuk_289_2011 : Instr :=
+  { id := "tuzuk-289-2011",
+    sections := Sec.s_tuzuk_289_2011,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_289_2011_internal_faults : internalFaults d_tuzuk_289_2011 = [] := by decide
+theorem d_tuzuk_289_2011_external_faults : externalFaults docIndex d_tuzuk_289_2011 = [] := by decide
+theorem d_tuzuk_289_2011_numbering : orderFaults d_tuzuk_289_2011 = [] := by decide
+theorem d_tuzuk_289_2011_repealed_refs : repealedRefs d_tuzuk_289_2011 = [] := by decide
 
 end KKTCLaw.Gen

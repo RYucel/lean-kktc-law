@@ -4,10 +4,10 @@
 > Her bulgu Lean çekirdeğinde kanıtlanmış bir teoremdir, ama kanıtlanan şey **çıkarılmış veriye göre** atfın çözülmediğidir.
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
-- Girdi: `lean-input.db.gz` sha256 `4dc072d5e5ac8b53…`, API derlemesi 2026-12-22T12:40:22Z
-- Generator: `6ec1fdce37`, 61 shard
-- Belge: 4723 (anayasa 4, tuzuk 3554, yasa 1165), madde: 53976, iç atıf: 5322, dış atıf: 348, dayanak atfı: 819
-- Maddelere bölünemeyen belge: 253; atlanan: metin_yok 277, mukerrer_belge 94
+- Girdi: `lean-input.db.gz` sha256 `6c1c7ea80471fdf6…`, API derlemesi 2026-12-28T11:18:41Z
+- Generator: `b86fbd66a5`, 61 shard
+- Belge: 4735 (anayasa 4, tuzuk 3566, yasa 1165), madde: 54202, iç atıf: 5331, dış atıf: 352, dayanak atfı: 824
+- Maddelere bölünemeyen belge: 257; atlanan: metin_yok 259, mukerrer_belge 100
 
 ## Bulgular
 
@@ -19,9 +19,9 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 | `cross_missing` | Yasalar arası: atıf yapılan yasada o madde yok | 18 | 18 | %56 |
 | `cross_repealed` | Yasalar arası: atıf yapılan madde mülga ya da iptal | 3 | 3 | %100 |
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 10 | 10 | %30 |
-| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 27 | 27 | %18 |
+| `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 26 | 26 | %19 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 2 | 2 | %0 |
-| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 38 | 38 | %3–5 |
+| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 34 | 33 | %3–6 |
 
 ## Kırık yasalar arası atıfların tarihçesi
 
@@ -51,18 +51,18 @@ Komşu madde notuna göre en olası bağ koparan değişiklikler:
 - `yasa-fasil-224` Taşınmaz Mal (Tasarruf, Kayıt Ve Kıymet Takdiri) Yasası: 2
 - `tuzuk-200-2022` Hayvansal Gıda İşletmelerinin Özel Hijyen Kuralları Tüzüğü: 2
 - `tuzuk-39-2002` Bankaların kredileri diğer alacaklarının nitelikleri ve karşılıklar tebliği: 2
-- `tuzuk-45-2023` Organize Sanayi Bölgeleri Kira Tüzüğü: 2
 - `tuzuk-581-2009` Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri Tüzüğü: 2
 - `tuzuk-723-2012` Oteller Tüzüğü: 2
 - `tuzuk-726-2016` Hizmet Alımlarında Mimari ve Mühendislik Projeler ile Bu Kapsamda Yapılacak Yarışmaların Esas ve Usulleri Tüzüğü: 2
 - `tuzuk-755-2023` Doğu Akdeniz Üniversitesi Öğrenci Disiplin Yönetmeliği: 2
 - `yasa-11-1978` Taşınmaz Mal (Devir ve İpotek) Yasası: 1
 - `yasa-13-1976` Kıbrıs Türk Tabipleri Birliği Yasası: 1
+- `yasa-16-1970` Nüfus Sayımı Bilgi Toplama Tahkikatı Ve İstatistik Araştırma Yapılmasını Öngören Yasa: 1
 
 ## Lean dışı bulgular
 
-- Aynı metnin iki kimlikle tutulması (`duplicate_instrument`): 94
-- Metninden sonra değişiklik tüzüğü çıkmış tüzük (`amended_after`): 184
-- Metni OCR ile okunmuş belge (`ocr_text`, bulguları düşük güvenli): 2758
+- Aynı metnin iki kimlikle tutulması (`duplicate_instrument`): 100
+- Metninden sonra değişiklik tüzüğü çıkmış tüzük (`amended_after`): 188
+- Metni OCR ile okunmuş belge (`ocr_text`, bulguları düşük güvenli): 2826
 
 Tüm kayıtlar: `results/faults.json`. Düzeltme ve itiraz: README'deki “Düzeltmeler” bölümü.

@@ -9,6 +9,53 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Numara Taşınabilirliği (Değişiklik) Tüzüğü -/
+def d_tuzuk_807_2024 : Instr :=
+  { id := "tuzuk-807-2024",
+    sections := Sec.s_tuzuk_807_2024,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:10", "tuzuk-329-2016", Sec.s_tuzuk_329_2016, "body:8", 7), ("baslangic", "yasa-6-2012", Sec.s_yasa_6_2012, "body:46", 45)] }
+
+theorem d_tuzuk_807_2024_internal_faults : internalFaults d_tuzuk_807_2024 = [] := by decide
+theorem d_tuzuk_807_2024_external_faults : externalFaults docIndex d_tuzuk_807_2024 = [] := by decide
+theorem d_tuzuk_807_2024_numbering : orderFaults d_tuzuk_807_2024 = [] := by decide
+theorem d_tuzuk_807_2024_repealed_refs : repealedRefs d_tuzuk_807_2024 = [] := by decide
+theorem d_tuzuk_807_2024_cross_faults : crossFaults d_tuzuk_807_2024 = [] := by decide
+theorem d_tuzuk_807_2024_cross_repealed : crossRepealed d_tuzuk_807_2024 = [] := by decide
+
+/-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
+def d_tuzuk_808_2026 : Instr :=
+  { id := "tuzuk-808-2026",
+    sections := Sec.s_tuzuk_808_2026,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_808_2026_internal_faults : internalFaults d_tuzuk_808_2026 = [] := by decide
+theorem d_tuzuk_808_2026_external_faults : externalFaults docIndex d_tuzuk_808_2026 = [] := by decide
+theorem d_tuzuk_808_2026_numbering : orderFaults d_tuzuk_808_2026 = [] := by decide
+theorem d_tuzuk_808_2026_repealed_refs : repealedRefs d_tuzuk_808_2026 = [] := by decide
+
+/-- Radyo ve Televizyon Ruhsat Harçları Tüzüğü -/
+def d_tuzuk_81_2014 : Instr :=
+  { id := "tuzuk-81-2014",
+    sections := Sec.s_tuzuk_81_2014,
+    internalRefs := [],
+    externalRefs := [("baslangic", "yasa-11-1970", 3850)],
+    parentRefs := [("baslik", "yasa-11-1970", 3850)],
+    crossRefs := [("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:3A", 3), ("baslangic", "yasa-11-1970", Sec.s_yasa_11_1970, "body:3A", 3)] }
+
+theorem d_tuzuk_81_2014_internal_faults : internalFaults d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_external_faults : externalFaults docIndex d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_parent_faults : parentFaults docIndex d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_numbering : orderFaults d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_repealed_refs : repealedRefs d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_cross_faults : crossFaults d_tuzuk_81_2014 = [] := by decide
+theorem d_tuzuk_81_2014_cross_repealed : crossRepealed d_tuzuk_81_2014 = [] := by decide
+
 /-- Tekke Bahçesi Şehitliğindeki Mezarların Açılması ve Tekrar Defnedilmesine İlişkin Emirname -/
 def d_tuzuk_81_2020 : Instr :=
   { id := "tuzuk-81-2020",
@@ -1216,51 +1263,5 @@ theorem d_tuzuk_846_2009_numbering : orderFaults d_tuzuk_846_2009 = [] := by dec
 theorem d_tuzuk_846_2009_repealed_refs : repealedRefs d_tuzuk_846_2009 = [] := by decide
 theorem d_tuzuk_846_2009_cross_faults : crossFaults d_tuzuk_846_2009 = [] := by decide
 theorem d_tuzuk_846_2009_cross_repealed : crossRepealed d_tuzuk_846_2009 = [] := by decide
-
-/-- Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü -/
-def d_tuzuk_847_2007 : Instr :=
-  { id := "tuzuk-847-2007",
-    sections := Sec.s_tuzuk_847_2007,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-47-1992", Sec.s_yasa_47_1992, "body:28", 27)] }
-
-theorem d_tuzuk_847_2007_internal_faults : internalFaults d_tuzuk_847_2007 = [] := by decide
-theorem d_tuzuk_847_2007_external_faults : externalFaults docIndex d_tuzuk_847_2007 = [] := by decide
-theorem d_tuzuk_847_2007_numbering : orderFaults d_tuzuk_847_2007 = [] := by decide
-theorem d_tuzuk_847_2007_repealed_refs : repealedRefs d_tuzuk_847_2007 = [] := by decide
-theorem d_tuzuk_847_2007_cross_faults : crossFaults d_tuzuk_847_2007 = [] := by decide
-theorem d_tuzuk_847_2007_cross_repealed : crossRepealed d_tuzuk_847_2007 = [] := by decide
-
-/-- Telekomünikasyon Hizmetleri Ücretleri ve Uygulama (Değişiklik) Tüzüğü -/
-def d_tuzuk_847_2008 : Instr :=
-  { id := "tuzuk-847-2008",
-    sections := Sec.s_tuzuk_847_2008,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-302", Sec.s_yasa_fasil_302, "body:43", 44)] }
-
-theorem d_tuzuk_847_2008_internal_faults : internalFaults d_tuzuk_847_2008 = [] := by decide
-theorem d_tuzuk_847_2008_external_faults : externalFaults docIndex d_tuzuk_847_2008 = [] := by decide
-theorem d_tuzuk_847_2008_numbering : orderFaults d_tuzuk_847_2008 = [] := by decide
-theorem d_tuzuk_847_2008_repealed_refs : repealedRefs d_tuzuk_847_2008 = [] := by decide
-theorem d_tuzuk_847_2008_cross_faults : crossFaults d_tuzuk_847_2008 = [] := by decide
-theorem d_tuzuk_847_2008_cross_repealed : crossRepealed d_tuzuk_847_2008 = [] := by decide
-
-/-- Cezaevleri (Değişiklik) Tüzüğü -/
-def d_tuzuk_847_2009 : Instr :=
-  { id := "tuzuk-847-2009",
-    sections := Sec.s_tuzuk_847_2009,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_847_2009_internal_faults : internalFaults d_tuzuk_847_2009 = [] := by decide
-theorem d_tuzuk_847_2009_external_faults : externalFaults docIndex d_tuzuk_847_2009 = [] := by decide
-theorem d_tuzuk_847_2009_numbering : orderFaults d_tuzuk_847_2009 = [] := by decide
-theorem d_tuzuk_847_2009_repealed_refs : repealedRefs d_tuzuk_847_2009 = [] := by decide
 
 end KKTCLaw.Gen

@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme (Değişiklik) Tüzüğü -/
-def d_tuzuk_376_2014 : Instr :=
-  { id := "tuzuk-376-2014",
-    sections := Sec.s_tuzuk_376_2014,
-    internalRefs := [],
-    externalRefs := [("baslangic", "yasa-50-2000", 4632)],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-2000", Sec.s_yasa_50_2000, "body:15", 14), ("baslangic", "yasa-50-2000", Sec.s_yasa_50_2000, "body:15", 14)] }
-
-theorem d_tuzuk_376_2014_internal_faults : internalFaults d_tuzuk_376_2014 = [] := by decide
-theorem d_tuzuk_376_2014_external_faults : externalFaults docIndex d_tuzuk_376_2014 = [] := by decide
-theorem d_tuzuk_376_2014_numbering : orderFaults d_tuzuk_376_2014 = [] := by decide
-theorem d_tuzuk_376_2014_repealed_refs : repealedRefs d_tuzuk_376_2014 = [] := by decide
-theorem d_tuzuk_376_2014_cross_faults : crossFaults d_tuzuk_376_2014 = [] := by decide
-theorem d_tuzuk_376_2014_cross_repealed : crossRepealed d_tuzuk_376_2014 = [] := by decide
-
 /-- 2016 Grev Yasağı (Sivil Havacılık Dairesi) Emirnamesi -/
 def d_tuzuk_376_2016 : Instr :=
   { id := "tuzuk-376-2016",
@@ -176,6 +160,20 @@ theorem d_tuzuk_379_2008_internal_faults : internalFaults d_tuzuk_379_2008 = [] 
 theorem d_tuzuk_379_2008_external_faults : externalFaults docIndex d_tuzuk_379_2008 = [] := by decide
 theorem d_tuzuk_379_2008_numbering : orderFaults d_tuzuk_379_2008 = [] := by decide
 theorem d_tuzuk_379_2008_repealed_refs : repealedRefs d_tuzuk_379_2008 = [] := by decide
+
+/-- Kuzey Kıbrıs Türk Cumhuriyeti Herkes İçin Spor Federasyonu (Değişiklik) Tüzüğü -/
+def d_tuzuk_379_2008_p4942 : Instr :=
+  { id := "tuzuk-379-2008-p4942",
+    sections := Sec.s_tuzuk_379_2008_p4942,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_379_2008_p4942_internal_faults : internalFaults d_tuzuk_379_2008_p4942 = [] := by decide
+theorem d_tuzuk_379_2008_p4942_external_faults : externalFaults docIndex d_tuzuk_379_2008_p4942 = [] := by decide
+theorem d_tuzuk_379_2008_p4942_numbering : orderFaults d_tuzuk_379_2008_p4942 = [] := by decide
+theorem d_tuzuk_379_2008_p4942_repealed_refs : repealedRefs d_tuzuk_379_2008_p4942 = [] := by decide
 
 /-- Öğretmenlerin Yer Değiştirmeleri (Değişiklik) Tüzüğü -/
 def d_tuzuk_379_2024 : Instr :=
@@ -577,7 +575,7 @@ theorem d_tuzuk_388_2015_repealed_refs : repealedRefs d_tuzuk_388_2015 = [] := b
 def d_tuzuk_388_2025 : Instr :=
   { id := "tuzuk-388-2025",
     sections := Sec.s_tuzuk_388_2025,
-    internalRefs := [],
+    internalRefs := [("body:103", "body:101", 100)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-fasil-96", 5091)],
     crossRefs := [("body:62", "yasa-22-1992", Sec.s_yasa_22_1992, "body:55", 56)] }

@@ -2007,6 +2007,25 @@
   "verdict": "gercek_hata"
  },
  {
+  "id": "2887824109a7",
+  "code": "parent_missing",
+  "doc": "tuzuk-425-2015-p5846",
+  "title": "Mahkeme Harçlar Tüzüğü Birleştirilmiş",
+  "type": "tuzuk",
+  "site": "baslik",
+  "target": "",
+  "article": null,
+  "snippet": "Mahkeme Harçlar Tüzüğü Birleştirilmiş",
+  "theorem": "d_tuzuk_425_2015_p5846_parent_faults",
+  "shard": "tuzuk-019",
+  "source": "mahkemeler",
+  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5846",
+  "text_method": "ocr",
+  "consolidated_through": null,
+  "verdicts": [],
+  "verdict": null
+ },
+ {
   "id": "696c689eb028",
   "code": "parent_missing",
   "doc": "tuzuk-435-2008",
@@ -2035,58 +2054,6 @@
   "verdict": "cikarici_hatasi"
  },
  {
-  "id": "6848252f3713",
-  "code": "internal_missing",
-  "doc": "tuzuk-45-2023",
-  "title": "Organize Sanayi Bölgeleri Kira Tüzüğü",
-  "type": "tuzuk",
-  "site": "body:2",
-  "target": "body:10",
-  "article": "Madde 10",
-  "snippet": "nlatır. \"Tesis Kira Sözleşmesi\", Daire ile k.iı-acı arasında yapılan bu Tüzüğün 10 'uncu maddesinde ve Yasanın 13 'üncü maddesini",
-  "theorem": "d_tuzuk_45_2023_internal_faults",
-  "shard": "tuzuk-020",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6791",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Hedef madde başlığı tam metinde bulunamadı; resmî PDF ile kontrol gerekli. Bağlam: uvarların yapılıp bitirilmiş olmasını anlatır. \"Tesis Kira Sözleşmesi\", Daire ile k.iı-acı arasında yapılan bu Tüzüğün 10 'uncu maddesinde v"
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-17",
-    "note": "Resmî PDF (45-2023.pdf, pdftotext -layout) m.10 madde başını içeriyor: 'Tesis Kira Sözleşmesi LO. (1) Devlete ait olan … tesislere ilişkin Tesis Kira Sözleşmelerinin süresi dört yıldır.' '10.' taranmış metinde 'LO.' okunmuş; atıf çözülüyor. Kimi'nin 'gerçek hata' kararı metin katmanındaki bu OCR bozulmasından."
-   },
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-14",
-    "note": "Metinde «bu Tüzüğün 10 'uncu maddesinde» ifadesiyle atıf yapılmıştır. Ancak verilen alıntı yalnızca 2. ve 3. maddeleri kapsadığı için 10. maddenin belgenin devamında yer alıp almadığı sunulan kesitlerden tespit edilememektedir."
-   },
-   {
-    "verdict": "gercek_hata",
-    "cause": null,
-    "agent": "nvidia",
-    "model": "moonshotai/kimi-k3.1-pro",
-    "date": "2026-12-17",
-    "note": "Resmî metinde «bu Tüzüğün 10 'uncu maddesinde» atfı açıkça yer alıyor. Verilen madde başı alıntılarında «Kira Sözleşmesi 9.» ve «Kira Bedeli 11.» bulunmasına karşın 10. madde başı görünmüyor; atıf resmî metinde çözülemiyor."
-   }
-  ],
-  "verdict": "anlasmazlik"
- },
- {
   "id": "cc830dc1ee78",
   "code": "cross_missing",
   "doc": "tuzuk-45-2023",
@@ -2095,12 +2062,12 @@
   "site": "body:2",
   "target": "yasa-20-2022#body:9",
   "article": "20/2022 SAYILI ORGANİZE SANAYİ BÖLGELERİ YASASI, Madde 9",
-  "snippet": "da belirtilen uzun vadeli kira sözleşmesini anlatır. \"OSB Komisyonu\", Yasanın 9'uncu maddesine göre oluşturulan Komisyonu anl",
+  "snippet": "da belirtilen uzun vadeli kira sözleşmesini anlatır. “OSB Komisyonu”, Yasanın 9’uncu maddesine göre oluşturulan Komisyonu anl",
   "theorem": "d_tuzuk_45_2023_cross_faults",
   "shard": "tuzuk-020",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6791",
-  "text_method": "pdftotext-layout",
+  "text_method": "ocr",
   "consolidated_through": null,
   "target_doc": "yasa-20-2022",
   "target_title": "20/2022 SAYILI ORGANİZE SANAYİ BÖLGELERİ YASASI",
@@ -2301,7 +2268,7 @@
   "article": null,
   "snippet": "Atatürk Öğretmen Akademisi Akademik Personel Yayın Ödülü Tüzüğü",
   "theorem": "d_tuzuk_477_2010_parent_faults",
-  "shard": "tuzuk-021",
+  "shard": "tuzuk-022",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=3960",
   "text_method": "ocr",
@@ -2317,34 +2284,6 @@
    }
   ],
   "verdict": "cikarici_hatasi"
- },
- {
-  "id": "448fbe7e3cd2",
-  "code": "parent_missing",
-  "doc": "tuzuk-504-2020",
-  "title": "Ar-Ge Projeleri, Tasarım Projeleri ve Yenilik Projeleri Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Ar-Ge Projeleri, Tasarım Projeleri ve Yenilik Projeleri Tüzüğü",
-  "theorem": "d_tuzuk_504_2020_parent_faults",
-  "shard": "tuzuk-023",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=6410",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "ocr_hatasi",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: tüzük metni okunamaz ya da boş. Baş: $5$ù7,50$\u000f\u0003*(/øù7ø50(\u00039(\u00037$6$5,0\u0003)$$/ø<(7/(5ø1ø1\u0003 \u0003'(67(./(10(6ø\u0003<$6$6,\u0003\u0003 \u0014\u0019\u0012\u0015\u0013\u0014"
-   }
-  ],
-  "verdict": "ocr_hatasi"
  },
  {
   "id": "dde587582574",
@@ -2417,122 +2356,6 @@
    }
   ],
   "verdict": "ocr_hatasi"
- },
- {
-  "id": "9e350a2788bf",
-  "code": "parent_missing",
-  "doc": "tuzuk-519-2026",
-  "title": "Sigorta Hizmetleri Kapalı Tahsilat Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Sigorta Hizmetleri Kapalı Tahsilat Tüzüğü",
-  "theorem": "d_tuzuk_519_2026_parent_faults",
-  "shard": "tuzuk-023",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7497",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Kural: girişte dayanak yasa adı geçiyor, çıkarıcı eşleştirememiş. Baş: Sayı : 519 SiGORTA HiZMETLERi (DUZENLEME VE DENETiM) YASASI (60/2010, H/2014, 27/2020 ve 36/2025 Say-ah Yasalar) Maclcle 30 Altmda YapLlan Tiiziik Kuzey Klbns T"
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "4ca2790aa78d",
-  "code": "parent_missing",
-  "doc": "tuzuk-548-2026",
-  "title": "Yeniboğaziçi Belediyesi Eğlence Resmi ve Eğlence İzin Harcı Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Yeniboğaziçi Belediyesi Eğlence Resmi ve Eğlence İzin Harcı Tüzüğü",
-  "theorem": "d_tuzuk_548_2026_parent_faults",
-  "shard": "tuzuk-025",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7502",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@73681ac4ea",
-    "date": "2026-12-11",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 548 BELEDiYELER Y ASASI (51 /1995, 33/2001 , 2/2003, 9/2006, 40/2007, 14/2008, 2/2009, 91 /2009; 3/2013, 33/2014,"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-11",
-    "note": "Resmî başlıkta dayanak açık: «BELEDİYELER YASASI (51/1995, …) Madde 89 ve 133 Altında Yapılan Tüzük»; 51/1995 külliyatta var (yasa-51-1995), eşleştirilememiş."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-11",
-    "note": "Tüzüğün dayanak yasası olan Belediyeler Yasası metnin başlığında ve giriş kısmında «BELEDiYELER Y ASASI (51 /1995... Madde 89 ve 133 Altmda Yap,lan Tiiziik» ifadesiyle açıkça belirtilmiştir."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
- },
- {
-  "id": "584abd7a53b3",
-  "code": "parent_missing",
-  "doc": "tuzuk-549-2026",
-  "title": "Yeniboğaziçi Belediyesi İçme Suyu ve Su Saati Bağlama Ücretleri Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "Yeniboğaziçi Belediyesi İçme Suyu ve Su Saati Bağlama Ücretleri Tüzüğü",
-  "theorem": "d_tuzuk_549_2026_parent_faults",
-  "shard": "tuzuk-025",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7503",
-  "text_method": "pypdf",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@161cf202c7",
-    "date": "2026-12-13",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 549 BELEDiYELER Y ASASI (51/1995 , 33 /200 l, 2/2003 , 9/2006, 40/2007, 14/2008, 2/2009, 91/2009, 3/2013 , 33/201"
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-13",
-    "note": "Resmî başlıkta dayanak açık: «BELEDİYELER YASASI (51/1995, …) Madde 95 ve 133 Altında Yapılan Tüzük»; 51/1995 katalogda var (yasa-51-1995). Metin katmanı kodlaması bozuk ('Say1h', 'Altmda')."
-   },
-   {
-    "verdict": "cikarici_hatasi",
-    "cause": null,
-    "agent": "gemini",
-    "model": "gemini-3.5-flash",
-    "date": "2026-12-13",
-    "note": "Tüzüğün dayanak yasası resmî metnin başında «BELEDiYELER YASASI (51/1995... Madde 95 ve 133 Altmda Yaptlan Tiiziik» ifadesiyle açıkça yer almaktadır."
-   }
-  ],
-  "verdict": "cikarici_hatasi"
  },
  {
   "id": "6f542d9076aa",
@@ -2633,7 +2456,7 @@
   "article": "Madde 7",
   "snippet": "şmalarına gönüllü destek sağlayan kişileri anlatır. “Kapalı Mevsim”, Bu Tüzüğün 7’inci maddesinde belirtilen süreleri anlatır.",
   "theorem": "d_tuzuk_581_2009_internal_faults",
-  "shard": "tuzuk-026",
+  "shard": "tuzuk-027",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4817",
   "text_method": "ocr",
@@ -2677,7 +2500,7 @@
   "article": "Madde 6",
   "snippet": "i (1)’inci fıkra da öngörülen süreler dışında II. İnce Av ile ilgili; Bu Tüzüğün 6’ncı maddesinde belirtilen her iki tarih de d",
   "theorem": "d_tuzuk_581_2009_internal_faults",
-  "shard": "tuzuk-026",
+  "shard": "tuzuk-027",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=4817",
   "text_method": "ocr",
@@ -2801,7 +2624,7 @@
   "article": "Tarım Ürünleri (İhracat) Yasası, Madde 20",
   "snippet": "en ve Tarımsal İlaçlar Yasası ile kendilerine bu hak verilen kişiler, Yasanın 20. Maddesindeki belgeler ile birlikte kurul",
   "theorem": "d_tuzuk_63_2016_cross_faults",
-  "shard": "tuzuk-028",
+  "shard": "tuzuk-029",
   "source": "mahkemeler",
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5770",
   "text_method": "ocr",
@@ -3718,42 +3541,6 @@
    }
   ],
   "verdict": "anlasmazlik"
- },
- {
-  "id": "df787d6b6131",
-  "code": "parent_missing",
-  "doc": "tuzuk-933-2026",
-  "title": "İnşaat Mühendisleri Odası Uygulamacı Üyelik Tüzüğü",
-  "type": "tuzuk",
-  "site": "baslik",
-  "target": "",
-  "article": null,
-  "snippet": "İnşaat Mühendisleri Odası Uygulamacı Üyelik Tüzüğü",
-  "theorem": "d_tuzuk_933_2026_parent_faults",
-  "shard": "tuzuk-041",
-  "source": "mahkemeler",
-  "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=7528",
-  "text_method": "pdftotext-layout",
-  "consolidated_through": null,
-  "verdicts": [
-   {
-    "verdict": "belirsiz",
-    "cause": null,
-    "agent": "otomatik-kurallar",
-    "model": "tools/triage.py@cc77e8965f",
-    "date": "2026-12-10",
-    "note": "Girişte dayanak yasa bulunamadı; resmî metinle kontrol gerekli. Baş: Sayı : 933 KJBRJS TÜRK MÜHENDiS VE ~-fİMAR ODALARi . BİRLİĞİ YASASJ (21/lOO.S vc52i20l5 Sıı.y1h Yasalar) Madde 18 Altınd"
-   },
-   {
-    "verdict": "ocr_hatasi",
-    "cause": null,
-    "agent": "claude",
-    "model": "claude-opus-5-5",
-    "date": "2026-12-10",
-    "note": "Resmî metin (pdftotext/soffice): «Kıbrıs Türk Mühendis ve Mimar Odaları Birliği Yasası (21/2005 ve 52/2015) Madde 18 Altında» — OCR gürültüsü adı bozuyor ('Yll&8$1'nm')."
-   }
-  ],
-  "verdict": "ocr_hatasi"
  },
  {
   "id": "0b75bfda5d1a",

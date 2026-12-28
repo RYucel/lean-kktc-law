@@ -9,6 +9,52 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Yenilenebilir Enerji (Uygulama ve Denetim) (Değişiklik) Tüzüğü -/
+def d_tuzuk_716_2022 : Instr :=
+  { id := "tuzuk-716-2022",
+    sections := Sec.s_tuzuk_716_2022,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_716_2022_internal_faults : internalFaults d_tuzuk_716_2022 = [] := by decide
+theorem d_tuzuk_716_2022_external_faults : externalFaults docIndex d_tuzuk_716_2022 = [] := by decide
+theorem d_tuzuk_716_2022_numbering : orderFaults d_tuzuk_716_2022 = [] := by decide
+theorem d_tuzuk_716_2022_repealed_refs : repealedRefs d_tuzuk_716_2022 = [] := by decide
+
+/-- Gümrük Vergileri Tarife (Muafiyet) (Değişiklik) Tüzüğü -/
+def d_tuzuk_716_2023 : Instr :=
+  { id := "tuzuk-716-2023",
+    sections := Sec.s_tuzuk_716_2023,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:3", "yasa-44-1996", Sec.s_yasa_44_1996, "body:13", 12)] }
+
+theorem d_tuzuk_716_2023_internal_faults : internalFaults d_tuzuk_716_2023 = [] := by decide
+theorem d_tuzuk_716_2023_external_faults : externalFaults docIndex d_tuzuk_716_2023 = [] := by decide
+theorem d_tuzuk_716_2023_numbering : orderFaults d_tuzuk_716_2023 = [] := by decide
+theorem d_tuzuk_716_2023_repealed_refs : repealedRefs d_tuzuk_716_2023 = [] := by decide
+theorem d_tuzuk_716_2023_cross_faults : crossFaults d_tuzuk_716_2023 = [] := by decide
+theorem d_tuzuk_716_2023_cross_repealed : crossRepealed d_tuzuk_716_2023 = [] := by decide
+
+/-- Kamu Görevlileri Yeterlilik Sınavı Harçları (Değişiklik) Tüzüğü -/
+def d_tuzuk_717_2006 : Instr :=
+  { id := "tuzuk-717-2006",
+    sections := Sec.s_tuzuk_717_2006,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64)] }
+
+theorem d_tuzuk_717_2006_internal_faults : internalFaults d_tuzuk_717_2006 = [] := by decide
+theorem d_tuzuk_717_2006_external_faults : externalFaults docIndex d_tuzuk_717_2006 = [] := by decide
+theorem d_tuzuk_717_2006_numbering : orderFaults d_tuzuk_717_2006 = [] := by decide
+theorem d_tuzuk_717_2006_repealed_refs : repealedRefs d_tuzuk_717_2006 = [] := by decide
+theorem d_tuzuk_717_2006_cross_faults : crossFaults d_tuzuk_717_2006 = [] := by decide
+theorem d_tuzuk_717_2006_cross_repealed : crossRepealed d_tuzuk_717_2006 = [] := by decide
+
 /-- Telsiz Telgraf (Değişiklik) Tüzüğü -/
 def d_tuzuk_717_2012 : Instr :=
   { id := "tuzuk-717-2012",
@@ -549,7 +595,7 @@ theorem d_tuzuk_722_2016_cross_repealed : crossRepealed d_tuzuk_722_2016 = [] :=
 def d_tuzuk_722_2023 : Instr :=
   { id := "tuzuk-722-2023",
     sections := Sec.s_tuzuk_722_2023,
-    internalRefs := [("body:39", "body:11", 8)],
+    internalRefs := [("body:31", "body:32", 31), ("body:39", "body:11", 10)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }
@@ -1221,47 +1267,5 @@ theorem d_tuzuk_734_2025_numbering : orderFaults d_tuzuk_734_2025 = [] := by dec
 theorem d_tuzuk_734_2025_repealed_refs : repealedRefs d_tuzuk_734_2025 = [] := by decide
 theorem d_tuzuk_734_2025_cross_faults : crossFaults d_tuzuk_734_2025 = [] := by decide
 theorem d_tuzuk_734_2025_cross_repealed : crossRepealed d_tuzuk_734_2025 = [] := by decide
-
-/-- Yabancılar ve Muhaceret (Değişiklik) Tüzüğü -/
-def d_tuzuk_735_2005 : Instr :=
-  { id := "tuzuk-735-2005",
-    sections := Sec.s_tuzuk_735_2005,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_735_2005_internal_faults : internalFaults d_tuzuk_735_2005 = [] := by decide
-theorem d_tuzuk_735_2005_external_faults : externalFaults docIndex d_tuzuk_735_2005 = [] := by decide
-theorem d_tuzuk_735_2005_numbering : orderFaults d_tuzuk_735_2005 = [] := by decide
-theorem d_tuzuk_735_2005_repealed_refs : repealedRefs d_tuzuk_735_2005 = [] := by decide
-
-/-- Yollar ve Binalar (Değişiklik) Tüzüğü -/
-def d_tuzuk_735_2006 : Instr :=
-  { id := "tuzuk-735-2006",
-    sections := Sec.s_tuzuk_735_2006,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_735_2006_internal_faults : internalFaults d_tuzuk_735_2006 = [] := by decide
-theorem d_tuzuk_735_2006_external_faults : externalFaults docIndex d_tuzuk_735_2006 = [] := by decide
-theorem d_tuzuk_735_2006_numbering : orderFaults d_tuzuk_735_2006 = [] := by decide
-theorem d_tuzuk_735_2006_repealed_refs : repealedRefs d_tuzuk_735_2006 = [] := by decide
-
-/-- Burs (Değişiklik) Tüzüğü -/
-def d_tuzuk_735_2007 : Instr :=
-  { id := "tuzuk-735-2007",
-    sections := Sec.s_tuzuk_735_2007,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_735_2007_internal_faults : internalFaults d_tuzuk_735_2007 = [] := by decide
-theorem d_tuzuk_735_2007_external_faults : externalFaults docIndex d_tuzuk_735_2007 = [] := by decide
-theorem d_tuzuk_735_2007_numbering : orderFaults d_tuzuk_735_2007 = [] := by decide
-theorem d_tuzuk_735_2007_repealed_refs : repealedRefs d_tuzuk_735_2007 = [] := by decide
 
 end KKTCLaw.Gen

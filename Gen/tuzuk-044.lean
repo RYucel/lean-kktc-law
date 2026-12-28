@@ -9,6 +9,40 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- DİJİTAL DÖNÜŞÜM VE ELEKTRONİK DEVLET DANIŞMA KURULUNUN ÇALIŞMASINA İLİŞKİN USUL VE ESASLAR TÜZÜĞÜ -/
+def d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis : Instr :=
+  { id := "tuzuk-dijital-donusum-ve-elektronik-devlet-danisma-kurulunun-calis",
+    sections := Sec.s_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-76-2023", 4827)],
+    crossRefs := [("baslangic", "yasa-76-2023", Sec.s_yasa_76_2023, "body:43", 42)] }
+
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_internal_faults : internalFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_external_faults : externalFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_parent_faults : parentFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_numbering : orderFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_repealed_refs : repealedRefs d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_cross_faults : crossFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_cross_repealed : crossRepealed d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
+
+/-- DİJİTAL DÖNÜŞÜM VE ELEKTRONİK DEVLET TEKNİK TEKNİK KURULUNUN ÇALIŞMASINA İLİŞKİN USUL VE ESASLAR TÜZÜĞÜ -/
+def d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun : Instr :=
+  { id := "tuzuk-dijital-donusum-ve-elektronik-devlet-teknik-teknik-kurulunun",
+    sections := Sec.s_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-76-2023", 4827)],
+    crossRefs := [("body:5", "yasa-76-2023", Sec.s_yasa_76_2023, "body:4", 3), ("baslangic", "yasa-76-2023", Sec.s_yasa_76_2023, "body:43", 42)] }
+
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_internal_faults : internalFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_external_faults : externalFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_parent_faults : parentFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_numbering : orderFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_repealed_refs : repealedRefs d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_cross_faults : crossFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_cross_repealed : crossRepealed d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
+
 /-- DİN İŞLERİ DAİRESİ SINAV TÜZÜĞÜ -/
 def d_tuzuk_din_isleri_dairesi_sinav_tuzugu : Instr :=
   { id := "tuzuk-din-isleri-dairesi-sinav-tuzugu",
@@ -1295,53 +1329,18 @@ theorem d_tuzuk_p4113_parent_faults : parentFaults docIndex d_tuzuk_p4113 = [] :
 theorem d_tuzuk_p4113_numbering : orderFaults d_tuzuk_p4113 = [] := by decide
 theorem d_tuzuk_p4113_repealed_refs : repealedRefs d_tuzuk_p4113 = [] := by decide
 
-/-- PASAPORT VE SEYAHAT BELGESİ HARÇLARI TÜZÜĞÜ -/
-def d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu : Instr :=
-  { id := "tuzuk-pasaport-ve-seyahat-belgesi-harclari-tuzugu",
-    sections := Sec.s_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu,
+/-- 2007 Ateşli Silahlar Ruhsat ve Harçlarının Yeniden Belirlenmesi Tüzüğü -/
+def d_tuzuk_p4363 : Instr :=
+  { id := "tuzuk-p4363",
+    sections := Sec.s_tuzuk_p4363,
     internalRefs := [],
     externalRefs := [],
-    parentRefs := [("baslik", "yasa-11-2013", 3856)],
-    crossRefs := [("baslangic", "yasa-11-2013", Sec.s_yasa_11_2013, "body:8", 7)] }
-
-theorem d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu_internal_faults : internalFaults d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu = [] := by decide
-theorem d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu = [] := by decide
-theorem d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu = [] := by decide
-theorem d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu_numbering : orderFaults d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu = [] := by decide
-theorem d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu_repealed_refs : repealedRefs d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu = [] := by decide
-theorem d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu_cross_faults : crossFaults d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu = [] := by decide
-theorem d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu_cross_repealed : crossRepealed d_tuzuk_pasaport_ve_seyahat_belgesi_harclari_tuzugu = [] := by decide
-
-/-- SAĞLIK KURULLARI TÜZÜĞÜ -/
-def d_tuzuk_saglik_kurullari_tuzugu : Instr :=
-  { id := "tuzuk-saglik-kurullari-tuzugu",
-    sections := Sec.s_tuzuk_saglik_kurullari_tuzugu,
-    internalRefs := [("body:2", "body:13", 12), ("body:2", "body:8", 7), ("body:2", "body:6", 5), ("body:2", "body:4", 3), ("body:2", "body:12", 11), ("body:2", "body:11", 10)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-12-1969", 3871)],
+    parentRefs := [],
     crossRefs := [] }
 
-theorem d_tuzuk_saglik_kurullari_tuzugu_internal_faults : internalFaults d_tuzuk_saglik_kurullari_tuzugu = [] := by decide
-theorem d_tuzuk_saglik_kurullari_tuzugu_external_faults : externalFaults docIndex d_tuzuk_saglik_kurullari_tuzugu = [] := by decide
-theorem d_tuzuk_saglik_kurullari_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_saglik_kurullari_tuzugu = [] := by decide
-theorem d_tuzuk_saglik_kurullari_tuzugu_numbering : orderFaults d_tuzuk_saglik_kurullari_tuzugu = [] := by decide
-theorem d_tuzuk_saglik_kurullari_tuzugu_repealed_refs : repealedRefs d_tuzuk_saglik_kurullari_tuzugu = [] := by decide
-
-/-- ŞARTLI TAHLİYE TÜZÜĞÜ -/
-def d_tuzuk_sartli_tahliye_tuzugu : Instr :=
-  { id := "tuzuk-sartli-tahliye-tuzugu",
-    sections := Sec.s_tuzuk_sartli_tahliye_tuzugu,
-    internalRefs := [("body:2", "body:8", 7)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-fasil-286", 5001)],
-    crossRefs := [("body:4", "yasa-fasil-155", Sec.s_yasa_fasil_155, "body:117", 115), ("body:6", "yasa-fasil-286", Sec.s_yasa_fasil_286, "body:11", 10)] }
-
-theorem d_tuzuk_sartli_tahliye_tuzugu_internal_faults : internalFaults d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_external_faults : externalFaults docIndex d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_parent_faults : parentFaults docIndex d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_numbering : orderFaults d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_repealed_refs : repealedRefs d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_cross_faults : crossFaults d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
-theorem d_tuzuk_sartli_tahliye_tuzugu_cross_repealed : crossRepealed d_tuzuk_sartli_tahliye_tuzugu = [] := by decide
+theorem d_tuzuk_p4363_internal_faults : internalFaults d_tuzuk_p4363 = [] := by decide
+theorem d_tuzuk_p4363_external_faults : externalFaults docIndex d_tuzuk_p4363 = [] := by decide
+theorem d_tuzuk_p4363_numbering : orderFaults d_tuzuk_p4363 = [] := by decide
+theorem d_tuzuk_p4363_repealed_refs : repealedRefs d_tuzuk_p4363 = [] := by decide
 
 end KKTCLaw.Gen

@@ -9,6 +9,66 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Zorunlu Taşımacılık (Değişiklik) Tüzüğü -/
+def d_tuzuk_676_2006 : Instr :=
+  { id := "tuzuk-676-2006",
+    sections := Sec.s_tuzuk_676_2006,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_676_2006_internal_faults : internalFaults d_tuzuk_676_2006 = [] := by decide
+theorem d_tuzuk_676_2006_external_faults : externalFaults docIndex d_tuzuk_676_2006 = [] := by decide
+theorem d_tuzuk_676_2006_numbering : orderFaults d_tuzuk_676_2006 = [] := by decide
+theorem d_tuzuk_676_2006_repealed_refs : repealedRefs d_tuzuk_676_2006 = [] := by decide
+
+/-- D Sınıfı Akaryakıtın Nakliyesi, İthali, Depolanmasının Düzenlenmesi, Muhafaza Edilmesi, Satışı ve Gaz Tüplerinin Denetlenmesi (Değişiklik) Tüzüğü -/
+def d_tuzuk_676_2011 : Instr :=
+  { id := "tuzuk-676-2011",
+    sections := Sec.s_tuzuk_676_2011,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
+
+theorem d_tuzuk_676_2011_internal_faults : internalFaults d_tuzuk_676_2011 = [] := by decide
+theorem d_tuzuk_676_2011_external_faults : externalFaults docIndex d_tuzuk_676_2011 = [] := by decide
+theorem d_tuzuk_676_2011_numbering : orderFaults d_tuzuk_676_2011 = [] := by decide
+theorem d_tuzuk_676_2011_repealed_refs : repealedRefs d_tuzuk_676_2011 = [] := by decide
+theorem d_tuzuk_676_2011_cross_faults : crossFaults d_tuzuk_676_2011 = [] := by decide
+theorem d_tuzuk_676_2011_cross_repealed : crossRepealed d_tuzuk_676_2011 = [] := by decide
+
+/-- Hukuk Muhakemeleri Usulü Tüzüğü (Değişiklik No:2) Tüzüğü -/
+def d_tuzuk_676_2014 : Instr :=
+  { id := "tuzuk-676-2014",
+    sections := Sec.s_tuzuk_676_2014,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-9-1976", Sec.s_yasa_9_1976, "body:81", 81), ("baslangic", "anayasa-kktc-anayasasi", Sec.s_anayasa_kktc_anayasasi, "body:154", 153)] }
+
+theorem d_tuzuk_676_2014_internal_faults : internalFaults d_tuzuk_676_2014 = [] := by decide
+theorem d_tuzuk_676_2014_external_faults : externalFaults docIndex d_tuzuk_676_2014 = [] := by decide
+theorem d_tuzuk_676_2014_numbering : orderFaults d_tuzuk_676_2014 = [] := by decide
+theorem d_tuzuk_676_2014_repealed_refs : repealedRefs d_tuzuk_676_2014 = [] := by decide
+theorem d_tuzuk_676_2014_cross_faults : crossFaults d_tuzuk_676_2014 = [] := by decide
+theorem d_tuzuk_676_2014_cross_repealed : crossRepealed d_tuzuk_676_2014 = [] := by decide
+
+/-- Av Günleri, Avlanacak Av Hayvanları ve Av Bölgeleri (Değişiklik) Tüzüğü -/
+def d_tuzuk_676_2017 : Instr :=
+  { id := "tuzuk-676-2017",
+    sections := Sec.s_tuzuk_676_2017,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_676_2017_internal_faults : internalFaults d_tuzuk_676_2017 = [] := by decide
+theorem d_tuzuk_676_2017_external_faults : externalFaults docIndex d_tuzuk_676_2017 = [] := by decide
+theorem d_tuzuk_676_2017_numbering : orderFaults d_tuzuk_676_2017 = [] := by decide
+theorem d_tuzuk_676_2017_repealed_refs : repealedRefs d_tuzuk_676_2017 = [] := by decide
+
 /-- 2001 Petrol Ürünlerini Fiyatlandırma Esaslarını Düzenleyen (Değişiklik) Tüzüğü -/
 def d_tuzuk_676_2022 : Instr :=
   { id := "tuzuk-676-2022",
@@ -1179,66 +1239,5 @@ theorem d_tuzuk_696_2011_numbering : orderFaults d_tuzuk_696_2011 = [] := by dec
 theorem d_tuzuk_696_2011_repealed_refs : repealedRefs d_tuzuk_696_2011 = [] := by decide
 theorem d_tuzuk_696_2011_cross_faults : crossFaults d_tuzuk_696_2011 = [] := by decide
 theorem d_tuzuk_696_2011_cross_repealed : crossRepealed d_tuzuk_696_2011 = [] := by decide
-
-/-- Akaryakıt Satışı ve İştigali (Denetim Düzenleme) (Değişiklik) Tüzüğü -/
-def d_tuzuk_696_2012 : Instr :=
-  { id := "tuzuk-696-2012",
-    sections := Sec.s_tuzuk_696_2012,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-33-1977", Sec.s_yasa_33_1977, "body:9", 8)] }
-
-theorem d_tuzuk_696_2012_internal_faults : internalFaults d_tuzuk_696_2012 = [] := by decide
-theorem d_tuzuk_696_2012_external_faults : externalFaults docIndex d_tuzuk_696_2012 = [] := by decide
-theorem d_tuzuk_696_2012_numbering : orderFaults d_tuzuk_696_2012 = [] := by decide
-theorem d_tuzuk_696_2012_repealed_refs : repealedRefs d_tuzuk_696_2012 = [] := by decide
-theorem d_tuzuk_696_2012_cross_faults : crossFaults d_tuzuk_696_2012 = [] := by decide
-theorem d_tuzuk_696_2012_cross_repealed : crossRepealed d_tuzuk_696_2012 = [] := by decide
-
-/-- Maden, Metalurji, Jeoloji, Jeofizik ve Petrol Mühendisleri Mesleki Hizmet ve Denetim Tüzüğü -/
-def d_tuzuk_696_2015 : Instr :=
-  { id := "tuzuk-696-2015",
-    sections := Sec.s_tuzuk_696_2015,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-21-2005", 4106)],
-    crossRefs := [("body:2", "yasa-21-2005", Sec.s_yasa_21_2005, "body:3", 2), ("body:2", "yasa-21-2005", Sec.s_yasa_21_2005, "body:22", 21), ("body:2", "yasa-21-2005", Sec.s_yasa_21_2005, "body:39", 38), ("baslangic", "yasa-21-2005", Sec.s_yasa_21_2005, "body:18", 17)] }
-
-theorem d_tuzuk_696_2015_internal_faults : internalFaults d_tuzuk_696_2015 = [] := by decide
-theorem d_tuzuk_696_2015_external_faults : externalFaults docIndex d_tuzuk_696_2015 = [] := by decide
-theorem d_tuzuk_696_2015_parent_faults : parentFaults docIndex d_tuzuk_696_2015 = [] := by decide
-theorem d_tuzuk_696_2015_numbering : orderFaults d_tuzuk_696_2015 = [] := by decide
-theorem d_tuzuk_696_2015_repealed_refs : repealedRefs d_tuzuk_696_2015 = [] := by decide
-theorem d_tuzuk_696_2015_cross_faults : crossFaults d_tuzuk_696_2015 = [] := by decide
-theorem d_tuzuk_696_2015_cross_repealed : crossRepealed d_tuzuk_696_2015 = [] := by decide
-
-/-- Kamu Sağlık Çalışanlarının Çalışma Saatleri (Değişiklik) Tüzüğü -/
-def d_tuzuk_697_2010 : Instr :=
-  { id := "tuzuk-697-2010",
-    sections := Sec.s_tuzuk_697_2010,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_697_2010_internal_faults : internalFaults d_tuzuk_697_2010 = [] := by decide
-theorem d_tuzuk_697_2010_external_faults : externalFaults docIndex d_tuzuk_697_2010 = [] := by decide
-theorem d_tuzuk_697_2010_numbering : orderFaults d_tuzuk_697_2010 = [] := by decide
-theorem d_tuzuk_697_2010_repealed_refs : repealedRefs d_tuzuk_697_2010 = [] := by decide
-
-/-- Tarımsal Ürünler (Tağşiş) (Değişiklik) Tüzüğü -/
-def d_tuzuk_697_2011 : Instr :=
-  { id := "tuzuk-697-2011",
-    sections := Sec.s_tuzuk_697_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_697_2011_internal_faults : internalFaults d_tuzuk_697_2011 = [] := by decide
-theorem d_tuzuk_697_2011_external_faults : externalFaults docIndex d_tuzuk_697_2011 = [] := by decide
-theorem d_tuzuk_697_2011_numbering : orderFaults d_tuzuk_697_2011 = [] := by decide
-theorem d_tuzuk_697_2011_repealed_refs : repealedRefs d_tuzuk_697_2011 = [] := by decide
 
 end KKTCLaw.Gen

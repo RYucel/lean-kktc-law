@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Motorlu Araçlar Kayıt ev Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü -/
-def d_tuzuk_118_2010 : Instr :=
-  { id := "tuzuk-118-2010",
-    sections := Sec.s_tuzuk_118_2010,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
-
-theorem d_tuzuk_118_2010_internal_faults : internalFaults d_tuzuk_118_2010 = [] := by decide
-theorem d_tuzuk_118_2010_external_faults : externalFaults docIndex d_tuzuk_118_2010 = [] := by decide
-theorem d_tuzuk_118_2010_numbering : orderFaults d_tuzuk_118_2010 = [] := by decide
-theorem d_tuzuk_118_2010_repealed_refs : repealedRefs d_tuzuk_118_2010 = [] := by decide
-theorem d_tuzuk_118_2010_cross_faults : crossFaults d_tuzuk_118_2010 = [] := by decide
-theorem d_tuzuk_118_2010_cross_repealed : crossRepealed d_tuzuk_118_2010 = [] := by decide
-
 /-- Yayın Yüksek Kurulu Telif ve Yapımcı Haklarını Korumada Esas ve Usuller Tüzüğü -/
 def d_tuzuk_118_2011 : Instr :=
   { id := "tuzuk-118-2011",
@@ -1242,5 +1226,21 @@ theorem d_tuzuk_138_2020_internal_faults : internalFaults d_tuzuk_138_2020 = [] 
 theorem d_tuzuk_138_2020_external_faults : externalFaults docIndex d_tuzuk_138_2020 = [] := by decide
 theorem d_tuzuk_138_2020_numbering : orderFaults d_tuzuk_138_2020 = [] := by decide
 theorem d_tuzuk_138_2020_repealed_refs : repealedRefs d_tuzuk_138_2020 = [] := by decide
+
+/-- Milli Eğitim Şurası (Değişiklik) Tüzüğü -/
+def d_tuzuk_139_2014 : Instr :=
+  { id := "tuzuk-139-2014",
+    sections := Sec.s_tuzuk_139_2014,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-31-2000", Sec.s_yasa_31_2000, "body:5", 4)] }
+
+theorem d_tuzuk_139_2014_internal_faults : internalFaults d_tuzuk_139_2014 = [] := by decide
+theorem d_tuzuk_139_2014_external_faults : externalFaults docIndex d_tuzuk_139_2014 = [] := by decide
+theorem d_tuzuk_139_2014_numbering : orderFaults d_tuzuk_139_2014 = [] := by decide
+theorem d_tuzuk_139_2014_repealed_refs : repealedRefs d_tuzuk_139_2014 = [] := by decide
+theorem d_tuzuk_139_2014_cross_faults : crossFaults d_tuzuk_139_2014 = [] := by decide
+theorem d_tuzuk_139_2014_cross_repealed : crossRepealed d_tuzuk_139_2014 = [] := by decide
 
 end KKTCLaw.Gen

@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Bilgi ve Belgeye Erişim (Ücretler) (Değişiklik) Tüzüğü -/
-def d_tuzuk_1093_2024 : Instr :=
-  { id := "tuzuk-1093-2024",
-    sections := Sec.s_tuzuk_1093_2024,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_1093_2024_internal_faults : internalFaults d_tuzuk_1093_2024 = [] := by decide
-theorem d_tuzuk_1093_2024_external_faults : externalFaults docIndex d_tuzuk_1093_2024 = [] := by decide
-theorem d_tuzuk_1093_2024_numbering : orderFaults d_tuzuk_1093_2024 = [] := by decide
-theorem d_tuzuk_1093_2024_repealed_refs : repealedRefs d_tuzuk_1093_2024 = [] := by decide
-
 /-- Taşınmaz Mal Vergisi, Vergi Miktarları ve Vergi Oranları Tüzüğü -/
 def d_tuzuk_1094_2018 : Instr :=
   { id := "tuzuk-1094-2018",
@@ -822,7 +808,7 @@ def d_tuzuk_113_2024 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:20", 20), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:37", 37), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:20", 20), ("body:4", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:7", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:30", 30), ("body:8", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:24", 24), ("body:11", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:12", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:36", 36), ("body:12", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:36", 36)] }
+    crossRefs := [("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:20", 20), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:37", 37), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:20", 20), ("body:4", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:7", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:30", 30), ("body:8", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:24", 24), ("body:11", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:12", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:36", 36), ("body:12", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:36", 36), ("body:23", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23)] }
 
 theorem d_tuzuk_113_2024_internal_faults : internalFaults d_tuzuk_113_2024 = [] := by decide
 theorem d_tuzuk_113_2024_external_faults : externalFaults docIndex d_tuzuk_113_2024 = [] := by decide
@@ -1200,5 +1186,21 @@ theorem d_tuzuk_118_2005_numbering : orderFaults d_tuzuk_118_2005 = [] := by dec
 theorem d_tuzuk_118_2005_repealed_refs : repealedRefs d_tuzuk_118_2005 = [] := by decide
 theorem d_tuzuk_118_2005_cross_faults : crossFaults d_tuzuk_118_2005 = [] := by decide
 theorem d_tuzuk_118_2005_cross_repealed : crossRepealed d_tuzuk_118_2005 = [] := by decide
+
+/-- Motorlu Araçlar Kayıt ev Ruhsat Harçları ile Sürüş Ehliyetleri İçin Ödenecek Harçların Yeniden Belirlenmesi (Değişiklik) Tüzüğü -/
+def d_tuzuk_118_2010 : Instr :=
+  { id := "tuzuk-118-2010",
+    sections := Sec.s_tuzuk_118_2010,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:4A", 4), ("body:2", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
+
+theorem d_tuzuk_118_2010_internal_faults : internalFaults d_tuzuk_118_2010 = [] := by decide
+theorem d_tuzuk_118_2010_external_faults : externalFaults docIndex d_tuzuk_118_2010 = [] := by decide
+theorem d_tuzuk_118_2010_numbering : orderFaults d_tuzuk_118_2010 = [] := by decide
+theorem d_tuzuk_118_2010_repealed_refs : repealedRefs d_tuzuk_118_2010 = [] := by decide
+theorem d_tuzuk_118_2010_cross_faults : crossFaults d_tuzuk_118_2010 = [] := by decide
+theorem d_tuzuk_118_2010_cross_repealed : crossRepealed d_tuzuk_118_2010 = [] := by decide
 
 end KKTCLaw.Gen

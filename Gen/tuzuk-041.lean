@@ -9,6 +9,55 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Amatör, Sportif Su Ürünleri Avcılığı (Değişiklik) Tüzüğü -/
+def d_tuzuk_93_2013 : Instr :=
+  { id := "tuzuk-93-2013",
+    sections := Sec.s_tuzuk_93_2013,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:6", 5)] }
+
+theorem d_tuzuk_93_2013_internal_faults : internalFaults d_tuzuk_93_2013 = [] := by decide
+theorem d_tuzuk_93_2013_external_faults : externalFaults docIndex d_tuzuk_93_2013 = [] := by decide
+theorem d_tuzuk_93_2013_numbering : orderFaults d_tuzuk_93_2013 = [] := by decide
+theorem d_tuzuk_93_2013_repealed_refs : repealedRefs d_tuzuk_93_2013 = [] := by decide
+theorem d_tuzuk_93_2013_cross_faults : crossFaults d_tuzuk_93_2013 = [] := by decide
+theorem d_tuzuk_93_2013_cross_repealed : crossRepealed d_tuzuk_93_2013 = [] := by decide
+
+/-- Yurttaşlık Tüzüğü -/
+def d_tuzuk_93_2014 : Instr :=
+  { id := "tuzuk-93-2014",
+    sections := Sec.s_tuzuk_93_2014,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-25-1993", 4193)],
+    crossRefs := [("baslangic", "yasa-25-1993", Sec.s_yasa_25_1993, "body:25", 25)] }
+
+theorem d_tuzuk_93_2014_internal_faults : internalFaults d_tuzuk_93_2014 = [] := by decide
+theorem d_tuzuk_93_2014_external_faults : externalFaults docIndex d_tuzuk_93_2014 = [] := by decide
+theorem d_tuzuk_93_2014_parent_faults : parentFaults docIndex d_tuzuk_93_2014 = [] := by decide
+theorem d_tuzuk_93_2014_numbering : orderFaults d_tuzuk_93_2014 = [] := by decide
+theorem d_tuzuk_93_2014_repealed_refs : repealedRefs d_tuzuk_93_2014 = [] := by decide
+theorem d_tuzuk_93_2014_cross_faults : crossFaults d_tuzuk_93_2014 = [] := by decide
+theorem d_tuzuk_93_2014_cross_repealed : crossRepealed d_tuzuk_93_2014 = [] := by decide
+
+/-- Cezaevleri (Değişiklik)Tüzüğü -/
+def d_tuzuk_93_2017 : Instr :=
+  { id := "tuzuk-93-2017",
+    sections := Sec.s_tuzuk_93_2017,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-fasil-286", Sec.s_yasa_fasil_286, "body:4", 3)] }
+
+theorem d_tuzuk_93_2017_internal_faults : internalFaults d_tuzuk_93_2017 = [] := by decide
+theorem d_tuzuk_93_2017_external_faults : externalFaults docIndex d_tuzuk_93_2017 = [] := by decide
+theorem d_tuzuk_93_2017_numbering : orderFaults d_tuzuk_93_2017 = [] := by decide
+theorem d_tuzuk_93_2017_repealed_refs : repealedRefs d_tuzuk_93_2017 = [] := by decide
+theorem d_tuzuk_93_2017_cross_faults : crossFaults d_tuzuk_93_2017 = [] := by decide
+theorem d_tuzuk_93_2017_cross_repealed : crossRepealed d_tuzuk_93_2017 = [] := by decide
+
 /-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No 2) Tüzüğü -/
 def d_tuzuk_93_2021 : Instr :=
   { id := "tuzuk-93-2021",
@@ -225,21 +274,6 @@ theorem d_tuzuk_933_2008_internal_faults : internalFaults d_tuzuk_933_2008 = [] 
 theorem d_tuzuk_933_2008_external_faults : externalFaults docIndex d_tuzuk_933_2008 = [] := by decide
 theorem d_tuzuk_933_2008_numbering : orderFaults d_tuzuk_933_2008 = [] := by decide
 theorem d_tuzuk_933_2008_repealed_refs : repealedRefs d_tuzuk_933_2008 = [] := by decide
-
-/-- İnşaat Mühendisleri Odası Uygulamacı Üyelik Tüzüğü -/
-def d_tuzuk_933_2026 : Instr :=
-  { id := "tuzuk-933-2026",
-    sections := Sec.s_tuzuk_933_2026,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "", 5094)],
-    crossRefs := [] }
-
-theorem d_tuzuk_933_2026_internal_faults : internalFaults d_tuzuk_933_2026 = [] := by decide
-theorem d_tuzuk_933_2026_external_faults : externalFaults docIndex d_tuzuk_933_2026 = [] := by decide
-theorem d_tuzuk_933_2026_parent_faults : parentFaults docIndex d_tuzuk_933_2026 = [("baslik", "")] := by decide
-theorem d_tuzuk_933_2026_numbering : orderFaults d_tuzuk_933_2026 = [] := by decide
-theorem d_tuzuk_933_2026_repealed_refs : repealedRefs d_tuzuk_933_2026 = [] := by decide
 
 /-- 2008 Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
 def d_tuzuk_934_2007 : Instr :=
@@ -1226,36 +1260,5 @@ theorem d_tuzuk_954_numbering : orderFaults d_tuzuk_954 = [] := by decide
 theorem d_tuzuk_954_repealed_refs : repealedRefs d_tuzuk_954 = [] := by decide
 theorem d_tuzuk_954_cross_faults : crossFaults d_tuzuk_954 = [] := by decide
 theorem d_tuzuk_954_cross_repealed : crossRepealed d_tuzuk_954 = [] := by decide
-
-/-- Metroloji (Ölçü ve Ölçü Aletleri Tamir ve Ayar) Tüzüğü -/
-def d_tuzuk_954_2022 : Instr :=
-  { id := "tuzuk-954-2022",
-    sections := Sec.s_tuzuk_954_2022,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-34-2014", 4418)],
-    crossRefs := [] }
-
-theorem d_tuzuk_954_2022_internal_faults : internalFaults d_tuzuk_954_2022 = [] := by decide
-theorem d_tuzuk_954_2022_external_faults : externalFaults docIndex d_tuzuk_954_2022 = [] := by decide
-theorem d_tuzuk_954_2022_parent_faults : parentFaults docIndex d_tuzuk_954_2022 = [] := by decide
-theorem d_tuzuk_954_2022_numbering : orderFaults d_tuzuk_954_2022 = [] := by decide
-theorem d_tuzuk_954_2022_repealed_refs : repealedRefs d_tuzuk_954_2022 = [] := by decide
-
-/-- Dış Ticaret (Düzenleme ve Denetim Kuzey Kıbrıs Türk Cumhuriyetinden Güney Kıbrısa İhracat ve Güney Kıbrıstan Kuzey Kıbrıs Türk Cumhuriyetine İthalat ve veya Geçici İthalat (Değişiklik) Tüzüğü -/
-def d_tuzuk_955 : Instr :=
-  { id := "tuzuk-955",
-    sections := Sec.s_tuzuk_955,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
-
-theorem d_tuzuk_955_internal_faults : internalFaults d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_external_faults : externalFaults docIndex d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_numbering : orderFaults d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_repealed_refs : repealedRefs d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_cross_faults : crossFaults d_tuzuk_955 = [] := by decide
-theorem d_tuzuk_955_cross_repealed : crossRepealed d_tuzuk_955 = [] := by decide
 
 end KKTCLaw.Gen

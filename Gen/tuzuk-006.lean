@@ -9,22 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Motorlu Araçlar ve Yol Trafik (Değişiklik) Tüzüğü -/
-def d_tuzuk_156_2014 : Instr :=
-  { id := "tuzuk-156-2014",
-    sections := Sec.s_tuzuk_156_2014,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
-
-theorem d_tuzuk_156_2014_internal_faults : internalFaults d_tuzuk_156_2014 = [] := by decide
-theorem d_tuzuk_156_2014_external_faults : externalFaults docIndex d_tuzuk_156_2014 = [] := by decide
-theorem d_tuzuk_156_2014_numbering : orderFaults d_tuzuk_156_2014 = [] := by decide
-theorem d_tuzuk_156_2014_repealed_refs : repealedRefs d_tuzuk_156_2014 = [] := by decide
-theorem d_tuzuk_156_2014_cross_faults : crossFaults d_tuzuk_156_2014 = [] := by decide
-theorem d_tuzuk_156_2014_cross_repealed : crossRepealed d_tuzuk_156_2014 = [] := by decide
-
 /-- Geçici İthaller (Özel Taşıt Araçları) (Değişiklik) Tüzüğü -/
 def d_tuzuk_156_2019 : Instr :=
   { id := "tuzuk-156-2019",
@@ -158,7 +142,7 @@ def d_tuzuk_158_2008 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 19)] }
+    crossRefs := [("body:10", "tuzuk-p4424", Sec.s_tuzuk_p4424, "body:6", 5), ("baslangic", "yasa-fasil-105", Sec.s_yasa_fasil_105, "body:20", 19)] }
 
 theorem d_tuzuk_158_2008_internal_faults : internalFaults d_tuzuk_158_2008 = [] := by decide
 theorem d_tuzuk_158_2008_external_faults : externalFaults docIndex d_tuzuk_158_2008 = [] := by decide
@@ -1234,5 +1218,19 @@ theorem d_tuzuk_177_2021_internal_faults : internalFaults d_tuzuk_177_2021 = [] 
 theorem d_tuzuk_177_2021_external_faults : externalFaults docIndex d_tuzuk_177_2021 = [] := by decide
 theorem d_tuzuk_177_2021_numbering : orderFaults d_tuzuk_177_2021 = [] := by decide
 theorem d_tuzuk_177_2021_repealed_refs : repealedRefs d_tuzuk_177_2021 = [] := by decide
+
+/-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
+def d_tuzuk_177_2026 : Instr :=
+  { id := "tuzuk-177-2026",
+    sections := Sec.s_tuzuk_177_2026,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_177_2026_internal_faults : internalFaults d_tuzuk_177_2026 = [] := by decide
+theorem d_tuzuk_177_2026_external_faults : externalFaults docIndex d_tuzuk_177_2026 = [] := by decide
+theorem d_tuzuk_177_2026_numbering : orderFaults d_tuzuk_177_2026 = [] := by decide
+theorem d_tuzuk_177_2026_repealed_refs : repealedRefs d_tuzuk_177_2026 = [] := by decide
 
 end KKTCLaw.Gen

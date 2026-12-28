@@ -9,6 +9,36 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü -/
+def d_tuzuk_989_2019 : Instr :=
+  { id := "tuzuk-989-2019",
+    sections := Sec.s_tuzuk_989_2019,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("body:5", "yasa-64-1987", Sec.s_yasa_64_1987, "body:20", 19), ("baslangic", "yasa-64-1987", Sec.s_yasa_64_1987, "body:39", 38)] }
+
+theorem d_tuzuk_989_2019_internal_faults : internalFaults d_tuzuk_989_2019 = [] := by decide
+theorem d_tuzuk_989_2019_external_faults : externalFaults docIndex d_tuzuk_989_2019 = [] := by decide
+theorem d_tuzuk_989_2019_numbering : orderFaults d_tuzuk_989_2019 = [] := by decide
+theorem d_tuzuk_989_2019_repealed_refs : repealedRefs d_tuzuk_989_2019 = [] := by decide
+theorem d_tuzuk_989_2019_cross_faults : crossFaults d_tuzuk_989_2019 = [] := by decide
+theorem d_tuzuk_989_2019_cross_repealed : crossRepealed d_tuzuk_989_2019 = [] := by decide
+
+/-- Genel Tarım Sigortası Fonu Bitkisel Üretim Zorunlu Sigorta (Değişiklik) Tüzüğü -/
+def d_tuzuk_989_2023 : Instr :=
+  { id := "tuzuk-989-2023",
+    sections := Sec.s_tuzuk_989_2023,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_989_2023_internal_faults : internalFaults d_tuzuk_989_2023 = [] := by decide
+theorem d_tuzuk_989_2023_external_faults : externalFaults docIndex d_tuzuk_989_2023 = [] := by decide
+theorem d_tuzuk_989_2023_numbering : orderFaults d_tuzuk_989_2023 = [] := by decide
+theorem d_tuzuk_989_2023_repealed_refs : repealedRefs d_tuzuk_989_2023 = [] := by decide
+
 /-- Flora, Fauna Türleri ve Yaban Kuşlarının Korunması Tüzüğü -/
 def d_tuzuk_99_2014 : Instr :=
   { id := "tuzuk-99-2014",
@@ -1288,39 +1318,5 @@ theorem d_tuzuk_deprem_ve_dogal_afet_degerlendirme_ve_izleme_komisyonunun_ca_num
 theorem d_tuzuk_deprem_ve_dogal_afet_degerlendirme_ve_izleme_komisyonunun_ca_repealed_refs : repealedRefs d_tuzuk_deprem_ve_dogal_afet_degerlendirme_ve_izleme_komisyonunun_ca = [] := by decide
 theorem d_tuzuk_deprem_ve_dogal_afet_degerlendirme_ve_izleme_komisyonunun_ca_cross_faults : crossFaults d_tuzuk_deprem_ve_dogal_afet_degerlendirme_ve_izleme_komisyonunun_ca = [] := by decide
 theorem d_tuzuk_deprem_ve_dogal_afet_degerlendirme_ve_izleme_komisyonunun_ca_cross_repealed : crossRepealed d_tuzuk_deprem_ve_dogal_afet_degerlendirme_ve_izleme_komisyonunun_ca = [] := by decide
-
-/-- DİJİTAL DÖNÜŞÜM VE ELEKTRONİK DEVLET DANIŞMA KURULUNUN ÇALIŞMASINA İLİŞKİN USUL VE ESASLAR TÜZÜĞÜ -/
-def d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis : Instr :=
-  { id := "tuzuk-dijital-donusum-ve-elektronik-devlet-danisma-kurulunun-calis",
-    sections := Sec.s_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-76-2023", 4827)],
-    crossRefs := [("baslangic", "yasa-76-2023", Sec.s_yasa_76_2023, "body:43", 42)] }
-
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_internal_faults : internalFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_external_faults : externalFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_parent_faults : parentFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_numbering : orderFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_repealed_refs : repealedRefs d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_cross_faults : crossFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis_cross_repealed : crossRepealed d_tuzuk_dijital_donusum_ve_elektronik_devlet_danisma_kurulunun_calis = [] := by decide
-
-/-- DİJİTAL DÖNÜŞÜM VE ELEKTRONİK DEVLET TEKNİK TEKNİK KURULUNUN ÇALIŞMASINA İLİŞKİN USUL VE ESASLAR TÜZÜĞÜ -/
-def d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun : Instr :=
-  { id := "tuzuk-dijital-donusum-ve-elektronik-devlet-teknik-teknik-kurulunun",
-    sections := Sec.s_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-76-2023", 4827)],
-    crossRefs := [("body:5", "yasa-76-2023", Sec.s_yasa_76_2023, "body:4", 3), ("baslangic", "yasa-76-2023", Sec.s_yasa_76_2023, "body:43", 42)] }
-
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_internal_faults : internalFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_external_faults : externalFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_parent_faults : parentFaults docIndex d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_numbering : orderFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_repealed_refs : repealedRefs d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_cross_faults : crossFaults d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
-theorem d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun_cross_repealed : crossRepealed d_tuzuk_dijital_donusum_ve_elektronik_devlet_teknik_teknik_kurulunun = [] := by decide
 
 end KKTCLaw.Gen

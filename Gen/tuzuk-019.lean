@@ -151,6 +151,35 @@ theorem d_tuzuk_425_2015_repealed_refs : repealedRefs d_tuzuk_425_2015 = [] := b
 theorem d_tuzuk_425_2015_cross_faults : crossFaults d_tuzuk_425_2015 = [] := by decide
 theorem d_tuzuk_425_2015_cross_repealed : crossRepealed d_tuzuk_425_2015 = [] := by decide
 
+/-- 2015 Mahkeme Harçlar (Değişiklik) Tüzüğü Birleştirilmiş İle Ek A-B Cetveli Birleştirilmiş -/
+def d_tuzuk_425_2015_p5845 : Instr :=
+  { id := "tuzuk-425-2015-p5845",
+    sections := Sec.s_tuzuk_425_2015_p5845,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_425_2015_p5845_internal_faults : internalFaults d_tuzuk_425_2015_p5845 = [] := by decide
+theorem d_tuzuk_425_2015_p5845_external_faults : externalFaults docIndex d_tuzuk_425_2015_p5845 = [] := by decide
+theorem d_tuzuk_425_2015_p5845_numbering : orderFaults d_tuzuk_425_2015_p5845 = [] := by decide
+theorem d_tuzuk_425_2015_p5845_repealed_refs : repealedRefs d_tuzuk_425_2015_p5845 = [] := by decide
+
+/-- Mahkeme Harçlar Tüzüğü Birleştirilmiş -/
+def d_tuzuk_425_2015_p5846 : Instr :=
+  { id := "tuzuk-425-2015-p5846",
+    sections := Sec.s_tuzuk_425_2015_p5846,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "", 5094)],
+    crossRefs := [] }
+
+theorem d_tuzuk_425_2015_p5846_internal_faults : internalFaults d_tuzuk_425_2015_p5846 = [] := by decide
+theorem d_tuzuk_425_2015_p5846_external_faults : externalFaults docIndex d_tuzuk_425_2015_p5846 = [] := by decide
+theorem d_tuzuk_425_2015_p5846_parent_faults : parentFaults docIndex d_tuzuk_425_2015_p5846 = [("baslik", "")] := by decide
+theorem d_tuzuk_425_2015_p5846_numbering : orderFaults d_tuzuk_425_2015_p5846 = [] := by decide
+theorem d_tuzuk_425_2015_p5846_repealed_refs : repealedRefs d_tuzuk_425_2015_p5846 = [] := by decide
+
 /-- Lefkoşa Türk Belediyesi Açılması İzne Bağlı Olan İşyerlerinin Çalışma Koşullarını Düzenleyen (Değişiklik) Tüzüğü -/
 def d_tuzuk_425_2018 : Instr :=
   { id := "tuzuk-425-2018",
@@ -728,12 +757,14 @@ def d_tuzuk_434_2022 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-8-2009", Sec.s_yasa_8_2009, "body:27", 27)] }
 
 theorem d_tuzuk_434_2022_internal_faults : internalFaults d_tuzuk_434_2022 = [] := by decide
 theorem d_tuzuk_434_2022_external_faults : externalFaults docIndex d_tuzuk_434_2022 = [] := by decide
 theorem d_tuzuk_434_2022_numbering : orderFaults d_tuzuk_434_2022 = [] := by decide
 theorem d_tuzuk_434_2022_repealed_refs : repealedRefs d_tuzuk_434_2022 = [] := by decide
+theorem d_tuzuk_434_2022_cross_faults : crossFaults d_tuzuk_434_2022 = [] := by decide
+theorem d_tuzuk_434_2022_cross_repealed : crossRepealed d_tuzuk_434_2022 = [] := by decide
 
 /-- Liman İşçileri Ücret (Değişiklik) Tarifeleri -/
 def d_tuzuk_434_2023 : Instr :=
@@ -1191,38 +1222,5 @@ theorem d_tuzuk_441_2023_internal_faults : internalFaults d_tuzuk_441_2023 = [] 
 theorem d_tuzuk_441_2023_external_faults : externalFaults docIndex d_tuzuk_441_2023 = [] := by decide
 theorem d_tuzuk_441_2023_numbering : orderFaults d_tuzuk_441_2023 = [] := by decide
 theorem d_tuzuk_441_2023_repealed_refs : repealedRefs d_tuzuk_441_2023 = [] := by decide
-
-/-- Tasarruf Mevduatı Sigorta Fonu Yönetim Kurulu'nun Görevleri, Yetkileri, Çalışma Usül ve Esasları Tüzüğü -/
-def d_tuzuk_442_2008 : Instr :=
-  { id := "tuzuk-442-2008",
-    sections := Sec.s_tuzuk_442_2008,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-21-2000", 4105)],
-    crossRefs := [("body:2", "yasa-21-2000", Sec.s_yasa_21_2000, "body:6", 5), ("baslangic", "yasa-21-2000", Sec.s_yasa_21_2000, "body:6", 5)] }
-
-theorem d_tuzuk_442_2008_internal_faults : internalFaults d_tuzuk_442_2008 = [] := by decide
-theorem d_tuzuk_442_2008_external_faults : externalFaults docIndex d_tuzuk_442_2008 = [] := by decide
-theorem d_tuzuk_442_2008_parent_faults : parentFaults docIndex d_tuzuk_442_2008 = [] := by decide
-theorem d_tuzuk_442_2008_numbering : orderFaults d_tuzuk_442_2008 = [] := by decide
-theorem d_tuzuk_442_2008_repealed_refs : repealedRefs d_tuzuk_442_2008 = [] := by decide
-theorem d_tuzuk_442_2008_cross_faults : crossFaults d_tuzuk_442_2008 = [] := by decide
-theorem d_tuzuk_442_2008_cross_repealed : crossRepealed d_tuzuk_442_2008 = [] := by decide
-
-/-- Devlet İhale (Değişiklik) Tüzüğü -/
-def d_tuzuk_442_2011 : Instr :=
-  { id := "tuzuk-442-2011",
-    sections := Sec.s_tuzuk_442_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-32-1983", Sec.s_yasa_32_1983, "body:7", 6)] }
-
-theorem d_tuzuk_442_2011_internal_faults : internalFaults d_tuzuk_442_2011 = [] := by decide
-theorem d_tuzuk_442_2011_external_faults : externalFaults docIndex d_tuzuk_442_2011 = [] := by decide
-theorem d_tuzuk_442_2011_numbering : orderFaults d_tuzuk_442_2011 = [] := by decide
-theorem d_tuzuk_442_2011_repealed_refs : repealedRefs d_tuzuk_442_2011 = [] := by decide
-theorem d_tuzuk_442_2011_cross_faults : crossFaults d_tuzuk_442_2011 = [] := by decide
-theorem d_tuzuk_442_2011_cross_repealed : crossRepealed d_tuzuk_442_2011 = [] := by decide
 
 end KKTCLaw.Gen

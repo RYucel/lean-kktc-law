@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- 2011 Vadili Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü -/
-def d_tuzuk_289_2011 : Instr :=
-  { id := "tuzuk-289-2011",
-    sections := Sec.s_tuzuk_289_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_289_2011_internal_faults : internalFaults d_tuzuk_289_2011 = [] := by decide
-theorem d_tuzuk_289_2011_external_faults : externalFaults docIndex d_tuzuk_289_2011 = [] := by decide
-theorem d_tuzuk_289_2011_numbering : orderFaults d_tuzuk_289_2011 = [] := by decide
-theorem d_tuzuk_289_2011_repealed_refs : repealedRefs d_tuzuk_289_2011 = [] := by decide
-
 /-- Tasarruf Mevduatı Sigortası Primlerinin Tahsil Usul ve Esasları Tebliği -/
 def d_tuzuk_289_2016 : Instr :=
   { id := "tuzuk-289-2016",
@@ -1024,12 +1010,14 @@ def d_tuzuk_301 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-7-1979", Sec.s_yasa_7_1979, "body:63", 64), ("baslangic", "yasa-6-2009", Sec.s_yasa_6_2009, "body:66", 66)] }
 
 theorem d_tuzuk_301_internal_faults : internalFaults d_tuzuk_301 = [] := by decide
 theorem d_tuzuk_301_external_faults : externalFaults docIndex d_tuzuk_301 = [] := by decide
 theorem d_tuzuk_301_numbering : orderFaults d_tuzuk_301 = [] := by decide
 theorem d_tuzuk_301_repealed_refs : repealedRefs d_tuzuk_301 = [] := by decide
+theorem d_tuzuk_301_cross_faults : crossFaults d_tuzuk_301 = [] := by decide
+theorem d_tuzuk_301_cross_repealed : crossRepealed d_tuzuk_301 = [] := by decide
 
 /-- Konsolosluk Harçları (Değişiklik) Tüzüğü -/
 def d_tuzuk_301_2013 : Instr :=
@@ -1225,5 +1213,22 @@ theorem d_tuzuk_306_2011_internal_faults : internalFaults d_tuzuk_306_2011 = [] 
 theorem d_tuzuk_306_2011_external_faults : externalFaults docIndex d_tuzuk_306_2011 = [] := by decide
 theorem d_tuzuk_306_2011_numbering : orderFaults d_tuzuk_306_2011 = [] := by decide
 theorem d_tuzuk_306_2011_repealed_refs : repealedRefs d_tuzuk_306_2011 = [] := by decide
+
+/-- Hasarsızlık İndirimi ve Zamlı Prim Uygulaması Tüzüğü -/
+def d_tuzuk_306_2013 : Instr :=
+  { id := "tuzuk-306-2013",
+    sections := Sec.s_tuzuk_306_2013,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-60-2010", 4742)],
+    crossRefs := [("baslangic", "yasa-60-2010", Sec.s_yasa_60_2010, "body:31", 30)] }
+
+theorem d_tuzuk_306_2013_internal_faults : internalFaults d_tuzuk_306_2013 = [] := by decide
+theorem d_tuzuk_306_2013_external_faults : externalFaults docIndex d_tuzuk_306_2013 = [] := by decide
+theorem d_tuzuk_306_2013_parent_faults : parentFaults docIndex d_tuzuk_306_2013 = [] := by decide
+theorem d_tuzuk_306_2013_numbering : orderFaults d_tuzuk_306_2013 = [] := by decide
+theorem d_tuzuk_306_2013_repealed_refs : repealedRefs d_tuzuk_306_2013 = [] := by decide
+theorem d_tuzuk_306_2013_cross_faults : crossFaults d_tuzuk_306_2013 = [] := by decide
+theorem d_tuzuk_306_2013_cross_repealed : crossRepealed d_tuzuk_306_2013 = [] := by decide
 
 end KKTCLaw.Gen

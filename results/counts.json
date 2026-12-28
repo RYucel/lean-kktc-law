@@ -1,36 +1,36 @@
 {
  "totals": {
-  "documents": 4723,
+  "documents": 4735,
   "documents_by_type": {
    "anayasa": 4,
-   "tuzuk": 3554,
+   "tuzuk": 3566,
    "yasa": 1165
   },
-  "documents_without_sections": 253,
-  "sections": 53976,
+  "documents_without_sections": 257,
+  "sections": 54202,
   "sections_by_status": {
    "mulga": 41,
-   "yururlukte": 53935
+   "yururlukte": 54161
   },
-  "internal_refs": 5322,
-  "external_refs": 348,
-  "parent_refs": 819,
-  "faults": 98,
+  "internal_refs": 5331,
+  "external_refs": 352,
+  "parent_refs": 824,
+  "faults": 93,
   "index_size": 5094,
-  "cross_refs": 5269,
-  "sections_recovered": 85,
-  "cross_unchecked": 453,
-  "unresolved_names": 399,
-  "bare_refs_unresolved": 120,
+  "cross_refs": 5319,
+  "sections_recovered": 86,
+  "cross_unchecked": 457,
+  "unresolved_names": 395,
+  "bare_refs_unresolved": 121,
   "parent_inferred": 13
  },
  "faults_by_code": {
   "cross_missing": 18,
   "cross_repealed": 3,
   "internal_beyond": 10,
-  "internal_missing": 27,
+  "internal_missing": 26,
   "internal_no_sections": 2,
-  "parent_missing": 38
+  "parent_missing": 34
  },
  "cross_missing_history": {
   "atif_tarihinde_yoktu": 3,
@@ -40,15 +40,15 @@
   "tarihce_yok": 9
  },
  "skipped": {
-  "metin_yok": 277,
-  "mukerrer_belge": 94
+  "metin_yok": 259,
+  "mukerrer_belge": 100
  },
  "ignored_refs": 2,
  "extras": {
-  "duplicate_instrument": 94,
-  "amended_after": 184,
-  "ocr_text": 2758,
-  "parent_unchecked": 17,
-  "external_out_of_scope": 34
+  "duplicate_instrument": 100,
+  "amended_after": 188,
+  "ocr_text": 2826,
+  "parent_unchecked": 16,
+  "external_out_of_scope": 35
  }
 }

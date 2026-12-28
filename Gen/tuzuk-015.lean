@@ -9,37 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- Yurt Dışı Turizm Ofislerindeki Personelin Görev ve Yetkileri Tüzüğü -/
-def d_tuzuk_332_2008 : Instr :=
-  { id := "tuzuk-332-2008",
-    sections := Sec.s_tuzuk_332_2008,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-16-1987", 3965)],
-    crossRefs := [("body:4", "yasa-16-1987", Sec.s_yasa_16_1987, "body:19", 19), ("body:4", "yasa-16-1987", Sec.s_yasa_16_1987, "body:19", 19), ("baslangic", "yasa-16-1987", Sec.s_yasa_16_1987, "body:19", 19)] }
-
-theorem d_tuzuk_332_2008_internal_faults : internalFaults d_tuzuk_332_2008 = [] := by decide
-theorem d_tuzuk_332_2008_external_faults : externalFaults docIndex d_tuzuk_332_2008 = [] := by decide
-theorem d_tuzuk_332_2008_parent_faults : parentFaults docIndex d_tuzuk_332_2008 = [] := by decide
-theorem d_tuzuk_332_2008_numbering : orderFaults d_tuzuk_332_2008 = [] := by decide
-theorem d_tuzuk_332_2008_repealed_refs : repealedRefs d_tuzuk_332_2008 = [] := by decide
-theorem d_tuzuk_332_2008_cross_faults : crossFaults d_tuzuk_332_2008 = [] := by decide
-theorem d_tuzuk_332_2008_cross_repealed : crossRepealed d_tuzuk_332_2008 = [] := by decide
-
-/-- 2011 Gönyeli Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü -/
-def d_tuzuk_333_2011 : Instr :=
-  { id := "tuzuk-333-2011",
-    sections := Sec.s_tuzuk_333_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_333_2011_internal_faults : internalFaults d_tuzuk_333_2011 = [] := by decide
-theorem d_tuzuk_333_2011_external_faults : externalFaults docIndex d_tuzuk_333_2011 = [] := by decide
-theorem d_tuzuk_333_2011_numbering : orderFaults d_tuzuk_333_2011 = [] := by decide
-theorem d_tuzuk_333_2011_repealed_refs : repealedRefs d_tuzuk_333_2011 = [] := by decide
-
 /-- Çevresel Gürültü Değerlendirmesi ve Yönetimi Tüzüğü -/
 def d_tuzuk_333_2026 : Instr :=
   { id := "tuzuk-333-2026",
@@ -1245,5 +1214,35 @@ theorem d_tuzuk_35_2009_numbering : orderFaults d_tuzuk_35_2009 = [] := by decid
 theorem d_tuzuk_35_2009_repealed_refs : repealedRefs d_tuzuk_35_2009 = [] := by decide
 theorem d_tuzuk_35_2009_cross_faults : crossFaults d_tuzuk_35_2009 = [] := by decide
 theorem d_tuzuk_35_2009_cross_repealed : crossRepealed d_tuzuk_35_2009 = [] := by decide
+
+/-- Alkollü İçkiler Satış Ruhsat Ücretleri (Değişiklik) Tüzüğü -/
+def d_tuzuk_35_2015 : Instr :=
+  { id := "tuzuk-35-2015",
+    sections := Sec.s_tuzuk_35_2015,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [] }
+
+theorem d_tuzuk_35_2015_internal_faults : internalFaults d_tuzuk_35_2015 = [] := by decide
+theorem d_tuzuk_35_2015_external_faults : externalFaults docIndex d_tuzuk_35_2015 = [] := by decide
+theorem d_tuzuk_35_2015_numbering : orderFaults d_tuzuk_35_2015 = [] := by decide
+theorem d_tuzuk_35_2015_repealed_refs : repealedRefs d_tuzuk_35_2015 = [] := by decide
+
+/-- Motorlu Taşıt Araçları Yaş Sınırlandırılması (Değişiklik) Tüzüğü -/
+def d_tuzuk_35_2019 : Instr :=
+  { id := "tuzuk-35-2019",
+    sections := Sec.s_tuzuk_35_2019,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-12-1983", Sec.s_yasa_12_1983, "body:4", 3)] }
+
+theorem d_tuzuk_35_2019_internal_faults : internalFaults d_tuzuk_35_2019 = [] := by decide
+theorem d_tuzuk_35_2019_external_faults : externalFaults docIndex d_tuzuk_35_2019 = [] := by decide
+theorem d_tuzuk_35_2019_numbering : orderFaults d_tuzuk_35_2019 = [] := by decide
+theorem d_tuzuk_35_2019_repealed_refs : repealedRefs d_tuzuk_35_2019 = [] := by decide
+theorem d_tuzuk_35_2019_cross_faults : crossFaults d_tuzuk_35_2019 = [] := by decide
+theorem d_tuzuk_35_2019_cross_repealed : crossRepealed d_tuzuk_35_2019 = [] := by decide
 
 end KKTCLaw.Gen

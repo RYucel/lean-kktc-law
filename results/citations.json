@@ -1684,17 +1684,9 @@
      "doc": "yasa-20-2023",
      "title": "Kuzey Kıbrıs Türk Cumhuriyeti Hükümeti ile Türkiye Cumhuriyeti Hükümeti Arasında 20 Aralık 2022 Tarihinde İmzalanan Sağlık ve Tıp Bilimleri Alanlarında İş Birliğine Dair Anlaşma (Onay) Yasası",
      "type": "yasa",
-     "site": "body:3",
-     "status": "ok",
-     "snippet": "İş Birliğine Dair Anlaşmanın Uygun Bulunmasına İlişkin (Onay) Yasası\" Anayasanın 94'üncü maddesinin (l)'inci fıkrası gereğince Ku"
-    },
-    {
-     "doc": "yasa-20-2023",
-     "title": "Kuzey Kıbrıs Türk Cumhuriyeti Hükümeti ile Türkiye Cumhuriyeti Hükümeti Arasında 20 Aralık 2022 Tarihinde İmzalanan Sağlık ve Tıp Bilimleri Alanlarında İş Birliğine Dair Anlaşma (Onay) Yasası",
-     "type": "yasa",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "yle kabul olunan \"Teknoloji Geliştirme Bölgeleri (Değişiklik) Yasası\" Anayasanın 94'üncü maddesinin (l)'inci fıkrası gereğince Ku"
+     "snippet": "İş Birliğine Dair Anlaşmanın Uygun Bulunmasına İlişkin (Onay) Yasası” Anayasanın 94’üncü maddesinin (1)’inci fıkrası gereğince Ku"
     },
     {
      "doc": "yasa-22-2003",
@@ -2590,7 +2582,7 @@
      "type": "yasa",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "irleşiminde Oybirliğiyle kabul olunan \"Paris Anlaşması (Onay) Yasası\" Anayasanın 94'üncü maddesinin (l)'inci fıkrası gereğince Ku"
+     "snippet": "irleşiminde Oybirligiyle kabul olunan “Paris Anlaşması (Onay) Yasası” Anayasanın 94’üncü maddesinin (1)’inci fıkrası gereğince Ku"
     },
     {
      "doc": "yasa-60-2014",
@@ -3202,7 +3194,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "III 31.1.2000 R.G.Ek.III 18.10.2005 Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesinin verdiği yetkiyi kullanarak aş"
+     "snippet": "AHKEME HARÇLAR (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
      "doc": "tuzuk-122-2021",
@@ -3298,7 +3290,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "AHKEME HARÇLAR (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesinin verdiği yetkiyi kullanarak aş"
+     "snippet": "AHKEME HARÇLAR (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
      "doc": "tuzuk-344-2026",
@@ -3365,12 +3357,28 @@
      "snippet": "KEMELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 8"
     },
     {
+     "doc": "tuzuk-60-2024",
+     "title": "2024 Mahkeme Harçlar (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "AHKEME HARÇLAR (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
      "doc": "tuzuk-61-2011",
      "title": "2011 Mahkeme Harçlar (Değişiklik) Tüzüğü",
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
      "snippet": "AHKEME HARÇLAR (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesi ile 1976 Mahkemeler Yasasının 81"
+    },
+    {
+     "doc": "tuzuk-61-2024",
+     "title": "2024 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "KEMELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 8"
     },
     {
      "doc": "tuzuk-613-2005",
@@ -3411,6 +3419,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "2005 MAHKEME (DEĞİŞIKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154. Maddesi ile ilgili mevzuatın kendisine v"
+    },
+    {
+     "doc": "tuzuk-62-2024",
+     "title": "1955 Tereke İdare (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "4 TEREKE İDARE (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile Tereke İdare Yasası’nın 57’n"
     },
     {
      "doc": "tuzuk-624-2017",
@@ -3467,6 +3483,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "2 TEREKE İDARE (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesi ile Tereke idare Yasası'nın 57'n"
+    },
+    {
+     "doc": "tuzuk-740-2024",
+     "title": "Hukuk Muhakemeleri Usul Tüzüğü (Değişiiklik No.2) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "ERİ USULÜ (DEĞİŞIKLIK NO:2) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 8"
     },
     {
      "doc": "tuzuk-803-2021",
@@ -4617,6 +4641,23 @@
      "site": "body:3",
      "status": "ok",
      "snippet": "den küçük tahıl ve baklagil alanlarındaki zararlar;” Geçici Madde 1. Bu Tüzüğün 11’inci maddesinin (3)’üncü fikrasının (d), (f),"
+    }
+   ]
+  }
+ },
+ "tuzuk-p4424": {
+  "title": "Yabancılar ve Muhaceret Tüzüğü",
+  "type": "tuzuk",
+  "sections": 27,
+  "articles": {
+   "body:6": [
+    {
+     "doc": "tuzuk-158-2008",
+     "title": "Yabancılar ve Muhaceret (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:10",
+     "status": "ok",
+     "snippet": "ılında olmak üzere, her iki yılda bir Ocak ve Şubat ayları içerisinde bu Tüzüğün 6’ncı maddesi açısından bildirimde bulunmakla"
     }
    ]
   }
@@ -7215,17 +7256,17 @@
      "doc": "tuzuk-1078-2023",
      "title": "Sağlık Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:13",
+     "site": "ek",
      "status": "ok",
-     "snippet": "ıp ekte sunulan yeni ücret tarifelerinin kat sayı oranları 30 olarak, 13/1976 Sayılı Kıbrıs Türk Tabipleri Birliği Yasası'nın 24'üncü maddesinin (12)'nci fıkrası uyarınca ona"
+     "snippet": "ekte sunulan yeni ücret tarifelerinin kat sayısı oranları 30 olarak, 13/1976 Sayılı Kıbrıs Türk Tabipleri Birliği Yasası'nın 24'üncü maddesinin (12)'nci fıkrası uyarınca ona"
     },
     {
      "doc": "tuzuk-1078-2023",
      "title": "Sağlık Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:13",
+     "site": "ek",
      "status": "ok",
-     "snippet": "afından hazırlanıp ekte sunulan yeni ücret tarifelerinin kat sayı oranları 30 olarak, 13/1976 Sayılı Kıbrıs Türk Tabipleri Birliği Yasası'nın 24'üncü maddesinin (12)'nci fıkrası uyarınca ona"
+     "snippet": "ından hazırlanıp ekte sunulan yeni ücret tarifelerinin kat sayısı oranları 30 olarak, 13/1976 Sayılı Kıbrıs Türk Tabipleri Birliği Yasası'nın 24'üncü maddesinin (12)'nci fıkrası uyarınca ona"
     },
     {
      "doc": "tuzuk-540-2017",
@@ -8744,7 +8785,41 @@
   "type": "yasa",
   "sections": 27,
   "articles": {
+   "body:7": [
+    {
+     "doc": "tuzuk-504-2020",
+     "title": "Ar-Ge Projeleri, Tasarım Projeleri ve Yenilik Projeleri Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "tında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Yasası’nın 7’inci maddesinin (6)’ncı fikrasının kendisine"
+    }
+   ],
    "body:9": [
+    {
+     "doc": "tuzuk-504-2020",
+     "title": "Ar-Ge Projeleri, Tasarım Projeleri ve Yenilik Projeleri Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "Başvuru 5. (1) Ar-Ge alanında, Yasanın 9’uncu maddesinin (1)’inci fıkrasındaki Ar-Ge,"
+    },
+    {
+     "doc": "tuzuk-504-2020",
+     "title": "Ar-Ge Projeleri, Tasarım Projeleri ve Yenilik Projeleri Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:7",
+     "status": "ok",
+     "snippet": "anan desteklerden yararlanır. (2) Teknoloji Geliştirme Bölgelerinde, Yasanın 9’uncu maddesinin (1)’inci ve (2)’nci fıkrası ç"
+    },
+    {
+     "doc": "tuzuk-504-2020",
+     "title": "Ar-Ge Projeleri, Tasarım Projeleri ve Yenilik Projeleri Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "ve yenilik projesini yürüten aşağıda bilgileri verilen Girişimcinin Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Yasasının 9’uncu Maddesinin (1) , (2) ve (3)’üncü fıkrası"
+    },
     {
      "doc": "tuzuk-636-2020",
      "title": "Teknoloji Geliştirme Bölgeleri Uygulama Tüzüğü",
@@ -8755,6 +8830,14 @@
     }
    ],
    "body:10": [
+    {
+     "doc": "tuzuk-504-2020",
+     "title": "Ar-Ge Projeleri, Tasarım Projeleri ve Yenilik Projeleri Tüzüğü",
+     "type": "tuzuk",
+     "site": "ek",
+     "status": "ok",
+     "snippet": "PROJE ONAY BELGESİ Belge Numarası: Tarih: Bu belge, 19/2019 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Yasasının 10’uncu maddesinin (1)’inci fıkrasının (A) bendi"
+    },
     {
      "doc": "tuzuk-636-2020",
      "title": "Teknoloji Geliştirme Bölgeleri Uygulama Tüzüğü",
@@ -9251,6 +9334,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "/1997, 36/2001, 24/2004 ve 51/2007 Sayılı Yasalar) 13(6) Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Çevre Yasasının 13.(6) maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-p5177",
+     "title": "Çevresel Etki Değerlendirmesi (ÇED) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2001, 24/2004 ve 51/2007 Sayılı Yasalar) 13(6) Madde Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Çevre Yasasının 13.(6) maddesinin kendisine verdiği yetkiyi kul"
     }
    ],
    "body:15": [
@@ -10704,14 +10795,6 @@
    ],
    "body:12": [
     {
-     "doc": "tuzuk-1064-2025",
-     "title": "Merkezi Devlet Yönetimi Kapsamındaki Kamu İdarelerinin Harcama Belgeleri Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:2",
-     "status": "ok",
-     "snippet": ", ihale makamları adına ihale sürecinin yürütülmesi, tekliflerin açılması ve değerlendirilmesi için yürü rlükte bulunan Kamu İhale Yasası'nın 12 'nci maddesi uyarın ca oluşturulan komisyonu"
-    },
-    {
      "doc": "tuzuk-720-2016",
      "title": "Ortak İhale Terminolojisi Tüzüğü",
      "type": "tuzuk",
@@ -11200,7 +11283,7 @@
      "type": "tuzuk",
      "site": "body:24",
      "status": "ok",
-     "snippet": "atçı , 13. kutuda belirtilen ürünlere 28 Mayıs 2018 tarihli 20 sayılı Yasanın 2' nci maddesinde tammlanan hazırlık. ve ürünle"
+     "snippet": "catçı, 13. kutuda belirtilen ürünlere 28 Mayıs 2018 tarihli 20 sayılı Yasanın 2'nci maddesinde tanımlanan hazırlık ve ürünle"
     },
     {
      "doc": "tuzuk-357-2024",
@@ -11208,7 +11291,7 @@
      "type": "tuzuk",
      "site": "body:24",
      "status": "ok",
-     "snippet": "a işlendi ği ülke(ler) anlamına gelir. Kutu 9: İhracat ülkesi, ürünün Yasanın 2. Maddesinde tanımlanan hazırlık amacıyl a"
+     "snippet": "ya işlendiği ülke(ler) anlamına gelir. Kutu 9: İhracat ülkesi, ürünün Yasanın 2. Maddesinde tanımlanan hazırlık amacıyla"
     },
     {
      "doc": "tuzuk-358-2024",
@@ -11226,7 +11309,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "huriyeti pazarına sürülmek amacıyla bir ülkeden ithal edilebilir: (A) Yasanın 4'üncü maddesinde belirtilen ürün olması; (B) A"
+     "snippet": "uriyeti pazarına sürülmek amacıyla bir ülkeden ithal edilebilir: (A) Yasanın 4’üncü maddesinde belirtilen ürün olması; (B) A"
     },
     {
      "doc": "tuzuk-organik-urunlerin-etiketlenmesi-tuzugu",
@@ -12068,7 +12151,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "TARIM YASASI (20/2018 Sayılı Yasa) Madde 40 Al tında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Organik Tarım Yasası'nın 40 ' ıncı maddesinin (S)' inci fıhasınm kendisine"
+     "snippet": "K TARIM YASASI (20/2018 Sayılı Yasa) Madde 40 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Organik Tarım Yasası’nın 40’ıncı maddesinin (5)’inci fıkrasının kendisine"
     },
     {
      "doc": "tuzuk-organik-urunlerin-etiketlenmesi-tuzugu",
@@ -12133,7 +12216,7 @@
      "type": "tuzuk",
      "site": "body:2",
      "status": "kirik",
-     "snippet": "da belirtilen uzun vadeli kira sözleşmesini anlatır. \"OSB Komisyonu\", Yasanın 9'uncu maddesine göre oluşturulan Komisyonu anl",
+     "snippet": "da belirtilen uzun vadeli kira sözleşmesini anlatır. “OSB Komisyonu”, Yasanın 9’uncu maddesine göre oluşturulan Komisyonu anl",
      "history_class": "tarihce_yok",
      "cited_year": 2023
     }
@@ -12153,7 +12236,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "I (20/2022 Sayılı Yasa) Madde 12 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Organize Sanayi Bölgeleri Yasasının 12'nci maddesinin (7)'nci fıkrasının (A) bendin"
+     "snippet": "SI (20/2022 Sayılı Yasa) Madde 12 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Organize Sanayi Bölgeleri Yasasının 12’nci maddesinin (7)’nci fıkrasının (A) bendin"
     }
    ],
    "body:13": [
@@ -12163,7 +12246,7 @@
      "type": "tuzuk",
      "site": "body:2",
      "status": "ok",
-     "snippet": "\", Daire ile kiracı arasında yapılan, bu Tüzüğün 9'w1cu maddesinde ve Yasanın 13'üncü maddesinin (!)' inci ve (4)'üncü fıkrala"
+     "snippet": "”, Daire ile kiracı arasında yapılan, bu Tüzüğün 9’uncu maddesinde ve Yasanın 13’üncü maddesinin (1)’inci ve (4)’üncü fıkralar"
     },
     {
      "doc": "tuzuk-45-2023",
@@ -12171,7 +12254,7 @@
      "type": "tuzuk",
      "site": "body:2",
      "status": "ok",
-     "snippet": "Daire ile kiracı arasında yapılan ve bu Tüzüğün 8'inci maddesinde ve Yasanın 13'üncü maddesinin (2)'nci fıkrasında belirtilen"
+     "snippet": "Daire ile kiracı arasında yapılan ve bu Tüzüğün 8’inci maddesinde ve Yasanın 13’üncü maddesinin (2)’nci fıkrasında belirtilen"
     },
     {
      "doc": "tuzuk-45-2023",
@@ -12179,7 +12262,7 @@
      "type": "tuzuk",
      "site": "body:2",
      "status": "ok",
-     "snippet": "Daire ile k.iı-acı arasında yapılan bu Tüzüğün 10 'uncu maddesinde ve Yasanın 13 'üncü maddesinin (5) 'inci fıkrasında belirtil"
+     "snippet": "”, Daire ile kiracı arasında yapılan bu Tüzüğün 10’uncu maddesinde ve Yasanın 13’üncü maddesinin (5)’inci fıkrasında belirtile"
     }
    ]
   }
@@ -12751,6 +12834,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "15/2017 ve 63/2017) Madde 5(1) Tahtında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının verdiği y"
+    },
+    {
+     "doc": "tuzuk-185-2026",
+     "title": "Şoför Okulları ile İlgili Esas ve Kıstasları Düzenleme(Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2025 Sayılı Yasalar) Madde 5 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Motorlu Araçlar ve Yol Trafik Yasası’nın 5’inci maddesinin (1)’inci fıkrasının (P) bendi"
     },
     {
      "doc": "tuzuk-201-2013",
@@ -13746,7 +13837,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "sa) Madde 3 Altında Yapılan Emirname Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1977 Mal ve Hizmetler (Düzenleme ve Denetim) Yasası'nın 3'üncü maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "sa) Madde 3 Altında Yapılan Emirname Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, 1977 Mal ve Hizmetler (Düzenleme ve Denetim) Yasası’nın 3’üncü maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-844-2019",
@@ -14307,6 +14398,14 @@
      "site": "body:2",
      "status": "ok",
      "snippet": "addeye göre kesilen disiplin cezalarından elde edilecek gelirler. Ancak, İş Yasası 9A maddesinde belirtilen Devlet kuruluşları İş Yasasının 5'inci maddesi uyarınca işyeri tescili, 6'ıncı"
+    },
+    {
+     "doc": "tuzuk-p4567",
+     "title": "İş (İşgücü Planlama ve Geliştirme Merkezi) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:9",
+     "status": "ok",
+     "snippet": "addeye göre kesilen disiplin cezalarından elde edilecek gelirler. Ancak, İş Yasası 9A maddesinde belirtilen Devlet kuruluşları İş Yasası’nın 5’inci maddesi uyarınca işyeri tescili, 6’ncı m"
     }
    ],
    "body:6": [
@@ -14317,6 +14416,14 @@
      "site": "body:5",
      "status": "ok",
      "snippet": "ığının resmi sağlık raporu ile belgelenmesi zorunludur. (4) Bu maddede sözü edilen hizmet akdi düzenlenirken her genç kişi için İş Yasası’nın 6’ncı Maddesi uyarınca 3 nüsha işçi kartı temi"
+    },
+    {
+     "doc": "tuzuk-p4635",
+     "title": "Genç Kişilerin İstihdamı Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:5",
+     "status": "ok",
+     "snippet": "ğının resmi sağlık raporu ile belgelenmesi zorunludur. (4) Bu maddede sözü edilen hizmet akdi düzenlenirken her genç kişi için İş Yasası’nın 6’ncı Maddesi uyarınca 3 nüsha işçi kartı temi"
     }
    ],
    "body:11": [
@@ -14327,6 +14434,14 @@
      "site": "body:4",
      "status": "ok",
      "snippet": "”, Çalışma Dairesi’ni anlatır. “Deneme Süresi” Değiştirilmiş şekliyle 22/1992 sayılı İş Yasası’nın 11’inci maddesinde belirtilen deneme süresini an"
+    },
+    {
+     "doc": "tuzuk-p4635",
+     "title": "Genç Kişilerin İstihdamı Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "e”, Çalışma Dairesi’ni anlatır. “Deneme Süresi” Değiştirilmiş şekilde 22/1992 sayılı İş Yasası’nın 11’inci maddesinde belirtilen deneme süresini an"
     }
    ],
    "body:14": [
@@ -14391,6 +14506,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "/2002 ve 15/2004 sayılı Yasalar) 37'nci Madde Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu İş Yasası'nın 37'nci maddesinin kendisine verdiği yetkiye day"
+    },
+    {
+     "doc": "tuzuk-p4635",
+     "title": "Genç Kişilerin İstihdamı Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "30/1993, 25/2000 sayılı değişiklik yasaları ile değiştirilmiş şekilde 22/1992 sayılı İş Yasası’nın 37’inci maddesinin kendisine verdiği yetkiyi kul"
     }
    ],
    "body:55": [
@@ -14600,7 +14723,7 @@
      "type": "tuzuk",
      "site": "body:62",
      "status": "ok",
-     "snippet": "Asansörlerin 62. (1) Asansör sistemleri, İş Yasası'nın 55. maddesi altında çıkarılan Özellikleri As"
+     "snippet": "Asansörlerin Özellikleri 62. (1) Asansör sistemleri, İş Yasası’nın 55. maddesi altında çıkarılan Asansör Deneti"
     },
     {
      "doc": "tuzuk-389-1996",
@@ -15099,6 +15222,14 @@
      "snippet": "50/2010, 23/2015 ve 1/2026 Sayılı Yasalar) 55’inci madde altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, İş Yasası’nın 55’inci maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
+     "doc": "tuzuk-p4601",
+     "title": "İş (Kaldırma Cihazları ve Aksamları Denetim) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ",30/1993,25/2000 Sayılı Yasalar) 55'inci madde altında yapılan Tüzük Çalışma ve Sağlık Bakanlığı İş Yasası'nın 55. Maddesi uyarınca Bakanlar kurulu onayı i"
+    },
+    {
      "doc": "yasa-35-2008",
      "title": "35/2008 SAYILI İŞ SAĞLIĞI VE GÜVENLİĞİ YASASI",
      "type": "yasa",
@@ -15133,22 +15264,6 @@
      "site": "body:3",
      "status": "ok",
      "snippet": "ak bu hıza geçmesini sağlayan veya asansörü durduran düzeni anlatır. “İşgücü Plânlama ve Geliştirme Merkezi”, İş Yasası'nın 60. maddesinin (3), fıkrası uyarınca çıkarıl"
-    },
-    {
-     "doc": "tuzuk-284-1992",
-     "title": "1992 İş (İşgücü Planlama ve Geliştirme Merkezi) Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:3",
-     "status": "ok",
-     "snippet": "Amaç | 3. Bu Tüzüğün amacı, İş Yasası'nın 60. maddesinin (3). fıkrasında belirtilen ge"
-    },
-    {
-     "doc": "tuzuk-284-1992",
-     "title": "1992 İş (İşgücü Planlama ve Geliştirme Merkezi) Tüzüğü",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "ok",
-     "snippet": "22/1992 Sayılı Yasa) 60. maddenin (3). fıkrası tahtinde yapılan Tüzük Çalışma ve Sağlık Bakanlığı, İş Yasası'nın 60. maddesinin (3). fıkrası uyarınca, Bakanl"
     },
     {
      "doc": "tuzuk-319-2003",
@@ -15197,6 +15312,22 @@
      "site": "body:6",
      "status": "ok",
      "snippet": "sansör en üst durakta iken kabin döşeme seviyesi arasındaki mesafedir. “İşgücü Planlama ve Geliştirme Merkezi”, İş Yasası’nın 60. Maddesinin (3).fıkrası uyarınca çıkarıla"
+    },
+    {
+     "doc": "tuzuk-p4567",
+     "title": "İş (İşgücü Planlama ve Geliştirme Merkezi) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "3. Bu Tüzüğün amacı, İş Yasası’nın 60.maddesi (3).fıkrasında belirtilen gelir"
+    },
+    {
+     "doc": "tuzuk-p4567",
+     "title": "İş (İşgücü Planlama ve Geliştirme Merkezi) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "22/1992 Sayılı Yasa) 60.maddenin (3). fıkrası tahtinde yapılan Tüzük Çalışma ve Sağlık Bakanlığı , İş Yasası’nın 60. Maddesinin (3). fıkrası uyarınca, Bakanl"
     },
     {
      "doc": "yasa-44-2007",
@@ -15433,6 +15564,22 @@
      "site": "body:44",
      "status": "ok",
      "snippet": ") Yukarıdaki (1)'inci fıkrada belirtilen suçun değiştirilmiş şekliyle 22/1992 sayılı İş Yasası'nın 72'inci maddesinin (6), (7) ve (8)'inci fıkralar"
+    },
+    {
+     "doc": "tuzuk-p4601",
+     "title": "İş (Kaldırma Cihazları ve Aksamları Denetim) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:37",
+     "status": "ok",
+     "snippet": "bu suçu işleyenler hakkında, Daire tarafından, değiştirilmiş şekilde 22/1992 sayılı İş Yasası'nın 72'nci maddesinin (1), (2), (3), (4) ve (5)'inc"
+    },
+    {
+     "doc": "tuzuk-p4601",
+     "title": "İş (Kaldırma Cihazları ve Aksamları Denetim) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:37",
+     "status": "ok",
+     "snippet": ") Yukarıdaki (1)'inci fıkra da belirtilen suçun değiştirilmiş şekilde 22/1992 sayılı İş Yasası'nın 72'nci maddesinin (6), (7) ve (8)'inci fıkralar"
     }
    ]
   }
@@ -15682,7 +15829,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "KOZMETİK ÜRÜNLERİ YASASI Madde 12 ve 14 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kozmetik Ürünleri Yasası'nın 12'inci maddesinin (4)'üncü fıkrasının ve 14'ünc"
+     "snippet": "KOZMETİK ÜRÜNLERİ YASASI Madde 12 ve 14 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kozmetik Ürünleri Yasası’nın 12’inci maddesinin (4)’üncü fikrasının ve 14’ünc"
     }
    ]
   }
@@ -15861,14 +16008,6 @@
     }
    ],
    "body:35": [
-    {
-     "doc": "tuzuk-1064-2025",
-     "title": "Merkezi Devlet Yönetimi Kapsamındaki Kamu İdarelerinin Harcama Belgeleri Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:29",
-     "status": "ok",
-     "snippet": "nedeni ile İşveren tarafından yap ıl a n vergi kesintileri ile ilgili 24/1982 sayılı Geli r Vergisi Yasası•n ı n 35. maddesine istinaden düzenlenen Hizmetlin"
-    },
     {
      "doc": "tuzuk-merkezi-devlet-yonetimi-kapsamindaki-kamu-idarelerinin-harca",
      "title": "MERKEZİ DEVLET YÖNETİMİ KAPSAMINDAKİ KAMU İDARELERİNİN HARCAMA BELGELERİ TÜZÜĞÜ",
@@ -16332,6 +16471,16 @@
      "snippet": "ılığı Ödeneği Hakkının Yeniden Düzenlenmesine İlişkin Yasa [62/2009] Öğretmenler Yasasının 53’üncü Maddesinin (1)’inci Fıkrasında Düzenlenm"
     }
    ],
+   "body:58": [
+    {
+     "doc": "tuzuk-739-2024",
+     "title": "Öğretmenler Yasası Hizmetiçi Eğitim Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:13",
+     "status": "ok",
+     "snippet": "Yurt Dışında Eğitim 13. Personelin ve öğretmenin yurt dışında yetiştirilmesi Öğretmenler Yasasının 58’inci maddesi gereğince yapılır. DÖRDÜNCÜ BÖL"
+    }
+   ],
    "body:60": [
     {
      "doc": "tuzuk-439-2005",
@@ -16340,6 +16489,26 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "da Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu 25/1985 sayılı Öğretmenler Yasası'nın 60.(1) maddesi uyarınca aşağıdaki Tüzüğü yapar"
+    }
+   ],
+   "body:85": [
+    {
+     "doc": "tuzuk-739-2024",
+     "title": "Öğretmenler Yasası Hizmetiçi Eğitim Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:10",
+     "status": "ok",
+     "snippet": "aları görevleri gereğidir. (8) Öğretmenlerin zorunlu hizmet içi eğitim faaliyetlerine katılmamaları halinde haklarında Öğretmenler Yasasının 85'inci maddesinin disiplin hükümleri uygulanır."
+    }
+   ],
+   "body:96": [
+    {
+     "doc": "tuzuk-739-2024",
+     "title": "Öğretmenler Yasası Hizmetiçi Eğitim Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": ", 12/2022 ve 31/2023 sayılı Yasalar) Madde 96 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Öğretmenler Yasası’nın 96’ncı maddesinin kendisine verdiği yetkiye day"
     }
    ],
    "body:102": [
@@ -17250,14 +17419,6 @@
    ],
    "body:51A": [
     {
-     "doc": "tuzuk-705-2021",
-     "title": "Elektronik Tebliğe İlişkin Kurallar Tüzüğü",
-     "type": "tuzuk",
-     "site": "baslangic",
-     "status": "ok",
-     "snippet": "4/2015 ve 50/2017 Sayılı Yasalar) Madde 51A A ltınd a Yapılan Tüzük Kuzey K ıbrı s Türk Cumhuriyeti Bakanlar Kurulu , Vergi Usul Yasası'nın 51A maddesinin (2) ' nci fıkra s ının kendis"
-    },
-    {
      "doc": "tuzuk-elektronik-teblige-iliskin-kurallar-tuzugu",
      "title": "ELEKTRONİK TEBLİĞE İLİŞKİN KURALLAR TÜZÜĞÜ",
      "type": "tuzuk",
@@ -17267,6 +17428,14 @@
     }
    ],
    "body:116": [
+    {
+     "doc": "tuzuk-288-2025",
+     "title": "Mal ve Hizmetlerin Etiket Tarife ve Fiyat Listeleri (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "ra herhangi bir bağ ile tutturulmak veya asılmak suretiyle kullanılır. Ancak Vergi Usul Yasası’nın 116’ncı maddesi uyarınca bilanço esasına göre de"
+    },
     {
      "doc": "tuzuk-954",
      "title": "Mal ve Hizmetlerin Etiket Tarife ve Fiyat Listeleri (Değişiklik) Tüzüğü",
@@ -17792,33 +17961,9 @@
      "doc": "tuzuk-650-2022",
      "title": "1991 Postalar (Genel Posta Ücretleri) (Değişiklik)Tüzüğü",
      "type": "tuzuk",
-     "site": "body:5",
-     "status": "ok",
-     "snippet": "e 5 ve 12 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Posta Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 5’inci maddesinin (13)’üncü fıkrasının ve 12’nc"
-    },
-    {
-     "doc": "tuzuk-650-2022",
-     "title": "1991 Postalar (Genel Posta Ücretleri) (Değişiklik)Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:5",
-     "status": "ok",
-     "snippet": "e 5 ve 12 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Posta Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 5’inci maddesinin (13)’üncü fıkrasının ve 12’nc"
-    },
-    {
-     "doc": "tuzuk-650-2022",
-     "title": "1991 Postalar (Genel Posta Ücretleri) (Değişiklik)Tüzüğü",
-     "type": "tuzuk",
-     "site": "body:5",
-     "status": "ok",
-     "snippet": "e 5 ve 12 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Posta Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 5’inci maddesinin (13)’üncü fıkrasının ve 12’nc"
-    },
-    {
-     "doc": "tuzuk-650-2022",
-     "title": "1991 Postalar (Genel Posta Ücretleri) (Değişiklik)Tüzüğü",
-     "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "e 5 ve 12 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Posta Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 5’inci maddesinin (13)’üncü fıkrasının ve 12’nc"
+     "snippet": "e 5 ve 12 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Posta Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 5’inci maddesinin (13)’üncü fikrasının ve 12’nc"
     }
    ],
    "body:12": [
@@ -19360,17 +19505,17 @@
      "doc": "tuzuk-1078-2023",
      "title": "Sağlık Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:9",
+     "site": "ek",
      "status": "ok",
-     "snippet": "ltında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Değiştirilmiş şekliyle Akaryakıt (Depolama, Nakliye ve Satış) Yasasının 9'uncu maddesinin (l)'inci fıkrasının kendisine"
+     "snippet": "Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Değiştirilmiş şekilde Akaryakıt (Depolama, Nakliye ve Satış) Yasasının 9'uncu maddesinin (1)'inci fıkrasının kendisine"
     },
     {
      "doc": "tuzuk-1078-2023",
      "title": "Sağlık Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:9",
+     "site": "ek",
      "status": "ok",
-     "snippet": "5 Sayılı Yasalar) Madde 9 (1) Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Akaryakıt (Depolama, Nakliye ve Satış) Yasasının 9 (1) maddesinin kendisine verdiği yetkiyi kul"
+     "snippet": "95 Sayılı Yasalar) Madde 9 (1) Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Akaryakıt (Depolama, Nakliye ve Satış) Yasasının 9 (1) maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-126-2017",
@@ -20183,7 +20328,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "ve 4/2012 Sayıl ı Yasalar) Madde 8(6)(0) Altında Yapılan Tüzük Kuzey Kı brıs Türk Cumhuriyeti Bakanlar Kurulu İ htiyat Sand ı ğı Yasası nın 8'inci maddesinin (6)'ncı fıkrasının (D) bendin"
+     "snippet": "2010 ve 4/2012 Sayılı Yasalar) Madde 8(6)(D) Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu İhtiyat Sandığı Yasasının 8'inci maddesinin (6)'ncı fıkrasının (D) bendin"
     },
     {
      "doc": "tuzuk-474-2025",
@@ -20800,7 +20945,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yataklı Tedavi Kurumları Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası'nın 20'nci maddesinin kendisine verdiği yetkiye day"
+     "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yataklı Tedavi Kurumları Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 20’nci maddesinin kendisine verdiği yetkiye day"
     },
     {
      "doc": "tuzuk-151-2013",
@@ -20840,7 +20985,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "pılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yataklı Tedavi Kurumları Dairesi (Kuruluş , Görev ve Çalışma Esasları) Yasası'nın 20'nci maddesinin kendisine verdiği yetkiye day"
+     "snippet": "apılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Yataklı Tedavi Kurumları Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 20’nci maddesinin kendisine verdiği yetkiye day"
     },
     {
      "doc": "tuzuk-502-2016",
@@ -21724,6 +21869,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "35/2011 ve 37/2025 Sayılı Yasa) Madde 34 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası'nın 34'üncü maddesinin kendisine verdiği yetkiyi kul"
+    },
+    {
+     "doc": "tuzuk-592-2026",
+     "title": "Cep Telefonu Geçici İthal Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "AL YASASI (37/1983 sayılı Yasa) Madde 34 altında yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gümrük ve İstihsal Yasası’nın 34’üncü maddesinin kendisine verdiği yetkiyi kul"
     },
     {
      "doc": "tuzuk-610-2006",
@@ -23101,6 +23254,14 @@
      "snippet": "SA) MADDE 13 (1) ALTINDA TÜZÜK Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gençlik Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 13(1) maddesinin verdiği yetkiye dayanarak aşa"
     },
     {
+     "doc": "tuzuk-559-2023",
+     "title": "Kıbrıs Türk İzcilik Federasyonu Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "adde 13 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Gençlik Dairesi (Kuruluş, Görev ve Çalışma Esasları) Yasası’nın 13’üncü maddesinin kendisine verdiği yetkiye day"
+    },
+    {
      "doc": "tuzuk-719-2005",
      "title": "Kıbrıs Türk Halk Dansları Federasyonu Tüzüğü (İlga:AE.797-2007)",
      "type": "tuzuk",
@@ -23392,7 +23553,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "2003 ve 55/2010 Sayılı Yasalar) Madde 19 Altında YapılanTüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası'nın 19'uncu maddesinin (3)'üncü fıkrasının kendisine"
+     "snippet": "003 ve 55/2010 Sayılı Yasalar) Madde 19 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 19’uncu maddesinin (3)’üncü fıkrasının kendisine"
     },
     {
      "doc": "tuzuk-869",
@@ -23507,6 +23668,22 @@
      "snippet": "İ KORUMA YASASI (40/2003 Sayılı Yasa) Madde 23 (3) Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tüketicileri Koruma Yasası’nın 23’üncü maddesinin (3)’üncü fıkrası tahtında Bak"
     },
     {
+     "doc": "tuzuk-234-2024",
+     "title": "Ticari Reklam ve İlanlar (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "YASASI (40/2003 Sayılı Yasa) Madde 23 3 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Tüketicileri Koruma Yasası’nın 23’üncü maddesinin (3)’üncü fıkrasının verdiği y"
+    },
+    {
+     "doc": "tuzuk-235-2024",
+     "title": "Reklam Denetleme Kurulu Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:8",
+     "status": "ok",
+     "snippet": "denetim yapar. 20.06.2008 (3) İnceleme ve denetim sonuçlarına göre, Yasanın 23’üncü maddesine aykırı hareket edenlere; uyarm"
+    },
+    {
      "doc": "tuzuk-585-2012",
      "title": "Devre Tatil Sözleşmelerine İlişkin Tüzük",
      "type": "tuzuk",
@@ -23528,17 +23705,17 @@
      "doc": "tuzuk-234-2024",
      "title": "Ticari Reklam ve İlanlar (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:2",
      "status": "ok",
-     "snippet": "5. ( 1) Reklam Denetleme Kurulu, Yasanın 23A maddesine göre kurulur ve çalışına usul"
+     "snippet": "iştirilir: “Reklam Denetleme Kurulu | 5. (1) Reklam Denetleme Kurulu, Yasanın 23A maddesine göre kurulur ve çalışma usul v"
     },
     {
      "doc": "tuzuk-234-2024",
      "title": "Ticari Reklam ve İlanlar (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:5",
+     "site": "body:2",
      "status": "ok",
-     "snippet": "ulu, Yasanın 23A maddesine göre kurulur ve çalışına usul ve esasları Yasanın 23A maddesi altında çıkarılacak Tüzük kurall"
+     "snippet": "urulu, Yasanın 23A maddesine göre kurulur ve çalışma usul ve esasları Yasanın 23A maddesi altında çıkarılacak Tüzük kurall"
     },
     {
      "doc": "tuzuk-235-2024",
@@ -23554,7 +23731,7 @@
      "type": "tuzuk",
      "site": "baslangic",
      "status": "ok",
-     "snippet": "03 ve 55/2010 Sayılı Yasalar) Madde 23 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tüketicileri Koruma Yasası 'nın 23A maddesinin (7)'nci fıkrasının kendisine"
+     "snippet": "03 ve 55/2010 Sayılı Yasalar) Madde 23 A Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Tüketicileri Koruma Yasası’nın 23A maddesinin (7)’nci fıkrasının kendisine"
     }
    ],
    "body:31": [
@@ -27901,6 +28078,32 @@
      "snippet": "eleyen Belediye, Reklâmların Teşhiri (Denetim) Yasası’nın 9’uncu maddesi ile Belediyeler Yasası’nın 88’inci maddesinde belirtilen hususları göz önün"
     }
    ],
+   "body:89": [
+    {
+     "doc": "tuzuk-548-2026",
+     "title": "Yeniboğaziçi Belediyesi Eğlence Resmi ve Eğlence İzin Harcı Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "kurallarına göre belirlenen sınırlarını anlatır. “Eğlence İzin Harcı”; Belediyeler Yasası'nın 89'uncu maddesi (1)'inci fıkraşı uyarınca (2)'nc"
+    },
+    {
+     "doc": "tuzuk-548-2026",
+     "title": "Yeniboğaziçi Belediyesi Eğlence Resmi ve Eğlence İzin Harcı Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": ")'nci fıkrada sayılan yerlerden alınan harcı anlatır. “Eğlence Resmi”; Belediyeler Yasası'nın 89'uncu maddesi (2)'nci fıkrasında tarifî verile"
+    },
+    {
+     "doc": "tuzuk-548-2026",
+     "title": "Yeniboğaziçi Belediyesi Eğlence Resmi ve Eğlence İzin Harcı Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "rifî verilen eğlence yerlerinden alınan resmi anlatır. “Eğlence Yeri”; Belediyeler Yasası'nın 89'uncu maddesi (2)'nci fıkrasında tarifî verile"
+    }
+   ],
    "body:94": [
     {
      "doc": "yasa-15-2023",
@@ -27991,6 +28194,22 @@
      "snippet": "ntı yapıp su tedarikinde bulunduğu tesbit edilirse günlük 10 ile 50m3 su tüketiminin bedeli ceza olarak tarh edilir ve Belediyeler Yasasının 122’inci madde kuralları uygulanır.”"
     },
     {
+     "doc": "tuzuk-549-2026",
+     "title": "Yeniboğaziçi Belediyesi İçme Suyu ve Su Saati Bağlama Ücretleri Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "a Belediye Başkanının görevlendireceği belediye personeli tarafından, Yasanın 122’inci maddesinde belirtilen suçlara davasız ol"
+    },
+    {
+     "doc": "tuzuk-549-2026",
+     "title": "Yeniboğaziçi Belediyesi İçme Suyu ve Su Saati Bağlama Ücretleri Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:4",
+     "status": "ok",
+     "snippet": "rar veren, (G) Suyu boş yere harcayan Herhangi bir tüketici aleyhine Yasanın 122’inci maddesinin (1)’inci fıkrası (Ö) bendi uy"
+    },
+    {
      "doc": "tuzuk-641-2015",
      "title": "2015 Lefke Belediyesi Temizlik ve Şehir Aydınlatma Resmi Tüzüğü",
      "type": "tuzuk",
@@ -28023,6 +28242,14 @@
      "site": "body:19",
      "status": "ok",
      "snippet": "ken herhangi bir Belediye memur veya müstahdemine engel olan kişi suç işlemiş sayılır ve mahkumiyeti halinde bu kişiye Belediyeler Yasasının 124(17) maddesi kuralları uygulanır. Yürürlüğe G"
+    },
+    {
+     "doc": "tuzuk-550-2026",
+     "title": "Yeniboğaziçi Belediyesi Yer işgal Harcı Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:9",
+     "status": "ok",
+     "snippet": "Suç ve Cezalar | 9. Bu Tüzük hükümlerine aykırı hareket edenler, Yasa’nın 124’üncü maddesi (20)’nci fıkrasına göre bir suç"
     },
     {
      "doc": "tuzuk-641-2015",
@@ -28197,9 +28424,9 @@
      "doc": "tuzuk-65-2023",
      "title": "Daimi İkamet İzni (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:13",
+     "site": "baslangic",
      "status": "ok",
-     "snippet": "Madde 13 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Daimi İkamet İzni Yasası'nın 13'üncü maddesinin (l)'inci fıkrasının kendisine"
+     "snippet": "İZNİ YASASI (51/2015 Sayılı Yasa) Madde 13 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Daimi İkamet İzni Yasası’nın 13’üncü maddesinin (1)’inci fikrasının kendisine"
     },
     {
      "doc": "tuzuk-798-2015",
@@ -29917,6 +30144,14 @@
      "snippet": "Cumhuriyeti Bakanlar Kurulu, Kamu Görevlileri Yasası’nın 63’üncü maddesinin (5)’inci fıkrasının ve Kamu Sağlık Çalışanları Yasası’nın 66’ncı maddesinin (4)’üncü fıkrasının kendisine"
     },
     {
+     "doc": "tuzuk-301",
+     "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV(DEĞİŞİKLİK)TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Cumhuriyeti Bakanlar Kurulu, Kamu Görevlileri Yasasının 63'üncü maddesinin (5)'inci fıkrasının ve Kamu Sağlık Çalışanları Yasasının 66'ncı maddesinin (4)'üncü fıkrasının kendisine"
+    },
+    {
      "doc": "tuzuk-545-2024",
      "title": "Kamu Sağlık Çalışanları Sınav (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -31254,6 +31489,14 @@
      "snippet": "şirketinin teknik personelleıi tarafından düzenlenmiş sigorta belgesi olması şartı ile, Sigorta Hizmetleıi (Düzenleme ve Denetim) Yasası'nın 30'uncu maddesi 'nin (2)'inci fıkrası 'nın Sigoı"
     },
     {
+     "doc": "tuzuk-519-2026",
+     "title": "Sigorta Hizmetleri Kapalı Tahsilat Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "Yasalar) Madde 30 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Sigorta Hizmetleri (Düzenleme ve Denetim) Yasası’nın 30’uncu maddesinin (2)’nci fıkrasının kendisine"
+    },
+    {
      "doc": "tuzuk-sigorta-hizmetleri-kapali-tahsilat-tuzugu",
      "title": "SİGORTA HİZMETLERİ KAPALI TAHSİLAT TÜZÜĞÜ",
      "type": "tuzuk",
@@ -31475,6 +31718,22 @@
     }
    ],
    "body:65": [
+    {
+     "doc": "tuzuk-519-2026",
+     "title": "Sigorta Hizmetleri Kapalı Tahsilat Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:8",
+     "status": "ok",
+     "snippet": "ış olduğu raporlar sonucunda usulsüz bir işlem rapor edilmesi halinde Yasa’nın 65’inci maddesinin (1)’inci fıkrasının (K) bendi"
+    },
+    {
+     "doc": "tuzuk-519-2026",
+     "title": "Sigorta Hizmetleri Kapalı Tahsilat Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:10",
+     "status": "ok",
+     "snippet": "rına aykırı davranan sigorta şirketleri ve sigorta araçları hakkında, Yasa’nın 65’inci maddesinin (1)’inci fıkrasının (K) bendi"
+    },
     {
      "doc": "tuzuk-sigorta-hizmetleri-kapali-tahsilat-tuzugu",
      "title": "SİGORTA HİZMETLERİ KAPALI TAHSİLAT TÜZÜĞÜ",
@@ -32867,6 +33126,14 @@
      "snippet": "Cumhuriyeti 21/2008 Yükseköğretim Yasasını anlatır. 40/2009 “YÖDAK”, Yasanın 7’nci maddesi uyarınca oluşturulan Yükseköğret"
     },
     {
+     "doc": "tuzuk-735-2024",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti ve Türkiye Cumhuriyeti Yurttaşı Olmayan Uluslararası Öğrencilerin Yükseköğretim Kurumlarının Lisans, Önlisans ve Lisansüstü Programlarına Kabul, Kayıt ve Yatay Geçiş Koşulları Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "özel yetenek ve yetki sağlamayı amaçlayan bir yükseköğretimi anlatır. \"YÖDAK\", Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasası'nın 7'nci maddesi uyarınca oluşturulan Yükseköğret"
+    },
+    {
      "doc": "tuzuk-813-2019",
      "title": "Yükseköğretim Kurumlarının Denetim Tüzüğü",
      "type": "tuzuk",
@@ -32918,6 +33185,14 @@
     }
    ],
    "body:11": [
+    {
+     "doc": "tuzuk-735-2024",
+     "title": "Kuzey Kıbrıs Türk Cumhuriyeti ve Türkiye Cumhuriyeti Yurttaşı Olmayan Uluslararası Öğrencilerin Yükseköğretim Kurumlarının Lisans, Önlisans ve Lisansüstü Programlarına Kabul, Kayıt ve Yatay Geçiş Koşulları Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "salar) Madde 11 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasası’nın 11’inci maddesinin (1)’inci fıkrasının kendisine"
+    },
     {
      "doc": "tuzuk-813-2019",
      "title": "Yükseköğretim Kurumlarının Denetim Tüzüğü",
@@ -33031,6 +33306,16 @@
      "site": "ek",
      "status": "ok",
      "snippet": "n Yetiştirme Temel Alanı programlarından birinde doktora yapmış olmak. (2) Kuzey Kıbrıs Türk Cumhuriyeti Yükseköğretim Yasasının 20’nci maddesinin (3)’üncü fıkrasının (A) ve (B"
+    }
+   ],
+   "body:41": [
+    {
+     "doc": "tuzuk-549-2025",
+     "title": "Yakın Doğu Üniversitesi Kuruluş Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:29",
+     "status": "ok",
+     "snippet": "’te yapılacak değişiklikler ile yeni madde ya da hükümlerin eklenmesi 65/2005 sayılı Yasanın 41(6). maddesinde belirtilen usule uygun olarak"
     }
    ],
    "body:43": [
@@ -33536,6 +33821,14 @@
     }
    ],
    "body:28": [
+    {
+     "doc": "tuzuk-529-2007-p4481",
+     "title": "Spor Fonu Harcamalar Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "yılı Yasalar) Madde 27 (3)’üncü ve 28 ’inci Maddeler Tahtında Tüzük. Bakanlar Kurulu, Beden Eğitimi ve Spor Yasası’nın 28’inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
     {
      "doc": "tuzuk-583-2005",
      "title": "Spor Fonu Harcamalar Tüzüğü",
@@ -34894,6 +35187,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "70/2023 ve 21/2024 Sayılı Yasalar) Madde 66 Altında Yapılan Tüzük Kuzey Kıbıs Türk Cumhuriyeti Bakanlar Kurulu, Kamu Görevlileri Yasası’nın 63’üncü maddesinin (5)’inci fıkrasının ve Kamu S"
+    },
+    {
+     "doc": "tuzuk-301",
+     "title": "2023 KAMU GÖREVLİLERİ VE KAMU SAĞLIK ÇALIŞANLARI SINAV(DEĞİŞİKLİK)TÜZÜĞÜ",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "/2023 ve 21/2024 Sayılı Yasalar) Madde 66 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Kamu Görevlileri Yasasının 63'üncü maddesinin (5)'inci fıkrasının ve Kamu S"
     },
     {
      "doc": "tuzuk-334-2017",
@@ -36256,6 +36557,14 @@
      "site": "body:13",
      "status": "ok",
      "snippet": "Kurul Üyeliğinin 13. Kurul üyeliği; Sona Ermesi (1) Kamu görevlisi olan üye için, Kamu Görevlileri Yasası’nın 89’uncu maddesi uyarınca sona erer. [7/1979; 3/1"
+    },
+    {
+     "doc": "tuzuk-576-2023",
+     "title": "Tarımsal Karantina Müfettiş Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:10",
+     "status": "ok",
+     "snippet": "mek zorundadır. 7/79 (4) Yasa'nın 7'inci maddesinde yer alan kurallara aykırı hareket eden müfettişler hakkında, Kamu Görevlileri Yasası'nın 89'uncu madde kurallarına göre soruşturma açılır"
     }
    ],
    "body:96": [
@@ -38510,6 +38819,14 @@
      "snippet": "süreyi (Ol Kasım- 15 Temmuz arasındaki süre) anlatır. \"Eğitim Avlağı\" Yasanın 27'nci maddesi altında yapılan Tüzükle ilan edi"
     },
     {
+     "doc": "tuzuk-434-2022",
+     "title": "Eğitim Avlakları (Değ) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "işiklik ) Madde 27 Altında Yapılan Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu Av ve Avla İlgili Yaban Hayatını Düzenleme Yasası’nın 27’nci maddesinin (1)’inci fıkra tahtında kendi"
+    },
+    {
      "doc": "tuzuk-560-2023",
      "title": "Eğitim Avlakları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -39327,6 +39644,14 @@
      "snippet": "KEME HARÇLAR (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesi ile 1976 Mahkemeler Yasasının 81. maddesinin kendisine verdiği yetkiyi kul"
     },
     {
+     "doc": "tuzuk-61-2024",
+     "title": "2024 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "MELERİ USULÜ (DEĞİŞİKLİK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 81’inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
      "doc": "tuzuk-613-2005",
      "title": "2005 Hukuk Muhakemeleri Usulü (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -39373,6 +39698,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "RÇLAR (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü maddesi ile 9/76 sayılı Mahkemeler Yasası'nın 81'inci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-740-2024",
+     "title": "Hukuk Muhakemeleri Usul Tüzüğü (Değişiiklik No.2) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "İ USULÜ (DEĞİŞIKLIK NO:2) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile 1976 Mahkemeler Yasası’nın 81’inci maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
      "doc": "tuzuk-917-2009",
@@ -39470,6 +39803,14 @@
   "sections": 24,
   "articles": {
    "body:5": [
+    {
+     "doc": "tuzuk-487-2024",
+     "title": "İcrai Meslek Nitelikli Hizmetlerin Sağlanmasında Uyulacak Esaslar Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "a kurulan Barolar Birliği Merkez Konseyini anlatır; “Elektronik İmza” 93/2007 sayılı Elektronik İmza Yasasının 5’inci maddesi ile tanımlanan, güvenli elektron"
+    },
     {
      "doc": "tuzuk-518-2014",
      "title": "Elektronik Kimlik Bilgisini Haiz Cihazlara Dair Tüzük",
@@ -41345,6 +41686,14 @@
      "snippet": "05 TEREKE İDARE (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası'nın 154'üncü Maddesi ile Tereke idare Yasasının 57'nci maddesinin kendisine verdiği yetkiyi kul"
     },
     {
+     "doc": "tuzuk-62-2024",
+     "title": "1955 Tereke İdare (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "24 TEREKE İDARE (DEĞİŞIKLIK) TÜZÜĞÜ Yüksek Mahkeme, Kuzey Kıbrıs Türk Cumhuriyeti Anayasası’nın 154’üncü maddesi ile Tereke İdare Yasası’nın 57’nci maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
      "doc": "tuzuk-727-2012",
      "title": "Tereke İdare (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -41403,6 +41752,16 @@
   "type": "yasa",
   "sections": 38,
   "articles": {
+   "body:2": [
+    {
+     "doc": "tuzuk-487-2024",
+     "title": "İcrai Meslek Nitelikli Hizmetlerin Sağlanmasında Uyulacak Esaslar Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:2",
+     "status": "ok",
+     "snippet": "fikir ve sanat hakları kaydı için gerekli her çeşit belgeyi anlatır; “İcrai Meslek Nitelikli Hizmet”, Fasıl 2 Avukatlar Yasasının 2’inci maddesinde “Avukat olarak icrai meslek e"
+    }
+   ],
    "body:5": [
     {
      "doc": "tuzuk-86-1973",
@@ -41610,9 +41969,9 @@
      "doc": "tuzuk-487-2024",
      "title": "İcrai Meslek Nitelikli Hizmetlerin Sağlanmasında Uyulacak Esaslar Tüzüğü",
      "type": "tuzuk",
-     "site": "body:7",
+     "site": "body:10",
      "status": "ok",
-     "snippet": "TİM VE YÜRÜRLÜK Denetim 1O. Bu Tüzüğe aykırı bir davraıuşta bulunan veya bu Tüzüğe uymayan herhangi bir avukat hakkında Avukatlar Yasası'nın 17'nci madde kuralları uygulanır ."
+     "snippet": "Denetim | 10. Bu Tüzüğe aykırı bir davranışta bulunan veya bu Tüzüğe uymayan herhangi bir avukat hakkında Avukatlar Yasası’nın 17’nci madde kuralları uygulanır."
     }
    ],
    "body:19": [
@@ -41640,7 +41999,7 @@
      "type": "tuzuk",
      "site": "body:2",
      "status": "ok",
-     "snippet": "Yanını 2. Bu Tüzükte metin başka türlü gerektirmedikçe: \"Baro Konseyi\", Fasıl 2 Avukatlar Yasasının 23'üncü maddesi uyarınca kurulan Barolar Birliği"
+     "snippet": "Yorum 2. Bu Tüzükte metin başka türlü gerektirmedikçe: “Baro Konseyi”, Fasıl 2 Avukatlar Yasasının 23’üncü maddesi uyarınca kurulan Barolar Birliği"
     }
    ],
    "body:24": [
@@ -41659,6 +42018,14 @@
      "site": "baslangic",
      "status": "ok",
      "snippet": "1976,32/1982,49/1982,48/1984, 47/1989,50/1998,8/2002,6/2006, 56/2010) Baro Konseyi, Avukatlar Yasası’nın 24’üncü maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
+     "doc": "tuzuk-487-2024",
+     "title": "İcrai Meslek Nitelikli Hizmetlerin Sağlanmasında Uyulacak Esaslar Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "982,49/1982,48/1984,47/1989,50/1998,8/2002,6/2006, 56/2010, 60/2023) Baro Konseyi, Avukatlar Yasasının 24’üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
      "doc": "tuzuk-52-2025",
@@ -42732,6 +43099,22 @@
    ],
    "body:18": [
     {
+     "doc": "tuzuk-18-2020-p6349",
+     "title": "Eczacılık ve Zehirler Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "smi ve sıra no’su bulunan nöbete girecek İskele Eczanelerini anlatır Eczane “Eczacılık ve Zehirler Yasası’nın 18. Maddesi gereğince tescil edilmiş bulunan"
+    },
+    {
+     "doc": "tuzuk-371-2022-p6730",
+     "title": "Eczacılık ve Zehirler Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:1",
+     "status": "ok",
+     "snippet": "mi ve sıra no’su bulunan nöbete girecek İskele Eczanelerini anlatır. Eczane, Eczacılık ve Zehirler Yasası’nın 18. maddesi gereğince tescil edilmiş bulunan"
+    },
+    {
      "doc": "tuzuk-375-2022",
      "title": "Eczacılık ve Zehirler Tüzüğü",
      "type": "tuzuk",
@@ -43257,7 +43640,7 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "ok",
-     "snippet": "itiraz sahibine itiraz edilen her müracaat için 750 60 TM. No. 5 a) Yasanın 20'nci maddesi altında yapılan itiraz bildirim"
+     "snippet": "az sahibine itiraz edilen her müracaat için | 750 | 60 | TM. No. 5 a) Yasanın 20'nci maddesi altında yapılan itiraz bildirimi"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43265,7 +43648,7 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "ok",
-     "snippet": "TM. No. 6 b) Sırasıyla müracaat sahibi ve itiraz sahibi tarafından, Yasanın 20'nci maddesi altında yapılan her itirazın din"
+     "snippet": "| TM. No. 6 b) Sırasıyla müracaat sahibi ve itiraz sahibi tarafından, Yasanın 20'nci maddesi altında yapılan her itirazın din"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43273,7 +43656,7 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "ok",
-     "snippet": "imi üzerine itiraz sahibine itiraz edilen her müracaat için 1.125 a) Yasanın 20'nci maddesi altında yapılan itiraz bildirim"
+     "snippet": "sahibine itiraz edilen her müracaat için | 1.125 | 60 | TM. No. 5 a) Yasanın 20'nci maddesi altında yapılan itiraz bildirimi"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43281,7 +43664,7 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "ok",
-     "snippet": "çin 1.125 b) Sırasıyla müracaat sahibi ve itiraz sahibi tarafından, Yasanın 20'nci maddesi altında yapılan her itirazın din"
+     "snippet": "| TM. No. 6 b) Sırasıyla müracaat sahibi ve itiraz sahibi tarafından, Yasanın 20'nci maddesi altında yapılan her itirazın din"
     },
     {
      "doc": "tuzuk-92-2017",
@@ -43307,7 +43690,7 @@
      "type": "tuzuk",
      "site": "body:3",
      "status": "ok",
-     "snippet": "TM. No. 2 a) Bir sınıfa dahil malların bir tarifnamesi hususunda , Yasanın 23'üncü maddesinin(2)'nci fıkrası altında bir di"
+     "snippet": "0 | TM. No. 2 a) Bir sınıfa dahil malların bir tarifnamesi hususunda, Yasanın 23'üncü maddesinin(2)'nci fıkrası altında bir di"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43315,7 +43698,7 @@
      "type": "tuzuk",
      "site": "body:4",
      "status": "ok",
-     "snippet": "0 TM. No. 9 a) Bir sınıfa dahil malların bir tarifnamesi hususunda, Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
+     "snippet": "0 | TM. No. 9 a) Bir sınıfa dahil malların bir tarifnamesi hususunda, Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43323,15 +43706,23 @@
      "type": "tuzuk",
      "site": "body:11",
      "status": "ok",
-     "snippet": "2.500 200 TM. No. 11 a) Geçen tescil süresının sona ermesi üzerine, Yasanın 23'üncü maddesinin (2)'nci fıkras ı altında bir"
+     "snippet": "2.500 200 TM. No. 11 a) Geçen tescil süresinin sona ermesi üzerine, Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
+    },
+    {
+     "doc": "tuzuk-113-2024",
+     "title": "Ticaret Markaları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:23",
+     "status": "ok",
+     "snippet": "Mukayyit tarafından verilen bir belge için | 450 | 36 | TM. No.31 a) Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
     },
     {
      "doc": "tuzuk-186-2025",
      "title": "Ticaret Markaları (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:1",
+     "site": "body:3",
      "status": "ok",
-     "snippet": "rine 1 .125 a) Bir sınıfa dahil malların bir tarifnamesi hususunda, Yasanın 23'üncü maddesinin(2)'nci fıkrası altında bir di"
+     "snippet": "0 | TM. No. 2 a) Bir sınıfa dahil malların bir tarifnamesi hususunda, Yasanın 23'üncü maddesinin(2)'nci fıkrası altında bir di"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43339,7 +43730,7 @@
      "type": "tuzuk",
      "site": "body:4",
      "status": "ok",
-     "snippet": "escili için a) Bir sınıfa dahil malların bir tarifnamesi hususunda, Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
+     "snippet": "0 | TM. No. 9 a) Bir sınıfa dahil malların bir tarifnamesi hususunda, Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43347,7 +43738,7 @@
      "type": "tuzuk",
      "site": "body:11",
      "status": "ok",
-     "snippet": "in yenilenmesi için; a) Geçen tescil süresinin sona ermesi üzerine, Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
+     "snippet": "inin yenilenmesi için; a) Geçen tescil süresinin sona ermesi üzerine, Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43355,7 +43746,7 @@
      "type": "tuzuk",
      "site": "body:23",
      "status": "ok",
-     "snippet": "len belgelerden başka) Mukayyit tarafından verilen bir belge için a) Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir"
+     "snippet": "Mukayyit tarafından verilen bir belge için | 675 | 36 | TM. No.31 a) Yasanın 23'üncü maddesinin (2)'nci fıkrası altında bir d"
     },
     {
      "doc": "tuzuk-92-2017",
@@ -43397,7 +43788,7 @@
      "type": "tuzuk",
      "site": "body:8",
      "status": "ok",
-     "snippet": "o. 33 Devire dahil, ayni sahibinin diğer her markas ı için 250 20 a) Yasanın 24' üncü maddesinin (6 )'ncı fıkra:;;ı veya Yasa"
+     "snippet": "33 Devire dahil, aynı sahibinin diğer her markası için | 250 | 20 a) Yasanın 24'üncü maddesinin (6)'ncı fıkrası veya Yasanın"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43405,7 +43796,7 @@
      "type": "tuzuk",
      "site": "body:8",
      "status": "ok",
-     "snippet": "lk marka için Devire dahil, ayni sahibinin diğer her markası için a) Yasanın 24'üncü maddesinin (6)'ncı fıkrası veya Yasanın"
+     "snippet": "33 Devire dahil, aynı sahibinin diğer her markası için | 375 | 20 a) Yasanın 24'üncü maddesinin (6)'ncı fıkrası veya Yasanın"
     },
     {
      "doc": "tuzuk-92-2017",
@@ -43423,7 +43814,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "her markası için, 250 20 b} Bir tek ticaret markasına sahip kimsenin Yasanın 29'uncu maddesinin (8)'inci fıkrasının (a) bendi"
+     "snippet": "markası için, | 250 | 20 b) Bir tek ticaret markasına sahip kimsenin Yasanın 29'uncu maddesinin (8)'inci fıkrasının (a) bendi"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43431,7 +43822,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "750 60 TM. No. 44 c) Birden fazla ticaret markasına sahip kimsenin, Yasanın 29'uncu maddesinin (8)'inci fıkrasın ın (a) bend"
+     "snippet": "0 | 60 | TM. No. 44 c) Birden fazla ticaret markasına sahip kimsenin, Yasanın 29'uncu maddesinin (8)'inci fıkrasının (a) bendi"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43439,7 +43830,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "caret markasına sahip kimse veya bunun tescilli kullananı tarafından Yasanın 29'uncu maddesinin (8)'inci fıkrasının (b) bendi"
+     "snippet": "icaret markasına sahip kimse veya bunun tescilli kullananı tarafından Yasanın 29'uncu maddesinin (8)'inci fıkrasının (b) bendi"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43447,7 +43838,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "et markasına sahip kimse veya bunların tescilli kullananı tarafından Yasanın 29'uncu maddesinin (8)'inci fıkrasının (b) bendi"
+     "snippet": "ret markasına sahip kimse veya bunların tescilli kullananı tarafından Yasanın 29'uncu maddesinin (8)'inci fikrasının (b) bendi"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43455,7 +43846,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "et markasının tescilli kullananın sicil kaydının iptal ettirmek için Yasanın 29'uncu maddesinin (8)'inci fıkrasının (c) bendi"
+     "snippet": "ret markasının tescilli kullananın sicil kaydının iptal ettirmek için Yasanın 29'uncu maddesinin (8)'inci fikrasının (c) bendi"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43463,7 +43854,15 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "şkin bir tescilli kullananın sicil kay ı tlarına iptal ettirmek ıçın Yasanın 29'uncu maddesinin(8)'inci fıkrasının (c) bendi"
+     "snippet": "ilişkin bir tescilli kullananın sicil kayıtlarına iptal ettirmek için Yasanın 29'uncu maddesinin(8)'inci fikrasının (c) bendi"
+    },
+    {
+     "doc": "tuzuk-113-2024",
+     "title": "Ticaret Markaları (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:6",
+     "status": "ok",
+     "snippet": "ni kullananın tescilli bulunduğu diğer her markası için | 250 | 20 h) Yasanın 29'uncu maddesinin (9)'uncu fikrası ve bu Tüzüğü"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43471,7 +43870,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "dahil her markası için, b) Bir tek ticaret markasına sahip kimsenin Yasanın 29'uncu maddesinin (8)'inci fıkrasının (a) bendi"
+     "snippet": "markası için, | 375 | 20 b) Bir tek ticaret markasına sahip kimsenin Yasanın 29'uncu maddesinin (8)'inci fıkrasının (a) bendi"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43479,7 +43878,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "müracaat üzerine c) Birden fazla ticaret markasına sahip kimsenin, Yasanın 29'uncu maddesinin (8)'inci fıkrasının (a) bendi"
+     "snippet": "5 | 60 | TM. No. 44 c) Birden fazla ticaret markasına sahip kimsenin, Yasanın 29'uncu maddesinin (8)'inci fıkrasının (a) bendi"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43487,7 +43886,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "caret markasına sahip kimse veya bunun tescilli kullananı tarafından Yasanın 29'uncu maddesinin (8)'inci fıkrasının {b) bendi"
+     "snippet": "icaret markasına sahip kimse veya bunun tescilli kullananı tarafından Yasanın 29'uncu maddesinin (8)'inci fıkrasının (b) bendi"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43495,7 +43894,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "et markasına sahip kimse veya bunların tescilli kullananı tarafından Yasanın 29'uncu maddesinin (8)'inci fıkrasının (b) bendi"
+     "snippet": "ret markasına sahip kimse veya bunların tescilli kullananı tarafından Yasanın 29'uncu maddesinin (8)'inci fıkrasının (b) bendi"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43503,7 +43902,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "et markasının tescilli kullananın sicil kaydının iptal ettirmek için Yasanın 29'uncu maddesinin (8)'inci fıkrasının (c) bendi"
+     "snippet": "ret markasının tescilli kullananın sicil kaydının iptal ettirmek için Yasanın 29'uncu maddesinin (8)'inci fıkrasının (c) bendi"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43511,7 +43910,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "lişkin bir tescilli kullananın sicil kayıtlarına iptal ettirmek ıçın Yasanın 29'uncu maddesinin(8)'inci fıkrasının (c) bendi"
+     "snippet": "ilişkin bir tescilli kullananın sicil kayıtlarına iptal ettirmek için Yasanın 29'uncu maddesinin(8)'inci fıkrasının (c) bendi"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43519,7 +43918,7 @@
      "type": "tuzuk",
      "site": "body:6",
      "status": "ok",
-     "snippet": "susunda ayni kullananın tescilli bulunduğu diğer her markası için h) Yasanın 29'uncu maddesinin (9)'uncu fıkrası ve bu Tüzüğü"
+     "snippet": "a aynı kullananın tescilli bulunduğu diğer her markası için 375 20 h) Yasanın 29'uncu maddesinin (9)'uncu fıkrası ve bu Tüzüğü"
     },
     {
      "doc": "tuzuk-92-2017",
@@ -43585,7 +43984,7 @@
      "type": "tuzuk",
      "site": "body:7",
      "status": "ok",
-     "snippet": "üzerinde onaylanan diğer her tescil için , 125 10 a) Devir üzerine, Yasanın 30'uncu maddesinin (4)'üncü fıkrası ı,-e bu Tüzü"
+     "snippet": "zerinde onaylanan diğer her tescil için, | 125 | 10 a) Devir üzerine, Yasanın 30'uncu maddesinin (4)'üncü fikrası ve bu Tüzüğü"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43593,7 +43992,7 @@
      "type": "tuzuk",
      "site": "body:7",
      "status": "ok",
-     "snippet": "ni belge üzerinde onaylanan diğer her tescil için, a) Devir üzerine, Yasanın 30'uncu maddesinin (4)'üncü fıkrası ve bu Tüzüğü"
+     "snippet": "ge üzerinde onaylanan diğer her tescil için, 185 10 a) Devir üzerine, Yasanın 30'uncu maddesinin (4)'üncü fıkrası ve bu Tüzüğü"
     },
     {
      "doc": "tuzuk-92-2017",
@@ -43611,7 +44010,7 @@
      "type": "tuzuk",
      "site": "body:12",
      "status": "ok",
-     "snippet": "i için Mukayyide yapılan bir müracaat üzei·ine; 750 60 TM. No. 25 a) Yasanın 36 'ncı maddesi altında ayni sahibe ait birden"
+     "snippet": "ılmasına izin vermesi için Mukayyide yapılan bir müracaat üzerine; a) Yasanın 36'ncı maddesi altında aynı sahibe ait birden f"
     },
     {
      "doc": "tuzuk-113-2024",
@@ -43619,7 +44018,7 @@
      "type": "tuzuk",
      "site": "body:12",
      "status": "ok",
-     "snippet": "İlk marka için, 750 60 TM. No. 25 d iğer her marka için , 250 20 b) Yasanın 36 ' ncı maddesi altında t~sdlli ticaret markala"
+     "snippet": "rka için, | 750 | 60 | TM. No. 25 diğer her marka için, | 250 | 20 b) Yasanın 36'ncı maddesi altında tescilli ticaret markala"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43627,7 +44026,7 @@
      "type": "tuzuk",
      "site": "body:12",
      "status": "ok",
-     "snippet": "lmasına izin vermesi için Mukayyide yapılan bir müracaat üzerine; a) Yasanın 36'ncı maddesi altında ayni sahibe ait birden"
+     "snippet": "ılmasına izin vermesi için Mukayyide yapılan bir müracaat üzerine; a) Yasanın 36'ncı maddesi altında aynı sahibe ait birden f"
     },
     {
      "doc": "tuzuk-186-2025",
@@ -43635,7 +44034,7 @@
      "type": "tuzuk",
      "site": "body:12",
      "status": "ok",
-     "snippet": "efasında ayni olmak üzere); İlk marka için, Diğer her marka için, b) Yasanın 36'ncı maddesi altında tescilli ticaret markal"
+     "snippet": "defasında aynı olmak üzere); İlk marka için, Diğer her marka için, b) Yasanın 36'ncı maddesi altında tescilli ticaret markala"
     },
     {
      "doc": "tuzuk-92-2017",
@@ -45614,6 +46013,14 @@
      "snippet": "DELER YASASI (Fasıl 54, 55/1988, 37/2005) Madde 13 Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Patlayıcı Maddeler Yasası’nın 13’üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
+     "doc": "tuzuk-1057-2025",
+     "title": "Patlayıcı Maddeler (Değişiklik) Tüzüğü",
+     "type": "tuzuk",
+     "site": "baslangic",
+     "status": "ok",
+     "snippet": "LER YASASI (Fasıl 54, 55/1988, 37/2005) Madde 13 Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Patlayıcı Maddeler Yasası’nın 13’üncü maddesinin verdiği yetkiyi kullanarak aş"
+    },
+    {
      "doc": "tuzuk-1069-2018",
      "title": "Patlayıcı Maddeler (Değişiklik) Tüzüğü",
      "type": "tuzuk",
@@ -45625,9 +46032,9 @@
      "doc": "tuzuk-1078-2023",
      "title": "Sağlık Kurumları Ücretler Tarifesi (Değişiklik) Tüzüğü",
      "type": "tuzuk",
-     "site": "body:13",
+     "site": "ek",
      "status": "ok",
-     "snippet": "Madde 13 Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Patlayıcı Maddeler Yasası'nın 13'üncü maddesinin verdiği yetkiyi kullanarak aş"
+     "snippet": "LER YASASI (Fasıl 54, 55/1988, 37/2005) Madde 13 Altında Tüzük Kuzey Kıbrıs Türk Cumhuriyeti Bakanlar Kurulu, Patlayıcı Maddeler Yasası’nın 13’üncü maddesinin verdiği yetkiyi kullanarak aş"
     },
     {
      "doc": "tuzuk-1081-2023",
@@ -45865,7 +46272,7 @@
      "type": "tuzuk",
      "site": "body:14",
      "status": "ok",
-     "snippet": "ahsup edilmek üzere en geç satışın lı yapı ldığı günü takip eden iş gününün mesai bitimine değin Fasıl 6 Hukuk Muhakemeleri Usulü Yasası'nın 13. maddesinde be lirtildiği şekilde yatırı"
+     "snippet": "tışın yapıldığı günü takip eden iş gününün mesai bitimine değin Fasil 6 Hukuk Muhakemeleri Usulü Yasası’nın 13. maddesinde belirtildiği şekilde yatırılı"
     }
    ],
    "body:21": [
@@ -45905,9 +46312,17 @@
      "doc": "tuzuk-740-2024",
      "title": "Hukuk Muhakemeleri Usul Tüzüğü (Değişiiklik No.2) Tüzüğü",
      "type": "tuzuk",
+     "site": "body:3",
+     "status": "ok",
+     "snippet": "bulunan taşınırlara ilişkin hükümlü borçlu aleyhine haciz müzekkeresinin dosyalanmasını müteakip, Fasl 6 Hukuk Muhakemeleri Usulü Yasası’nın 21. maddesi kapsamındaki taşınır mallarla il"
+    },
+    {
+     "doc": "tuzuk-740-2024",
+     "title": "Hukuk Muhakemeleri Usul Tüzüğü (Değişiiklik No.2) Tüzüğü",
+     "type": "tuzuk",
      "site": "body:25",
      "status": "ok",
-     "snippet": "irtilen ihbarın tarafına teb.liğinden itibaren ı 5 gün içerisinde mahkemeye başvurabileceğini ve Fasıl 6, Hukuk Muhakemeleri Usulü Yasası'nın 21. maddesi kurallarmdaıı yararlanabileceğin"
+     "snippet": "elirtilen ihbarın tarafına tebliginden itibaren 15 gün içerisinde mahkemeye başvurabileceğini ve Fasil 6, Hukuk Muhakemeleri Usulü Yasası’nın 21. maddesi kurallarından yararlanabileceğin"
     },
     {
      "doc": "tuzuk-740-2024",
@@ -45915,7 +46330,15 @@
      "type": "tuzuk",
      "site": "body:27",
      "status": "ok",
-     "snippet": "uğunu iddia etti ği hallerde, ilgili kişi, hesaba bloke konulmasından itibaren 15 gün içerisinde, Fasıl 6 Hukuk Muhakemeleri Usulü Yasası ' nın 21. maddesine istinaden davaya bağlı ve yemi"
+     "snippet": "ğuğunu iddia ettiği hallerde, ilgili kişi, hesaba bloke konulmasından itibaren 15 gün içerisinde, Faslı 6 Hukuk Muhakemeleri Usulü Yasası’nın 21. maddesine istinaden davaya bağlı ve yemi"
+    },
+    {
+     "doc": "tuzuk-740-2024",
+     "title": "Hukuk Muhakemeleri Usul Tüzüğü (Değişiiklik No.2) Tüzüğü",
+     "type": "tuzuk",
+     "site": "body:27",
+     "status": "ok",
+     "snippet": "tafsilatı verilen mallarla ilgili, icra müzekkeresinin iptal edilerek mezkûr malların iadesi için Fasl 6 Hukuk Muhakemeleri Usulü Yasası’nın 21. maddesine istinaden davaya bağlı ve yemi"
     }
    ],
    "body:53": [

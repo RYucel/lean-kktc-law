@@ -9,20 +9,6 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
-/-- İkamet İzinleri ve Vizeler (Değişiklik) Tüzüğü -/
-def d_tuzuk_177_2026 : Instr :=
-  { id := "tuzuk-177-2026",
-    sections := Sec.s_tuzuk_177_2026,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_177_2026_internal_faults : internalFaults d_tuzuk_177_2026 = [] := by decide
-theorem d_tuzuk_177_2026_external_faults : externalFaults docIndex d_tuzuk_177_2026 = [] := by decide
-theorem d_tuzuk_177_2026_numbering : orderFaults d_tuzuk_177_2026 = [] := by decide
-theorem d_tuzuk_177_2026_repealed_refs : repealedRefs d_tuzuk_177_2026 = [] := by decide
-
 /-- 2008 Alayköy Belediyesi İhale (Değişiklik) Tüzüğü -/
 def d_tuzuk_178_2008 : Instr :=
   { id := "tuzuk-178-2008",
@@ -258,6 +244,23 @@ theorem d_tuzuk_18_2020_numbering : orderFaults d_tuzuk_18_2020 = [] := by decid
 theorem d_tuzuk_18_2020_repealed_refs : repealedRefs d_tuzuk_18_2020 = [] := by decide
 theorem d_tuzuk_18_2020_cross_faults : crossFaults d_tuzuk_18_2020 = [] := by decide
 theorem d_tuzuk_18_2020_cross_repealed : crossRepealed d_tuzuk_18_2020 = [] := by decide
+
+/-- Eczacılık ve Zehirler Tüzüğü -/
+def d_tuzuk_18_2020_p6349 : Instr :=
+  { id := "tuzuk-18-2020-p6349",
+    sections := Sec.s_tuzuk_18_2020_p6349,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "yasa-fasil-254", 4972)],
+    crossRefs := [("baslangic", "yasa-fasil-254", Sec.s_yasa_fasil_254, "body:18", 18)] }
+
+theorem d_tuzuk_18_2020_p6349_internal_faults : internalFaults d_tuzuk_18_2020_p6349 = [] := by decide
+theorem d_tuzuk_18_2020_p6349_external_faults : externalFaults docIndex d_tuzuk_18_2020_p6349 = [] := by decide
+theorem d_tuzuk_18_2020_p6349_parent_faults : parentFaults docIndex d_tuzuk_18_2020_p6349 = [] := by decide
+theorem d_tuzuk_18_2020_p6349_numbering : orderFaults d_tuzuk_18_2020_p6349 = [] := by decide
+theorem d_tuzuk_18_2020_p6349_repealed_refs : repealedRefs d_tuzuk_18_2020_p6349 = [] := by decide
+theorem d_tuzuk_18_2020_p6349_cross_faults : crossFaults d_tuzuk_18_2020_p6349 = [] := by decide
+theorem d_tuzuk_18_2020_p6349_cross_repealed : crossRepealed d_tuzuk_18_2020_p6349 = [] := by decide
 
 /-- Tapu ve Kadastro Dairesi (Harçlar ve Ücretler) (Değişiklik) Tüzüğü -/
 def d_tuzuk_180_2005 : Instr :=
@@ -721,12 +724,14 @@ def d_tuzuk_185_2026 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [] }
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
 
 theorem d_tuzuk_185_2026_internal_faults : internalFaults d_tuzuk_185_2026 = [] := by decide
 theorem d_tuzuk_185_2026_external_faults : externalFaults docIndex d_tuzuk_185_2026 = [] := by decide
 theorem d_tuzuk_185_2026_numbering : orderFaults d_tuzuk_185_2026 = [] := by decide
 theorem d_tuzuk_185_2026_repealed_refs : repealedRefs d_tuzuk_185_2026 = [] := by decide
+theorem d_tuzuk_185_2026_cross_faults : crossFaults d_tuzuk_185_2026 = [] := by decide
+theorem d_tuzuk_185_2026_cross_repealed : crossRepealed d_tuzuk_185_2026 = [] := by decide
 
 /-- 2006 Vergilendirme Dönemi Götürü Usülde Vergilendirme Esas ve Kıstaslar (Değişiklik) Tüzüğü -/
 def d_tuzuk_186_2006 : Instr :=
@@ -779,7 +784,7 @@ def d_tuzuk_186_2025 : Instr :=
     internalRefs := [],
     externalRefs := [],
     parentRefs := [],
-    crossRefs := [("body:1", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:20", 20), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:37", 37), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:20", 20), ("body:4", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:7", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:30", 30), ("body:8", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:24", 24), ("body:11", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:12", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:36", 36), ("body:12", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:36", 36), ("body:23", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23)] }
+    crossRefs := [("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:20", 20), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:37", 37), ("body:3", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:20", 20), ("body:4", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:6", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:29", 29), ("body:7", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:30", 30), ("body:8", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:24", 24), ("body:11", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23), ("body:12", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:36", 36), ("body:12", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:36", 36), ("body:23", "yasa-fasil-268", Sec.s_yasa_fasil_268, "body:23", 23)] }
 
 theorem d_tuzuk_186_2025_internal_faults : internalFaults d_tuzuk_186_2025 = [] := by decide
 theorem d_tuzuk_186_2025_external_faults : externalFaults docIndex d_tuzuk_186_2025 = [] := by decide

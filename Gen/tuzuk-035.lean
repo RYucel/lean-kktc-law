@@ -9,6 +9,54 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Yollar ve Binalar (Değişiklik) Tüzüğü -/
+def d_tuzuk_754_2016 : Instr :=
+  { id := "tuzuk-754-2016",
+    sections := Sec.s_tuzuk_754_2016,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-fasil-96", Sec.s_yasa_fasil_96, "body:19", 19)] }
+
+theorem d_tuzuk_754_2016_internal_faults : internalFaults d_tuzuk_754_2016 = [] := by decide
+theorem d_tuzuk_754_2016_external_faults : externalFaults docIndex d_tuzuk_754_2016 = [] := by decide
+theorem d_tuzuk_754_2016_numbering : orderFaults d_tuzuk_754_2016 = [] := by decide
+theorem d_tuzuk_754_2016_repealed_refs : repealedRefs d_tuzuk_754_2016 = [] := by decide
+theorem d_tuzuk_754_2016_cross_faults : crossFaults d_tuzuk_754_2016 = [] := by decide
+theorem d_tuzuk_754_2016_cross_repealed : crossRepealed d_tuzuk_754_2016 = [] := by decide
+
+/-- Yerel İşgücü İstihdamının Desteklenmesi (Değişiklik No 11) Tüzüğü -/
+def d_tuzuk_754_2026 : Instr :=
+  { id := "tuzuk-754-2026",
+    sections := Sec.s_tuzuk_754_2026,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-34-1993", Sec.s_yasa_34_1993, "body:8", 7)] }
+
+theorem d_tuzuk_754_2026_internal_faults : internalFaults d_tuzuk_754_2026 = [] := by decide
+theorem d_tuzuk_754_2026_external_faults : externalFaults docIndex d_tuzuk_754_2026 = [] := by decide
+theorem d_tuzuk_754_2026_numbering : orderFaults d_tuzuk_754_2026 = [] := by decide
+theorem d_tuzuk_754_2026_repealed_refs : repealedRefs d_tuzuk_754_2026 = [] := by decide
+theorem d_tuzuk_754_2026_cross_faults : crossFaults d_tuzuk_754_2026 = [] := by decide
+theorem d_tuzuk_754_2026_cross_repealed : crossRepealed d_tuzuk_754_2026 = [] := by decide
+
+/-- 2006 Motorlu Araçlar Yol ve Trafik (Değişiklik) Tüzüğü -/
+def d_tuzuk_755_2005 : Instr :=
+  { id := "tuzuk-755-2005",
+    sections := Sec.s_tuzuk_755_2005,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-21-1974", Sec.s_yasa_21_1974, "body:5", 5)] }
+
+theorem d_tuzuk_755_2005_internal_faults : internalFaults d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_external_faults : externalFaults docIndex d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_numbering : orderFaults d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_repealed_refs : repealedRefs d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_cross_faults : crossFaults d_tuzuk_755_2005 = [] := by decide
+theorem d_tuzuk_755_2005_cross_repealed : crossRepealed d_tuzuk_755_2005 = [] := by decide
+
 /-- Tarımsal İlaçlar Denetim (Değişiklik) Tüzüğü -/
 def d_tuzuk_755_2010 : Instr :=
   { id := "tuzuk-755-2010",
@@ -373,7 +421,7 @@ theorem d_tuzuk_760_2014_cross_repealed : crossRepealed d_tuzuk_760_2014 = [] :=
 def d_tuzuk_760_2026 : Instr :=
   { id := "tuzuk-760-2026",
     sections := Sec.s_tuzuk_760_2026,
-    internalRefs := [("body:9", "body:7", 6), ("ek", "body:5", 4)],
+    internalRefs := [("body:11", "body:7", 6), ("ek", "body:5", 4)],
     externalRefs := [],
     parentRefs := [("baslik", "yasa-23-2001", 4151)],
     crossRefs := [("baslangic", "yasa-23-2001", Sec.s_yasa_23_2001, "body:12", 11)] }
@@ -1203,52 +1251,5 @@ theorem d_tuzuk_781_2019_internal_faults : internalFaults d_tuzuk_781_2019 = [] 
 theorem d_tuzuk_781_2019_external_faults : externalFaults docIndex d_tuzuk_781_2019 = [] := by decide
 theorem d_tuzuk_781_2019_numbering : orderFaults d_tuzuk_781_2019 = [] := by decide
 theorem d_tuzuk_781_2019_repealed_refs : repealedRefs d_tuzuk_781_2019 = [] := by decide
-
-/-- KKTC Kalkınma Bankası (Değişiklik) Tüzüğü -/
-def d_tuzuk_782_2005 : Instr :=
-  { id := "tuzuk-782-2005",
-    sections := Sec.s_tuzuk_782_2005,
-    internalRefs := [],
-    externalRefs := [("baslangic", "yasa-45-1992", 4572)],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-45-1992", Sec.s_yasa_45_1992, "body:34", 34)] }
-
-theorem d_tuzuk_782_2005_internal_faults : internalFaults d_tuzuk_782_2005 = [] := by decide
-theorem d_tuzuk_782_2005_external_faults : externalFaults docIndex d_tuzuk_782_2005 = [] := by decide
-theorem d_tuzuk_782_2005_numbering : orderFaults d_tuzuk_782_2005 = [] := by decide
-theorem d_tuzuk_782_2005_repealed_refs : repealedRefs d_tuzuk_782_2005 = [] := by decide
-theorem d_tuzuk_782_2005_cross_faults : crossFaults d_tuzuk_782_2005 = [] := by decide
-theorem d_tuzuk_782_2005_cross_repealed : crossRepealed d_tuzuk_782_2005 = [] := by decide
-
-/-- Müze ve Ören Yerlerinin Giriş Ücretleri ve Açık Olduğu Saatler (Değişiklik) Tüzüğü -/
-def d_tuzuk_782_2019 : Instr :=
-  { id := "tuzuk-782-2019",
-    sections := Sec.s_tuzuk_782_2019,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_782_2019_internal_faults : internalFaults d_tuzuk_782_2019 = [] := by decide
-theorem d_tuzuk_782_2019_external_faults : externalFaults docIndex d_tuzuk_782_2019 = [] := by decide
-theorem d_tuzuk_782_2019_numbering : orderFaults d_tuzuk_782_2019 = [] := by decide
-theorem d_tuzuk_782_2019_repealed_refs : repealedRefs d_tuzuk_782_2019 = [] := by decide
-
-/-- Balıkçı Barınaklarının İşletilmesi ve İdari Esasları Tüzüğü -/
-def d_tuzuk_784_2008 : Instr :=
-  { id := "tuzuk-784-2008",
-    sections := Sec.s_tuzuk_784_2008,
-    internalRefs := [("body:4", "body:3", 2), ("body:5", "body:12", 11), ("body:7", "body:5", 4), ("body:10", "body:8", 7), ("body:14", "body:13", 12), ("body:17", "body:10", 9), ("body:21", "body:11", 10), ("body:25", "body:7", 6)],
-    externalRefs := [],
-    parentRefs := [("baslik", "yasa-27-2000", 4237)],
-    crossRefs := [("body:2", "yasa-34-1975", Sec.s_yasa_34_1975, "body:2", 1), ("baslangic", "yasa-27-2000", Sec.s_yasa_27_2000, "body:17", 16)] }
-
-theorem d_tuzuk_784_2008_internal_faults : internalFaults d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_external_faults : externalFaults docIndex d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_parent_faults : parentFaults docIndex d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_numbering : orderFaults d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_repealed_refs : repealedRefs d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_cross_faults : crossFaults d_tuzuk_784_2008 = [] := by decide
-theorem d_tuzuk_784_2008_cross_repealed : crossRepealed d_tuzuk_784_2008 = [] := by decide
 
 end KKTCLaw.Gen

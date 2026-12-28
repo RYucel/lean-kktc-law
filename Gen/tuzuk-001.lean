@@ -1088,7 +1088,7 @@ theorem d_tuzuk_1030_2023_repealed_refs : repealedRefs d_tuzuk_1030_2023 = [] :=
 def d_tuzuk_1030_2024 : Instr :=
   { id := "tuzuk-1030-2024",
     sections := Sec.s_tuzuk_1030_2024,
-    internalRefs := [("body:8", "body:5", 4)],
+    internalRefs := [("body:8", "body:5", 4), ("body:8", "body:5", 4), ("body:8", "body:5", 4)],
     externalRefs := [],
     parentRefs := [],
     crossRefs := [] }

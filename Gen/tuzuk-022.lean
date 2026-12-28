@@ -9,6 +9,37 @@ set_option maxHeartbeats 0
 namespace KKTCLaw.Gen
 open KKTCLaw
 
+/-- Katma Değer Vergisi Oranları (Değişiklik) Tüzüğü -/
+def d_tuzuk_477_2009 : Instr :=
+  { id := "tuzuk-477-2009",
+    sections := Sec.s_tuzuk_477_2009,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [],
+    crossRefs := [("baslangic", "yasa-47-1992", Sec.s_yasa_47_1992, "body:28", 27)] }
+
+theorem d_tuzuk_477_2009_internal_faults : internalFaults d_tuzuk_477_2009 = [] := by decide
+theorem d_tuzuk_477_2009_external_faults : externalFaults docIndex d_tuzuk_477_2009 = [] := by decide
+theorem d_tuzuk_477_2009_numbering : orderFaults d_tuzuk_477_2009 = [] := by decide
+theorem d_tuzuk_477_2009_repealed_refs : repealedRefs d_tuzuk_477_2009 = [] := by decide
+theorem d_tuzuk_477_2009_cross_faults : crossFaults d_tuzuk_477_2009 = [] := by decide
+theorem d_tuzuk_477_2009_cross_repealed : crossRepealed d_tuzuk_477_2009 = [] := by decide
+
+/-- Atatürk Öğretmen Akademisi Akademik Personel Yayın Ödülü Tüzüğü -/
+def d_tuzuk_477_2010 : Instr :=
+  { id := "tuzuk-477-2010",
+    sections := Sec.s_tuzuk_477_2010,
+    internalRefs := [],
+    externalRefs := [],
+    parentRefs := [("baslik", "", 5094)],
+    crossRefs := [] }
+
+theorem d_tuzuk_477_2010_internal_faults : internalFaults d_tuzuk_477_2010 = [] := by decide
+theorem d_tuzuk_477_2010_external_faults : externalFaults docIndex d_tuzuk_477_2010 = [] := by decide
+theorem d_tuzuk_477_2010_parent_faults : parentFaults docIndex d_tuzuk_477_2010 = [("baslik", "")] := by decide
+theorem d_tuzuk_477_2010_numbering : orderFaults d_tuzuk_477_2010 = [] := by decide
+theorem d_tuzuk_477_2010_repealed_refs : repealedRefs d_tuzuk_477_2010 = [] := by decide
+
 /-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
 def d_tuzuk_477_2011 : Instr :=
   { id := "tuzuk-477-2011",
@@ -685,9 +716,9 @@ def d_tuzuk_487_2024 : Instr :=
   { id := "tuzuk-487-2024",
     sections := Sec.s_tuzuk_487_2024,
     internalRefs := [],
-    externalRefs := [],
+    externalRefs := [("body:2", "yasa-93-2007", 4873)],
     parentRefs := [("baslik", "yasa-fasil-2", 4949)],
-    crossRefs := [("body:2", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:23", 26), ("body:7", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:17", 20)] }
+    crossRefs := [("body:2", "yasa-93-2007", Sec.s_yasa_93_2007, "body:5", 4), ("body:2", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:23", 26), ("body:2", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:2", 1), ("body:10", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:17", 20), ("baslangic", "yasa-fasil-2", Sec.s_yasa_fasil_2, "body:24", 27)] }
 
 theorem d_tuzuk_487_2024_internal_faults : internalFaults d_tuzuk_487_2024 = [] := by decide
 theorem d_tuzuk_487_2024_external_faults : externalFaults docIndex d_tuzuk_487_2024 = [] := by decide
@@ -1205,35 +1236,5 @@ theorem d_tuzuk_496_2009_internal_faults : internalFaults d_tuzuk_496_2009 = [] 
 theorem d_tuzuk_496_2009_external_faults : externalFaults docIndex d_tuzuk_496_2009 = [] := by decide
 theorem d_tuzuk_496_2009_numbering : orderFaults d_tuzuk_496_2009 = [] := by decide
 theorem d_tuzuk_496_2009_repealed_refs : repealedRefs d_tuzuk_496_2009 = [] := by decide
-
-/-- Ortaokullar ile Ortaöğretim Kurumları Sınıf Geçme Sınav (Değişiklik) Tüzüğü -/
-def d_tuzuk_496_2011 : Instr :=
-  { id := "tuzuk-496-2011",
-    sections := Sec.s_tuzuk_496_2011,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [("baslangic", "yasa-50-1989", Sec.s_yasa_50_1989, "body:13", 12), ("baslangic", "yasa-69-1989", Sec.s_yasa_69_1989, "body:17", 16)] }
-
-theorem d_tuzuk_496_2011_internal_faults : internalFaults d_tuzuk_496_2011 = [] := by decide
-theorem d_tuzuk_496_2011_external_faults : externalFaults docIndex d_tuzuk_496_2011 = [] := by decide
-theorem d_tuzuk_496_2011_numbering : orderFaults d_tuzuk_496_2011 = [] := by decide
-theorem d_tuzuk_496_2011_repealed_refs : repealedRefs d_tuzuk_496_2011 = [] := by decide
-theorem d_tuzuk_496_2011_cross_faults : crossFaults d_tuzuk_496_2011 = [] := by decide
-theorem d_tuzuk_496_2011_cross_repealed : crossRepealed d_tuzuk_496_2011 = [] := by decide
-
-/-- Geçitkale Belediyesi Sağlık Resmi (Değişiklik) Tüzüğü -/
-def d_tuzuk_496_2012 : Instr :=
-  { id := "tuzuk-496-2012",
-    sections := Sec.s_tuzuk_496_2012,
-    internalRefs := [],
-    externalRefs := [],
-    parentRefs := [],
-    crossRefs := [] }
-
-theorem d_tuzuk_496_2012_internal_faults : internalFaults d_tuzuk_496_2012 = [] := by decide
-theorem d_tuzuk_496_2012_external_faults : externalFaults docIndex d_tuzuk_496_2012 = [] := by decide
-theorem d_tuzuk_496_2012_numbering : orderFaults d_tuzuk_496_2012 = [] := by decide
-theorem d_tuzuk_496_2012_repealed_refs : repealedRefs d_tuzuk_496_2012 = [] := by decide
 
 end KKTCLaw.Gen
