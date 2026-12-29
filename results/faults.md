@@ -5,7 +5,7 @@
 > Bulgunun metindeki gerçek bir hata mı, yoksa çıkarıcı/madde bölme hatası mı olduğu örneklem kararlarıyla ölçülür (aşağıdaki kesinlik tablosu).
 
 - Girdi: `lean-input.db.gz` sha256 `6c1c7ea80471fdf6…`, API derlemesi 2026-12-28T11:18:41Z
-- Generator: `b86fbd66a5`, 61 shard
+- Generator: `55ea0926b2`, 61 shard
 - Belge: 4735 (anayasa 4, tuzuk 3566, yasa 1165), madde: 54202, iç atıf: 5331, dış atıf: 352, dayanak atfı: 824
 - Maddelere bölünemeyen belge: 257; atlanan: metin_yok 259, mukerrer_belge 100
 
@@ -21,7 +21,7 @@ Kesinlik, örneklemde gerçek hata olduğu doğrulanan bulguların oranıdır. A
 | `internal_beyond` | İç atıf: belgenin son maddesinden sonra (çoğu zaman değişiklik metninin esas metne atfı) | 10 | 10 | %30 |
 | `internal_missing` | İç atıf: madde aralığın içinde ama böyle bir madde yok (çoğu zaman bölmede kaybolmuş madde) | 26 | 26 | %19 |
 | `internal_no_sections` | İç atıf: belge maddelere bölünemedi | 2 | 2 | %0 |
-| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 34 | 33 | %3–6 |
+| `parent_missing` | Tüzüğün dayandığı yasa metinden çıkarılamadı | 34 | 34 | %3–6 |
 
 ## Kırık yasalar arası atıfların tarihçesi
 

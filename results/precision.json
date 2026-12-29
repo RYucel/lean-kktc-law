@@ -105,16 +105,17 @@
  },
  "parent_missing": {
   "faults": 34,
-  "judged": 33,
+  "judged": 34,
   "verdicts": {
    "anlasmazlik": 6,
    "belirsiz": 1,
    "cikarici_hatasi": 18,
    "gercek_hata": 1,
+   "kulliyat_eksik": 1,
    "ocr_hatasi": 7
   },
-  "precision_low": 0.03,
-  "precision_high": 0.061,
+  "precision_low": 0.029,
+  "precision_high": 0.059,
   "precision": null,
   "cross_model": {
    "both": 15,

@@ -2022,8 +2022,17 @@
   "source_url": "https://mevzuat.mahkemeler.net/MEVZUAT/Enstruman/Duzenle?EnstrumanPkey=5846",
   "text_method": "ocr",
   "consolidated_through": null,
-  "verdicts": [],
-  "verdict": null
+  "verdicts": [
+   {
+    "verdict": "kulliyat_eksik",
+    "cause": null,
+    "agent": "claude",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-29",
+    "note": "Belge (mahkemeler.net EnstrumanPkey=5846, girdi 6c1c7ea8 ile gelen yeni kayıt) yalnız birleştirilmiş harç cetveli: '1. Bir davada herhangi bir celplamenin mühürlenmesi üzerine' ile başlıyor, Tüzüğün başlığı ve yetki cümlesi yok. Dayanak metinden çıkarılamaz. Aynı ailedeki 726/2012 Mahkeme Harçlar (Değişiklik) Tüzüğü'nün dayanağı API'de Mahkemeler Yasası (9/1976, yasa-9-1976-p1345)."
+   }
+  ],
+  "verdict": "kulliyat_eksik"
  },
  {
   "id": "696c689eb028",
